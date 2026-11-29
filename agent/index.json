@@ -21360,5 +21360,175 @@
    "note": "需本人注册/领取后使用；本轮不代注册。",
    "at": "2026-11-29T08:49:15+08:00"
   }
+ },
+ {
+  "id": "oh-my-pi-omp-free-mit-20261129",
+  "title": "Oh-My-Pi（omp）免费开源（MIT：终端 coding agent，接 60+ 模型商，模型费自付）",
+  "platform": "Stencil Labs",
+  "product": "oh-my-pi (omp)",
+  "model": "",
+  "type": "Agent",
+  "deadline": null,
+  "url": "https://github.com/can1357/oh-my-pi",
+  "summary": "终端 coding agent：GitHub 仓库核实（2026-11-29），MIT 开源，40,104 stars，是 Pi 的 fork；31 个内置工具、LSP 与调试器接入每个写操作、subagents、/collab 实时共享会话、Zed 集成、Hashline 按内容哈希编辑省 token；接 60+ 模型商（Anthropic、OpenAI、Google、xAI、DeepSeek、Mistral、Groq 等）或已有订阅登录（Claude Code、Codex、Copilot、Cursor），也可跑本地模型（Ollama、LM Studio、llama.cpp、vLLM）。agent 本身完全免费、无付费档，模型用量按自己的 key/订阅另付。macOS / Linux / Windows 一键安装（curl omp.sh/install、Homebrew、bun、Nix、PowerShell）。",
+  "source": "GitHub 仓库 can1357/oh-my-pi（2026-11-29 核实）：MIT License，40,104 stars；官网 omp.sh",
+  "claim_steps": [
+   "打开 GitHub 仓库确认 MIT 开源与安装方式",
+   "按 README 一键安装 omp（curl / Homebrew / bun / Nix）",
+   "接自己的模型 key、订阅登录或本地模型使用"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "GitHub 仓库确认 MIT 开源、免费、无付费档；模型费自付。",
+    "url": "https://github.com/can1357/oh-my-pi"
+   },
+   {
+    "step": "安装",
+    "detail": "按 README 一键安装：curl -fsSL https://omp.sh/install | sh，或 brew install can1357/tap/omp。",
+    "url": "https://omp.sh"
+   },
+   {
+    "step": "接入模型",
+    "detail": "接 60+ 模型商的 key、已有订阅登录，或本地模型。",
+    "url": "https://github.com/can1357/oh-my-pi"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Oh-My-Pi",
+    "action_url": "https://github.com/can1357/oh-my-pi"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "coding",
+   "agent"
+  ],
+  "barriers": [
+   "zero_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-29T12:01:15+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-29T12:01:15+08:00"
+  }
+ },
+ {
+  "id": "iwantmy-app-free-plan-30-changes-20261129",
+  "title": "iwantmy.app 免费档（每月 30 次 AI 改动、免绑卡：聊天描述即生成手机应用）",
+  "platform": "iwantmy.app",
+  "product": "iwantmy.app",
+  "model": "",
+  "type": "Agent",
+  "deadline": null,
+  "url": "https://iwantmy.app/pricing",
+  "summary": "AI 手机应用生成器：官网定价页核实（2026-11-29），Free $0/月，1 个应用、每月 30 次 AI 改动、预览最多 10 个应用用户，免绑卡；聊天描述需求，约一分钟生成可运行的手机应用（账号、预约、照片、地图、群聊内置），后续用聊天改应用，失败的改动不计数也不破坏现有应用。Pro $19/月（5 应用、500 次改动、无限用户），Business $49/月。注意：免费档应用为预览性质、仅 10 人可用；暂不支持收款、推送通知与离线使用。另有黑五优惠 Pro 首 3 个月 95% off（码 BLACKFRIDAY95，至 11/30），属付费折扣、非免费内容。2026-11-28 Product Hunt 上线。",
+  "source": "iwantmy.app 官网定价页 iwantmy.app/pricing（2026-11-29 核实）：Free $0，1 应用、每月 30 次 AI 改动，免绑卡；Product Hunt 2026-11-28 上线",
+  "claim_steps": [
+   "打开官网定价页确认免费档条款",
+   "免费注册 iwantmy.app",
+   "聊天描述需求，生成并预览手机应用"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网定价页确认 Free $0：1 应用、每月 30 次 AI 改动，免绑卡。",
+    "url": "https://iwantmy.app/pricing"
+   },
+   {
+    "step": "注册",
+    "detail": "免费注册，无需绑卡。",
+    "url": "https://iwantmy.app/pricing"
+   },
+   {
+    "step": "使用",
+    "detail": "聊天描述需求生成应用，用聊天继续改应用。",
+    "url": "https://iwantmy.app/pricing"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "iwantmy.app",
+    "action_url": "https://iwantmy.app/pricing"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-29T12:01:15+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-29T12:01:15+08:00"
+  }
+ },
+ {
+  "id": "codedesign-ai-free-plan-3-generations-20261129",
+  "title": "CodeDesign.ai 免费档（$0，免绑卡：3 次 AI 网站生成 + 可视化编辑器，子域名发布）",
+  "platform": "CodeDesign.ai",
+  "product": "CodeDesign.ai",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://codedesign.ai/pricing",
+  "summary": "AI 网站生成器：官网定价页核实（2026-11-29），Free $0，免绑卡；3 次 AI 网站生成、多页网站、拖拽可视化编辑器、200+ 模板、AI 文案生成（有限）、免费 SSL、托管发布到 codedesign.app 子域名；1 个工作区。注意：免费档无自定义域名、无代码导出（HTML/React 导出需 Growth $29/月起），AI 生成仅 3 次、用完即止。",
+  "source": "CodeDesign.ai 官网定价页 codedesign.ai/pricing（2026-11-29 核实）：Free $0，免绑卡，3 次 AI 网站生成",
+  "claim_steps": [
+   "打开官网定价页确认免费档条款",
+   "免费注册 CodeDesign.ai",
+   "用 AI 对话描述需求生成网站并发布到子域名"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网定价页确认 Free $0：3 次 AI 网站生成，免绑卡。",
+    "url": "https://codedesign.ai/pricing"
+   },
+   {
+    "step": "注册",
+    "detail": "免费注册，无需绑卡。",
+    "url": "https://codedesign.ai/pricing"
+   },
+   {
+    "step": "使用",
+    "detail": "用 AI 对话描述需求生成网站，可视化编辑后发布到子域名。",
+    "url": "https://codedesign.ai/pricing"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "CodeDesign.ai",
+    "action_url": "https://codedesign.ai/pricing"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "design",
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-29T16:41:51+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-29T16:41:51+08:00"
+  }
  }
 ]
