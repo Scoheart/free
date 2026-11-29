@@ -21587,5 +21587,350 @@
    "note": "需本人注册/领取后使用；本轮不代注册。",
    "at": "2026-11-29T20:11:50+08:00"
   }
+ },
+ {
+  "id": "contentin-for-agents-free-2-posts-daily-20261129",
+  "title": "ContentIn for Agents 免费档（每天 2 条、每月 30 条 LinkedIn 发帖免绑卡：Claude/ChatGPT 直连发帖）",
+  "platform": "ContentIn",
+  "product": "ContentIn for Agents",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://contentin.io/linkedin-for-ai-agents/",
+  "summary": "让 Claude/ChatGPT 等 AI 直接往 LinkedIn 发帖的 MCP 工具：官网产品页实读核实（2026-11-29），免费档免绑卡，每天最多 2 条、每月 30 条（每 LinkedIn 档案），可提前 14 天排期、带图，走 LinkedIn 官方 API，每条发布前须本人确认；不碰 LinkedIn 密码与 cookie。Agent 档 $29/月起可解锁完整声音档案、历史帖子、数据分析与 ContentIn 代写；2026-11-29 Product Hunt 上线。",
+  "source": "ContentIn 官网产品页 contentin.io/linkedin-for-ai-agents/（2026-11-29 浏览器实读核实）：Free, no card: up to 2 posts a day and 30 a month per LinkedIn profile；Product Hunt 2026-11-29 上线",
+  "claim_steps": [
+   "打开官网产品页确认免费条款",
+   "免费注册并粘贴 LinkedIn 个人主页链接生成声音档案",
+   "把 MCP 服务器 URL 接入 Claude/ChatGPT，确认后发帖"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网产品页确认免费发帖：每天 2 条、每月 30 条，免绑卡。",
+    "url": "https://contentin.io/linkedin-for-ai-agents/"
+   },
+   {
+    "step": "注册",
+    "detail": "免费注册账号，粘贴 LinkedIn 个人主页链接，生成声音档案。",
+    "url": "https://contentin.io/linkedin-for-ai-agents/"
+   },
+   {
+    "step": "使用",
+    "detail": "把 https://mcp.contentin.io/mcp-server 接入 Claude/ChatGPT/Claude Code，确认每条帖子后发布。",
+    "url": "https://contentin.io/linkedin-for-ai-agents/"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "ContentIn for Agents",
+    "action_url": "https://contentin.io/linkedin-for-ai-agents/"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "productivity",
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-29T20:25:16+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-29T20:25:16+08:00"
+  }
+ },
+ {
+  "id": "skillland-free-skill-scoring-20261129",
+  "title": "Skillland 免费（给 agent skills 打分再安装：4,462 个热门 SKILL.md 评分 + 浏览器内校验器，免注册、MIT 开源）",
+  "platform": "Skillland",
+  "product": "Skillland",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://skillland.io",
+  "summary": "面向 Claude Code/Codex/Cursor 的 agent skills 评分站：作者 Product Hunt 首发帖核实（2026-11-29 上线），全部免费、免注册；4,462 个热门 skills 各有评分与四维度报告（规范、描述、结构、安全），58 条校验规则均引用官方文档；浏览器内 SKILL.md 校验器（文件不上传）、GitHub Action 与 npm CLI（npx skillland check）同款规则；校验器 MIT 开源。注意：评分衡量 SKILL.md 写得是否规范，不代表 skill 本身好不好用。",
+  "source": "Skillland 作者 Product Hunt 首发帖（2026-11-29 上线）+ 官网 skillland.io 核实：What you get, all free；No sign-up；MIT 开源",
+  "claim_steps": [
+   "打开官网浏览已评分 skills",
+   "把自己的 SKILL.md 粘贴进浏览器校验器看报告",
+   "或用 npx 本地校验 / 接 GitHub Action"
+  ],
+  "claim_guide": [
+   {
+    "step": "浏览",
+    "detail": "官网查看 4,462 个热门 skills 的评分与四维度报告。",
+    "url": "https://skillland.io"
+   },
+   {
+    "step": "校验",
+    "detail": "把自己的 SKILL.md 粘贴进浏览器内校验器，文件不上传。",
+    "url": "https://skillland.io"
+   },
+   {
+    "step": "本地用",
+    "detail": "终端运行 npx skillland check ./my-skill，或接 GitHub Action 在 PR 里出报告。",
+    "url": "https://skillland.io"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Skillland",
+    "action_url": "https://skillland.io"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "coding",
+   "agent"
+  ],
+  "barriers": [
+   "zero_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-29T20:25:16+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-29T20:25:16+08:00"
+  }
+ },
+ {
+  "id": "t-scriptor-free-10-meetings-monthly-20261129",
+  "title": "T-Scriptor 免费档（$0 永久：每月 10 场会议/讲座，端侧转写无限次，Mac + iPhone 讲座笔记 AI）",
+  "platform": "T-Scriptor",
+  "product": "T-Scriptor",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://t-scriptor.app",
+  "summary": "讲座/会议录音转文字 + AI 摘要的 Mac/iPhone 应用：官网实读核实（2026-11-29），Free $0 forever，每月 10 场会议/讲座、录音与端侧转写无限次、每月约 6–7 次 AI 摘要、引用文献与期限转日历；转写全程在本机完成、音频不上传；Mac 端可用自己的 Claude/ChatGPT 套餐无限摘要。注意：需 Apple Silicon Mac（macOS 14.4+）或 iOS 26+ 的 iPhone；iPhone 版 2026-11-28 上线 Product Hunt。",
+  "source": "T-Scriptor 官网 t-scriptor.app（2026-11-29 浏览器实读核实）：Free $0 forever，每月 10 场、转写无限；App Store 同口径",
+  "claim_steps": [
+   "打开官网确认免费档条款",
+   "下载 Mac 或 iPhone 应用",
+   "免费注册后录音、转写并生成摘要"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认 Free $0 forever：每月 10 场会议，转写无限次。",
+    "url": "https://t-scriptor.app"
+   },
+   {
+    "step": "下载",
+    "detail": "下载 Mac 应用（Apple Silicon，macOS 14.4+）或 iPhone 应用（iOS 26+）。",
+    "url": "https://t-scriptor.app"
+   },
+   {
+    "step": "使用",
+    "detail": "免费注册后录音、端侧转写、生成摘要；Mac 端可接自己的 Claude/ChatGPT 无限摘要。",
+    "url": "https://t-scriptor.app"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "T-Scriptor",
+    "action_url": "https://t-scriptor.app"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "productivity"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-29T20:25:16+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-29T20:25:16+08:00"
+  }
+ },
+ {
+  "id": "mellow-free-2-calls-weekly-20261129",
+  "title": "Mellow 免费档（AI 外语口语陪练：首通 10 分钟，之后每周 2 次 5 分钟通话 + 每天 20 次旅行翻译）",
+  "platform": "Mellow",
+  "product": "Mellow",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://apps.apple.com/rw/app/mellow-ai-speaking-practice/id6809682341",
+  "summary": "与 AI 朋友实时语音通话练口语的 iPhone 应用：官网与 App Store 核实（2026-11-29），免费档：首通 10 分钟，头 7 天每天 1 次 5 分钟，之后每周 2 次、每次 5 分钟（每周一刷新），另含故事第 1–2 集、每 24 小时 20 次旅行翻译；覆盖英、日、中、西、法、德、葡、韩 8 种语言，AI 记得上次聊的内容。Mellow Plus $7.99/月起（每月 300 分钟、最长 60 分钟/通）。2026-11-29 Product Hunt 上线。",
+  "source": "Mellow 官网 mellowcall.com（2026-11-29 核实）+ App Store：免费档每周 2 次 5 分钟通话；Product Hunt 2026-11-29 上线",
+  "claim_steps": [
+   "打开官网确认免费档条款",
+   "App Store 下载 Mellow",
+   "免费注册后开始首通 10 分钟练习"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网与 App Store 确认免费档：每周 2 次 5 分钟通话。",
+    "url": "https://www.mellowcall.com/"
+   },
+   {
+    "step": "下载",
+    "detail": "App Store 下载 Mellow（iPhone）。",
+    "url": "https://apps.apple.com/rw/app/mellow-ai-speaking-practice/id6809682341"
+   },
+   {
+    "step": "使用",
+    "detail": "免费注册，首通 10 分钟，之后每周 2 次 5 分钟通话练口语。",
+    "url": "https://apps.apple.com/rw/app/mellow-ai-speaking-practice/id6809682341"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Mellow",
+    "action_url": "https://www.mellowcall.com/"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "productivity"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-29T20:25:16+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-29T20:25:16+08:00"
+  }
+ },
+ {
+  "id": "melolingua-free-daily-story-20261129",
+  "title": "MeloLingua 免费档（AI 故事学语言：每天 1 个新分级故事，网页免注册免绑卡，13 种语言）",
+  "platform": "MeloLingua",
+  "product": "MeloLingua",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://melolingua.com/ai-story-language-app",
+  "summary": "用 AI 生成的分级故事学语言的网页 + 应用：官网核实（2026-11-29），免费档 $0、免绑卡，网页版免注册：每天 1 个新分级故事、基础课程、朗读与点词翻译、跟读发音练习、单词收藏复习；覆盖 13 种语言（西/法/德/意/韩/俄/英等 6 个免费网络图书馆，A1–B2）。Premium $5.75/月起（按年付）可按自己的生活生成故事、全文翻译配音、无限跟读。",
+  "source": "MeloLingua 官网 melolingua.com（2026-11-29 核实）：Free forever，No card，$0；网页故事免注册可读",
+  "claim_steps": [
+   "打开官网确认免费档条款",
+   "网页直接读当日分级故事练听说",
+   "需要时再下载应用"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认免费档 $0、免绑卡：每天 1 个新分级故事。",
+    "url": "https://melolingua.com/ai-story-language-app"
+   },
+   {
+    "step": "阅读",
+    "detail": "网页免注册直接读当日分级故事，练朗读、点词翻译与跟读。",
+    "url": "https://melolingua.com/ai-story-language-app"
+   },
+   {
+    "step": "进阶",
+    "detail": "需要按自己生活生成故事或无限跟读时再考虑 Premium。",
+    "url": "https://melolingua.com/ai-story-language-app"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "MeloLingua",
+    "action_url": "https://melolingua.com/ai-story-language-app"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "productivity"
+  ],
+  "barriers": [
+   "zero_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-29T20:25:16+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-29T20:25:16+08:00"
+  }
+ },
+ {
+  "id": "zapier-mcp-free-tool-calls-until-20270105-20261129",
+  "title": "Zapier MCP 工具调用限时免费至 2027-01-05（美东中午：Claude/ChatGPT/Cursor 直连 9,000+ 应用，调用不耗 Tasks 额度）",
+  "platform": "Zapier MCP",
+  "product": "Zapier MCP",
+  "model": "",
+  "type": "限时",
+  "deadline": "2027-01-06T01:00:00+08:00",
+  "url": "https://zapier.com/mcp",
+  "summary": "Zapier 官方页核实（2026-11-29）：MCP 工具调用免费至美东时间 2027 年 1 月 5 日中午，期间成功调用不消耗 Tasks 额度；平时每次调用扣 2 个 Tasks。Zapier MCP 让 Claude、ChatGPT、Cursor 等 AI 客户端通过 MCP 直连 9,000+ 应用、30,000+ 操作，Zapier 托管凭证与权限控制，支持把常用流程存为 Skills 或部署为 Zap。免费版/试用账号每天最多 250 次（据 AI 薅羊毛日报对官方页的实测）。注意：免费期结束后调用恢复按 Tasks 计费；Next Gen Zaps 试运行免费至 2026-12-01。",
+  "source": "Zapier 官方页 zapier.com/mcp（2026-11-29 核实）：MCP tool calls are free through noon Eastern time on Jan. 5, 2027",
+  "claim_steps": [
+   "打开官方页确认免费期",
+   "注册/登录 Zapier 账号（免费版可用）",
+   "把 Zapier MCP 接入 Claude/ChatGPT/Cursor",
+   "选应用并让 agent 执行，调用不耗 Tasks 额度"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官方页确认 MCP 工具调用免费至美东 2027-01-05 中午，不耗 Tasks 额度。",
+    "url": "https://zapier.com/mcp"
+   },
+   {
+    "step": "注册",
+    "detail": "注册或登录 Zapier 账号，免费版即可用 MCP。",
+    "url": "https://zapier.com/mcp"
+   },
+   {
+    "step": "接入",
+    "detail": "把 Zapier MCP 接入 Claude、ChatGPT 或 Cursor，选好可用应用与权限。",
+    "url": "https://zapier.com/mcp"
+   },
+   {
+    "step": "使用",
+    "detail": "让 agent 跨应用执行任务；免费期内成功调用不扣 Tasks 额度。",
+    "url": "https://zapier.com/mcp"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Zapier MCP",
+    "action_url": "https://zapier.com/mcp"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "productivity",
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T00:52:59+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T00:52:59+08:00"
+  }
  }
 ]
