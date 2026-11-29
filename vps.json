@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "sample": false,
-  "updated_at_beijing": "2026-11-27 00:02",
+  "updated_at_beijing": "2026-11-28 16:00",
   "scanned_at_beijing": {
-    "stock": "2026-11-26 23:47:00",
-    "black_friday": "2026-11-26 23:47:00",
-    "free_vps": "2026-11-27 00:02"
+    "stock": "2026-11-28 15:45:16",
+    "black_friday": "2026-11-28 15:45:16",
+    "free_vps": "2026-11-28 16:00"
   },
   "free_vps": [
     {
@@ -2007,6 +2007,401 @@
         }
       ],
       "notes": "据 X 上的报道 @yedabinbinah 2026-11-26 22:09 北京时间（37 赞/64 收藏）和 @milesfroqx 23:03 北京时间提到 Layero 免费俄罗斯服务器，但帖中的 Google 登录与 10GB/20 次重启/50 小时等数字与官网不符，本轮以官网为准。已对照官网：这是官方长期 0 ₽/月的俄罗斯 PaaS 免费档，免绑卡，超额硬限制不扣费，应用会休眠，不是 root 常驻 VPS。符合本轮可自动申请的安全条件（官方明确长期免费、不自动转付费、超额不扣费），交给主对话立即用机器人邮箱和用户 Gmail 各申请一份；只开 Free 档，禁止开通 7 天 Pro 试用、绑卡、充值、自动充值或订购付费数据库。若注册要手机号或本人验证则停止报告。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "clodhost-first-s-free",
+      "provider": "ClodHost",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网首页 https://dev.clodhost.com/ 与 https://clodhost.com/ 定价表（2026-11-27 11:58 北京时间 WebFetch 对照）：Small 2 vCPU / 4 GB RAM / 40 GB NVMe SSD / 20 TB/mo transfer / 1 concurrent chat。首页横幅写 All services free during beta、Currently FREE during beta。FAQ 称 You get a real VPS，You get a real VPS with full root access。机房/IP 未在公开页写明；FAQ 写不保证 IP 固定，通过 yourservername.clodhost.com 访问，并走 Cloudflare CDN。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": true,
+        "card_notes": "官方教程 https://clodhost.com/tutorials/getting-started ：Your first server is free forever. We ask for a card once to confirm you're a real person: $0 is charged, and you're never billed unless you choose a paid plan。官方 FAQ https://clodhost.com/faq 「Why do you need my card if it's free?」：Your card is verified by Stripe with a $0.00 authorization — nothing is charged, today or ever, unless you deliberately choose a paid plan later。There's no subscription behind it, no trial that expires, and nothing you need to cancel. Your first S server is simply free, forever。卡号由 Stripe 保存。因必须绑卡，本轮不自动申请。",
+        "region_limits": "公开页未见国家/地区限制说明。免费权益官方口径是首台 Small（S）服务器；更高档（Medium/Large/XL）按官网标价。Beta 结束后付费档标价从 $24.95/月（Small）起，FAQ 写 beta users keep 50% off for life，年付再省 10%。",
+        "idle_reclaim": "",
+        "deadline": "",
+        "deadline_note": "FAQ 同时有两套表述：一是 It's completely free during the beta! We're not charging anything while we're in beta；二是 Your first S server is simply free, forever，以及 after-beta 价目中 your first S server is free。官方未公布 Beta 结束日期。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://clodhost.com/",
+      "posts": [
+        {
+          "url": "https://clodhost.com/faq",
+          "time_beijing": "2026-11-27 11:58 对照官方 FAQ/教程/条款",
+          "author": "official",
+          "role": "official_faq"
+        },
+        {
+          "url": "https://clodhost.com/tutorials/getting-started",
+          "time_beijing": "2026-11-27 11:58 对照官方入门教程",
+          "author": "official",
+          "role": "official_tutorial"
+        },
+        {
+          "url": "https://clodhost.com/terms",
+          "time_beijing": "2026-11-27 11:58 对照官方服务条款",
+          "author": "official",
+          "role": "official_terms"
+        }
+      ],
+      "notes": "官网 FAQ/教程把首台 Small 服务器写成 free forever，但必须 Stripe $0 验卡，且条款禁止用 SSH 或非官方聊天界面访问服务器；非交互/非默认模型的 AI 走预付额度计费。不是可自动申请的无卡长期免费 SSH VPS。已对照官网，未申请。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "agentscope-qwenpaw-workspace",
+      "provider": "AgentScope Platform (QwenPaw)",
+      "type": "paas",
+      "type_label": "非 root 的 PaaS",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网部署页 https://platform.agentscope.io/deploy（2026-11-27 15:54 北京时间 WebFetch）未写明 CPU/内存/磁盘或公网 IP。第三方文章（阿里云开发者社区 2026-10-22、赛博鸡蛋等）称注册后可得 2 核 4G 容器工作区；NodeLoc 汇总（约 3 天前）写国际区 2C/8G 新加坡节点、无公网 IP、需自建隧道。硬件规格以登录后部署页实际显示为准，官方公开页本轮未写死。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "本轮打开的官网部署页未要求绑卡。2026-10 起多家第三方教程称邮箱注册并绑定 GitHub 即可部署，查阅时未见强制信用卡。本定时任务未实际走完注册，支付要求以登录后页面为准。不得承诺厂商永不改规则。",
+        "region_limits": "官网公开页未见国家/地区限制。第三方称工作区可能无公网 IP，需自行做隧道才能 SSH。",
+        "idle_reclaim": "官网 Workspace Rules 原文：Enters sleep mode after 48 hours of inactivity。Data will be automatically cleaned and deleted after 6 months of inactivity。All configurations are saved and automatically restored on redeployment。",
+        "deadline": "",
+        "deadline_note": "官网写 Get 200 Credits on your first successful QwenPaw deployment，在 Model Calls 查看奖励记录。公开页未写明公测结束时间，也未写超额后是否自动扣费或是否永久免费。200 Credits 是模型调用奖励，不等于主机长期常驻免费。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://platform.agentscope.io/deploy",
+      "posts": [
+        {
+          "url": "https://platform.agentscope.io/deploy",
+          "time_beijing": "2026-11-27 15:54 对照官方部署页 Workspace Rules",
+          "author": "official",
+          "role": "official_deploy_page"
+        },
+        {
+          "url": "https://www.nodeloc.com/t/119087",
+          "time_beijing": "约 2026-11-24（NodeLoc 帖显示 3d ago，本轮 2026-11-27 15:54 查阅）",
+          "author": "n/haoyihao (NodeLoc)",
+          "role": "first_seen_this_round"
+        }
+      ],
+      "notes": "官网确认的是公测云端 Agent 工作区：首次成功部署赠 200 Credits，48 小时无操作休眠，6 个月不活跃删除数据。不是可自动申请的长期常驻免费 VPS。本轮不自动申请、不提醒。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "liveterminal-cyber-monday-lite-trial",
+      "provider": "LiveTerminal",
+      "type": "trial",
+      "type_label": "试用额度",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官方 LowEndTalk 活动帖（LiveTerminal Member, Patron Provider）：Cyber Monday Lite 12 个月免费试用。4 vCPU（AMD Ryzen 9 7950X3D 共享）/ 8 GB DDR5 / 10 GB NVMe，KVM（Cloud Hypervisor），机房 Hetzner HEL1 芬兰赫尔辛基。1 Gbit/s 共享上行、单机最高约 800 Mbit/s，流量无月度上限。IPv4 为 NAT 共享地址，入站需自行做端口映射；官方给出测试 IP 77.42.58.136。额度按账号计，可开一台用满，也可拆成多台（每台最少 1 vCPU + 2 GB）。试用结束后 Lite 为 $9.99/月；额外 CPU $0.043/小时、额外内存 $0.014/小时，按秒计费。官网定价页 https://liveterminal.ai/pricing 同期 Lite 标价与上述包含额度一致。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": null,
+        "card_notes": "官方文档 https://docs.liveterminal.ai/get-started/ 写明：无邀请码的邮箱会进候补；有邀请时，保留机器后可能进入免费 Friends 计划，或出现 Start my free month（a free trial with a card，即该路径要绑卡）。本次 LowEndTalk 网一活动帖只写注册后在控制台右下角聊天发送 LET Cyber Monday，由官方切换到 Lite 并给 12 个月免费试用，帖中未写是否绑卡。条款 https://liveterminal.ai/terms（Last updated: 26 November 2026）：付费计划按月自动续费直到取消；试用期以接受时标明的期限为准；超额加 CPU/内存按秒计费。因 12 个月后转 $9.99/月，且扩容会立即产生费用，即使试用开通阶段未见强制绑卡，也存在扣费与自动转付费风险。本轮未实际注册。不得承诺厂商永不改规则。",
+        "region_limits": "活动机房为芬兰赫尔辛基 Hetzner HEL1。NAT IPv4；论坛评论提醒 80/443/53/22 等常用入站端口可能不可用。",
+        "idle_reclaim": "官方活动帖：仅限实际使用，不要把闲置网站、机器人或 VPN 挂上就离开；机器闲置 14 天会在警告邮件后回收。条款也写闲置机器可能被休眠。每月需提供两三行反馈（网站聊天、邮件、X 或该帖）。一人一号。禁止挖矿、扫描、垃圾邮件或转售。",
+        "deadline": "官方活动帖写 available until Monday（12 个月免费试用）。按 2026 年美国网一计为 2026-11-30，帖中未写截止时区与具体钟点。12 个月试用结束后为 $9.99/月，按月计费。",
+        "deadline_note": "这是限时 12 个月试用，不是长期免费档。到期后转付费 Lite，取消前会按月自动续费。额外资源按秒计费。"
+      },
+      "official_url": "https://liveterminal.ai/",
+      "posts": [
+        {
+          "url": "https://lowendtalk.com/discussion/223977/liveterminal-ai-12-months-free-trial-4vcpu-4gb-until-monday",
+          "time_beijing": "2026-11-27 本轮查阅；论坛显示发帖约 10:53AM（未标明时区）",
+          "author": "LiveTerminal (LowEndTalk official provider post)",
+          "role": "official_offer_post"
+        },
+        {
+          "url": "https://x.com/Lovislexus/status/2126278777890275731",
+          "time_beijing": "2026-11-27 19:35:39",
+          "author": "@Lovislexus",
+          "role": "x_post_repeats_official_offer"
+        },
+        {
+          "url": "https://x.com/jackluos3lpo/status/2126279516343656450",
+          "time_beijing": "2026-11-27 19:38:35",
+          "author": "@jackluos3lpo",
+          "role": "x_post_repeats_official_offer"
+        },
+        {
+          "url": "https://liveterminal.ai/pricing",
+          "time_beijing": "2026-11-27 19:56 对照官方定价页",
+          "author": "official",
+          "role": "official_pricing"
+        },
+        {
+          "url": "https://docs.liveterminal.ai/get-started/",
+          "time_beijing": "2026-11-27 19:56 对照官方入门文档",
+          "author": "official",
+          "role": "official_docs"
+        }
+      ],
+      "notes": "据 LowEndTalk 官方账号发帖，以及 X 上的报道（@Lovislexus、@jackluos3lpo 约 2026-11-27 19:35-19:38 北京时间）。已对照官网定价、条款与文档。限时试用且到期转付费、扩容按秒计费，不是可自动申请的长期免费项目。本轮不自动申请、不提醒。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "dewlance-free-hosting",
+      "provider": "Dewlance",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://www.dewlance.com/free-hosting（对照时间见 noted_at）：Free Basic Hosting，$0。1 GB 磁盘、每月 50 GB 流量、DirectAdmin、免费 SSL、Softaculous（可一键装 WordPress）、FTP、可在自有域名下添加子域名（官方不提供免费二级域名）、无邮箱账号、无 WordPress Manager。机房在美国。官网强调站点本身不插广告。不是带 root 的独立 VPS，是共享虚拟主机。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官方 FAQ 写 The Basic plan costs $0. Premium is optional and costs $6 per year。免费页未要求为免费档绑卡。本轮未打开下单表单核对结账字段，下单页若出现支付方式以当时页面为准。不得承诺厂商永不改规则。",
+        "region_limits": "免费档仅美国机房。Premium（$6/年）可选英国、美国、澳大利亚。",
+        "idle_reclaim": "官网宣传 That Never Wipes Your Website，公开页未写闲置删除期限。条款与闲置政策以官网当时页面为准。",
+        "deadline": "",
+        "deadline_note": "官网把 Free Basic 定位为 $0 长期免费档，不是标明截止日期的限时试用。收入来自可选的 $6/年升级和社区论坛广告。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://www.dewlance.com/free-hosting",
+      "posts": [
+        {
+          "url": "https://www.dewlance.com/free-hosting",
+          "time_beijing": "2026-11-27 19:56 对照官网免费页与 FAQ",
+          "author": "official",
+          "role": "official_free_hosting_page"
+        },
+        {
+          "url": "https://x.com/BlockInsight214/status/2126262256728170735",
+          "time_beijing": "2026-11-27 18:30:00",
+          "author": "@BlockInsight214",
+          "role": "x_post_first_seen_this_round"
+        }
+      ],
+      "notes": "据 X 上的报道 @BlockInsight214 2026-11-27 18:30 北京时间；已对照官网免费页。这是需自备域名的共享虚拟主机，不是 root VPS，不作为可自动申请的长期免费 VPS。本轮不自动申请、不提醒。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "botkeep-free-hosting",
+      "provider": "Botkeep",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网首页 https://botkeep.cloud/ 、FAQ https://botkeep.cloud/faq 与条款 https://botkeep.cloud/terms 第 5 节（Last updated 8 November 2026，对照时间见 noted_at）：当前 Free 档为 Free v2，每个账号 1 个 server slot，账户级额度 512 MiB RAM、0.5 vCore（50% CPU）、1 GiB 存储，24/7 连续运行，不要求周期性手动续期，运行模型不含定时闲置休眠。可托管应用/机器人（Node.js、Python、Java、PHP、Go、Rust、C++、Lua Luvit、Bun 等）、数据库（MySQL、MariaDB、PostgreSQL、Redis；MongoDB 未开放）以及静态/PHP 站点等；资源在账号内共享，每个数据库占用一个 server slot。官网写这是共享基础设施上的托管，生产负载计划以非 root 受限进程运行，不是带 root/SSH 的独立 VPS。部署可用 GitHub、ZIP 或空白工作区，受节点容量限制。机房节点在法国 Gravelines、波兰 Warsaw、德国 Frankfurt、意大利 Naples 与 Ascoli Piceno、加拿大 Beauharnois（新加坡 Coming soon）。运营商为意大利 TRAMA BENEVENTO SRL。据 X 上的报道 @CallMeCSZ 2026-11-27 18:50 北京时间、@Shohank9n1 2026-11-27 20:16 北京时间复述了免费档配置与免绑卡，本轮以官网为准。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网首页与注册页 https://botkeep.cloud/register、创建页 https://botkeep.cloud/app/create 均写 No credit card required / No card required；并写 No Discord account required。条款第 15 节：付费档在结账启用时通过 Stripe、Mollie、Viva.com 或 PayPal 做一次性付款，不是订阅；购买后获得 30 天，到期账号回到适用的免费额度；No automatic renewal or later off-session charge is authorised。另有可选 Black Friday OFFER（6/12 个月预付，手动续费，到期后 48 小时内可按原价续，There is no automatic charge）。不得开通付费档、绑卡、充值或付款。不得承诺厂商永不改规则。",
+        "region_limits": "官网首页节点：法国 Gravelines、波兰 Warsaw、德国 Frankfurt、意大利 Naples、意大利 Ascoli Piceno、加拿大 Beauharnois；新加坡 Coming soon。创建服务器时按节点容量分配，已满需等待。新注册适用 Free v2；既有账号保留当时分配（旧 Free 曾为最多 2 slot / 1 GiB RAM / 1 vCore）。Founder Free 注册窗口已于 2026-10-15 17:00 Europe/Rome 结束，本轮新号拿不到该档。",
+        "idle_reclaim": "FAQ：Free 档没有周期性手动续期计时器，也不把定时闲置休眠作为运行模型的一部分；但仍可能因维护、崩溃、部署、资源耗尽、安全响应或基础设施故障而重启或暂时不可用。FAQ 写 Botkeep may apply a separately published inactivity policy to recover abandoned capacity，目前不得把它说成已生效的续期倒计时；任何删除机制须符合条款与保留政策。条款第 14 节允许因 prolonged inactivity 暂停或终止，但 Ordinary inactivity restrictions apply only under conditions disclosed for the relevant plan，并在安全合法时给予理由和合理补救/导出机会。公平使用禁止挖矿、代理/VPN 端点、垃圾邮件、扫描和规避限制。",
+        "deadline": "",
+        "deadline_note": "条款第 5 节将 Free 定位为常设免费额度，Free slots are intended for continuous operation without a periodic manual server-renewal requirement。不是标明截止日期的限时试用。官网与条款均保留容量、公平使用和规则变更权，不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://botkeep.cloud/",
+      "posts": [
+        {
+          "url": "https://x.com/CallMeCSZ/status/2126267288231837975",
+          "time_beijing": "2026-11-27 18:50:00",
+          "author": "@CallMeCSZ",
+          "role": "x_post_first_seen_this_round"
+        },
+        {
+          "url": "https://x.com/Shohank9n1/status/2126289094997315672",
+          "time_beijing": "2026-11-27 20:16:39",
+          "author": "@Shohank9n1",
+          "role": "x_post_repeats_offer"
+        },
+        {
+          "url": "https://botkeep.cloud/",
+          "time_beijing": "2026-11-28 07:54 对照官网首页、FAQ、条款、注册页与优惠页",
+          "author": "official",
+          "role": "official_homepage_faq_terms"
+        }
+      ],
+      "notes": "据 X 上的报道 @CallMeCSZ 2026-11-27 18:50 北京时间、@Shohank9n1 2026-11-27 20:16 北京时间。已对照官网首页、FAQ 与条款：这是官方长期免费的应用/机器人/网站托管（Free v2），免绑卡，付费为一次性预付且条款写明不自动续费、不在会话外扣费，到期回到免费额度；不是带 root 的独立 VPS，无 uptime SLA，部署受容量限制。符合本轮可自动申请的安全条件（官方明确长期免费、不自动转付费、未见超额自动扣费），交给主对话立即用机器人邮箱和用户 Gmail 各申请一份；只开 Free 档，禁止开通 OFFER/付费档、绑卡、充值或付款。若注册要手机号或本人验证则停止报告。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "prisma-compute-free",
+      "provider": "Prisma Compute",
+      "type": "paas",
+      "type_label": "非 root 的 PaaS",
+      "specs": [
+        {
+          "label": "as_claimed_updated",
+          "value": "官方 Free 计划：每月 100 万次请求、360 GB-小时内存（约 512MB 可跑满整月）、4 vCPU-小时、10GB 出站流量；附带 Prisma Postgres 免费额度（每月 20 万次操作、2GB 存储、最多 50 个库，无免费备份）。托管 TypeScript 应用（Node.js / Bun / Next.js），可与 Postgres 同区域部署。据 X 上的报道，支持 GitHub 推送自动部署和分支预览，每个应用最多 3 个自定义子域名。"
+        },
+        {
+          "label": "not_a_root_vps",
+          "value": "无 SSH/root，不能当普通 VPS 用；仅 TypeScript 应用。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网定价页写明 Free $0/mo、Free forever、No credit card required；Free 计划对超出部分为 No usage billing。产品页写 Free Postgres tier with a hard cap, no credit card required。不得理解为厂商永不改规则。",
+        "region_limits": "官方称应用与数据库可在六个区域之一同区域运行。据 X 上的报道包括东京、新加坡、美国等。",
+        "idle_reclaim": "官方文档：空闲应用会 scale to zero，不产生费用。",
+        "deadline": "",
+        "deadline_note": "官网写 Free forever，但免费额度与政策可能调整；本轮按官方现行定价收录。"
+      },
+      "official_url": "https://www.prisma.io/compute",
+      "posts": [
+        {
+          "url": "https://x.com/gaoyy9/status/2126521839694553200",
+          "time_beijing": "2026-11-28 11:41:30",
+          "author": "@gaoyy9",
+          "role": "primary_x_report"
+        }
+      ],
+      "notes": "常设官方 Free 计划，不是限时活动。超额官方为 no usage billing / hard cap，不是自动扣费。本轮符合长期免费且无自动转付费证据，交给主对话立即自动申请（机器人邮箱和用户 Gmail 各一份）。厂商政策可能调整，不能承诺永不改规则。"
+    },
+    {
+      "id": "talyn-free-sandbox",
+      "provider": "Talyn",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed_updated",
+          "value": "官方 Free 计划 $0：每月 10 个 box-hours，最多同时 2 个 box，仅 Small/Standard 规格；本地 git worktree 会话不限次数且不占额度。用于在云端沙盒并行跑 Claude Code / Codex 等。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官方定价与账单文档：Free 计划无 credits、无 auto top-up。用尽当月 box-hours 后新 box 暂停，可等到下月重置或升级 Pro。本轮未要求绑卡。",
+        "region_limits": "",
+        "idle_reclaim": "官方：box 空闲 10 分钟后休眠，休眠不消耗 box-hours。未使用的 box-hours 不结转。按日历月 UTC 重置。",
+        "deadline": "",
+        "deadline_note": "官方称 Talyn 仍在 public beta；Free 是按月计时的短时沙盒，不是常开 VPS。"
+      },
+      "official_url": "https://www.talyn.dev/pricing",
+      "posts": [],
+      "notes": "按月 10 小时的短时开发沙盒，不是长期常开免费机器。已记入网站并标注临时/额度性质，不自动申请、不提醒。"
+    },
+    {
+      "id": "gap-cloud-free-microvm",
+      "provider": "GAP Cloud",
+      "type": "other",
+      "type_label": "free_ephemeral_linux_vm",
+      "specs": [
+        {
+          "label": "as_claimed_updated",
+          "value": "官方免费 MicroVM：1 vCPU / 1 GiB 内存，试用期间 8 GiB 磁盘；无需账号或绑卡即可用 SSH 公钥登录，有 60 分钟构建窗口。可在 8080 端口做带 Basic Auth 的预览。官方限制每个源 IP 和 SSH 密钥在 GAP 节点上只能有一台未领取的 VM。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "试用阶段官方写明无需账号或银行卡。一小时结束后 24 小时内可用领取链接并验证邮箱保留同一台机器；官网整体是 pay as you go，领取/保留后可能产生费用，本轮未把领取后的计费规则视为长期免费。",
+        "region_limits": "匿名出站仅允许已批准的软件源；任意上网、内网、扫描和 SSH 转发被拦截。",
+        "idle_reclaim": "断开 SSH 不会立刻停止，仍可用完 60 分钟窗口。若不领取，1 小时后停机，24 小时领取窗结束后删除磁盘。",
+        "deadline": "",
+        "deadline_note": "官方是 60 分钟限时构建机，类似短时开发机，不是长期免费 VPS。"
+      },
+      "official_url": "https://gap.geta.team/free-vm",
+      "posts": [
+        {
+          "url": "https://x.com/BlockInsight214/status/2126519953029247130",
+          "time_beijing": "2026-11-28 11:34:00",
+          "author": "@BlockInsight214",
+          "role": "primary_x_report"
+        }
+      ],
+      "notes": "据 X 上的报道称免费、免账号免绑卡。官方确认是 60 分钟构建窗；与 Railway 60 分钟开发机同类，不自动申请、不作为永久免费项目提醒。已记入网站并标注临时免费。"
+    },
+    {
+      "id": "fly-io-free-plan",
+      "provider": "Fly.io",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed_updated",
+          "value": "官方 Free 计划（个人组织、不设到期日）：不绑卡时一次性 $1 额度，7 天有效；绑卡后每月 $5 用量。据 X 上的报道称「免费套餐回归，每月送 $5 用量」。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": true,
+        "card_notes": "官网 https://fly.io/docs/about/free-plan/ ：不绑卡只有 7 天 $1；每月 $5 必须绑卡。用量超过 $5 会自动转到 Pay As You Go，并且按标准费率从本月第一分钱起计费整月账单，而不是只收超出部分。扣费风险高，绝不能自动申请或绑卡。",
+        "region_limits": "仅个人组织可走 Free 计划；每张卡只能用于一个组织的 Free 计划。Free 计划有机器数量等限制。",
+        "idle_reclaim": "",
+        "deadline": "",
+        "deadline_note": "官方写计划本身不设到期日，但 $1 是 7 天一次性赠金；每月 $5 依赖绑卡，超额会自动转付费并回溯整月。"
+      },
+      "official_url": "https://fly.io/docs/about/free-plan/",
+      "posts": [
+        {
+          "url": "https://x.com/linkeverythingy/status/2126515154460282897",
+          "time_beijing": "2026-11-28 11:14:56",
+          "author": "@linkeverythingy",
+          "role": "primary_x_report"
+        }
+      ],
+      "notes": "官方确认有长期 Free 计划，但每月 $5 要绑卡，超额会自动转 PAYG 并按整月标准费率扣费。已记入网站并准确标注扣费风险，不自动申请、不提醒。"
+    },
+    {
+      "id": "beacon-host-free-hosting",
+      "provider": "beacon.host",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed_updated",
+          "value": "官方 Free 计划 $0：静态站点与 Cloudflare Workers 长期免费，站点数量不限、不过期；单站最多 10 GB / 10,000 个文件（单文件最大 5 GB），全账号文件存储合计 10 GB；可密码保护站点；每小时 60 次发布。另有 25 个 Workers（.worker.beacon.host），每天 20,000 次请求（UTC）、每 30 天最多新建 30 个 Worker。支持 MCP、CLI 与发布脚本。无自定义域名和团队空间。不是带 root/SSH 的独立 VPS，也不能跑常驻进程或 TCP 数据库连接。"
+        },
+        {
+          "label": "not_a_root_vps",
+          "value": "静态托管 + Workers；无 SSH/root，不适合当普通 VPS。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网定价页写明：Free is the default: static sites and Workers run on the Free plan forever, with no card；Free is a plan to build on, not a trial。邮箱验证码登录，无密码。可选 Beacon Plus（首月 $1，之后 $4/月，走 Stripe，需主动 Upgrade / beacon upgrade）才提供 D1 数据库并提高限额；取消 Plus 后账号回到 Free。不得开通 Plus、绑卡、充值或付款。不得承诺厂商永不改规则。",
+        "region_limits": "托管在 beacon.host / .worker.beacon.host 子域；官网写明不提供自定义域名。",
+        "idle_reclaim": "已登录免费账号的站点官方写 don't expire。未登录/匿名站点 24 小时后过期，可用领取链接认领。Workers 超过每日请求上限会返回 429，直到次日 00:00 UTC，官方称为配额而非扣费。条款允许因违规移除内容或停用账号。",
+        "deadline": "",
+        "deadline_note": "官网将 Free 定位为 forever / 不是试用。条款写会变更功能和限额，并尽量对影响现有站点的变更提前通知。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://beacon.host/pricing",
+      "posts": [
+        {
+          "url": "https://x.com/nmyx888/status/2126565930675179852",
+          "time_beijing": "2026-11-28 14:36:42",
+          "author": "@nmyx888",
+          "role": "primary_x_report"
+        }
+      ],
+      "notes": "据 X 上的报道 @nmyx888 2026-11-28 14:36 北京时间；已对照官网定价与条款。官方长期免费静态站+Workers，免绑卡，超额为 429/暂停而不是扣费。不是 root VPS。本轮符合长期免费且无自动转付费证据，交给主对话立即自动申请（机器人邮箱和用户 Gmail 各一份）；只开 Free 档，禁止 Upgrade/Plus、绑卡或付款。若要手机号或本人验证则停止报告。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "spacefast-personal-free",
+      "provider": "Spacefast (Automattic)",
+      "type": "paas",
+      "type_label": "非 root 的 PaaS",
+      "specs": [
+        {
+          "label": "as_claimed_updated",
+          "value": "官方 Personal 计划 $0：每月包含 $1 用量，最多 20 个 Space 与 20 个自定义域名，允许商业使用。每个 Space：2 个并发 compute worker、1 GB 磁盘（含站点文件和 MySQL），每日备份保留 7 天。可从 Claude / ChatGPT / Cursor 等 Agent 发布，也支持 drop.fast、git.spacefast.com 和 CLI（npx spacefast / sf publish）。站点默认为私有，可生成分享链接。不是带 root/SSH 的独立 VPS。"
+        },
+        {
+          "label": "not_a_root_vps",
+          "value": "应用/网站托管平台（含数据库），无 SSH/root。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网定价页 https://spacefast.com/pricing ：Personal 为 $0 no card required；FAQ 写 Yes. Personal is free with no card。用量用尽后：Deployed Spaces keep serving；When Personal uses its $1, new builds and Workers pause, and nothing above the cap is charged。付费档 Go $5/月、Pro $15/月 才会按月扣费，且可设支出上限；不得升级、绑卡或付款。不得承诺厂商永不改规则。",
+        "region_limits": "Personal 页未写可选机房；Go 及以上可 Choose a datacenter。",
+        "idle_reclaim": "已部署的 Space 在 $1 用量用尽后继续提供访问，但新构建和 Workers 会暂停。匿名未认领 Space 会过期。官方未在本轮定价页写闲置删除已认领 Personal Space。",
+        "deadline": "",
+        "deadline_note": "官网将 Personal 定位为长期 $0 计划，每月重置 $1 用量，不是标明截止日期的限时试用。Product Hunt 约 16 天前上架（约 2026-11-12）。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://spacefast.com/pricing",
+      "posts": [
+        {
+          "url": "https://spacefast.com/pricing",
+          "time_beijing": "2026-11-28 16:00 对照官网定价页",
+          "author": "official",
+          "role": "official_pricing_page"
+        }
+      ],
+      "notes": "本轮网页/Product Hunt 补充首次记入（X 关键词未直接命中）。已对照官网定价：Personal 长期 $0、免绑卡，超额暂停且不扣费。不是 root VPS，每月仅 $1 用量。符合长期免费且无自动转付费证据，交给主对话立即自动申请（机器人邮箱和用户 Gmail 各一份）；只开 Personal，禁止升级 Go/Pro、绑卡或付款。若要手机号或本人验证则停止报告。不得承诺厂商永不改规则。"
     }
   ],
   "stock": {
@@ -2015,18 +2410,18 @@
       {
         "id": "dmit",
         "name": "DMIT",
-        "checked_at_beijing": "2026-11-26 23:47:00",
+        "checked_at_beijing": "2026-11-28 15:45:16",
         "official_url": "https://www.dmit.io/",
         "sources": [
           {
             "name": "vpsrestock.com",
             "url": "https://vpsrestock.com/dmit/",
-            "checked_at_beijing": "2026-11-26 23:46"
+            "checked_at_beijing": "2026-11-28 15:44"
           },
           {
             "name": "t.me/dmitnews",
             "url": "https://t.me/s/dmitnews",
-            "checked_at_beijing": "2026-11-26 23:47:00"
+            "checked_at_beijing": "2026-11-28 15:45:16"
           }
         ],
         "plans": [
@@ -2060,7 +2455,7 @@
                 "value": "美国 • 洛杉矶 · CMIN2，Eyeball"
               }
             ],
-            "price": "$10.90 USD / 月",
+            "price": "$11.90 USD / 月",
             "stock": "out_of_stock",
             "limited": false,
             "last_restock": "缺货中",
@@ -2101,10 +2496,10 @@
                 "value": "美国 • 洛杉矶 · CN2 GIA，Premium"
               }
             ],
-            "price": "$10.90 USD / 月",
+            "price": "$11.90 USD / 月",
             "stock": "out_of_stock",
             "limited": false,
-            "last_restock": "上次补货 63 天前",
+            "last_restock": "上次补货 65 天前",
             "order_urls": [
               {
                 "label": "官网下单",
@@ -2145,7 +2540,7 @@
             "price": "$36.90 USD / 年",
             "stock": "out_of_stock",
             "limited": false,
-            "last_restock": "上次补货 63 天前",
+            "last_restock": "上次补货 65 天前",
             "order_urls": [
               {
                 "label": "官网下单",
@@ -2158,13 +2553,13 @@
       {
         "id": "bandwagonhost",
         "name": "搬瓦工",
-        "checked_at_beijing": "2026-11-26 23:47:00",
+        "checked_at_beijing": "2026-11-28 15:45:16",
         "official_url": "",
         "sources": [
           {
             "name": "vpsrestock.com",
             "url": "https://vpsrestock.com/bandwagonhost/",
-            "checked_at_beijing": "2026-11-26 23:46"
+            "checked_at_beijing": "2026-11-28 15:44"
           },
           {
             "name": "stock.bwg.la",
@@ -3420,7 +3815,7 @@
     ]
   },
   "black_friday": {
-    "date_note": "今年黑五为 2026-11-27。今天是 2026-11-26。RackNerd 官方商店黑五分类 https://my.racknerd.com/index.php?rp=/store/black-friday-2026 本轮本机 curl HTTP 200，同一 15 款及价格，与 2026-11-20 01:59:55 首次确认时相同。www.racknerd.com/blackfriday 本轮本机 curl HTTP 200，打开营销页。",
+    "date_note": "今年黑五为 2026-11-27。今天是 2026-11-28。RackNerd 官方商店黑五分类 https://my.racknerd.com/index.php?rp=/store/black-friday-2026 本轮本机 curl HTTP 200，同一 15 款及价格，与 2026-11-20 01:59:55 首次确认时相同。www.racknerd.com/blackfriday 本轮本机 curl HTTP 200，打开营销页。",
     "official": [
       {
         "provider": "GreenCloud",
