@@ -35676,5 +35676,378 @@
    "note": "需本人注册/领取后使用；本轮不代注册。",
    "at": "2026-11-30T00:52:59+08:00"
   }
+ },
+ {
+  "id": "moderation-api-free-hobby-100-messages-20261129",
+  "title": "Moderation API 免费 Hobby 档（每月 100 条消息，免绑卡：文本/图片/视频/音频内容审核 API，120+ 语言）",
+  "platform": "Moderation API",
+  "product": "Moderation API Hobby",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://moderationapi.com/pricing",
+  "summary": "Moderation API 官网核实（2026-11-29）：免费 Hobby 档每月 100 条消息，免绑卡；文本 1 单位/条、音频 2 单位、图片 3 单位、视频 3 单位起，覆盖骚扰/仇恨/自残/色情/暴力等 13 类有害内容，另含垃圾信息与个人数据检测、自定义规则、审核队列，支持 120+ 种语言，数据默认存欧盟。超量后无按量开关时返回错误直至下月；付费档 $79/月起。注意：免费档每月只有 100 条，适合小流量项目试用；OpenAI 的 /v1/moderations 端点本身也是免费的，可直接替换调用。",
+  "source": "Moderation API 官网 moderationapi.com（2026-11-29 核实）：免费 Hobby 档每月 100 条消息，免绑卡；付费档 $79/月起；定价页结构化数据标价 $0",
+  "claim_steps": [
+   "打开官网定价页确认免费 Hobby 档条款",
+   "注册免费账号（免绑卡），在控制台生成 API Key",
+   "把调用换成 POST https://api.moderationapi.com/v1/moderate"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认：免费 Hobby 档每月 100 条消息，免绑卡；付费档 $79/月起。",
+    "url": "https://moderationapi.com/pricing"
+   },
+   {
+    "step": "注册",
+    "detail": "注册免费账号，免绑卡，在控制台生成 API Key。",
+    "url": "https://moderationapi.com/"
+   },
+   {
+    "step": "使用",
+    "detail": "把 OpenAI /v1/moderations 调用换成 POST https://api.moderationapi.com/v1/moderate，读 evaluation.flagged 字段。",
+    "url": "https://docs.moderationapi.com/"
+   }
+  ],
+  "providers": [
+   {
+    "name": "Moderation API",
+    "action_url": "https://moderationapi.com/pricing"
+   }
+  ],
+  "agents": [],
+  "models": [
+   {
+    "name": "官方定价页",
+    "action_url": "https://moderationapi.com/pricing"
+   }
+  ],
+  "scenes": [
+   "api",
+   "moderation"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-30T04:05:32+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T04:05:32+08:00"
+  }
+ },
+ {
+  "id": "freeaiapi-1-free-credit-telegram-20261130",
+  "title": "Free AI API 免费 $1 试用额度（免绑卡：连接 Telegram 并加入官方频道解锁，一个 key 调 181 个模型）",
+  "platform": "Free AI API",
+  "product": "Free AI API",
+  "model": "",
+  "type": "注册赠金",
+  "deadline": null,
+  "url": "https://freeaiapi.ai/",
+  "summary": "官网核实（2026-11-30）：独立 API 网关，一个 OpenAI 兼容 key 可调 181 个模型（GPT、Claude、Gemini、DeepSeek、Qwen 等），另支持 Anthropic Messages 格式，可直接接 Claude Code/Cline/Cursor/OpenCode。注册 $0 起步，连接 Telegram 并加入官方频道后解锁一次性 $1 试用额度，免绑卡；用完后预付费按 token 计费（官网称多数模型比官方价低约 30%）。注意：这是第三方中转网关，与 OpenAI/Anthropic/Google 无隶属关系，无 SLA；$1 额度每个账号与每个 Telegram 账号限领一次；充值最低 $5（卡）或走加密货币。",
+  "source": "Free AI API 官网 freeaiapi.ai（2026-11-30 核实）：$1 试用额度，连接 Telegram 并加入频道解锁，免绑卡；181 个模型",
+  "claim_steps": [
+   "打开官网确认 $1 试用额度条款",
+   "注册账号（免绑卡），连接 Telegram 并加入官方频道",
+   "验证通过后在控制台取 key，把 base_url 指到 https://api.freeaiapi.ai/v1"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认：$1 一次性试用额度，连接 Telegram 并加入频道解锁，免绑卡。",
+    "url": "https://freeaiapi.ai/"
+   },
+   {
+    "step": "注册",
+    "detail": "注册账号，免绑卡；连接 Telegram 并加入官方频道验证。",
+    "url": "https://freeaiapi.ai/"
+   },
+   {
+    "step": "使用",
+    "detail": "取 key 后把 OpenAI SDK 的 base_url 指到 https://api.freeaiapi.ai/v1；Claude 模型也支持 Anthropic Messages 格式。",
+    "url": "https://freeaiapi.ai/"
+   }
+  ],
+  "providers": [
+   {
+    "name": "Free AI API",
+    "action_url": "https://freeaiapi.ai/"
+   }
+  ],
+  "agents": [],
+  "models": [
+   {
+    "name": "官方首页",
+    "action_url": "https://freeaiapi.ai/"
+   }
+  ],
+  "scenes": [
+   "api"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-30T15:21:52+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:21:52+08:00"
+  }
+ },
+ {
+  "id": "nvidia-nim-api-catalog-free-prototyping-20261130",
+  "title": "NVIDIA NIM API 目录免费原型（build.nvidia.com：多模型免费推理，无按 token 计费，需 NVIDIA 开发者账号）",
+  "platform": "NVIDIA NIM",
+  "product": "NVIDIA NIM API 目录",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://build.nvidia.com/",
+  "summary": "官网 build.nvidia.com 与第三方核查（Perq 2026-11-29、BenchLeader 2026-11-28）核实：注册免费 NVIDIA 开发者账号即可在 build.nvidia.com 上免费试用目录内多个托管模型推理端点，多数模型约每分钟 40 次请求上限，不按 token 计费；目录含 Nemotron 3.5/3 系列、Kimi K3.1 Pro 等前沿与开源权重模型，另有 400+ 个可直接调用的 Agentic Skills。注意：仅限原型开发、研究与测试，不可用于生产（生产需 NVIDIA AI Enterprise 许可）；受试用条款与限速约束。区别于仓库已有条目：已有条目只覆盖单个 Kimi K3 endpoint（且链接为 X 帖），本条为整个目录的免费原型入口。",
+  "source": "NVIDIA 官网 build.nvidia.com（2026-11-30 核实）：Free inference with leading models；Perq 2026-11-29 核实多数模型约 40 RPM、无按 token 计费",
+  "claim_steps": [
+   "打开 build.nvidia.com 确认免费推理端点",
+   "注册/登录免费 NVIDIA 开发者账号",
+   "在控制台取 API Key，按 OpenAI 兼容方式调用目录内模型"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认：目录内模型免费推理，多数模型约 40 RPM，不按 token 计费；仅限原型/测试。",
+    "url": "https://build.nvidia.com/"
+   },
+   {
+    "step": "注册",
+    "detail": "注册免费 NVIDIA 开发者账号，免绑卡。",
+    "url": "https://build.nvidia.com/"
+   },
+   {
+    "step": "使用",
+    "detail": "在控制台生成 API Key，用 OpenAI 兼容调用方式调目录内模型。",
+    "url": "https://build.nvidia.com/"
+   }
+  ],
+  "providers": [
+   {
+    "name": "NVIDIA NIM",
+    "action_url": "https://build.nvidia.com/"
+   }
+  ],
+  "agents": [],
+  "models": [
+   {
+    "name": "官方目录",
+    "action_url": "https://build.nvidia.com/"
+   }
+  ],
+  "scenes": [
+   "api",
+   "chat",
+   "coding"
+  ],
+  "barriers": [
+   "need_signup",
+   "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-30T15:21:52+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:21:52+08:00"
+  }
+ },
+ {
+  "id": "keenable-free-100k-requests-monthly-20261130",
+  "title": "Keenable 每月免费 10 万次搜索/抓取（AI agent 搜索 API：免绑卡，每月重置；无 key 也可免费用限速档）",
+  "platform": "Keenable",
+  "product": "Keenable 搜索 API",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://keenable.ai/pricing",
+  "summary": "官网定价页与文档核实（2026-11-30）：Keenable 是给 AI agent 用的搜索/抓取 API（自建索引与爬虫，百亿级文档）。每个组织每月免费 10 万次请求（搜索与抓取各算 1 次），每月按组织创建日重置，用完后 $4/1,000 次预付费；免绑卡（但用一次性/隐私邮箱注册的组织初始只有每月 1,000 次，保存一张卡可恢复 10 万次，保存卡不扣费）。无 key 也能免费用：每 IP 每小时 1,000 次、每秒 10 次。另有 MCP 服务器（search_web_pages / fetch_page_content）、SDK 与 CLI，x402 按次付费 $0.01/次。注意：免费额度按组织计、超量即停不自动扣费；大流量专用容量 $1/1,000 次（100+ RPS 起）。",
+  "source": "Keenable 官网 keenable.ai/pricing 与 docs.keenable.ai/pricing（2026-11-30 核实）：每月免费 10 万次请求；无 key 限速档免费",
+  "claim_steps": [
+   "打开官网定价页确认每月 10 万次免费条款",
+   "注册组织并取 API Key（免绑卡；一次性邮箱注册需绑卡恢复满额）",
+   "按 REST 或 MCP 接入搜索/抓取，免费额度内不计费"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网定价页确认：每组织每月免费 10 万次请求，每月重置；无 key 限速档免费。",
+    "url": "https://keenable.ai/pricing"
+   },
+   {
+    "step": "注册",
+    "detail": "注册组织取 API Key，免绑卡；一次性/隐私邮箱注册初始每月 1,000 次，保存卡（不扣费）恢复 10 万次。",
+    "url": "https://keenable.ai/"
+   },
+   {
+    "step": "使用",
+    "detail": "REST/MCP/SDK 调用搜索与抓取，免费额度先用，用完即停不自动扣费。",
+    "url": "https://docs.keenable.ai/"
+   }
+  ],
+  "providers": [
+   {
+    "name": "Keenable",
+    "action_url": "https://keenable.ai/pricing"
+   }
+  ],
+  "agents": [],
+  "models": [
+   {
+    "name": "官方定价页",
+    "action_url": "https://keenable.ai/pricing"
+   }
+  ],
+  "scenes": [
+   "api",
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-30T15:27:39+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:27:39+08:00"
+  }
+ },
+ {
+  "id": "serper-free-2500-queries-signup-20261130",
+  "title": "Serper 注册送 2,500 次免费 Google 搜索（免绑卡：JSON 返回 Google 结果，一次性额度）",
+  "platform": "Serper",
+  "product": "Serper API",
+  "model": "",
+  "type": "注册赠金",
+  "deadline": null,
+  "url": "https://serper.dev/",
+  "summary": "官网首页/定价页核实（第三方多方核对 Serper 自家页面，2026-10-24 与 2026-11-19 两次读取一致）：Serper 是 Google 搜索 API，发查询、1-2 秒返回 Google 结果的干净 JSON（含网页/图片/新闻/地图/地点/购物/学术/视频/Lens/自动补全与地点评价，另有页面抓取端点）。每个新账号注册送 2,500 次免费查询，免绑卡；用完后买预付费包（$50 起 5 万次，$1/1,000 次起，量大低至 $0.30/1,000 次），无月费。注意：2,500 次是一次性额度、非每月重置；付费包额度自购买起 6 个月有效。",
+  "source": "Serper 官网 serper.dev 首页/定价（2026-11-30 核实，经 frontal.so 2026-10-24 与 EveryInfra 2026-11-19 两次读取官网页面确认）：新账号 2,500 次免费，免绑卡",
+  "claim_steps": [
+   "打开官网确认 2,500 次免费条款",
+   "注册账号（免绑卡），在控制台取 API Key",
+   "按文档调搜索端点，免费额度内不计费"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认：新账号 2,500 次免费查询，免绑卡。",
+    "url": "https://serper.dev/"
+   },
+   {
+    "step": "注册",
+    "detail": "在 serper.dev 注册账号，免绑卡，在控制台取 key。",
+    "url": "https://serper.dev/"
+   },
+   {
+    "step": "使用",
+    "detail": "发查询返回 Google 结果 JSON；1 次查询 1 credit（10 条结果），用完即停。",
+    "url": "https://serper.dev/"
+   }
+  ],
+  "providers": [
+   {
+    "name": "Serper",
+    "action_url": "https://serper.dev/"
+   }
+  ],
+  "agents": [],
+  "models": [
+   {
+    "name": "官方首页",
+    "action_url": "https://serper.dev/"
+   }
+  ],
+  "scenes": [
+   "api",
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-30T15:27:39+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:27:39+08:00"
+  }
+ },
+ {
+  "id": "serpkite-free-2500-signup-1000-monthly-20261130",
+  "title": "SerpKite 注册送 2,500 credits + 每月 1,000（免绑卡：Google 搜索 API，额度永不过期，失败/空结果不计费）",
+  "platform": "SerpKite",
+  "product": "SerpKite",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://serpkite.com/pricing",
+  "summary": "厂商自家博客与定价页核实（2026-11-30）：SerpKite 是 Google 搜索 API（另有 Brave 搜索、网站爬虫、Google Custom Search JSON API 兼容端点），1 credit = 1 页 Google 结果（或 1 次页面抓取）。新账号送 2,500 免费 credits（邮箱验证得 1,000，绑定 GitHub/Google 再得 1,500），之后每月再送 1,000 credits，免绑卡；额度永不过期，失败/空结果/被拦截的请求不计费；有 MCP 服务器与 Markdown 输出。注意：自 10 月 28 日起，与另一账号共享设备或网络的账号免费额度会暂停（厂商口径）；付费包 $10 起（1 万 credits，$1/1,000 次），量大低至 $0.60/1,000 次。",
+  "source": "SerpKite 官网博客 serpkite.com（2026-11-30 核实）：新账号 2,500 免费 credits + 每月 1,000，免绑卡，额度永不过期",
+  "claim_steps": [
+   "打开官网定价页确认 2,500 + 每月 1,000 免费条款",
+   "注册账号（邮箱验证得 1,000，绑定 GitHub/Google 再得 1,500），免绑卡",
+   "在控制台取 key，按 REST 或 MCP 调用搜索"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认：新账号 2,500 credits + 每月 1,000，免绑卡，额度永不过期。",
+    "url": "https://serpkite.com/pricing"
+   },
+   {
+    "step": "注册",
+    "detail": "邮箱验证得 1,000 credits，绑定 GitHub/Google 再得 1,500，免绑卡。",
+    "url": "https://app.serpkite.com/"
+   },
+   {
+    "step": "使用",
+    "detail": "1 credit = 1 页 Google 结果；失败/空结果不计费，额度永不过期。",
+    "url": "https://serpkite.com/pricing"
+   }
+  ],
+  "providers": [
+   {
+    "name": "SerpKite",
+    "action_url": "https://serpkite.com/pricing"
+   }
+  ],
+  "agents": [],
+  "models": [
+   {
+    "name": "官方定价页",
+    "action_url": "https://serpkite.com/pricing"
+   }
+  ],
+  "scenes": [
+   "api",
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-30T15:27:39+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:27:39+08:00"
+  }
  }
 ]

@@ -21932,5 +21932,968 @@
    "note": "需本人注册/领取后使用；本轮不代注册。",
    "at": "2026-11-30T00:52:59+08:00"
   }
+ },
+ {
+  "id": "agency-agents-230-claude-code-subagents-20261129",
+  "title": "The Agency：230+ 免费 AI 专家 subagent（MIT 开源：工程/设计/营销/销售等 18 个部门，Claude Code/Cursor/Codex 即装即用）",
+  "platform": "The Agency (agency-agents)",
+  "product": "The Agency",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://github.com/msitarzewski/agency-agents",
+  "summary": "GitHub README 核实（2026-11-29）：msitarzewski/agency-agents，230+ 个专业 subagent 定义，MIT 协议完全免费，GitHub 16.6 万+ stars；按真实公司架构分 18 个部门（工程约 45、营销约 30、安全约 11、销售约 9、测试约 9 等），每个 agent 是一个 .md 文件（角色+流程+交付物）。装法：克隆仓库后把 .md 文件拷进 ~/.claude/agents/，或用仓库自带安装脚本按工具/部门安装；另有桌面应用 Agency Agents（agencyagents.app，macOS/Linux/Windows）一键安装并自动更新，支持 Claude Code、Cursor、Codex、Gemini CLI、OpenCode、Qwen 等。注意：agent 定义本身免费，但跑起来要自备 Claude Code 等工具的付费订阅；agent 质量因作者不同而不均，先读再用。",
+  "source": "GitHub 仓库 msitarzewski/agency-agents README（2026-11-29 核实）：230+ Specialized Agents，MIT 协议；另有桌面应用 agencyagents.app",
+  "claim_steps": [
+   "打开 GitHub 仓库确认 MIT 协议与 agent 数量",
+   "克隆仓库，或下载 Agency Agents 桌面应用",
+   "把需要的 agent .md 文件装进 Claude Code/Cursor/Codex"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "仓库 README 确认：230+ agent，MIT 协议免费。",
+    "url": "https://github.com/msitarzewski/agency-agents"
+   },
+   {
+    "step": "获取",
+    "detail": "克隆仓库，或下载桌面应用一键安装。",
+    "url": "https://agencyagents.app/"
+   },
+   {
+    "step": "安装",
+    "detail": "把 .md 文件拷进 ~/.claude/agents/，或用仓库安装脚本按部门安装。",
+    "url": "https://github.com/msitarzewski/agency-agents"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "The Agency",
+    "action_url": "https://github.com/msitarzewski/agency-agents"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent",
+   "coding"
+  ],
+  "barriers": [
+   "zero_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T04:05:32+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T04:05:32+08:00"
+  }
+ },
+ {
+  "id": "onlook-free-apache-design-canvas-agent-20261129",
+  "title": "Onlook 免费开源（Apache-2.0：可视化画布上直接改真实代码，接自己的 Claude Code/Codex 账号干活，本地优先）",
+  "platform": "Onlook",
+  "product": "Onlook",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://github.com/onlook-dev/onlook",
+  "summary": "GitHub 仓库与创始人 Launch HN 帖核实（2026-11-29）：onlook-dev/onlook，Apache-2.0 开源，GitHub 28,068 stars；桌面编辑器免费下载（macOS Apple Silicon/Intel、Windows x64，Linux 暂无安装包需等候补），本地优先、源码构建无需 Onlook 账号。用法：把真实 Git 仓库里的应用跑在无限画布上，并排看手机/平板/桌面帧，用自带聊天让已接的 Claude Code 或 ChatGPT/Codex 账号直接改真实文件，改动经 Git 记录，可一键导出 HTML/PNG/JPEG/PDF 或提 PR。注意：Onlook 本身不带模型，agent 用量走你自己的 Claude Code/Codex 订阅；官方下载默认开启用量统计，可在设置里关闭或用 STUDIO_TELEMETRY=0。",
+  "source": "GitHub 仓库 onlook-dev/onlook README（2026-11-29 核实）：免费、本地优先、Apache 2.0；创始人 2026-11-19 Launch HN 帖确认桌面编辑器免费且开源",
+  "claim_steps": [
+   "打开 GitHub 仓库确认 Apache-2.0 与免费条款",
+   "下载桌面应用（macOS/Windows），或从源码构建",
+   "接自己的 Claude Code 或 ChatGPT/Codex 账号，在画布上让 agent 改代码"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "仓库 README 确认：免费、本地优先、Apache 2.0 开源。",
+    "url": "https://github.com/onlook-dev/onlook"
+   },
+   {
+    "step": "下载",
+    "detail": "从官网下载桌面应用（macOS/Windows），或按 SOURCE_BUILD.md 从源码构建。",
+    "url": "https://onlook.com/"
+   },
+   {
+    "step": "使用",
+    "detail": "打开真实 Git 仓库，接自己的 Claude Code/Codex 账号，在画布上让 agent 改代码；用量走自己的订阅。",
+    "url": "https://github.com/onlook-dev/onlook"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Onlook",
+    "action_url": "https://github.com/onlook-dev/onlook"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent",
+   "design"
+  ],
+  "barriers": [
+   "need_client"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T04:05:32+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T04:05:32+08:00"
+  }
+ },
+ {
+  "id": "mason-free-apache-postgres-replica-mcp-20261129",
+  "title": "Mason 开源免费（Apache-2.0：给 AI agent 的 Postgres 只读副本，DuckDB 列存加速 + 每 agent RBAC + MCP）",
+  "platform": "Mason",
+  "product": "Mason",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://github.com/embeddable-hq/mason-data",
+  "summary": "Show HN 首发帖与官网核实（2026-11-29）：embeddable-hq/mason-data，Apache-2.0 开源，可自托管免费使用；单个 Node.js 进程，把自选的 Postgres 表/列同步进 DuckDB 列存引擎，Postgres 语法照常跑，分析查询官方称最高快 467 倍（自家硬件实测）。专为 AI agent 设计：每个 agent 一个独立账号，RBAC 限定可读的表/列/行，全部查询记日志，自带 MCP 服务器，Claude Code/ChatGPT 可直接查表跑查询。装法：npm i -g @mason-data/cli，mason init 接 Postgres，mason add 选表，mason start。注意：需自备 Postgres 数据库与运行机器（Node 22.13+）；另有托管版 Mason Cloud 提供免费试用（条款未公开细节）。",
+  "source": "Show HN 首发帖（2026-11-24，52 分）+ masondata.ai 官网 + GitHub embeddable-hq/mason-data（2026-11-29 核实）：开源 Apache-2.0，自托管免费；自带 MCP",
+  "claim_steps": [
+   "打开 GitHub 仓库确认 Apache-2.0 与自托管免费",
+   "npm 安装 CLI，接自己的 Postgres",
+   "给每个 agent 建账号配 RBAC，用 MCP 让 agent 查表"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网与仓库确认：Apache-2.0 开源，自托管免费。",
+    "url": "https://github.com/embeddable-hq/mason-data"
+   },
+   {
+    "step": "安装",
+    "detail": "npm i -g @mason-data/cli，mason init 接 Postgres，mason add 选表，mason start。",
+    "url": "https://github.com/embeddable-hq/mason-data"
+   },
+   {
+    "step": "接 agent",
+    "detail": "用 claude mcp add 接入 Mason 的 MCP 服务器，给每个 agent 配独立账号与 RBAC。",
+    "url": "https://masondata.ai/"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Mason",
+    "action_url": "https://github.com/embeddable-hq/mason-data"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent",
+   "database"
+  ],
+  "barriers": [
+   "zero_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T04:05:32+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T04:05:32+08:00"
+  }
+ },
+ {
+  "id": "beacon-free-cloud-50-findings-20261130",
+  "title": "Beacon 免费档（MIT 开源：跨 Claude Code/Cursor/Codex 的 agent 会话记忆层，Cloud 免费版终身 50 条 findings + MCP 会话搜索）",
+  "platform": "Beacon",
+  "product": "Beacon",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://beacon.sh/",
+  "summary": "官方文档定价页核实（2026-11-30）：Beacon 是 MIT 开源的 agent 会话记忆层，记录 Claude Code、Cursor、Codex 等 20+ 编程 agent 的会话，从中提炼可复用的经验与技能。开源本地版 $0（会话只存本机）；Beacon Cloud 免费版 $0 永久：1 成员、1 台设备，终身 50 条 findings（含风险/技能/习惯），可跨机器共享时间线并用 MCP 搜索会话。注意：agent 自行存取记忆、从会话提炼技能、实时提醒都在 Pro（$20/月，$15/月按年付）以上，免费版只有会话搜索。2026-11-02 Product Hunt 上线，当日与当周第一，获 $550 万种子轮。免费云账号需邮箱注册、免绑卡；本地版无需账号、不联网。",
+  "source": "Beacon 官方文档 docs.beacon.sh/deployment/plans（2026-11-30 核实）：Open Source $0、Beacon Cloud $0（终身 50 findings、MCP 会话搜索）；Pro $20/月",
+  "claim_steps": [
+   "打开官方文档确认免费档条款",
+   "本地版直接安装 CLI，或注册 Beacon Cloud 免费账号",
+   "接 Claude Code/Cursor/Codex，让 agent 通过 MCP 搜索历史会话"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官方文档确认：开源本地版 $0；Cloud 免费版 $0 永久，终身 50 findings。",
+    "url": "https://docs.beacon.sh/deployment/plans"
+   },
+   {
+    "step": "安装/注册",
+    "detail": "本地版装 CLI 即可；Cloud 免费版用邮箱注册，免绑卡。",
+    "url": "https://beacon.sh/"
+   },
+   {
+    "step": "使用",
+    "detail": "接 Claude Code/Cursor/Codex，通过 MCP 搜索跨工具的历史会话。",
+    "url": "https://docs.beacon.sh/"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Beacon",
+    "action_url": "https://beacon.sh/"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent",
+   "coding"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T15:21:52+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:21:52+08:00"
+  }
+ },
+ {
+  "id": "seldon-wren-first-10-runs-free-20261130",
+  "title": "Seldon Wren 免费 10 次测试（行为 QA agent：像真用户一样跑你的产品找 bug，前 10 次完成运行免费，之后 $3/次）",
+  "platform": "Seldon",
+  "product": "Seldon Wren",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.seldon.com/products/wren",
+  "summary": "官网定价页与产品页核实（2026-11-30）：Wren 是 Seldon 的行为 QA agent，用自然语言描述要测的流程，agent 在并行浏览器里像真用户一样探索（改地址、重试失败支付等脚本测不到的路径），失败时给录像与复现步骤。每个工作区前 10 次完成运行免费，之后 $3/次（模型与浏览器执行、证据录像都含在内，无座位费、无 token 费）；因 agent 或平台故障未能完成的运行不计费、也不占免费额度；另有 14 天免费试用（每工作区一次）。注意：10 次免费额度按工作区共享，一个 10 用例套件跑一次就用完；按次计费，跑全量回归成本会快速上升。2026-11-10 Product Hunt 上线第 5 名。",
+  "source": "Seldon 官网 seldon.com/pricing 与 /products/wren（2026-11-30 核实）：前 10 次完成运行免费，之后 $3/次；14 天免费试用",
+  "claim_steps": [
+   "打开官网定价页确认前 10 次免费条款",
+   "注册工作区（免绑卡口径以官网结账页为准）",
+   "指一个已有测试的流程给 Wren，用免费额度先跑一次"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网定价页确认：前 10 次完成运行免费，之后 $3/次；失败运行不计费。",
+    "url": "https://www.seldon.com/pricing"
+   },
+   {
+    "step": "注册",
+    "detail": "在官网注册工作区。",
+    "url": "https://www.seldon.com/products/wren"
+   },
+   {
+    "step": "使用",
+    "detail": "用自然语言描述要测的客户流程，Wren 并行跑浏览器找 bug，给录像与复现步骤。",
+    "url": "https://www.seldon.com/products/wren"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Seldon Wren",
+    "action_url": "https://www.seldon.com/products/wren"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent",
+   "coding"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T15:21:52+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:21:52+08:00"
+  }
+ },
+ {
+  "id": "liberclaw-free-1-agent-vm-20261130",
+  "title": "LiberClaw 免费档（1 个 agent + 每天约 30 条消息，免绑卡：自带独立 VM 的开源研究/助理 agent，用开源模型推理）",
+  "platform": "LiberClaw",
+  "product": "LiberClaw",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://liberclaw.ai/",
+  "summary": "官网核实（2026-11-30）：LiberClaw 是部署在去中心化基建（Aleph Cloud VM + LibertAI 开源模型推理）上的自主 agent 平台，框架开源（GitHub Libertai/liberclaw-agent）。免费档 1 个 agent、每天约 30 条消息、500MB 存储，免绑卡；agent 有独立 VM、持久文件系统与数据库、持久记忆，可 24/7 持续做研究与网页监控，也可当个人助理（支持 Telegram 接入）。注册方式：邮箱魔法链接、Google/GitHub OAuth 或 Web3 钱包；另有访客模式免账号试用（会话与记忆受限）。注意：推理走 LibertAI 的开源模型（Claw-Flash/Core 等），无企业级内容过滤；免费档只有 1 个 agent，付费档 €7/月起。",
+  "source": "LiberClaw 官网 liberclaw.ai（2026-11-30 核实）：免费档 1 agent、每天约 30 条消息，免绑卡；框架开源",
+  "claim_steps": [
+   "打开官网确认免费档条款",
+   "注册账号（邮箱/Google/GitHub，免绑卡），或访客模式先试",
+   "创建 agent：起名、写 SKILL.md 设定人设与指令，部署到独立 VM"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认：免费档 1 agent、每天约 30 条消息，免绑卡。",
+    "url": "https://liberclaw.ai/"
+   },
+   {
+    "step": "注册",
+    "detail": "邮箱魔法链接或 Google/GitHub 登录，免绑卡；也可访客模式先试。",
+    "url": "https://app.liberclaw.ai/"
+   },
+   {
+    "step": "创建",
+    "detail": "创建 agent、写 SKILL.md，部署后 agent 在独立 VM 上 24/7 运行。",
+    "url": "https://docs.liberclaw.ai/app/getting-started/"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "LiberClaw",
+    "action_url": "https://liberclaw.ai/"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent",
+   "research"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T15:21:52+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:21:52+08:00"
+  }
+ },
+ {
+  "id": "freeclaw-mit-self-hosted-agent-20261130",
+  "title": "FreeClaw 开源免费（MIT：自托管省钱型 agent，本地意图路由 + 提示缓存 + 审批式 shell，一条命令安装）",
+  "platform": "FreeClaw",
+  "product": "FreeClaw",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://freeclaw.eedeb.dev/",
+  "summary": "官网核实（2026-11-30）：FreeClaw v0.1.0，MIT 协议完全免费开源，自托管在自己的机器上（Linux/macOS/Windows，一条命令 curl 安装，本地 Flask 服务 + 终端 CLI）。卖点是省 token：本地意图分类零 token 路由、小对话不挂工具、自动提示缓存、记忆分页而非全量重放；shell 执行需人工审批（模型看不到审批提示），支持 MCP 服务器、文件读写、联网搜索、发页面、多用户。注意：应用本身免费，但模型费自付——需接自己的 OpenAI 兼容 provider（支持多 provider 自动 fallback）；v0.1.0 非常早期，需 git/python3/sudo 安装。",
+  "source": "FreeClaw 官网 freeclaw.eedeb.dev（2026-11-30 核实）：v0.1.0，MIT 协议免费开源，自托管；模型费自付",
+  "claim_steps": [
+   "打开官网确认 MIT 协议与免费条款",
+   "一条命令安装（需 git/python3/sudo），设本地登录密码",
+   "在设置里接自己的 OpenAI 兼容模型 key 开始用"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认：MIT 协议，免费开源，自托管。",
+    "url": "https://freeclaw.eedeb.dev/"
+   },
+   {
+    "step": "安装",
+    "detail": "curl -fsSL https://freeclaw.eedeb.dev/install.sh | bash，设本地密码。",
+    "url": "https://freeclaw.eedeb.dev/"
+   },
+   {
+    "step": "接模型",
+    "detail": "在 Settings → Providers 接自己的 OpenAI 兼容 key；模型费自付。",
+    "url": "https://freeclaw.eedeb.dev/"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "FreeClaw",
+    "action_url": "https://freeclaw.eedeb.dev/"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent",
+   "coding"
+  ],
+  "barriers": [
+   "zero_signup",
+   "need_key"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T15:21:52+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:21:52+08:00"
+  }
+ },
+ {
+  "id": "autoclip-mit-local-ai-video-clipper-20261130",
+  "title": "AutoClip 开源免费（MIT：本地 AI 视频剪辑，把长视频切成短视频发 TikTok/Shorts，无订阅，MCP 可接 coding agent）",
+  "platform": "AutoClip",
+  "product": "AutoClip",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://github.com/zhouxiaoka/autoclip",
+  "summary": "GitHub 官方仓库 README 核实（2026-11-30；Toris 2026-11-21 直接核验仓库：12,005 stars、MIT、v1.5.8；AI/TLDR 记 18.6k stars）：AutoClip 是本地优先的开源 AI 视频剪辑工具，OpusClip 的免费替代。桌面应用（macOS Apple Silicon .dmg、Windows 10/11 x64 .exe，Python 与 FFmpeg 已打包）+ CLI + Docker + MCP 服务器；把长视频/播客/直播回放切成可直接发布的竖版短片（说话人追踪、字幕烧录、封面与标题、发帖文案），支持 YouTube/Bilibili 链接与本地文件，剪辑与渲染全在本机，只有字幕文本发给自选模型（本地 Ollama/LM Studio 或自带 key 的 Qwen、OpenAI 兼容、Gemini、Siliconflow）。注意：应用本身免费无订阅，模型费自付（本地模型+本地 Whisper/SenseVoice 可全离线）；安装包暂无 Apple 公证/Windows 代码签名，首次打开需点“仍要打开”；单人维护。2026-11-30 登 Show HN。",
+  "source": "AutoClip 官方 GitHub 仓库 zhouxiaoka/autoclip README（2026-11-30 核实）：MIT 协议免费开源，本地剪辑无订阅；v1.5.8",
+  "claim_steps": [
+   "打开官方仓库确认 MIT 协议与免费条款",
+   "从 GitHub Releases 下桌面安装包（macOS Apple Silicon / Windows x64）",
+   "在设置里选模型：本地 Ollama 免 key，或接自己的云模型 key"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官方仓库确认：MIT 协议，免费开源，本地剪辑无订阅。",
+    "url": "https://github.com/zhouxiaoka/autoclip"
+   },
+   {
+    "step": "安装",
+    "detail": "GitHub Releases 下 .dmg 或 -setup.exe，Python 与 FFmpeg 已打包。",
+    "url": "https://github.com/zhouxiaoka/autoclip/releases"
+   },
+   {
+    "step": "使用",
+    "detail": "粘贴视频链接或文件，选模型后一键出 10 条竖版短片；或 uvx autoclip-mcp 接 Claude Code。",
+    "url": "https://github.com/zhouxiaoka/autoclip"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "AutoClip",
+    "action_url": "https://github.com/zhouxiaoka/autoclip"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "zero_signup",
+   "need_key"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T15:27:39+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:27:39+08:00"
+  }
+ },
+ {
+  "id": "qclaw-migrate-workbuddy-1000-credits-20261130",
+  "title": "QClaw 停服迁移补贴：迁到 WorkBuddy 领 1,000 积分（12/24 停运前完成迁移，积分有效期 1 个月）",
+  "platform": "腾讯 QClaw / WorkBuddy",
+  "product": "WorkBuddy",
+  "model": "",
+  "type": "限时",
+  "deadline": "2026-12-24T00:00:00+08:00",
+  "url": "https://qclaw.qq.com/",
+  "summary": "腾讯官方公告核实（2026-09-24 发布，腾讯云开发者社区转述 2026-11-30 核实）：腾讯 QClaw 将于 2026-12-24 00:00 正式停止运营（9 月 24 日起已停止新用户注册、停止订阅购买与续费）。完成 WorkBuddy 账号登录授权并实际完成有效数据迁移，可领 WorkBuddy 1,000 积分补贴，有效期 1 个月；仅个人版 WorkBuddy 账号支持授权迁移；12 月 24 日后仅保留备份下载至 2027-03-24，之后数据依法删除。注意：仅限 QClaw 存量用户（新用户已无法注册 QClaw）；此前未在 WorkBuddy 付费的迁移用户，首次购买单月会员另有赠送（标准版 500、高级版 1,000、旗舰版 5,000 积分，购买后 7 个工作日内到账）。",
+  "source": "腾讯 QClaw 官方停运公告（2026-09-24，腾讯云开发者社区转述 2026-11-30 核实）：12/24 停运，迁移到 WorkBuddy 领 1,000 积分，有效期 1 个月",
+  "claim_steps": [
+   "打开 QClaw 官网确认迁移补贴条款",
+   "先在 QClaw 客户端「设置 → 备份与迁移」导出本地备份",
+   "在官网点「迁移到 WorkBuddy」完成授权，客户端执行迁移后领 1,000 积分"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官方公告确认：12/24 停运，完成有效迁移领 WorkBuddy 1,000 积分，有效期 1 个月。",
+    "url": "https://qclaw.qq.com/"
+   },
+   {
+    "step": "备份",
+    "detail": "QClaw 客户端 → 设置 → 备份与迁移，先导出本地备份文件。",
+    "url": "https://qclaw.qq.com/"
+   },
+   {
+    "step": "迁移",
+    "detail": "官网「迁移到 WorkBuddy」授权（仅个人版账号），客户端执行迁移。",
+    "url": "https://cloud.tencent.com/developer/article/2781353"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "WorkBuddy",
+    "action_url": "https://cloud.tencent.com/developer/article/2781353"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T15:27:39+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T15:27:39+08:00"
+  }
+ },
+ {
+  "id": "coding-agent-free-mit-13-providers-20261130",
+  "title": "Coding Agent Free 开源免费（MIT：终端编程智能体，13 家提供方免费接口自动切换，本地模型可全离线）",
+  "platform": "Coding Agent Free",
+  "product": "Coding Agent Free",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://github.com/maz557/coding-agent-free",
+  "summary": "GitHub 官方仓库 README 核实（2026-11-30；MIT，4 stars，创建于 2026-06-23）：终端/浏览器里的交互式 AI 编程助手，用免费层接口+本地模型做到零月费。接 13 家提供方（OpenRouter、Groq、Google、DeepSeek、Mistral、Anthropic、Together、Perplexity、xAI、Cohere + Ollama、LM Studio、Llama.cpp），遇限流（429）自动换源，6 条自动路由（coding/fast/cheap/reasoning/vision/offline），17 个内置工具（读写文件、执行命令、git），MCP + LSP、安全模式、计划/构建双模式、@explore 只读子智能体。注意：模型费走各家免费层（需自备 key，如 OpenRouter 免费 key；本地模型可全离线零成本）；项目较小（4 stars），2026-11-27 经中文社区介绍出圈。",
+  "source": "Coding Agent Free 官方 GitHub 仓库 maz557/coding-agent-free README（2026-11-30 核实）：MIT 协议免费开源，13 家提供方自动切换",
+  "claim_steps": [
+   "打开官方仓库确认 MIT 协议与免费条款",
+   "克隆仓库并 npm install（或用 standalone 二进制，免 Node.js）",
+   "用 npm run setup 向导配 key（OpenRouter 免费 key 即可），或只起本地模型全离线使用"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官方仓库确认：MIT 协议，免费开源，用免费层接口+本地模型零月费。",
+    "url": "https://github.com/maz557/coding-agent-free"
+   },
+   {
+    "step": "安装",
+    "detail": "git clone 后 npm install，或直接用 standalone 二进制。",
+    "url": "https://github.com/maz557/coding-agent-free"
+   },
+   {
+    "step": "使用",
+    "detail": "npm run setup 配 key（OpenRouter 免费 key 可走 18+ 免费模型），或本地 Ollama 全离线。",
+    "url": "https://github.com/maz557/coding-agent-free"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Coding Agent Free",
+    "action_url": "https://github.com/maz557/coding-agent-free"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "zero_signup",
+   "need_key"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T21:29:14+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T21:29:14+08:00"
+  }
+ },
+ {
+  "id": "browserr-apache2-mcp-browser-agent-20261130",
+  "title": "Browserr 开源免费（Apache-2.0：给 AI agent 的 Servo 无头浏览器，MCP 45 个工具，失败默认拦截、留证据）",
+  "platform": "Browserr",
+  "product": "Browserr",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://github.com/Omodaka9375/browserr",
+  "summary": "GitHub 官方仓库 README 核实（2026-11-30；Apache-2.0，77 stars，创建于 2026-11-10，v1.0.2；2026-11-14 登 Show HN）：Servo 引擎的无头浏览器，专为 AI agent 设计，不嵌 Chromium，单个 Rust + Servo 二进制，CPU 渲染，可跑在无 GPU 机器/容器/树莓派。MCP 原生：45 个工具直出给任意 MCP 客户端（Claude Desktop、Cursor 等），uvx browserr-mcp 一行接入；导航、结构化读取、表单填写、失败默认拦截（不确定就拦住不猜）、人工交接（验证码/支付需人工确认）、每次操作留时间戳截图+操作日志。注意：Servo 0.8 兼容性有限，DRM 视频、WebRTC、依赖 service worker 的离线应用不支持；需 Python 3.10+。",
+  "source": "Browserr 官方 GitHub 仓库 Omodaka9375/browserr README（2026-11-30 核实）：Apache-2.0 免费开源，MCP 45 工具；2026-11-14 登 Show HN",
+  "claim_steps": [
+   "打开官方仓库确认 Apache-2.0 协议与免费条款",
+   "在 MCP 客户端配置里加一行 uvx browserr-mcp（或 pip install browserr-mcp）",
+   "引擎二进制首次运行自动下载并 sha256 校验，之后可离线使用"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官方仓库确认：Apache-2.0，免费开源，MCP 原生 45 个工具。",
+    "url": "https://github.com/Omodaka9375/browserr"
+   },
+   {
+    "step": "安装",
+    "detail": "MCP 客户端加一行配置，或 pip install browserr-mcp。",
+    "url": "https://github.com/Omodaka9375/browserr"
+   },
+   {
+    "step": "使用",
+    "detail": "在 Claude Desktop/Cursor 里直接让 agent 浏览网页，失败默认拦截、人工交接。",
+    "url": "https://github.com/Omodaka9375/browserr"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Browserr",
+    "action_url": "https://github.com/Omodaka9375/browserr"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "zero_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T21:29:14+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T21:29:14+08:00"
+  }
+ },
+ {
+  "id": "webbrain-gpl3-local-llm-browser-agent-20261130",
+  "title": "WebBrain 开源免费（GPL-3.0：浏览器侧边栏 AI agent，可接本地 Ollama/llama.cpp，默认模型免 key；Mozilla 11/20 推荐）",
+  "platform": "WebBrain",
+  "product": "WebBrain",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://github.com/webbrain-one/webbrain",
+  "summary": "GitHub 官方仓库 README 核实（2026-11-30；GPL-3.0-or-later，1,795 stars；2026-11-29 登 Show HN，Mozilla Add-ons 博客 11/20 专题推荐）：Chrome/Firefox/Edge 扩展，侧边栏放一个 AI agent，读页、点按、填表、多步任务。模型自选：默认 WebBrain Compass 1.0 免 key 免配置；本地 llama.cpp/Ollama/vLLM/LM Studio 等任意 OpenAI 兼容端点免 key；另有 151 个云厂商卡片。Ask/Act/Dev 三档、执行前计划审批、MCP 服务器可让 Claude Code/Codex 驱动已登录的真实浏览器。注意：本地推理建议 16GB 内存/显存；默认 Compass 有免费额度（另有付费订阅）；自 v33.0.0 起 GPL-3.0-or-later（早期版本 MIT）。",
+  "source": "WebBrain 官方 GitHub 仓库 webbrain-one/webbrain README（2026-11-30 核实）：GPL-3.0-or-later 免费开源，本地模型免 key；Mozilla 11/20 推荐，2026-11-29 登 Show HN",
+  "claim_steps": [
+   "打开官方仓库确认 GPL-3.0 协议与免费条款",
+   "从 Chrome 应用店/Firefox Add-ons/Edge 安装扩展，或从源码加载",
+   "默认 Compass 免 key 直接用，或在设置里指向本地 Ollama/llama.cpp 全离线使用"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官方仓库确认：GPL-3.0-or-later，免费开源，默认模型免 key。",
+    "url": "https://github.com/webbrain-one/webbrain"
+   },
+   {
+    "step": "安装",
+    "detail": "浏览器应用店安装扩展，或 git clone 后加载未打包扩展。",
+    "url": "https://github.com/webbrain-one/webbrain"
+   },
+   {
+    "step": "使用",
+    "detail": "侧边栏提问或下任务；本地模型在设置里指向 Ollama/llama.cpp。",
+    "url": "https://webbrain.one"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "WebBrain",
+    "action_url": "https://github.com/webbrain-one/webbrain"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "zero_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T21:29:14+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T21:29:14+08:00"
+  }
+ },
+ {
+  "id": "dez-agpl3-plaintext-ai-studio-20261130",
+  "title": "Dez 开源免费（AGPL-3.0：纯文本 AI 多媒体工作室，可编辑文档里对话、生图生视频，沙箱运行）",
+  "platform": "Dez",
+  "product": "Dez",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://github.com/taoeffect/dez",
+  "summary": "GitHub 官方仓库 README 核实（2026-11-30；AGPL-3.0，12 stars，v0.61.0；2026-11-18/19 登 Show HN）：桌面应用（macOS/Linux，Tauri v2 + Vue 3），在完全可编辑的纯文本文档里与 AI 对话（含多媒体生成）：接 OpenRouter、Z.ai、GitHub Copilot、Kimi、MiniMax、Venice、Charm Hyper 及任意本地 OpenAI/Anthropic 兼容端点（Ollama/LM Studio），可生成图片、视频、音乐、配音，内置 ffmpeg 剪辑；沙箱运行（macOS Seatbelt、Linux Landlock），不把系统文件路径发给提供方，会话存本地、可导出 Markdown。注意：应用本身免费开源，模型费自付（走自带 key 或本地模型）；项目很小（12 stars），单人维护。",
+  "source": "Dez 官方 GitHub 仓库 taoeffect/dez README（2026-11-30 核实）：AGPL-3.0 免费开源，纯文本 AI 多媒体工作室；2026-11-18 登 Show HN",
+  "claim_steps": [
+   "打开官方仓库确认 AGPL-3.0 协议与免费条款",
+   "从 GitHub Releases 下 macOS DMG 或 Linux AppImage",
+   "在设置里接自己的模型 key（OpenRouter 等）或本地 Ollama，开始在纯文本文档里对话"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官方仓库确认：AGPL-3.0，免费开源，纯文本文档里对话。",
+    "url": "https://github.com/taoeffect/dez"
+   },
+   {
+    "step": "安装",
+    "detail": "GitHub Releases 下 .dmg 或 AppImage。",
+    "url": "https://github.com/taoeffect/dez/releases"
+   },
+   {
+    "step": "使用",
+    "detail": "接自带 key 或本地模型，生图/生视频/配音都在文档里完成。",
+    "url": "https://github.com/taoeffect/dez"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Dez",
+    "action_url": "https://github.com/taoeffect/dez"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "zero_signup",
+   "need_key"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T21:29:14+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T21:29:14+08:00"
+  }
+ },
+ {
+  "id": "agnt-community-core-free-desktop-agent-os-20261130",
+  "title": "AGNT 桌面 AI agent OS 免费版（Community Core 永久免费：本地运行不限次数，送 1M AI credits 试用）",
+  "platform": "AGNT",
+  "product": "AGNT",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://agnt.gg/",
+  "summary": "官网 agnt.gg 定价页核实（2026-11-30）：本地优先的桌面 AI agent OS（Windows/macOS/Linux），agent + 可视化工作流 + 自主目标 + MCP，跑在自己机器上。免费档 Community Core $0 永久：无限本地运行、无限助手与 routine、全部应用连接、自带 AI 账号或本地模型，送 1M AI credits 试用；个人、教育、非营利及年收入 <$1M 且 <10 人企业可用。注意：免费版仅 2 个自动 routine、5 个已连接账号；云端常驻（电脑关机也跑）需 Pro $29/月；模型费自付（本地 Ollama/LM Studio 可零成本），另有黑五 12 个月按 6 个月计费的优惠。",
+  "source": "AGNT 官网 agnt.gg 定价页（2026-11-30 核实）：Community Core $0 永久免费，送 1M AI credits",
+  "claim_steps": [
+   "打开官网定价页确认 Community Core 免费条款",
+   "下载桌面应用（Windows/macOS/Linux），本地模型可零配置运行",
+   "需要云端模型时在设置里接自己的 key，或用送的 1M credits 试用"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网定价页确认：Community Core $0 永久，无限本地运行，送 1M credits。",
+    "url": "https://agnt.gg/"
+   },
+   {
+    "step": "安装",
+    "detail": "官网下载桌面应用，Windows/macOS/Linux 均有。",
+    "url": "https://agnt.gg/downloads"
+   },
+   {
+    "step": "使用",
+    "detail": "本地 Ollama/LM Studio 零成本运行，或接自己的云模型 key。",
+    "url": "https://agnt.gg/"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "AGNT",
+    "action_url": "https://agnt.gg/"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "zero_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T21:29:14+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T21:29:14+08:00"
+  }
+ },
+ {
+  "id": "hub-icons8-apache2-agent-dispatcher-20261130",
+  "title": "Hub 开源免费（Apache-2.0：Icons8 出品的 agent 会话调度器，100 个 Claude Code/Codex 会话只把决策推给你）",
+  "platform": "Icons8 Hub",
+  "product": "Hub",
+  "model": "",
+  "type": "开源免费",
+  "deadline": null,
+  "url": "https://github.com/icons8/hub",
+  "summary": "官网 usehub.dev 与 GitHub 官方仓库核实（2026-11-30；Apache-2.0，76 stars，最新 v1.11.0 发布于 2026-11-29；2026-11-24 登 Product Hunt）：自托管调度器，把 100 个 Claude Code/Codex 会话当 5 个管——浏览器或 Telegram 里写目标，协调器分派 agent，只把需要人拍板的决策以卡片推给你；一键安装（macOS/Linux/Windows），自带 Claude Code/Codex 安装，跑在自己机器或服务器上，无云端版、无付费档。注意：明确标注实验性——会话以 bypassPermissions（无权限提示、无沙箱）运行，相当于本机 shell，务必先读 SECURITY.md，只装在单人机器上；模型费走自己的 Claude/Codex 订阅。",
+  "source": "Hub 官网 usehub.dev 与官方 GitHub 仓库 icons8/hub（2026-11-30 核实）：Apache-2.0 免费开源，自托管调度器；2026-11-24 登 Product Hunt",
+  "claim_steps": [
+   "打开官网确认 Apache-2.0 与免费条款，先读 SECURITY.md",
+   "一键安装：macOS/Linux curl icons8.github.io/hub/install.sh | bash，Windows 用 install.ps1",
+   "在本地页面登录自己的 Claude 或 Codex 账号，开始派发会话"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网确认：Apache-2.0，免费开源，无付费档；先读 SECURITY.md（实验性，无沙箱）。",
+    "url": "https://usehub.dev/"
+   },
+   {
+    "step": "安装",
+    "detail": "一键安装脚本装到用户目录并打开本地页面 http://127.0.0.1:8787/。",
+    "url": "https://icons8.github.io/hub/install.sh"
+   },
+   {
+    "step": "使用",
+    "detail": "登录 Claude/Codex 账号后，在浏览器或 Telegram 里派发任务、只处理决策卡片。",
+    "url": "https://github.com/icons8/hub"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Hub",
+    "action_url": "https://github.com/icons8/hub"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T21:29:14+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T21:29:14+08:00"
+  }
+ },
+ {
+  "id": "freebuff-free-coding-agent-ad-supported-20261130",
+  "title": "Freebuff 免费编码 agent（$0 永久：广告资助含模型费，无需 key/绑卡，每天 100 Freebucks）",
+  "platform": "Freebuff",
+  "product": "Freebuff",
+  "model": "",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://freebuff.com/",
+  "summary": "官网 freebuff.com 官方博客核实（2026-11-30；上线公告 2026-02-12，2026-11-29 社交再推广）：免费 CLI/桌面编码 agent（Codebuff 框架的免费层），模型费由终端内文字广告承担，用户不付 token 费：无需 API key、无需绑卡、无订阅；每天 100 Freebucks（太平洋午夜重置，不累计），模型按小时价扣费；可用模型含 DeepSeek v4、MiMo 2.5 Pro、GLM 5.2、MiniMax M3 等前沿模型（名单常变，以应用内 /model 为准）；另有 Freebuff Cloud（浏览器里连 GitHub 仓库出云沙箱+实时预览，同样免费）。注意：部分模型/功能会把数据用于 AI 训练，Freebuff 可能与第三方共享或出售数据；模型可用性按国家/VPN 而异（受限地区或 VPN 下为 limited 模式：仅 DeepSeek v4 Flash、每天 6 个一小时会话）。此前目录里已有 5 条 Freebuff 单模型免费条目（10/10–10/22），本条是产品本身的免费档。",
+  "source": "Freebuff 官网 freebuff.com 官方博客（2026-11-30 核实）：$0 永久免费，广告资助含模型费，免 key 免绑卡",
+  "claim_steps": [
+   "打开官网确认 $0 永久免费条款",
+   "npm install -g freebuff 安装 CLI（或下载桌面应用），首次运行登录账号",
+   "在项目目录里直接开工，每天 100 Freebucks 自动重置"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官网博客确认：$0 永久免费，广告资助含模型费，免 key 免绑卡。",
+    "url": "https://freebuff.com/blog/freebuff-launch"
+   },
+   {
+    "step": "安装",
+    "detail": "npm install -g freebuff，或官网下载桌面应用（macOS/Windows/Linux）。",
+    "url": "https://freebuff.com/"
+   },
+   {
+    "step": "使用",
+    "detail": "项目目录里运行 freebuff，每天 100 Freebucks，模型在 /model 里选。",
+    "url": "https://freebuff.com/"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "Freebuff",
+    "action_url": "https://freebuff.com/"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T21:29:14+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T21:29:14+08:00"
+  }
+ },
+ {
+  "id": "xiaohuanxiong-free-300-credits-daily-20261130",
+  "title": "商汤小浣熊免费版 ¥0 永久：每天 300 积分（标准模型，含 PPT 标准模板、500MB 存储）",
+  "platform": "商汤小浣熊",
+  "product": "小浣熊",
+  "model": "SenseNova 6.8 Flash",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://xiaohuanxiong.com/pricing",
+  "summary": "官方定价页核实（第三方 2026-11-22 对照官网定价页与任务页复核，2026-11-30 再确认）：商汤桌面 AI 办公助手（Windows/Mac/网页三端同一账号），免费版 ¥0 永久：每天送 300 积分（每日 0 点重置、不累计，仅标准模型），AI 对话、PPT 标准模式全部模板、每次对话 5 个文件（80MB）、500MB 存储、100MB 知识库；新人任务最高再领 12,000 积分（注册/桌面登录/移动登录/邀请各 3,000）。注意：SenseNova 6.8 Flash 模型限时免费至 2026-12-01（媒体口径，官方定价页未公示），之后可能恢复计费；PPT 创意模式、PPTX 源文件导出、升级模型需个人升级版 ¥29.9/月起。目录里旧条目为 10/31 到期的 DeepSeek-1017 限时活动，本条为常驻免费档。",
+  "source": "商汤小浣熊官方定价页 xiaohuanxiong.com/pricing（2026-11-22 第三方对照官网复核，2026-11-30 再确认）：免费版 ¥0 永久，每天 300 积分",
+  "claim_steps": [
+   "打开官网定价页确认免费版 ¥0 永久、每天 300 积分",
+   "注册账号（网页版打开即用，或下载桌面端），完成新人任务最高再领 12,000 积分",
+   "每天 300 积分当日用完即止，次日 0 点重置"
+  ],
+  "claim_guide": [
+   {
+    "step": "确认条款",
+    "detail": "官方定价页确认：免费版 ¥0 永久，每天 300 积分（仅标准模型）。",
+    "url": "https://xiaohuanxiong.com/pricing"
+   },
+   {
+    "step": "注册",
+    "detail": "注册账号即可用免费版；网页版 xiaohuanxiong.com/work 打开即用。",
+    "url": "https://xiaohuanxiong.com/work"
+   },
+   {
+    "step": "使用",
+    "detail": "AI 对话、PPT 标准模板、传文件；积分每日 0 点重置不累计。",
+    "url": "https://xiaohuanxiong.com/pricing"
+   }
+  ],
+  "providers": [],
+  "agents": [
+   {
+    "name": "商汤小浣熊",
+    "action_url": "https://xiaohuanxiong.com/pricing"
+   }
+  ],
+  "models": [],
+  "scenes": [
+   "agent"
+  ],
+  "barriers": [
+   "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-30T21:29:14+08:00",
+  "expired": false,
+  "auto_claim": {
+   "status": "needs_user",
+   "note": "需本人注册/领取后使用；本轮不代注册。",
+   "at": "2026-11-30T21:29:14+08:00"
+  }
  }
 ]
