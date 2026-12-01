@@ -82,7 +82,7 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 | `data/vps/sections/` | `free.json`、`stock.json`、`bf.json`。看全部平台时按栏目加载 |
 | `data/vps/platforms/<slug>.json` | 一个厂商在免费方案、补货和黑五里的记录 |
 
-`/provider/`、`/agent/` 和 `/compute/` 预渲染平台目录及前 8 条活动。接管后直接用 HTML 内的数据补齐 30 条。切换平台、加载下一页和查看领取步骤各自按需请求。搜索只读当前栏目的搜索记录，结果为空时再查其他栏目。`/vps/` 先请求 `data/vps/directory.json`，再按当前 hash 请求栏目或厂商文件。数据地址带构建版本号，Netlify 上带内容哈希的脚本和样式使用长期缓存。
+`/provider/`、`/agent/` 和 `/compute/` 预渲染平台目录及前 8 条活动。接管后直接用 HTML 内的数据补齐 30 条和其余平台标签。切换平台、加载下一页和查看领取步骤各自按需请求。搜索只读当前栏目的搜索记录，结果为空时再查其他栏目。`/vps/` 先请求 `data/vps/directory.json`，再按当前 hash 请求栏目或厂商文件。数据地址带构建版本号，Netlify 上带内容哈希的脚本和样式使用长期缓存。
 
 ## VPS 数据
 

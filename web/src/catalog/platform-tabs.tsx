@@ -5,6 +5,8 @@ import { StatusDot } from "./cards";
 import type { DirectoryPlatform } from "./model";
 import type { ClaimStatus } from "./offers";
 
+const prerenderedPlatforms = 32;
+
 export const catalogPanelId = "catalog-panel";
 export const platformTabId = (slug: string) => "platform-tab-" + (slug || ":all");
 
@@ -26,12 +28,16 @@ const PlatformTab = memo(function PlatformTab({ slug, name, count, status, selec
   );
 });
 
-export const PlatformPicker = memo(function PlatformPicker({ groups, slug, label, onSelect }: {
+interface PlatformTabsProps {
   groups: readonly DirectoryPlatform[];
   slug: string;
   label: string;
   onSelect: (slug: string) => void;
-}) {
+  preview?: boolean;
+}
+
+export const PlatformPicker = memo(function PlatformPicker(props: PlatformTabsProps) {
+  const { groups, slug, onSelect } = props;
   const options = useMemo(() => groups.map(({ slug, name, count, status }) => {
     const badge = status === "success" ? "● " : status === "needs-user" ? "◐ " : status === "failed" ? "○ " : "";
     return <option key={slug} value={slug}>{badge + redactSecrets(name) + "（" + count + "）"}</option>;
@@ -45,19 +51,16 @@ export const PlatformPicker = memo(function PlatformPicker({ groups, slug, label
         <option value="">全部平台</option>
         {options}
       </select>
-      <PlatformTabs groups={groups} slug={slug} label={label} onSelect={onSelect} />
+      <PlatformTabs {...props} />
     </>
   );
 });
 
-export function PlatformTabs({ groups, slug, label, onSelect }: {
-  groups: readonly DirectoryPlatform[];
-  slug: string;
-  label: string;
-  onSelect: (slug: string) => void;
-}) {
+export function PlatformTabs({ groups, slug, label, onSelect, preview }: PlatformTabsProps) {
   const list = useRef<HTMLDivElement>(null);
   const rail = useRef<HTMLDivElement>(null);
+  const pendingFocus = useRef<string | undefined>(undefined);
+  const shown = preview ? prerenderedPlatforms : groups.length;
   const mobile = useMobileLayout();
 
   useEffect(() => {
@@ -79,6 +82,10 @@ export function PlatformTabs({ groups, slug, label, onSelect }: {
     const reveal = () => {
       const selected = document.getElementById(platformTabId(slug));
       if (selected) {
+        if (pendingFocus.current === slug) {
+          selected.focus({ preventScroll: true });
+          pendingFocus.current = undefined;
+        }
         const button = selected.getBoundingClientRect();
         const rail = tabs.getBoundingClientRect();
         if (mobile && (button.left < rail.left || button.right > rail.right)) {
@@ -99,7 +106,7 @@ export function PlatformTabs({ groups, slug, label, onSelect }: {
       tabs.removeEventListener("scroll", updateOnScroll);
       cancelAnimationFrame(frame);
     };
-  }, [groups, slug, mobile]);
+  }, [groups, slug, mobile, shown]);
 
   function getTab(target: EventTarget | null) {
     return target instanceof Element ? target.closest<HTMLButtonElement>("button[data-slug]") : null;
@@ -114,18 +121,22 @@ export function PlatformTabs({ groups, slug, label, onSelect }: {
     if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     const tab = getTab(event.target);
     if (!tab) return;
-    let next: Element | null;
+    const index = groups.findIndex((group) => group.slug === tab.dataset.slug) + 1;
+    let next: number;
     switch (event.key) {
-      case "Home": next = event.currentTarget.firstElementChild; break;
-      case "End": next = event.currentTarget.lastElementChild; break;
-      case mobile ? "ArrowLeft" : "ArrowUp": next = tab.previousElementSibling; break;
-      case mobile ? "ArrowRight" : "ArrowDown": next = tab.nextElementSibling; break;
+      case "Home": next = 0; break;
+      case "End": next = groups.length; break;
+      case mobile ? "ArrowLeft" : "ArrowUp": next = index - 1; break;
+      case mobile ? "ArrowRight" : "ArrowDown": next = index + 1; break;
       default: return;
     }
     event.preventDefault();
-    if (!(next instanceof HTMLButtonElement) || next.dataset.slug === undefined) return;
-    next.focus({ preventScroll: true });
-    if (next.dataset.slug !== slug) onSelect(next.dataset.slug);
+    const nextSlug = next === 0 ? "" : groups[next - 1]?.slug;
+    if (nextSlug === undefined) return;
+    const target = document.getElementById(platformTabId(nextSlug));
+    if (target) target.focus({ preventScroll: true });
+    else pendingFocus.current = nextSlug;
+    if (nextSlug !== slug) onSelect(nextSlug);
   }
 
   return (
@@ -133,7 +144,7 @@ export function PlatformTabs({ groups, slug, label, onSelect }: {
       <div ref={list} className="tabs" id="tabs" role="tablist" aria-label={label}
         aria-orientation={mobile ? "horizontal" : "vertical"} onClick={click} onKeyDown={keyDown}>
         <PlatformTab slug="" name="全部平台" selected={!slug} />
-        {groups.map((group) => <PlatformTab key={group.slug} {...group} selected={slug === group.slug} />)}
+        {groups.slice(0, shown).map((group) => <PlatformTab key={group.slug} {...group} selected={slug === group.slug} />)}
       </div>
     </div>
   );

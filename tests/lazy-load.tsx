@@ -100,6 +100,25 @@ try {
   const json = html.match(/<script id="catalog-snapshot" type="application\/json">(.*?)<\/script>/)?.[1];
   check(json && !json.includes("<") && JSON.parse(json).firstPage[0].title === "免费 < API", "bootstrap data is safe in HTML");
   check(!readFileSync(join(scratch, "compute", "index.html"), "utf8").includes('class="offer"'), "empty catalog renders without page zero");
+  const platforms = Array.from({ length: 40 }, (_, index) => ({
+    name: "Platform " + index,
+    slug: "fixture-" + index,
+    count: 1,
+    status: "",
+  }));
+  const catalog = join(scratch, "data", "provider");
+  writeFileSync(join(catalog, "directory.json"), JSON.stringify({ count: 40, pages: 2, platforms }));
+  writeFileSync(join(catalog, "pages", "0.json"), JSON.stringify(platforms.slice(0, 30).map(
+    ({ name, slug }) => ({ title: name, id: slug, platform: name }),
+  )));
+  for (const page of catalogPages) {
+    writeFileSync(join(scratch, page, "index.html"), '<html><body><div id="root"></div></body></html>');
+  }
+  await prerenderCatalog(scratch, scratch, 0);
+  const large = readFileSync(join(scratch, "provider", "index.html"), "utf8");
+  check(large.match(/class="offer"/g)?.length === 8, "a large catalog prerenders the first 8 offers");
+  check(large.match(/role="tab"/g)?.length === 33, "a large catalog prerenders the first 32 platforms and all-platforms tab");
+  check(large.includes('<option value="fixture-39">'), "the native platform picker includes the full directory during startup");
   check(urls.length === 0, "prerender does not fetch live feeds");
 } finally {
   rmSync(scratch, { recursive: true, force: true });

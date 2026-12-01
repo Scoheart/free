@@ -65,7 +65,7 @@ export function CatalogPage({ page, directory, now, firstPage }: CatalogSnapshot
 
   useEffect(() => {
     if (!firstPage || firstPage.length <= prerenderedOffers) return;
-    // Paint the prerendered rows before attaching the remaining first-page cards.
+    // Paint the prerendered rows and tabs before mounting the rest of the first page.
     let nextFrame = 0;
     const frame = requestAnimationFrame(() => {
       nextFrame = requestAnimationFrame(() => startTransition(() => setPreview(false)));
@@ -165,7 +165,7 @@ export function CatalogPage({ page, directory, now, firstPage }: CatalogSnapshot
           </div>
           <p className="legend" aria-hidden="true"><span className="dot success" />已领取
             <span className="dot needs-user" />待操作<span className="dot failed" />失败</p>
-          <PlatformPicker groups={options} slug={slug} label={titles[page] + " 平台"} onSelect={choosePlatform} />
+          <PlatformPicker groups={options} slug={slug} label={titles[page] + " 平台"} onSelect={choosePlatform} preview={showingPreview} />
         </aside>
       </div>
       <div className="layout">
