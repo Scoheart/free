@@ -1,0 +1,27 @@
+{
+  "id": "vpsfree-io-free-nat",
+  "group": "free",
+  "record": {
+    "id": "vpsfree-io-free-nat",
+    "provider": "VPSFree.io",
+    "type": "other",
+    "type_label": "free_renewable_vps",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "1vCPU(20%)/192MB+256MB swap/3GB NVMe/30Mbps 共享IPv4 NAT，阿姆斯特丹，10天一续免费（需看赞助广告步骤）"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "",
+      "region_limits": "",
+      "idle_reclaim": "",
+      "deadline": "",
+      "deadline_note": ""
+    },
+    "official_url": "https://vpsfree.io/",
+    "posts": [],
+    "notes": ""
+  }
+}

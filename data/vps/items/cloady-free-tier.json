@@ -1,0 +1,56 @@
+{
+  "id": "cloady-free-tier",
+  "group": "free",
+  "record": {
+    "id": "cloady-free-tier",
+    "provider": "Cloady",
+    "type": "paas",
+    "type_label": "非 root 的 PaaS",
+    "specs": [
+      {
+        "label": "as_claimed_from_docs_post",
+        "value": "0.5 核 / 1GB 内存 / 5GB 硬盘，每月 10GB 流量 + 100 万次请求。"
+      },
+      {
+        "label": "as_claimed_from_test_post",
+        "value": "有实测帖写美西免费档 0.5 核 / 1G / 每月 10G，免绑卡。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官方文档 https://cloady.com/docs/free-tier（Updated 2026-11-14）：免费档开工不需要绑卡。这是门槛不是折扣：所有应用合计申报超过 0.5 vCPU、1GB RAM 或 5GB SSD 后，整个 workspace 按所申报资源计费。月度限额超限会停机（数据保留），要在 Account settings → Billing 加卡才能解除限额并按申报资源计费。一个月试用开工也不需卡，但试用期内超出免费额度会给整个 workspace 计费；试用结束后升级付费需要绑卡。此前多条 X 帖称免绑卡、邮箱注册，与免费档开工条件相符，但不能据此忽略超额计费规则。",
+      "region_limits": "2026-11-22 对照官网首页 https://cloady.com：标注 Free tier 的是德国 EU1、美中 USC1、美西 USW1；新加坡 SIN1 显示 Out of stock；澳洲 AUS1、印度 IND1、日本 JPN1 列出但未标注 Free tier。官方文档写明免费档与一个月试用只在部分区域提供，以部署页和 listRegions 的 plan 为准；每账号至多一个免费或试用 workspace，且每人/每个组织只能用一个免费档。据 X 上的报道 @jackluos3lpo 2026-11-22 10:51 北京时间称永久免费只剩德国、美东、美西，日本/澳洲/印度/英国/美中改为试用、新加坡没货，与官网首页不完全一致（首页美中仍标 Free tier，本轮未见美东卡片），以官网为准。",
+      "idle_reclaim": "官方文档：Web 应用 7 天没有请求、或其他应用 7 天流量低于 10MB，会暂停；可再点 Start。从源码构建的免费应用停止 3 天后镜像会删除，再次启动需重新构建。",
+      "deadline": "",
+      "deadline_note": "官方文档写明免费档无到期日，但有月度限额（UTC 自然月重置）和上述资源申报门槛。一个月试用有固定一个月期限。"
+    },
+    "official_url": "https://cloady.com",
+    "posts": [
+      {
+        "url": "https://x.com/daqiyun/status/2119364089076195524",
+        "time_beijing": "2026-11-08 17:39:09",
+        "author": "@daqiyun",
+        "role": "compares_against_official_docs"
+      },
+      {
+        "url": "https://x.com/Ylj158852/status/2120092678130213154",
+        "time_beijing": "2026-11-10 17:54:18",
+        "author": "@Ylj158852",
+        "role": "claims_tested_two_instances"
+      },
+      {
+        "url": "https://x.com/grok/status/2120134457063518543",
+        "time_beijing": "2026-11-10 20:40:19",
+        "author": "@grok",
+        "role": "clarifies_paas_not_root_vps"
+      },
+      {
+        "url": "https://x.com/jackluos3lpo/status/2124334818263748734",
+        "time_beijing": "2026-11-22 10:51:03",
+        "author": "@jackluos3lpo",
+        "role": "claims_free_regions_tightened_official_page_differs"
+      }
+    ],
+    "notes": "不是带 root 的 VPS，是 PaaS/容器平台。官方免费档：0.5 vCPU / 1GB RAM / 5GB SSD，月流量 10GB、100 万次请求、4 CPU 小时、360 GB 小时内存；超额申报会计费，月度限额超了会停机。用户已有 FREE workspace-egid7t（[redacted]，USW1，0.5 vCPU/0.5G/5G），本轮官网仍将美西标为 Free tier。"
+  }
+}

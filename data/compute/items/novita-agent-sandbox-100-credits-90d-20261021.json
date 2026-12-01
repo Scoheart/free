@@ -1,0 +1,60 @@
+{
+  "id": "novita-agent-sandbox-100-credits-90d-20261021",
+  "title": "Novita：新用户填问卷送 $100 Agent Sandbox 额度，90 天有效，免绑卡",
+  "model": "Novita Agent Sandbox",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/linkeverythingy/status/2112763684682441013",
+  "summary": "Novita 新用户注册后完成账号设置问卷即得 $100 Sandbox 推广额度（不需信用卡，90 天有效），可抵 CPU、内存和存储。免费档最多 5 个并发沙箱、单次 1 小时，适合跑 agent 代码和浏览器自动化。注意额度只用于 Sandbox，不能抵模型 API 调用。",
+  "source": "X @linkeverythingy；官方文档 https://novita.ai/docs/guides/sandbox-pricing",
+  "collected_at": "2026-10-21T12:50:00+08:00",
+  "expired": false,
+  "providers": [
+    {
+      "name": "Novita AI",
+      "action_url": "https://novita.ai/sandbox"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Novita",
+  "claim_guide": [
+    {
+      "step": "打开官网并注册",
+      "detail": "打开 Novita 官网，注册或登录。优先用 Google，其次用邮箱",
+      "url": "https://novita.ai/"
+    },
+    {
+      "step": "领取 Sandbox 推广额度",
+      "detail": "本条目是新用户问卷送 $100 Agent Sandbox 额度（90 天有效）。按页面完成账号设置问卷。官方宣传写无需信用卡。2026-11-10 实测时账户余额为 $0，并提示那 $100 赠额要绑卡才发放，所以不要默认已经到账，以账单页实际显示为准。注意：这笔额度只用于 Sandbox（CPU/内存/存储），不能抵模型 API 调用",
+      "url": "https://novita.ai/sandbox",
+      "note": "实测见到 $100 需绑卡才发放。条目原文写免绑卡。以账单页为准"
+    },
+    {
+      "step": "如需模型 API，再创建 Key",
+      "detail": "若还要调用模型 API，打开控制台的 Key Management，点「Create API Key」并起一个能识别的名字。官方文档：过期只能在创建时选择 Permanent、90 days、30 days 或 24 hours，之后不能改、不能续期。没有 7 天档。2026-11-10 实测未发现按 Key 设置额度上限。完整密钥只显示一次。每个账号最多 10 把 Key",
+      "note": "生命周期仅 24 小时 / 30 天 / 90 天 / 永久。建议不要选永久"
+    },
+    {
+      "step": "建议的过期选择",
+      "detail": "若只是短期试用，可选 24 小时。需要稍长再用 30 天。不要轻易选 Permanent。用完或过期后在控制台删除旧 Key，再按需新建"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 Billing 或额度页面确认 Sandbox 额度是否到账及到期日。若创建了 API Key，按官方 Quickstart 把密钥放到环境变量，对文档中的示例模型发一条最小请求。余额为 0 且未到账时，模型调用可能会失败"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已创建 API key，有效期 24 小时至 11/11 15:30（北京时间），余额 $0；$100 额度需绑卡",
+    "at": "2026-11-10"
+  },
+  "category": "compute",
+  "section": "compute"
+}

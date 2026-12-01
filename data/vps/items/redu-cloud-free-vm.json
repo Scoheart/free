@@ -1,0 +1,27 @@
+{
+  "id": "redu-cloud-free-vm",
+  "group": "free",
+  "record": {
+    "id": "redu-cloud-free-vm",
+    "provider": "redu.cloud",
+    "type": "always_free",
+    "type_label": "一直免费",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "免费常开 Ubuntu 虚拟机：1 vCPU / 2GB 内存 / 10GB 磁盘；另附免费 Postgres（独立常开虚拟机，1 vCPU / 1GB / 2GB，私有网络）。每月 5GB 出站流量。通过 MCP 由 Agent 创建和运维。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": true,
+      "card_notes": "官网：注册时不用绑卡，但须在 7 天内加卡，否则免费资源会被删除。有硬预算保证不加卡超流量时不会被扣费（硬预算下会删资源）。每账号一个免费档，受库存限制。2026-11-01 条款称原先 £200 额度与完全免卡试用已结束，自 2026-11-02 起统一为该免费档。",
+      "region_limits": "未在本轮页面看到明确机房列表。",
+      "idle_reclaim": "",
+      "deadline": "",
+      "deadline_note": "定位为免费档而非限时活动，但 7 天内不绑卡会被收回。"
+    },
+    "official_url": "https://redu.cloud/free",
+    "posts": [],
+    "notes": "本轮网页/Product Hunt 补充首次记入。条款页写最后更新 2026-11-01。因 7 天内必须绑卡，标记为需要用户本人，本轮扫描任务不自动注册。"
+  }
+}

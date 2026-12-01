@@ -1,6 +1,6 @@
 import { createRoot, type Root } from "react-dom/client";
 import { loadDetail, loadItems, loadVps } from "./feeds";
-import { otherCatalog, parseRouteHash, sectionUrl, type CatalogPage as CatalogSection, type Page } from "./routes";
+import { parseRouteHash, sectionUrl, type CatalogPage as CatalogSection, type Page } from "./routes";
 import { PageFooter, PageHeader } from "./shared/ui";
 import "./shared/site.css";
 
@@ -9,7 +9,7 @@ function Landing() {
     <main className="home-wrap">
       <p className="eyebrow">Free</p><h1>免费</h1>
       <p className="lead">正在打开模型、网关和 API 额度。</p>
-      <p className="home-links"><a href="provider/">模型</a><a href="agent/">Agent</a><a href="vps/">VPS</a></p>
+      <p className="home-links"><a href="provider/">模型</a><a href="agent/">Agent</a><a href="compute/">算力</a><a href="vps/">VPS</a></p>
     </main>
   );
 }
@@ -39,7 +39,7 @@ async function start(root: Root, page: Page) {
     return;
   }
 
-  if (page === "vps" && (parsed.page === "agent" || parsed.page === "provider")) {
+  if (page === "vps" && (parsed.page === "agent" || parsed.page === "provider" || parsed.page === "compute")) {
     window.location.replace(sectionUrl(parsed.page, parsed.slug, page));
     return;
   }
@@ -56,16 +56,21 @@ async function start(root: Root, page: Page) {
         return buildGroups(items, now);
       }
       const [groups, { CatalogPage }] = await Promise.all([loadGroups(page), import("./catalog/page")]);
-      const other = otherCatalog(page);
-      let otherRequest: ReturnType<typeof loadGroups> | undefined;
-      function loadOther() {
-        otherRequest ??= loadGroups(other).catch((error) => {
-          otherRequest = undefined;
-          throw error;
-        });
-        return otherRequest;
+      const cache = new Map<CatalogSection, ReturnType<typeof loadGroups>>();
+      function loadSection(section: CatalogSection) {
+        if (section === page) return Promise.resolve(groups);
+        let pending = cache.get(section);
+        if (!pending) {
+          pending = loadGroups(section).catch((error) => {
+            cache.delete(section);
+            throw error;
+          });
+          cache.set(section, pending);
+        }
+        return pending;
       }
-      root.render(<CatalogPage page={page} groups={groups} loadOther={loadOther} now={now} loadDetail={loadDetail} />);
+      root.render(<CatalogPage page={page} groups={groups} loadSection={loadSection} now={now}
+        loadDetail={(id) => loadDetail(page, id)} />);
     }
   } catch {
     root.render(<LoadingPage page={page} failed />);
@@ -75,5 +80,6 @@ async function start(root: Root, page: Page) {
 const node = document.getElementById("root");
 if (node) {
   const page = document.body.dataset.page;
-  void start(createRoot(node), page === "provider" || page === "agent" || page === "vps" ? page : "home");
+  const known = page === "provider" || page === "agent" || page === "compute" || page === "vps";
+  void start(createRoot(node), known ? page : "home");
 }

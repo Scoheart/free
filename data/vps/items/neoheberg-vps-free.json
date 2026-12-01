@@ -1,0 +1,34 @@
+{
+  "id": "neoheberg-vps-free",
+  "group": "free",
+  "record": {
+    "id": "neoheberg-vps-free",
+    "provider": "NeoHeberg",
+    "type": "always_free",
+    "type_label": "一直免费",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "官网定价页 https://neoheberg.fr/en/prices 、条款 https://neoheberg.fr/en/conditions（Last updated: November 2, 2026）、注册指南 https://neoheberg.fr/en/help/demarrage/creer-un-compte 、开机器指南 https://neoheberg.fr/en/help/vps/creer-son-premier-vps（2026-11-22 23:55 北京时间对照）：VPS Free 为 0 Coins、0.00 €/month、no credit card required；512 MB RAM、5 GB SSD、25% of a vCPU、每月 250 GB 流量、1 份自动备份、Root Access & OS Selection、标配公网 IPv6。开机器指南写创建时镜像为 Debian 13。可选独立 IPv4 为 +€1.50/month，不是免费档的一部分。官网说明全部 VPS 默认仅 IPv6、无出站 IPv4 NAT；GitHub 等仅 IPv4 的服务从免费机访问不了，除非另开付费 IPv4。不是限时试用。据 X 上的报道 @404jsh 2026-11-22 22:14 北京时间长文把它列为在役的「真免费 VPS 档，仅 IPv6 出口」。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官网定价页与注册指南：注册不要求信用卡；VPS Free 激活无需使用 Coins。条款第 5 条：Each account is entitled to one free VPS, which can be activated without using Coins，每账号限 1 台在役免费 VPS，额外机器须用 Coins 购买。Coins 可看广告/问卷调查免费领取，或按 1 Coin=€0.25 购买；付费服务按月自动续费且取决于账户里是否有 Coins。可选 IPv4（+€1.50/月）和付费套餐不要选，避免产生应付金额。本轮打开的定价页列出免费档每月 250 GB 流量，未见「超量自动从绑卡扣费」的说明；免费注册本身不收集卡。不得承诺厂商永不改规则。",
+      "region_limits": "厂商为法国站 neoheberg.fr，条款适用法国法律。机器为 IPv6 only，无出站 IPv4 NAT；官网建议用 Cloudflare 等代理让网站同时对 IPv4 可见。未在本轮打开的页面写明具体机房城市。",
+      "idle_reclaim": "条款第 9 条：NeoHeberg 可在违反条款或超过 6 个月长期不活跃时不经通知暂停或终止账号。未写免费 VPS 到期自动转付费。公平使用政策见条款第 2 条。每账号限 1 个账号，禁止多号刷免费权益。",
+      "deadline": "",
+      "deadline_note": "官方将 VPS Free 定价为 0.00 €/month，注册指南写可一直留在免费档，不是标明截止日期的限时试用。条款允许修改规则。不得承诺厂商永不改规则。"
+    },
+    "official_url": "https://neoheberg.fr/en/prices",
+    "posts": [
+      {
+        "url": "https://x.com/404jsh/status/2124506790020948428",
+        "time_beijing": "2026-11-22 22:14:24",
+        "author": "@404jsh",
+        "role": "x_article_lists_neoheberg_as_free_ipv6_vps"
+      }
+    ],
+    "notes": "官方长期 0 元、免绑卡、每账号 1 台的 IPv6 root VPS，开通只需验证邮箱，不要求手机号或支付方式。符合本轮自动申请的安全标准（官方明确长期免费、免费档不以 Coins/绑卡计费；不要加购 IPv4 或付费套餐）。本定时任务不注册，交给主对话立即用机器人邮箱和用户 Gmail 各申请一份。限量与容量以控制台为准。不得承诺厂商永不改规则。"
+  }
+}

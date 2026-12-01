@@ -1,0 +1,27 @@
+{
+  "id": "vultr-free-tier",
+  "group": "free",
+  "record": {
+    "id": "vultr-free-tier",
+    "provider": "Vultr",
+    "type": "other",
+    "type_label": "free_vps_early_access",
+    "specs": [
+      {
+        "label": "",
+        "value": "1vCPU/512MB/10GB SSD/IPv4/2TB，迈阿密/西雅图/法兰克福"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "",
+      "region_limits": "",
+      "idle_reclaim": "",
+      "deadline": "",
+      "deadline_note": ""
+    },
+    "official_url": "https://www.vultr.com/free-tier-program/",
+    "posts": [],
+    "notes": ""
+  }
+}

@@ -6,10 +6,10 @@ import {
 import { summaryStatus, type Offer } from "./offers";
 import { CatalogDetail, CatalogTimeline, StatusDot } from "./cards";
 import { PageFooter, PageHeader, useMobileLayout } from "../shared/ui";
-import { kindFor, otherCatalog, parseRouteHash, routeOnPage, sectionUrl, type CatalogPage as Section } from "../routes";
+import { catalogPages, parseRouteHash, routeOnPage, sectionUrl, type CatalogPage as Section } from "../routes";
 import { redactSecrets } from "../shared/text";
 
-const titles: Record<Section, string> = { provider: "模型", agent: "Agent" };
+const titles: Record<Section, string> = { provider: "模型", agent: "Agent", compute: "算力" };
 
 function writePlatformHash(slug: string, push: boolean) {
   const hash = slug ? "#" + encodeURIComponent(slug) : "";
@@ -80,43 +80,48 @@ export function PlatformTabs({ groups, slug, label }: {
   );
 }
 
-function CatalogEmpty({ query, matchPage, found, clearPlatform }: {
+function CatalogEmpty({ query, page, matches, clearPlatform }: {
   query: string;
-  matchPage: Section;
-  found: PlatformGroup[];
+  page: Section;
+  matches: { page: Section; groups: PlatformGroup[] }[];
   clearPlatform?: () => void;
 }) {
-  const slug = found.length === 1 ? found[0].slug : "";
   return (
     <div className="empty">
       <p>{clearPlatform ? "此平台没有匹配的活动。" : query.trim()
         ? "没有匹配的平台或活动。换个关键词，或清空搜索。"
         : "暂时没有进行中的免费活动。"}</p>
       {clearPlatform && <button type="button" className="jump-kind" onClick={clearPlatform}>查看全部平台</button>}
-      {found.length > 0 && (
-        <p className="empty-switch">
-          {titles[matchPage]} 里有 {countOffers(found)} 项匹配。
-          <a className="jump-kind" href={sectionUrl(matchPage, slug, otherCatalog(matchPage))}>切换到 {titles[matchPage]}</a>
-        </p>
-      )}
+      {matches.map(({ page: matchPage, groups: found }) => {
+        const slug = found.length === 1 ? found[0].slug : "";
+        return (
+          <p className="empty-switch" key={matchPage}>
+            {titles[matchPage]} 里有 {countOffers(found)} 项匹配。
+            <a className="jump-kind" href={sectionUrl(matchPage, slug, page)}>切换到 {titles[matchPage]}</a>
+          </p>
+        );
+      })}
     </div>
   );
 }
 
-export function CatalogPage({ page, groups: base, loadOther, now, loadDetail }: {
+export function CatalogPage({ page, groups: base, loadSection, now, loadDetail }: {
   page: Section;
   groups: PlatformGroup[];
-  loadOther: () => Promise<PlatformGroup[]>;
+  loadSection: (section: Section) => Promise<PlatformGroup[]>;
   now: number;
   loadDetail?: (id: string) => Promise<Offer>;
 }) {
-  const [otherGroups, setOtherGroups] = useState<PlatformGroup[]>();
-  const catalog = useMemo<CatalogGroups>(() => page === "provider"
-    ? { providers: base, agents: otherGroups ?? [] }
-    : { providers: otherGroups ?? [], agents: base }, [base, otherGroups, page]);
-  const [selected, setSelected] = useState(
-    () => routeOnPage(parseRouteHash(window.location.hash), page, catalog).slug,
-  );
+  const [extra, setExtra] = useState<Partial<Record<Section, PlatformGroup[]>>>({});
+  const catalog = useMemo<CatalogGroups>(() => ({
+    providers: page === "provider" ? base : extra.provider ?? [],
+    agents: page === "agent" ? base : extra.agent ?? [],
+    compute: page === "compute" ? base : extra.compute ?? [],
+  }), [base, extra, page]);
+  const [selected, setSelected] = useState(() => {
+    if (typeof window === "undefined") return "";
+    return routeOnPage(parseRouteHash(window.location.hash), page, catalog).slug;
+  });
   const [query, setQuery] = useState("");
   const mobile = useMobileLayout();
   const groups = useMemo(() => filterGroups(base, query), [base, query]);
@@ -124,11 +129,18 @@ export function CatalogPage({ page, groups: base, loadOther, now, loadDetail }: 
   const match = groupBySlug(groups, selected);
   const options = platform && !match ? [{ ...platform, offers: [] }, ...groups] : groups;
   const visible = platform ? (match ? [match] : []) : groups;
-  const other = otherCatalog(page);
+  const others = useMemo(() => catalogPages.filter((section) => section !== page), [page]);
   const searchOther = groups.length === 0 && Boolean(query.trim());
-  const matches = searchOther && otherGroups ? filterGroups(otherGroups, query) : [];
+  const matches = searchOther ? others.flatMap((section) => {
+    const found = extra[section] ? filterGroups(extra[section], query) : [];
+    return found.length ? [{ page: section, groups: found }] : [];
+  }) : [];
   const activeCount = countOffers(base);
-  const counts = { [page]: activeCount, ...(otherGroups ? { [other]: countOffers(otherGroups) } : {}) };
+  const counts: Partial<Record<Section, number>> = { [page]: activeCount };
+  for (const section of others) {
+    const loaded = extra[section];
+    if (loaded) counts[section] = countOffers(loaded);
+  }
   const stats = query.trim() ? "找到 " + visible.length + " 个平台 · " + countOffers(visible) + " 项"
     : activeCount + " 项进行中 · " + base.length + " 个平台";
 
@@ -138,14 +150,30 @@ export function CatalogPage({ page, groups: base, loadOther, now, loadDetail }: 
       const hash = window.location.hash;
       const parsed = parseRouteHash(hash);
       const local = Boolean(groupBySlug(base, parsed.slug));
-      const target = parsed.page || page;
+      const namedOther = parsed.page === "provider" || parsed.page === "agent" || parsed.page === "compute";
+      const explicitOther = namedOther && parsed.page !== page;
       let available = catalog;
-      if (!otherGroups && parsed.slug && target !== "vps" && (target === page ? !local : local)) {
-        const loaded = await loadOther().catch(() => undefined);
-        if (!current || window.location.hash !== hash) return;
-        if (loaded) {
-          available = { ...catalog, [kindFor(other)]: loaded };
-          setOtherGroups(loaded);
+      if (parsed.slug && parsed.page !== "vps" && (!local || explicitOther)) {
+        const missing = others.filter((section) => extra[section] === undefined);
+        if (missing.length) {
+          const loaded = await Promise.all(missing.map(async (section) => {
+            try {
+              return [section, await loadSection(section)] as const;
+            } catch {
+              return [section, undefined] as const;
+            }
+          }));
+          if (!current || window.location.hash !== hash) return;
+          const next = { ...extra };
+          for (const [section, groups] of loaded) {
+            if (groups) next[section] = groups;
+          }
+          setExtra(next);
+          available = {
+            providers: page === "provider" ? base : next.provider ?? [],
+            agents: page === "agent" ? base : next.agent ?? [],
+            compute: page === "compute" ? base : next.compute ?? [],
+          };
         }
       }
       const route = routeOnPage(parsed, page, available);
@@ -165,16 +193,26 @@ export function CatalogPage({ page, groups: base, loadOther, now, loadDetail }: 
       window.removeEventListener("hashchange", onNavigate);
       window.removeEventListener("popstate", onNavigate);
     };
-  }, [base, catalog, loadOther, other, otherGroups, page]);
+  }, [base, catalog, extra, loadSection, others, page]);
 
   useEffect(() => {
-    if (!searchOther || otherGroups) return;
+    if (!searchOther || others.every((section) => extra[section])) return;
     let current = true;
-    void loadOther().then((loaded) => {
-      if (current) setOtherGroups(loaded);
-    }).catch(() => {});
+    void Promise.all(others.map((section) => extra[section]
+      ? Promise.resolve(extra[section])
+      : loadSection(section).catch(() => undefined))).then((loaded) => {
+      if (!current) return;
+      setExtra((currentExtra) => {
+        const next = { ...currentExtra };
+        others.forEach((section, index) => {
+          const groups = loaded[index];
+          if (groups && !next[section]) next[section] = groups;
+        });
+        return next;
+      });
+    });
     return () => { current = false; };
-  }, [loadOther, otherGroups, searchOther]);
+  }, [extra, loadSection, others, searchOther]);
 
   function select(next: string) {
     setSelected(next);
@@ -215,7 +253,7 @@ export function CatalogPage({ page, groups: base, loadOther, now, loadDetail }: 
             {match && <CatalogDetail group={match} now={now} loadDetail={loadDetail} />}
             {!platform && groups.length > 0 && <CatalogTimeline groups={groups} now={now} loadDetail={loadDetail} key={query} />}
             {visible.length === 0 && (
-              <CatalogEmpty query={query} matchPage={other} found={matches}
+              <CatalogEmpty query={query} page={page} matches={matches}
                 clearPlatform={platform && groups.length > 0 ? () => select("") : undefined} />
             )}
           </main>

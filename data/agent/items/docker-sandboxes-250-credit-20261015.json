@@ -1,0 +1,80 @@
+{
+  "id": "docker-sandboxes-250-credit-20261015",
+  "title": "Docker Cloud Sandboxes：新注册送 $250 沙箱算力额度，活动延长至 2027/1/31（需绑卡）",
+  "model": null,
+  "type": "额度",
+  "deadline": "2027-02-01T15:59:00+08:00",
+  "url": "https://www.docker.com/c/sbx-promo/",
+  "summary": "Docker 的云端沙箱（每个沙箱是一台带独立内核的 microVM，让 AI 编程 Agent 在云上持续跑任务）新用户赠金活动延长了：官方活动页现写明，2027 年 1 月 31 日（美西时间）前注册 Docker Agentic Platform 即得 $250 算力额度，替代平时的 $25。按 Medium 规格（4 vCPU、8GB，每小时 $0.28）算，大约能 4 个 Agent 并行每天跑 7 小时跑满 30 天。据 X 上的报道，额度领取后 6 个月过期。门槛：注册时必须绑信用卡，超出额度的部分才扣费；只限新注册用户。限制：只抵沙箱算力，模型 API 和 Agent 订阅费用另算。截止：北京时间 2027 年 2 月 1 日 15:59。",
+  "source": "Docker 官方活动页 docker.com/c/sbx-promo（2026-11-11 19:10 北京抓取）；据 X 上的报道（@fngq171155，11/11）",
+  "collected_at": "2026-10-15T10:41:11+08:00",
+  "expired": false,
+  "source_post_id": "2110556921828950406",
+  "product": "Docker Cloud Sandboxes",
+  "providers": [
+    {
+      "name": "Docker",
+      "action_url": "https://www.docker.com/c/sbx-promo/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Docker Agentic Platform",
+      "action_url": "https://www.docker.com/c/sbx-promo/"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_card",
+    "new_user_only"
+  ],
+  "platform": "Docker",
+  "claim_steps": [
+    "打开 Docker Sandboxes 活动页，点 Claim my $250 credit",
+    "注册 Docker Agentic Platform 账号",
+    "按要求绑定信用卡完成注册",
+    "在控制台确认 $250 额度到账后创建云沙箱"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开活动页",
+      "detail": "进入 Docker Sandboxes 促销页，点击 Claim my $250 credit",
+      "url": "https://www.docker.com/c/sbx-promo/",
+      "note": ""
+    },
+    {
+      "step": "注册账号",
+      "detail": "注册或登录 Docker 账号，开通 Docker Agentic Platform",
+      "url": "https://www.docker.com/c/sbx-promo/",
+      "note": "只限新注册"
+    },
+    {
+      "step": "绑卡",
+      "detail": "按页面要求填写信用卡信息完成注册",
+      "url": "https://www.docker.com/c/sbx-promo/",
+      "note": "超出额度才扣费"
+    },
+    {
+      "step": "确认额度",
+      "detail": "在账单 / Credits 页面确认 $250 已到账",
+      "url": "https://www.docker.com/c/sbx-promo/",
+      "note": ""
+    },
+    {
+      "step": "创建沙箱",
+      "detail": "按 Docker Sandboxes 文档创建云端沙箱，把 Claude Code、Codex 等编程 Agent 放进去跑",
+      "url": "https://docs.docker.com/",
+      "note": "规格越大扣得越快"
+    }
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "注册时必须绑定信用卡，需要你本人决定并操作",
+    "at": "2026-11-11 19:15 北京"
+  },
+  "updated_at": "2026-11-11T19:15:00+08:00"
+}

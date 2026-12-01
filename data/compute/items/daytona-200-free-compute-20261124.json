@@ -1,0 +1,55 @@
+{
+  "id": "daytona-200-free-compute-20261124",
+  "title": "Daytona：$200 free compute（免信用卡试用，按量后付费与自动充值风险未写清）",
+  "platform": "Daytona",
+  "product": "Daytona free compute",
+  "model": "",
+  "type": "云开发环境试用额度",
+  "deadline": null,
+  "url": "https://www.daytona.io/pricing",
+  "source": "Daytona 官方定价页与 billing / limits 文档（本轮核验）",
+  "summary": "据 Daytona 官方定价页：宣传 Build for free, pay as you scale，含 $200 in free compute included，并写 Sign up for a free trial - no credit card required；同页也写 Pay as you go with usage-based pricing。另有创业项目最高 $50k credits 需单独申请，不是自动到账的 $200。官方计费文档确认钱包分免费余额与付费余额，免费额度不适用于 GPU；文档中出现支付方式与 Automatic top-up；Tier 1 只需验证邮箱，Tier 2 起要绑卡并 top-up $25。注册后 $200 是否自动到账，以及未绑卡用尽后是硬停还是引导付费，官方页仍未写清。因此不能把它当成已确认的零费用硬停档。不要添加支付方式，也不要打开自动充值。",
+  "claim_steps": [
+    "打开 https://www.daytona.io/pricing 与 https://www.daytona.io/docs/en/billing.md 先阅读试用、后付费和自动充值说明",
+    "若仍决定试用，用邮箱注册免费 trial，不要添加支付方式，不要打开 Automatic top-up，不要升级到需绑卡的 Tier",
+    "在钱包页核对免费余额是否到账，以及用尽后的行为；到账前不要当成已领取"
+  ],
+  "claim_guide": [
+    {
+      "step": "先读定价和计费文档",
+      "detail": "确认 $200 宣传语、免信用卡试用，以及按量后付费、自动充值和 GPU 不在免费额度内等条款。",
+      "url": "https://www.daytona.io/pricing"
+    },
+    {
+      "step": "对照计费说明",
+      "detail": "阅读官方 billing 文档，不要打开 Automatic top-up，也不要为提额去绑卡或 top-up。",
+      "url": "https://www.daytona.io/docs/en/billing.md"
+    },
+    {
+      "step": "仅在接受风险后注册试用",
+      "detail": "用邮箱注册 free trial。不要添加支付方式。注册后在钱包页核对免费余额是否真的到账。",
+      "note": "用尽是否硬停官方仍未写清，不能自动代领。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Daytona",
+      "action_url": "https://www.daytona.io/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [],
+  "category": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官网写免信用卡试用并含 $200 free compute，但计费为按量后付费，文档含自动充值与绑卡提额，免费额度不含 GPU，用尽是否硬停未写清。不要添加支付方式或打开自动充值；是否试用请本人决定。",
+    "at": "2026-11-24T00:19:26+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-24T00:19:26+08:00",
+  "section": "compute"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "oracle-cloud-always-free",
+  "group": "free",
+  "record": {
+    "id": "oracle-cloud-always-free",
+    "provider": "Oracle Cloud",
+    "type": "always_free",
+    "type_label": "一直免费",
+    "specs": [
+      {
+        "label": "as_claimed_updated",
+        "value": "Always Free ARM：2 OCPU + 12GB 内存（有帖称 2026 年 6 月从 4 OCPU/24GB 砍半）；另可有 2 台 AMD micro；合计约 200GB 存储；每月约 10TB 出站流量。"
+      },
+      {
+        "label": "conflicting_claim_still_circulating",
+        "value": "仍有帖写 4 核 24G / 200G，可能是旧额度，未在本轮打开官网核对。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": true,
+      "card_notes": "多条帖称需要可验证的实体信用卡/借记卡；有回复称不接受虚拟卡、预付卡或仅 PIN 卡（此点来自 X，未在本轮打开官网条款核对）。",
+      "region_limits": "注册时选择的 home region 之后不能改；热门区常年容量不足（Out of capacity）。有帖建议选美国区如 Ashburn/Phoenix，但是否还能开出取决于当时库存。",
+      "idle_reclaim": "有帖称机器闲置约 7 天可能被回收，需保活。",
+      "deadline": "",
+      "deadline_note": "官方定位为 Always Free / 不设到期日，但额度与容量政策可能调整。"
+    },
+    "official_url": "https://www.oracle.com/cloud/free/",
+    "posts": [
+      {
+        "url": "https://x.com/linhao722722/status/2120090089598620040",
+        "time_beijing": "2026-11-10 17:44:01",
+        "author": "@linhao722722",
+        "role": "primary_for_quota_cut_claim"
+      },
+      {
+        "url": "https://x.com/hodu382759/status/2120155768431227210",
+        "time_beijing": "2026-11-10 22:05:00",
+        "author": "@hodu382759",
+        "role": "mentions_4c24g_and_capacity_shortage"
+      },
+      {
+        "url": "https://x.com/grok/status/2120001161046487519",
+        "time_beijing": "2026-11-10 11:50:39",
+        "author": "@grok",
+        "role": "signup_conditions_and_official_link"
+      }
+    ],
+    "notes": "常设免费档，不是限时活动。本轮未打开 Oracle 官网复核当前额度数字。"
+  }
+}

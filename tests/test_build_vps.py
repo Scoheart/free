@@ -317,6 +317,16 @@ def main() -> int:
     check(sparse["black_friday"]["official"][0]["status_label"] == "预告未开卖", "unknown status defaults to not on sale")
     check(sparse["stock"]["providers"][1]["plans"] == [], "no plans without input")
 
+    with tempfile.TemporaryDirectory() as tmp:
+        tree = Path(tmp) / "vps"
+        build_vps.write_vps_tree(document, tree)
+        written = json.loads((tree / "list.json").read_text(encoding="utf-8"))
+        check(written == document, "vps tree list matches the feed")
+        sample = document["free_vps"][0]["id"]
+        detail = json.loads((tree / "items" / f"{sample}.json").read_text(encoding="utf-8"))
+        check(detail["group"] == "free" and detail["record"] == document["free_vps"][0], "vps detail keeps the free offer")
+        check((tree / "meta.json").is_file(), "vps meta is written")
+
     if failures:
         print("BUILD VPS FAILED")
         for message in failures:

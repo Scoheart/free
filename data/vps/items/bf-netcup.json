@@ -1,0 +1,28 @@
+{
+  "id": "bf-netcup",
+  "group": "official",
+  "record": {
+    "provider": "Netcup",
+    "status": "official_preannouncement_no_skus_yet",
+    "status_label": "预告未开卖",
+    "status_kind": "soon",
+    "orderable_now": false,
+    "summary": "官方 Black Friday 页 https://www.netcup.com/en/deals/black-friday 本轮 HTTP 200，标题仍是 “Black Week 2025 | Black Friday offers at netcup”。页面 h1 为 Black Friday 2026，仍是 “Stay tuned about what we have in store for you on Black Friday…”,未见可下单 SKU 或标价（页上仅有 newsletter 的 5 € voucher）。已知 Black Week 窗口为 11/24–28。现无可下单官方黑五套餐。",
+    "sources": [
+      {
+        "type": "official_page",
+        "url": "https://www.netcup.com/en/deals/black-friday",
+        "title": "Black Week 2025 | Black Friday offers at netcup",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      },
+      {
+        "type": "official_page",
+        "url": "https://www.netcup.com/en/deals",
+        "title": "netcup Deals | Cheap servers, web hosting and domains",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      }
+    ],
+    "sale_hub": "",
+    "plans": []
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "railway-free-vm-no-signup",
+  "group": "free",
+  "record": {
+    "id": "railway-free-vm-no-signup",
+    "provider": "Railway",
+    "type": "other",
+    "type_label": "free_ephemeral_linux_vm",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "官网 https://railway.com/free-vm ：一条命令 ssh railway.new 即可获得 Linux VM，约 1.4 秒就绪，就近区域。配置 2 vCPU / 2GB 内存；自带预览 URL（在 $PORT/8080 跑应用即接管）。预装 Railway Agent、Claude Code、Codex、OpenCode、Cursor CLI、Grok、pi，以及 Node、Python、gh、mise、Railway CLI、带 Playwright 的 Chromium，并有起步 AI 预算。也可用浏览器试用 https://dev.new 。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官网写明未领取的机器计算免费，无需账号、无需信用卡；用 SSH 公钥识别，同一把密钥会回到同一台。要保留机器需打开欢迎信息里的领取链接并注册、选择 workspace，机器连同文件和 URL 转入该账号。转入后走 Railway 试用（一次性 $5、最多 30 天）和之后的 Free 计划（每月 $1 额度、不结转），官方未承诺领取后永久免费常开。",
+      "region_limits": "分配到离你最近的区域；需求高时分区会限制匿名试用，提示 Anonymous trials are temporarily disabled，该次不计入每日上限。目前仅 IPv4。每 IP 每天最多 3 台，AI 预算按 IP 共享。未领取前，预览 URL 只对创建时的 IP 开放。",
+      "idle_reclaim": "60 分钟构建窗口，随后 24 小时内领取；未领取则机器和文件一并删除。",
+      "deadline": "",
+      "deadline_note": "匿名试用本身无活动截止日期；单台有 60 分钟构建 + 24 小时领取时限。该功能自 2026-09-25 起在官方 changelog 公布。"
+    },
+    "official_url": "https://railway.com/free-vm",
+    "posts": [
+      {
+        "url": "https://x.com/linkeverythingy/status/2122892165265408079",
+        "time_beijing": "2026-11-18 11:18:28",
+        "author": "@linkeverythingy",
+        "role": "daily_roundup_links_official_free_vm"
+      },
+      {
+        "url": "https://x.com/linkeverythingy/status/2122892345821769944",
+        "time_beijing": "2026-11-18 11:19:11",
+        "author": "@linkeverythingy",
+        "role": "source_comment_official_url"
+      }
+    ],
+    "notes": "不是永久免费常驻 VPS，是免注册的短时 Linux 开发机/Agent 沙盒。本轮首次记入（此前多轮检索写 no_railway_hits）。已对照官网。"
+  }
+}

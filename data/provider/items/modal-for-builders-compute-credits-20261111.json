@@ -1,0 +1,75 @@
+{
+  "id": "modal-for-builders-compute-credits-20261111",
+  "title": "Modal for Builders：个人 AI 项目申请算力 credits（多数 $1,000–$5,000，含 GPU）",
+  "platform": "Modal",
+  "product": "Modal for Builders",
+  "model": "任意（Modal 上的推理/训练/沙箱）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://modal.com/builders",
+  "source": "据 X 上的报道（@modal 官方号，2026-11-11 01:27 北京宣布）；Modal 官网 modal.com/builders（2026-11-11 09:10 北京抓取）",
+  "summary": "据 X 上的报道，Modal 11/11 凌晨推出 Modal for Builders，为做 AI 项目的个人开发者发放算力 credits。与面向融资公司的 Modal for Startups 不同。人工审核，多数 $1,000–$5,000（可能少于申请额）；需 Modal 账号；另有常规免费档 $30/月；官网写明：任何有具体 AI 项目想在 Modal 上做的人都可申请，不要求粉丝量或过往作品；多数项目在 $1,000–$5,000，大额按阶段发放，可用于推理、训练、Sandboxes、批处理和 GPU；人工审核、只支持少量项目，通过后邮件通知；鼓励完成后公开 demo 并标注 Modal。无截止日。",
+  "claim_steps": [
+    "注册/登录 Modal 账号",
+    "打开 modal.com/builders 点 Apply for Credits",
+    "写清具体项目、在 Modal 上的工作负载、算力需求和交付时间",
+    "等邮件审核结果",
+    "获批后用 credits 构建并公开展示"
+  ],
+  "claim_guide": [
+    {
+      "step": "看资格",
+      "detail": "面向有具体 AI 项目的个人开发者，不要求大量粉丝或往期作品。风投支持的公司应改申 Modal for Startups",
+      "url": "https://modal.com/builders"
+    },
+    {
+      "step": "准备 Modal 账号",
+      "detail": "先注册 Modal 账号，熟悉推理、Sandboxes、训练或批处理用法（常规免费档每月 $30 算力）",
+      "url": "https://modal.com/"
+    },
+    {
+      "step": "填写申请",
+      "detail": "点 Apply for Credits，具体描述要做什么、哪些部分在 Modal 上跑、需要多少算力、何时能出成果。越具体越好",
+      "url": "https://modal.com/builders#apply"
+    },
+    {
+      "step": "等待审核",
+      "detail": "每份申请人工审核并邮件回复。小额请求批得快，大额会细看项目范围，可能少于申请额或分阶段发放",
+      "url": "https://modal.com/builders",
+      "note": "多数 $1,000–$5,000"
+    },
+    {
+      "step": "构建与展示",
+      "detail": "获批后在 Modal 上构建，完成后发 demo、文章或视频并注明运行在 Modal，可能被官方转发。有问题邮件 builders@modal.com",
+      "url": "https://modal.com/builders"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Modal",
+      "action_url": "https://modal.com/builders"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Modal GPU / 推理算力",
+      "action_url": "https://modal.com/builders"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T09:05:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需本人撰写具体项目申请并人工审核，不能自动领取",
+    "at": "2026-11-11T09:05:00+08:00"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "azure-student-credit",
+  "group": "free",
+  "record": {
+    "id": "azure-student-credit",
+    "provider": "Microsoft Azure (学生认证)",
+    "type": "other",
+    "type_label": "student_cloud_credit",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "有汇总帖称 Azure 学生福利约 $100 云服务额度，可自建 VPS，每月约 100G 流量。同帖还提到 GitHub 学生包域名权益等，那些不是 VPS。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": null,
+      "card_notes": "需要学生认证。本轮未打开 Microsoft 学生/Azure 官方页核对额度、是否绑卡和流量数字。",
+      "region_limits": "未在该帖中写明。",
+      "idle_reclaim": "",
+      "deadline": "unknown",
+      "deadline_note": "学生资格通常有学年/认证有效期，帖中未给出具体截止日期。"
+    },
+    "official_url": "",
+    "posts": [
+      {
+        "url": "https://x.com/Lovislexus/status/2119950665992560767",
+        "time_beijing": "2026-11-10 08:30:00",
+        "author": "@Lovislexus",
+        "role": "student_benefits_roundup"
+      }
+    ],
+    "notes": "仅作为 X 上看到的学生向云额度线索，官方数字待下次用官网复核。"
+  }
+}

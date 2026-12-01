@@ -1,0 +1,69 @@
+{
+  "id": "superserve-new-account-free-trial-20261130",
+  "title": "Superserve：新账号首个沙箱有限免费试用，起步免绑卡（试用额度数字未公布）",
+  "platform": "Superserve",
+  "product": "Superserve",
+  "model": "",
+  "type": "免费试用",
+  "deadline": null,
+  "url": "https://docs.superserve.ai/quickstart",
+  "source": "据 X 上的报道 @Pengpry，并回官方 Quickstart 与定价页核验",
+  "summary": "据 X 上的报道 @Pengpry，并回 Superserve 官方 Quickstart 与定价页核验：官方写 Start free, no card required；新账号对第一个 sandbox 有 limited free trial，试用积分用尽后必须加卡并选择套餐才能继续。试用额度的具体数字或天数官方未公布，不能写成固定时长，也不能写成暂停就不扣钱。这是给 Agent 用的云沙箱，不是通用大模型赠金。付费 Developer 为每月 20 美元（含 20 美元用量），余额低于 2 美元时 Auto Reload 会加 5 美元，存在自动扣费路径。不要为了续用去加卡或打开自动充值。未见活动日历截止。",
+  "claim_steps": [
+    "打开 https://docs.superserve.ai/quickstart 与 https://www.superserve.ai/pricing/ 确认仍写起步免绑卡",
+    "按官网入口注册；若要求绑卡或选择付费套餐，请停止",
+    "在控制台查看首个沙箱试用余额，不要假设固定天数或金额",
+    "不要打开 Auto Reload，也不要在试用结束后加卡续用"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对文档与定价页",
+      "detail": "确认仍写 Start free, no card required，以及首个沙箱有限试用的说明。",
+      "url": "https://docs.superserve.ai/quickstart"
+    },
+    {
+      "step": "查看定价与自动充值",
+      "detail": "付费档含 Auto Reload，余额低于 2 美元会自动加 5 美元。领试用时不要打开它，也不要选付费套餐。",
+      "url": "https://www.superserve.ai/pricing/"
+    },
+    {
+      "step": "注册免费试用",
+      "detail": "从官网注册新账号。若注册过程要求添加信用卡或立即选择付费计划，请停止。",
+      "url": "https://www.superserve.ai/"
+    },
+    {
+      "step": "查看试用余额",
+      "detail": "在控制台确认第一个 sandbox 的试用积分或剩余量。官方未在公开页公布具体数字，以控制台为准。"
+    },
+    {
+      "step": "配置接口（如需）",
+      "detail": "官方 API 为 https://api.superserve.ai ，请求头使用 X-API-Key。完整密钥请自行保存，不要发给任何人。",
+      "note": "试用用尽后加卡并选套餐属于付费路径，不要走。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Superserve",
+      "action_url": "https://docs.superserve.ai/quickstart"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "sandbox"
+  ],
+  "barriers": [
+    "need_signup",
+    "quota_unpublished",
+    "post_trial_requires_card"
+  ],
+  "category": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "试用额度数字未公布，用尽后必须加卡并选套餐才能继续，付费档有 Auto Reload。本轮未代为注册。不要打开自动充值。",
+    "at": "2026-11-30T21:28:10+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T21:28:10+08:00",
+  "section": "compute"
+}

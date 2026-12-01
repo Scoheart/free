@@ -1870,27 +1870,42 @@
   var catalogItems = null;
   var detailLoads = {};
 
-  function catalogBase() {
-    return currentPage() === "home" ? "catalog/" : "../catalog/";
+  function dataBase() {
+    return currentPage() === "home" ? "data/" : "../data/";
   }
 
-  function loadCatalogList() {
-    if (catalogItems) return Promise.resolve(catalogItems);
-    return fetch(catalogBase() + "list.json", { cache: "no-cache" })
+  function loadTopicList(topic) {
+    return fetch(dataBase() + topic + "/list.json", { cache: "no-cache" })
       .then(function (response) {
         if (!response.ok) throw new Error("Could not load site data");
         return response.json();
       })
       .then(function (value) {
         if (!Array.isArray(value)) throw new Error("Expected a catalog list");
-        catalogItems = value;
         return value;
       });
   }
 
+  function loadCatalogList() {
+    if (catalogItems) return Promise.resolve(catalogItems);
+    return Promise.all(["provider", "agent"].map(loadTopicList)).then(function (parts) {
+      catalogItems = parts[0].concat(parts[1]);
+      return catalogItems;
+    });
+  }
+
   function loadOfferDetail(id) {
     if (detailLoads[id]) return detailLoads[id];
-    detailLoads[id] = fetch(catalogBase() + "items/" + encodeURIComponent(id) + ".json", { cache: "no-cache" })
+    var section = "provider";
+    var rows = catalogItems || [];
+    var i;
+    for (i = 0; i < rows.length; i++) {
+      if (rows[i] && rows[i].id === id && rows[i].section) {
+        section = rows[i].section;
+        break;
+      }
+    }
+    detailLoads[id] = fetch(dataBase() + section + "/items/" + encodeURIComponent(id) + ".json", { cache: "no-cache" })
       .then(function (response) {
         if (!response.ok) throw new Error("Could not load offer");
         return response.json();
@@ -1915,12 +1930,28 @@
     }
     detail = document.getElementById("detail");
     stats = document.getElementById("stats");
-    data = typeof VPS !== "undefined" && VPS && typeof VPS === "object" ? VPS : {};
-    if (detail) detail.innerHTML = renderVps(data);
-    if (stats) stats.textContent = updatedLine(data);
-    if (parsed.slug && document.getElementById(parsed.slug) && document.getElementById(parsed.slug).scrollIntoView) {
-      document.getElementById(parsed.slug).scrollIntoView();
+    function show(data) {
+      if (detail) detail.innerHTML = renderVps(data);
+      if (stats) stats.textContent = updatedLine(data);
+      if (parsed.slug && document.getElementById(parsed.slug) && document.getElementById(parsed.slug).scrollIntoView) {
+        document.getElementById(parsed.slug).scrollIntoView();
+      }
     }
+    data = typeof VPS !== "undefined" && VPS && typeof VPS === "object" ? VPS : null;
+    if (data) {
+      show(data);
+      return;
+    }
+    if (detail) detail.innerHTML = '<div class="empty" role="status"><p>正在加载数据…</p></div>';
+    fetch(dataBase() + "vps/list.json", { cache: "no-cache" })
+      .then(function (response) {
+        if (!response.ok) throw new Error("Could not load site data");
+        return response.json();
+      })
+      .then(show)
+      .catch(function () {
+        if (detail) detail.innerHTML = '<div class="empty" role="alert"><p>暂时无法加载数据。请刷新页面重试。</p></div>';
+      });
   }
 
   function bootHome() {

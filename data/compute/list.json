@@ -1,0 +1,179 @@
+[
+  {
+    "id": "aws-sagemaker-studio-social-signin-free-credits-no-card-20261020",
+    "section": "compute",
+    "title": "AWS SageMaker Studio：Google/GitHub/Apple 账号直接注册，送 Free Tier 额度，多数情况免绑卡",
+    "model": "SageMaker JumpStart 上的开源模型（微调/评测/部署）",
+    "product": "Amazon SageMaker Studio · AWS Free Tier credits",
+    "platform": "AWS",
+    "category": "compute",
+    "summary": "AWS 官方公告：SageMaker Studio 新用户可以用 Google、GitHub 或 Apple 账号简化注册，直接进入配好的 Studio 环境，按 AWS Free Tier 发放免费额度，多数情况下不需要信用卡。Free Tier 额度（帖称 $100 + 任务最多 $100），多数情况免信用卡；可直接微调、评测、部署基础模型，已验证用户默认有 G5/G6/G6e/G4dn GPU 配额；社区帖称开户即到账 $100、完成任务最多再拿 $100（与 AWS Free Plan 规则一致，以官网为准）；额度用完可升级付费并设消费上限。门槛：新用户在 SageMaker Studio 页点 Get started，用 Google/GitHub/Apple/Amazon 账号注册。",
+    "url": "https://x.com/knightleijun/status/2112349379017240739",
+    "type": "额度",
+    "has_guide": true,
+    "go": "https://aws.amazon.com/sagemaker/studio/"
+  },
+  {
+    "id": "daytona-200-free-compute-20261124",
+    "section": "compute",
+    "title": "Daytona：$200 free compute（免信用卡试用，按量后付费与自动充值风险未写清）",
+    "product": "Daytona free compute",
+    "platform": "Daytona",
+    "category": "compute",
+    "summary": "据 Daytona 官方定价页：宣传 Build for free, pay as you scale，含 $200 in free compute included，并写 Sign up for a free trial - no credit card required；同页也写 Pay as you go with usage-based pricing。另有创业项目最高 $50k credits 需单独申请，不是自动到账的 $200。官方计费文档确认钱包分免费余额与付费余额，免费额度不适用于 GPU；文档中出现支付方式与 Automatic top-up；Tier 1 只需验证邮箱，Tier 2 起要绑卡并 top-up $25。注册后 $200 是否自动到账，以及未绑卡用尽后是硬停还是引导付费，官方页仍未写清。因此不能把它当成已确认的零费用硬停档。不要添加支付方式，也不要打开自动充值。",
+    "url": "https://www.daytona.io/pricing",
+    "type": "云开发环境试用额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-24T00:19:26+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "docker-sandboxes-250-credit-20261015",
+    "section": "compute",
+    "title": "Docker Cloud Sandboxes：新注册送 $250 沙箱算力额度，活动延长至 2027/1/31（需绑卡）",
+    "product": "Docker Cloud Sandboxes",
+    "platform": "Docker",
+    "category": "compute",
+    "summary": "Docker 的云端沙箱（每个沙箱是一台带独立内核的 microVM，让 AI 编程 Agent 在云上持续跑任务）新用户赠金活动延长了：官方活动页现写明，2027 年 1 月 31 日（美西时间）前注册 Docker Agentic Platform 即得 $250 算力额度，替代平时的 $25。按 Medium 规格（4 vCPU、8GB，每小时 $0.28）算，大约能 4 个 Agent 并行每天跑 7 小时跑满 30 天。据 X 上的报道，额度领取后 6 个月过期。门槛：注册时必须绑信用卡，超出额度的部分才扣费；只限新注册用户。限制：只抵沙箱算力，模型 API 和 Agent 订阅费用另算。截止：北京时间 2027 年 2 月 1 日 15:59。",
+    "deadline": "2027-02-01T15:59:00+08:00",
+    "url": "https://www.docker.com/c/sbx-promo/",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-11 19:15 北京"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "e2b-hobby-free-100usd-sandbox-credits-20261111",
+    "section": "compute",
+    "title": "E2B Hobby 免费档：注册送一次性 $100 云沙箱额度（免绑卡，给 AI Agent 跑代码）",
+    "product": "E2B Hobby",
+    "platform": "E2B",
+    "category": "compute",
+    "summary": "E2B 是给 AI Agent 用的云沙箱平台（Agent 可以在隔离的云端 Linux 里执行代码），Claude Code、Codex 这类 Agent 和自建 Agent 都能接。官方定价页写明 Hobby 档免费、免绑卡，附 $100 额度：沙箱单次最长 1 小时，最多 10 个并发，按秒计 CPU 和内存，自带 10GB 磁盘。限制：$100 是一次性额度，用完要按量付费或升级 Pro（$150/月）；只抵沙箱算力，不含模型调用费用。",
+    "url": "https://e2b.dev/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-11 19:25 北京"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "hackernoon-decentralize-ai-hackathon-70usd-nosana-gpu-20261113",
+    "section": "compute",
+    "title": "HackerNoon Decentralize AI 黑客松：合格参赛者领 $70 Nosana GPU 算力额度（前 500 名，至 2027 年 2 月）",
+    "model": "Nosana GPU",
+    "product": "Decentralize AI Hackathon（HackerNoon）",
+    "platform": "Nosana",
+    "category": "compute",
+    "summary": "HackerNoon 联合 Nosana、Arweave、MEXC 举办的 Decentralize AI 黑客松，2026 年 6 月到 2027 年 2 月分两轮进行，目前在第二轮，全球开放、免费报名。据官网，每位合格参赛者可领 70 美元的 Nosana 去中心化 GPU 算力额度（限前 500 名），获奖的 15 个项目再各得 450 美元算力，另有 Arweave 存储额度、AR 现金和 MX 代币奖励。门槛：要提交一份清晰的、使用去中心化基础设施的 AI 项目提案（含 GitHub 仓库），承诺在 Nosana 上部署或测试，并在 HackerNoon 上发文记录；每个团队只能由一人申领一次，经审核后通过邮件发放额度。额度只能用于本次黑客松项目；Nosana 默认部署会持续运行直到额度耗尽，按 RTX 5090 每小时约 0.48 美元计，70 美元大约只够 145 小时。官网没有写第二轮的具体截止日期。",
+    "url": "https://decentralizeai.tech/claim/nosana",
+    "type": "黑客松额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-13T04:20:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "hf-zerogpu-free-5min-daily-20261024",
+    "section": "compute",
+    "title": "Hugging Face ZeroGPU：免费账号每天 5 分钟共享 GPU，跑 Spaces 上的生图等模型",
+    "model": "Hugging Face ZeroGPU Spaces（各类开源生图/AI 模型）",
+    "product": "Hugging Face ZeroGPU",
+    "platform": "Hugging Face",
+    "category": "compute",
+    "summary": "没有显卡也能免费跑 Hugging Face 上 ZeroGPU 的 Spaces 应用。适合尝鲜生图和开源模型 demo。未登录每天 2 分钟、免费账号每天 5 分钟、PRO 40 分钟，额度每天重置，余量越多排队越优先。",
+    "url": "https://x.com/awe0_io/status/2113673417941737664",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-10"
+    },
+    "has_guide": true,
+    "go": "https://huggingface.co/spaces/enzostvs/zero-gpu-spaces"
+  },
+  {
+    "id": "modal-for-builders-compute-credits-20261111",
+    "section": "compute",
+    "title": "Modal for Builders：个人 AI 项目申请算力 credits（多数 $1,000–$5,000，含 GPU）",
+    "model": "任意（Modal 上的推理/训练/沙箱）",
+    "product": "Modal for Builders",
+    "platform": "Modal",
+    "category": "compute",
+    "summary": "据 X 上的报道，Modal 11/11 凌晨推出 Modal for Builders，为做 AI 项目的个人开发者发放算力 credits。与面向融资公司的 Modal for Startups 不同。人工审核，多数 $1,000–$5,000（可能少于申请额）；需 Modal 账号；另有常规免费档 $30/月；官网写明：任何有具体 AI 项目想在 Modal 上做的人都可申请，不要求粉丝量或过往作品；多数项目在 $1,000–$5,000，大额按阶段发放，可用于推理、训练、Sandboxes、批处理和 GPU；人工审核、只支持少量项目，通过后邮件通知；鼓励完成后公开 demo 并标注 Modal。无截止日。",
+    "url": "https://modal.com/builders",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-11T09:05:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "modal-starter-30usd-monthly-compute-20261023",
+    "section": "compute",
+    "title": "Modal Starter：每月含 $30 算力额度（GPU/CPU 按秒计费，免月费）",
+    "product": "Modal Starter included compute",
+    "platform": "Modal",
+    "category": "compute",
+    "summary": "社区帖并经 Modal 官方定价页核实：Starter 计划 $0/月，工作区每月含 $30 Included compute（GPU/CPU/Memory 按秒），额度按月重置。适合挂 Whisper、Flux、轻量推理等 serverless 任务。超用/Shared Endpoints token 另计；注册即可用，超额度才付费；A100/H100/L40S 等均可按秒租；注意 Shared Endpoints 的 token 计费不在这 $30 内（自 2026-09-01 起首请求即计费）。截止：长期政策无截止。",
+    "url": "https://x.com/hodu382759/status/2113590461231423789",
+    "type": "额度",
+    "has_guide": true,
+    "go": "https://modal.com/pricing"
+  },
+  {
+    "id": "novita-agent-sandbox-100-credits-90d-20261021",
+    "section": "compute",
+    "title": "Novita：新用户填问卷送 $100 Agent Sandbox 额度，90 天有效，免绑卡",
+    "model": "Novita Agent Sandbox",
+    "platform": "Novita",
+    "category": "compute",
+    "summary": "Novita 新用户注册后完成账号设置问卷即得 $100 Sandbox 推广额度（不需信用卡，90 天有效），可抵 CPU、内存和存储。免费档最多 5 个并发沙箱、单次 1 小时，适合跑 agent 代码和浏览器自动化。注意额度只用于 Sandbox，不能抵模型 API 调用。",
+    "url": "https://x.com/linkeverythingy/status/2112763684682441013",
+    "type": "额度",
+    "auto_claim": {
+      "status": "success",
+      "at": "2026-11-10"
+    },
+    "has_guide": true,
+    "go": "https://novita.ai/sandbox"
+  },
+  {
+    "id": "prized-new-account-30usd-credit-20261111",
+    "section": "compute",
+    "title": "Prized：新用户免绑卡送 $30 AI Agent 云沙箱额度",
+    "product": "Prized",
+    "platform": "Prized",
+    "category": "compute",
+    "summary": "Prized 是面向 AI Agent 的云沙箱和云主机平台：可用 HTTP API 或命令行按秒创建 Firecracker 微虚拟机跑代码，也可开一台常驻 Linux 云主机给 Claude Code、Codex 等继续工作。据 X 上的报道（@jhl880617，11/11）新用户注册送 $30 额度、免绑卡；官方定价页和账单文档写明，新工作区发放一次 $30 免费额度，同一人（同一邮箱或同一 Google/GitHub 账号）只能领一次，用完不自动补充。额度只抵云主机和沙箱算力，不含模型调用费用。仅用免费额度时：沙箱最多同时 10 个，单个最高 2 vCPU / 4 GB 内存、累计运行最长 60 分钟，暂停后可保留至上次使用后 30 天；云主机同时只能开 1 台，且限于 Nano 到 Small 规格。官方未公布该新用户额度本身的截止日，条款写明活动可能调整或结束。须年满 18 岁。",
+    "url": "https://prized.dev/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "success",
+      "at": "2026-11-11 20:18 北京"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "superserve-new-account-free-trial-20261130",
+    "section": "compute",
+    "title": "Superserve：新账号首个沙箱有限免费试用，起步免绑卡（试用额度数字未公布）",
+    "product": "Superserve",
+    "platform": "Superserve",
+    "category": "compute",
+    "summary": "据 X 上的报道 @Pengpry，并回 Superserve 官方 Quickstart 与定价页核验：官方写 Start free, no card required；新账号对第一个 sandbox 有 limited free trial，试用积分用尽后必须加卡并选择套餐才能继续。试用额度的具体数字或天数官方未公布，不能写成固定时长，也不能写成暂停就不扣钱。这是给 Agent 用的云沙箱，不是通用大模型赠金。付费 Developer 为每月 20 美元（含 20 美元用量），余额低于 2 美元时 Auto Reload 会加 5 美元，存在自动扣费路径。不要为了续用去加卡或打开自动充值。未见活动日历截止。",
+    "url": "https://docs.superserve.ai/quickstart",
+    "type": "免费试用",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-30T21:28:10+08:00"
+    },
+    "has_guide": true
+  }
+]

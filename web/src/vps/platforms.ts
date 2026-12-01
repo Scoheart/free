@@ -113,7 +113,9 @@ export type VpsHash =
 
 export function interpretVpsHash(hash: string): VpsHash {
   const route = parseRouteHash(hash);
-  if (route.page === "agent" || route.page === "provider") return { type: "redirect", page: route.page, slug: route.slug };
+  if (route.page === "agent" || route.page === "provider" || route.page === "compute") {
+    return { type: "redirect", page: route.page, slug: route.slug };
+  }
   const slug = route.page === "vps" || route.page === "" ? route.slug : "";
   if (slug === "free" || slug === "stock" || slug === "bf") return { type: "section", id: slug };
   return { type: "platform", slug };

@@ -1,0 +1,34 @@
+{
+  "id": "cloudzyro-launch-free",
+  "group": "free",
+  "record": {
+    "id": "cloudzyro-launch-free",
+    "provider": "Cloudzyro",
+    "type": "paas",
+    "type_label": "非 root 的 PaaS",
+    "specs": [
+      {
+        "label": "",
+        "value": "1核/512MB/100GB月流量"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "",
+      "region_limits": "",
+      "idle_reclaim": "",
+      "deadline": "",
+      "deadline_note": ""
+    },
+    "official_url": "https://www.cloudzyro.com",
+    "posts": [
+      {
+        "url": "https://x.com/i/status/2121392676696121828",
+        "time_beijing": "2026-11-14 08:00",
+        "author": "",
+        "role": ""
+      }
+    ],
+    "notes": ""
+  }
+}

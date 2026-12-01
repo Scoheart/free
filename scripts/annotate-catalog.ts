@@ -8,7 +8,7 @@ const items = JSON.parse(readFileSync(process.argv[2], "utf8")) as Offer[];
 const rows = items.map((item) => {
   const direct = itemUrl(item);
   const go = goUrl(item);
-  const row: { id?: string; platform: string; category: "agents" | "providers"; go?: string } = {
+  const row: { id?: string; platform: string; category: "agents" | "providers" | "compute"; go?: string } = {
     id: item.id,
     platform: platformOf(item),
     category: categoryOf(item),

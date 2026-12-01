@@ -1,0 +1,34 @@
+{
+  "id": "sandscale-free-sandbox",
+  "group": "free",
+  "record": {
+    "id": "sandscale-free-sandbox",
+    "provider": "Sandscale",
+    "type": "other",
+    "type_label": "其他",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "官网定价页 https://sandscale.dev/pricing 、FAQ https://sandscale.dev/faq 、Quickstart https://sandscale.dev/docs/quickstart（2026-11-22 20:01 北京时间对照）：Free 档 $0/month，每月 100 awake vCPU-hours，最多同时 3 台、单台最多 2 vCPU（官方写每 vCPU 含 4 GiB 内存），5 GB 存储，单次会话最长 4 小时，1 个 workspace（空闲 30 分钟后休眠）。暂停和空闲时间不计费。基于 Firecracker microVM。不是常驻独立 VPS，是短时 Agent 沙盒/工作区。Show HN：https://news.ycombinator.com/item?id=50570825 （2026-11-20 14:17 北京时间）。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官方 Quickstart：注册后从 Free 档开始；Pro and up need a payment method。定价页：Free 档 Usage beyond your hours 为 No，额度用完后新盒子等到下个月，不会按超量计费；Storage above your allowance 在 Free 档亦为 No。付费是可选的 Pro/Team 订阅（Stripe 银行卡，按月或按年）。官方写 Free is one per person，同一卡/设备/GitHub 关联的账号共用一份 Free 额度。不得承诺厂商永不改规则。",
+      "region_limits": "官网：目前在美国（N. Virginia），欧洲（Frankfurt）即将开放；开放后同一账号、同一小时余额可用于两地。",
+      "idle_reclaim": "沙盒/会话最长 4 小时；Free 档 workspace 空闲 30 分钟后休眠。暂停和工具调用之间的空闲不计 awake hours。额度用完后新盒子等到下个重置周期，正在跑的盒子不会因为额度用尽被停。未用完的小时数不结转。",
+      "deadline": "",
+      "deadline_note": "官网将 Free 定位为 $0/month 的常设免费档（文案有 for trying it out），不是标明截止日期的限时试用；但沙盒本身是最长 4 小时的短时会话，每月只有 100 awake vCPU-hours。"
+    },
+    "official_url": "https://sandscale.dev/pricing",
+    "posts": [
+      {
+        "url": "https://news.ycombinator.com/item?id=50570825",
+        "time_beijing": "2026-11-20 14:17:14",
+        "author": "yasotha (Show HN)",
+        "role": "first_seen_this_round"
+      }
+    ],
+    "notes": "官方长期 $0、Free 档无需付费方式的 Agent 沙盒免费档，超额在 Free 档是排队到下月而不是扣费。但单次最长 4 小时、每月 100 awake vCPU-hours，属于短时开发机/沙盒，不符合本轮自动申请的常驻长期免费机标准（与 Railway 60 分钟开发机同类排除）。本轮不自动申请、不提醒。不得承诺厂商永不改规则。"
+  }
+}

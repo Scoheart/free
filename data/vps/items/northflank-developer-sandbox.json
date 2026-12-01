@@ -1,0 +1,34 @@
+{
+  "id": "northflank-developer-sandbox",
+  "group": "free",
+  "record": {
+    "id": "northflank-developer-sandbox",
+    "provider": "Northflank",
+    "type": "paas",
+    "type_label": "非 root 的 PaaS",
+    "specs": [
+      {
+        "label": "as_claimed_from_official",
+        "value": "官网定价页 Developer Sandbox：2 个 service、2 个 job、1 个 database；Northflank Cloud 每月最多 $20 资源额度；可接 1 个 BYOC 集群（最多 12 vCPU / 48 GB，基础设施仍由你的云厂商计费）。定价页写 Always on, no sleeping。文档写还可部署 1 addon（与定价页的 1 database 对应）。文档称免费档适合探索平台和爱好项目，不应作为生产环境。按秒计费的参考单价：CPU $0.01667/vCPU/小时，内存 $0.00833/GB/小时。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": true,
+      "card_notes": "定价页营销文案写 No card needed；但官方文档 https://northflank.com/docs/v1/application/billing/pricing-on-northflank 明确：all users must add a payment method to start creating resources on Northflank, regardless of plan selection（用于验证身份、防止滥用）。绑卡页写 Your card will not be charged until you create and use paid services。同时官方 Billing thresholds 文档：新账号默认 $50 阈值，达到后会自动开具发票并对支付方式扣费；发票逾期 7 天会暂停服务并可能删除数据库/存储卷。因官方文档要求绑卡且存在自动扣费阈值，不符合自动申请的安全标准（不绑卡、不自动转付费或超额扣费）。",
+      "region_limits": "本轮未在定价页看到免费档固定机房限制。BYOC 使用你自己的云账号，云厂商会另行计费。",
+      "idle_reclaim": "定价页写 Always on, no sleeping。未看到闲置自动删除的官方说明。",
+      "deadline": "",
+      "deadline_note": "官方定位为常设 Developer Sandbox / free plan，不是限时活动；每月最多 $20 资源额度。不得承诺厂商永不改规则。超额或改用付费资源时，若已保存支付方式，可能按阈值或月度账单自动扣费。"
+    },
+    "official_url": "https://northflank.com/pricing",
+    "posts": [
+      {
+        "url": "https://x.com/vincent_ddup/status/2124144802698559790",
+        "time_beijing": "2026-11-21 22:16",
+        "author": "@vincent_ddup",
+        "role": "first_seen_this_round"
+      }
+    ],
+    "notes": "据 X 上的报道 @vincent_ddup 2026-11-21 22:16 北京时间：称官方写每月 $20 额度、2 个服务 / 2 个任务 / 1 个数据库、常驻不休眠；用 Muse 邮箱注册成功且账号 Active，但部署时失败。不是带 root 的独立 VPS，是容器/PaaS。已对照官网定价与计费文档。因文档要求绑卡且有自动扣费阈值，本轮不自动申请、不向用户提醒领取。"
+  }
+}

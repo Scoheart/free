@@ -27,9 +27,9 @@
 - 不要因为摘要里出现「权重」「self-host」字样就排除真正的托管 API（例如 OpenRouter 免费模型）。
 - 改写后如果没有可靠的零费用 / 免费档托管接口，整条不要写入。
 - `/agent/` 分区里现成在线或带接口的 Agent 产品可收录；只是开源 Agent 权重要自己部署的不要收录。
-- `vps.json` 不是模型 Provider 账本，本规则不用于 VPS 页。
+- `data/vps/` 不是模型 Provider 账本，本规则不用于 VPS 页。
 
-扫描时若候选的 id 已在下方删除列表中，或明显属于开源权重 / 自部署，不要再次录入 `items.json`。这些 id 也保留在 `seen-ids.json` 中，避免重复扫描再次入库。
+扫描时若候选的 id 已在下方删除列表中，或明显属于开源权重 / 自部署，不要再次写入 `data/provider/items/` 或 `data/agent/items/`。这些 id 也保留在 `seen-ids.json` 中，避免重复扫描再次入库。算力额度写入 `data/compute/items/`，不要写回模型或 Agent 目录。
 
 ## 本轮改写后保留的条目（托管接口）
 

@@ -9,7 +9,11 @@ export interface PlatformGroup {
   nearest: number;
 }
 
-export type CatalogGroups = Record<CatalogKind, PlatformGroup[]>;
+export interface CatalogGroups {
+  providers: PlatformGroup[];
+  agents: PlatformGroup[];
+  compute?: PlatformGroup[];
+}
 
 const compareNames = (first: string, second: string) =>
   first.localeCompare(second, "zh-CN", { sensitivity: "base", numeric: true });

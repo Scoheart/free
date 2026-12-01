@@ -1,0 +1,1266 @@
+{
+  "id": "bandwagonhost",
+  "group": "stock",
+  "record": {
+    "id": "bandwagonhost",
+    "name": "搬瓦工",
+    "checked_at_beijing": "2026-11-22 23:46:10",
+    "official_url": "",
+    "sources": [
+      {
+        "name": "vpsrestock.com",
+        "url": "https://vpsrestock.com/bandwagonhost/",
+        "checked_at_beijing": "2026-11-22 23:46"
+      },
+      {
+        "name": "stock.bwg.la",
+        "url": "https://stock.bwg.la/",
+        "checked_at_beijing": ""
+      },
+      {
+        "name": "stock.bwg.la",
+        "url": "https://stock.bwg.la/events",
+        "checked_at_beijing": ""
+      }
+    ],
+    "plans": [
+      {
+        "key": "MINICHICKEN",
+        "display_name": "MINICHICKEN 限量版",
+        "config": "1核 / 1GB / 20GB / 1Gbps / 1000GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "1Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1000GB"
+          }
+        ],
+        "price": "$19.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=158"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=158"
+          }
+        ]
+      },
+      {
+        "key": "The_DC9_Plan",
+        "display_name": "DC9 CN2 GIA 限量版",
+        "config": "1核 / 768MB / 15GB / 1.5Gbps / 750GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "768MB"
+          },
+          {
+            "label": "硬盘",
+            "value": "15GB"
+          },
+          {
+            "label": "端口",
+            "value": "1.5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "750GB"
+          }
+        ],
+        "price": "$38.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=145"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=145"
+          },
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=143"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=143"
+          },
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=112"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=112"
+          }
+        ]
+      },
+      {
+        "key": "BIGGERBOX-PRO",
+        "display_name": "BiggerBox Pro 限量版",
+        "config": "1核AMD / 1GB / 20GB / 2.5Gbps / 1000GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核AMD"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "2.5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1000GB"
+          }
+        ],
+        "price": "$39.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=156"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=156"
+          }
+        ]
+      },
+      {
+        "key": "POWERBOX",
+        "display_name": "POWERBOX 限量版",
+        "config": "1核 / 1536MB / 30GB / 2.5Gbps / 1500GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1536MB"
+          },
+          {
+            "label": "硬盘",
+            "value": "30GB"
+          },
+          {
+            "label": "端口",
+            "value": "2.5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1500GB"
+          }
+        ],
+        "price": "$45.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=153"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=153"
+          }
+        ]
+      },
+      {
+        "key": "MEGABOX-PRO",
+        "display_name": "MegaBox Pro 限量版",
+        "config": "2核AMD / 2GB / 30GB / 2.5Gbps / 2000GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "2核AMD"
+          },
+          {
+            "label": "内存",
+            "value": "2GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "30GB"
+          },
+          {
+            "label": "端口",
+            "value": "2.5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "2000GB"
+          }
+        ],
+        "price": "$49.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=157"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=157"
+          }
+        ]
+      },
+      {
+        "key": "The_DC6_Plan",
+        "display_name": "THE DC6 PLAN 限量版",
+        "config": "1核 / 1GB / 20GB / 2.5Gbps / 1000GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "2.5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1000GB"
+          }
+        ],
+        "price": "$53.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=149"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=149"
+          }
+        ]
+      },
+      {
+        "key": "The_Tokyo_Plan",
+        "display_name": "日本东京限量版 The Tokyo Plan",
+        "config": "1核AMD / 1GB / 20GB / 2.5Gbps / 500GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核AMD"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "2.5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "500GB"
+          }
+        ],
+        "price": "$79.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=162"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=162"
+          }
+        ]
+      },
+      {
+        "key": "DC9_CN2_GIA_LE",
+        "display_name": "DC9 CN2 GIA 限量版",
+        "config": "1核 / 1GB / 20GB / 1Gbps / 1000GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "1Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1000GB"
+          }
+        ],
+        "price": "$79.99 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=112"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=112"
+          },
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=145"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=145"
+          },
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=143"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=143"
+          }
+        ]
+      },
+      {
+        "key": "CN2_GIA-E_20G_LE",
+        "display_name": "CN2 GIA-E 20G 限量版",
+        "config": "1核 / 1GB / 20GB / 1Gbps / 500GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "1Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "500GB"
+          }
+        ],
+        "price": "$89.99 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=105"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=105"
+          }
+        ]
+      },
+      {
+        "key": "THE_PLAN",
+        "display_name": "THE PLAN 限量版",
+        "config": "2核 / 2GB / 40GB / 1Gbps / 1TB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "2核"
+          },
+          {
+            "label": "内存",
+            "value": "2GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "40GB"
+          },
+          {
+            "label": "端口",
+            "value": "1Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1TB"
+          }
+        ],
+        "price": "$99.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=147"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=147"
+          }
+        ]
+      },
+      {
+        "key": "The_Tokyo_Plan_v2",
+        "display_name": "日本东京限量版 The Tokyo Plan v2",
+        "config": "2核AMD / 2GB / 40GB / 5Gbps / 1000GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "2核AMD"
+          },
+          {
+            "label": "内存",
+            "value": "2GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "40GB"
+          },
+          {
+            "label": "端口",
+            "value": "5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1000GB"
+          }
+        ],
+        "price": "$99.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=163"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=163"
+          }
+        ]
+      },
+      {
+        "key": "THE_PLAN_v2",
+        "display_name": "THE PLAN v2 限量版",
+        "config": "2核 / 2GB / 40GB / 1Gbps / 2TB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "2核"
+          },
+          {
+            "label": "内存",
+            "value": "2GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "40GB"
+          },
+          {
+            "label": "端口",
+            "value": "1Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "2TB"
+          }
+        ],
+        "price": "$119.00 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=131"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=131"
+          }
+        ]
+      },
+      {
+        "key": "THE_CHICKEN_LE",
+        "display_name": "THE CHICKEN 限量版",
+        "config": "1核 / 1 GB / 20 GB SSD / 2.5 Gbps / 1000 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1 GB"
+          },
+          {
+            "label": "存储",
+            "value": "20 GB SSD"
+          },
+          {
+            "label": "端口",
+            "value": "2.5 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "1000 GB"
+          }
+        ],
+        "price": "$39.99/年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=130"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=130"
+          }
+        ]
+      },
+      {
+        "key": "FREEDOM_PLAN_LE",
+        "display_name": "FREEDOM PLAN 限量版",
+        "config": "2核 / 2 GB / 40 GB / 2.5 Gbps / 2000 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "2核"
+          },
+          {
+            "label": "内存",
+            "value": "2 GB"
+          },
+          {
+            "label": "存储",
+            "value": "40 GB"
+          },
+          {
+            "label": "端口",
+            "value": "2.5 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "2000 GB"
+          }
+        ],
+        "price": "$89/年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=133"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=133"
+          }
+        ]
+      },
+      {
+        "key": "Dubai_LE",
+        "display_name": "迪拜限量版Dubai LE",
+        "config": "1核 / 1 GB / 20 GB SSD / 1 Gbps / 250 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1 GB"
+          },
+          {
+            "label": "存储",
+            "value": "20 GB SSD"
+          },
+          {
+            "label": "端口",
+            "value": "1 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "250 GB"
+          }
+        ],
+        "price": "$99.99/年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=113"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=113"
+          }
+        ]
+      },
+      {
+        "key": "Osaka_Softbank_10G_LE",
+        "display_name": "日本大阪软银 10G 限量版",
+        "config": "1核 / 512 MB / 10 GB SSD / 1 Gbps / 500 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "512 MB"
+          },
+          {
+            "label": "存储",
+            "value": "10 GB SSD"
+          },
+          {
+            "label": "端口",
+            "value": "1 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "500 GB"
+          }
+        ],
+        "price": "$69.99/年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=104"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=104"
+          }
+        ]
+      },
+      {
+        "key": "Osaka_Softbank_40G_LE",
+        "display_name": "日本大阪软银 40G 限量版",
+        "config": "1核 / 2 GB / 40 GB SSD / 2.5 Gbps / 2000 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "2 GB"
+          },
+          {
+            "label": "存储",
+            "value": "40 GB SSD"
+          },
+          {
+            "label": "端口",
+            "value": "2.5 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "2000 GB"
+          }
+        ],
+        "price": "$79.99/年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=146"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=146"
+          }
+        ]
+      },
+      {
+        "key": "CN2_GIA-E_40G_LE",
+        "display_name": "CN2 GIA-E 40G 限量版",
+        "config": "2核 / 2 GB / 40 GB SSD / 2.5 Gbps / 1000 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "2核"
+          },
+          {
+            "label": "内存",
+            "value": "2 GB"
+          },
+          {
+            "label": "存储",
+            "value": "40 GB SSD"
+          },
+          {
+            "label": "端口",
+            "value": "2.5 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "1000 GB"
+          }
+        ],
+        "price": "$89.9/月",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=132"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=132"
+          }
+        ]
+      },
+      {
+        "key": "CN2_GIA-E_10G_LE",
+        "display_name": "CN2 GIA-E 10G 限量版",
+        "config": "1核 / 512 MB / 10 GB SSD / 1 Gbps / 500 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "512 MB"
+          },
+          {
+            "label": "存储",
+            "value": "10 GB SSD"
+          },
+          {
+            "label": "端口",
+            "value": "1 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "500 GB"
+          }
+        ],
+        "price": "$49.99/年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=94"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=94"
+          }
+        ]
+      },
+      {
+        "key": "SAKURABOX_LE",
+        "display_name": "SAKURABOX 限量版",
+        "config": "1核 / 1 GB / 30 GB / 1 Gbps / 500 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1 GB"
+          },
+          {
+            "label": "存储",
+            "value": "30 GB"
+          },
+          {
+            "label": "端口",
+            "value": "1 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "500 GB"
+          }
+        ],
+        "price": "$79/年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=154"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=154"
+          }
+        ]
+      },
+      {
+        "key": "HK85_LE",
+        "display_name": "中国香港 HK85 限量版",
+        "config": "1核 / 1 GB / 20 GB SSD / 1 Gbps / 500 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1 GB"
+          },
+          {
+            "label": "存储",
+            "value": "20 GB SSD"
+          },
+          {
+            "label": "端口",
+            "value": "1 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "500 GB"
+          }
+        ],
+        "price": "$79.99/年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=121"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=121"
+          }
+        ]
+      },
+      {
+        "key": "Sydney_LE",
+        "display_name": "悉尼Sydney LE限量版",
+        "config": "1核 / 1 GB / 20 GB SSD / 1 Gbps / 500 GB",
+        "specs": [
+          {
+            "label": "处理器",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1 GB"
+          },
+          {
+            "label": "存储",
+            "value": "20 GB SSD"
+          },
+          {
+            "label": "端口",
+            "value": "1 Gbps"
+          },
+          {
+            "label": "月流量",
+            "value": "500 GB"
+          }
+        ],
+        "price": "$99.99/年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=126"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=126"
+          }
+        ]
+      },
+      {
+        "key": "DC9_CN2_GIA_LE_pid143",
+        "display_name": "DC9 CN2 GIA 限量版",
+        "config": "1核 / 1GB / 20GB / 1Gbps / 1000GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "1Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1000GB"
+          }
+        ],
+        "price": "$79.99 USD / 年",
+        "stock": "out_of_stock",
+        "limited": true,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=143"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=143"
+          },
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=145"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=145"
+          },
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=112"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=112"
+          }
+        ]
+      },
+      {
+        "key": "KVM_20G",
+        "display_name": "KVM 20G",
+        "config": "2核 / 1GB / 20GB / 1Gbps / 1TB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "2核"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "1Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1TB"
+          }
+        ],
+        "price": "$49.99 USD / 年",
+        "stock": "out_of_stock",
+        "limited": false,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=44"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=44"
+          }
+        ]
+      },
+      {
+        "key": "CN2_GIA-E_20G",
+        "display_name": "CN2 GIA-E 20G",
+        "config": "2核 / 1GB / 20GB / 2.5Gbps / 1TB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "2核"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "2.5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1TB"
+          }
+        ],
+        "price": "$49.99 USD / 季",
+        "stock": "out_of_stock",
+        "limited": false,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=87"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=87"
+          }
+        ]
+      },
+      {
+        "key": "SLA_20G",
+        "display_name": "SLA 20G",
+        "config": "2核AMD独享 / 1GB / 20GB / 2.5Gbps / 1TB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "2核AMD独享"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "2.5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1TB"
+          }
+        ],
+        "price": "$65.89 USD / 季",
+        "stock": "out_of_stock",
+        "limited": false,
+        "last_restock": "缺货中",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=164"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=164"
+          }
+        ]
+      },
+      {
+        "key": "The_Amsterdam_Plan",
+        "display_name": "荷兰 The Amsterdam Plan",
+        "config": "1核AMD / 1GB / 20GB / 2.5Gbps / 1000GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核AMD"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "2.5Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1000GB"
+          }
+        ],
+        "price": "$39.00 USD / 年",
+        "stock": "in_stock",
+        "limited": true,
+        "last_restock": "持续有货",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=159"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=159"
+          }
+        ]
+      },
+      {
+        "key": "MINIBOX-10-512",
+        "display_name": "MINIBOX-10-512",
+        "config": "1核 / 512MB / 10GB / 1Gbps / 500GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "512MB"
+          },
+          {
+            "label": "硬盘",
+            "value": "10GB"
+          },
+          {
+            "label": "端口",
+            "value": "1Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "500GB"
+          }
+        ],
+        "price": "$29.00 USD / 年",
+        "stock": "in_stock",
+        "limited": true,
+        "last_restock": "持续有货",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=151"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=151"
+          }
+        ]
+      },
+      {
+        "key": "BIGGERBOX-20-1024",
+        "display_name": "BIGGERBOX-20-1024",
+        "config": "1核 / 1GB / 20GB / 1Gbps / 1000GB",
+        "specs": [
+          {
+            "label": "CPU",
+            "value": "1核"
+          },
+          {
+            "label": "内存",
+            "value": "1GB"
+          },
+          {
+            "label": "硬盘",
+            "value": "20GB"
+          },
+          {
+            "label": "端口",
+            "value": "1Gbps"
+          },
+          {
+            "label": "流量",
+            "value": "1000GB"
+          }
+        ],
+        "price": "$37.00 USD / 年",
+        "stock": "in_stock",
+        "limited": true,
+        "last_restock": "持续有货",
+        "order_urls": [
+          {
+            "label": "bandwagonhost.com",
+            "url": "https://bandwagonhost.com/cart.php?a=add&pid=152"
+          },
+          {
+            "label": "bwh81.net",
+            "url": "https://bwh81.net/cart.php?a=add&pid=152"
+          }
+        ]
+      }
+    ]
+  }
+}

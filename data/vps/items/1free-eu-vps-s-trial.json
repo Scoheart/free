@@ -1,0 +1,46 @@
+{
+  "id": "1free-eu-vps-s-trial",
+  "group": "free",
+  "record": {
+    "id": "1free-eu-vps-s-trial",
+    "provider": "1Free.eu",
+    "type": "trial",
+    "type_label": "试用额度",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "官网 VPS S：1 vCPU（最多约 60% 单核）/ 1 GB 内存 / 20 GB SSD；完整 root，浏览器控制台和 SSH；5 个开放端口、1 份备份。官方写明是 LXC 而非完整虚拟机，仅 Linux（Debian/Ubuntu/AlmaLinux/Rocky/Alpine 等），不能装 Windows 或自定义内核；IPv4 与同机其他服务器共享，分配独立端口（第一个为 SSH），公共独立 IPv4 需另购。封 SMTP 25 端口。X 帖另写波兰原生 IP、风险评分 12%、IPv4+IPv6，后两点未在本轮官网 VPS 页看到，以官网「共享 IPv4」为准。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官网英文页与 VPS 页写明：30 天免费测试，不绑卡、不用 Stripe。付费下单才走 Stripe。",
+      "region_limits": "",
+      "idle_reclaim": "",
+      "deadline": "免费测试 30 天；活动写到 2026-11-30。测试结束前会发邮件提醒；之后可一次性支付 5,00 PLN/月或 60,00 PLN/年保留（官网写 one-time payment, no subscription）。不续费则服务器被封锁，再过 30 天删除。",
+      "deadline_note": "这是限时试用，不是长期免费档。同一站点另有永久免费共享虚拟主机（1 GB、2 个域名、无广告、免绑卡），免费档官网未写 SSH（SSH 在奖金码 Premium 档），不是独立 VPS。"
+    },
+    "official_url": "https://1free.eu/en",
+    "posts": [
+      {
+        "url": "https://x.com/gaoyy9/status/2123087025285054942",
+        "time_beijing": "2026-11-19 00:12:46",
+        "author": "@gaoyy9",
+        "role": "primary_zh_post_links_official"
+      },
+      {
+        "url": "https://x.com/jackluos3lpo/status/2123110276325343668",
+        "time_beijing": "2026-11-19 01:45:00",
+        "author": "@jackluos3lpo",
+        "role": "repeats_30d_trial_no_card_claim"
+      },
+      {
+        "url": "https://x.com/jackluos3lpo/status/2123130756579066180",
+        "time_beijing": "2026-11-19 03:06:32",
+        "author": "@jackluos3lpo",
+        "role": "reply_confirms_no_card"
+      }
+    ],
+    "notes": "限时 30 天试用，不是可自动申请的长期免费机。已对照官网。X 帖把免费共享主机的域名/邮箱/SSL/MySQL 与 VPS 试用写在一起，官网这两项是分开的产品。"
+  }
+}
