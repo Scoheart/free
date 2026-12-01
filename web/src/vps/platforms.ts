@@ -84,9 +84,7 @@ export function findVpsPlatform(platforms: readonly VpsPlatform[], slug: string)
   return platforms.find((platform) => platform.slug.toLowerCase() === wanted);
 }
 
-export function viewVps(data: VpsData, slug = ""): VpsView {
-  const platform = findVpsPlatform(listVpsPlatforms(data), slug);
-  const filtering = Boolean(slug.trim());
+function filterVps(data: VpsData, platform: VpsPlatform | undefined, filtering: boolean): VpsView {
   const name = platform?.name ?? "";
   const free = asList(data.free_vps);
   const vendors = asList(data.stock?.providers);
@@ -104,6 +102,16 @@ export function viewVps(data: VpsData, slug = ""): VpsView {
   };
   const hasMatch = !filtering || picked.free.length + picked.vendors.length + picked.official.length + picked.leads.length > 0;
   return { filtering, platform, ...picked, hasMatch };
+}
+
+export function viewVps(data: VpsData, slug = ""): VpsView {
+  const platform = findVpsPlatform(listVpsPlatforms(data), slug);
+  return filterVps(data, platform, Boolean(slug.trim()));
+}
+
+/** Filter a platform shard without recomputing slugs from that shard alone. */
+export function viewVpsPlatform(data: VpsData, platform: VpsPlatform): VpsView {
+  return filterVps(data, platform, true);
 }
 
 export type VpsHash =

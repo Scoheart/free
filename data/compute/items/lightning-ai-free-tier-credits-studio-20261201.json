@@ -1,0 +1,41 @@
+{
+  "id": "lightning-ai-free-tier-credits-studio-20261201",
+  "title": "Lightning AI 免费档：免绑卡 1 个 CPU Studio，注册送 5 credits，加卡可再得 25（约合最多约 50 GPU 小时）",
+  "deadline": null,
+  "url": "https://lightning.ai/pricing",
+  "summary": "官方定价页：免费档无需信用卡、无承诺；可同时运行 1 个免费 CPU Studio（须每 4 小时重启），并“Get up to 50 free GPU hours”，同时写“Free hours plus up to 30 credits to start”。FAQ：注册即得 5 个 Lightning credits；添加银行卡再得 25 个，合计最多 30（1 credit=1 美元）。不用则 12 个月过期，可用于计算、存储和 tokens。最多约 30 credits 在可抢占机器上大约相当于 50 GPU 小时，价格会变。免费档最多 2 个并发 GPU，A100/H100/H200 会话限 4 小时；超过 10GB 存储按量。为防滥用会要求手机号。文档另有“验证手机号后最多约 80 免费 GPU 小时”的表述，与定价页“约 50 小时/最多 30 credits”不完全一致，以定价页与控制台余额为准。扣费风险：不要为多拿 25 credits 而绑卡；绑卡后若继续跑机或购买 credits，会按秒计费。不要打开自动充值或付费档。无日历截止，属可随时调整的促销额度。",
+  "claim_steps": [
+    "打开 lightning.ai/pricing 确认免费档仍写 No credit card 以及注册送 credits",
+    "注册账号并按要求验证手机号，不要添加信用卡",
+    "先在免费 CPU Studio 里装环境和写代码，需要时再切到 GPU 消耗那 5 个免费 credits",
+    "不要加卡领额外 25 credits，除非能接受后续按量扣费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对定价",
+      "detail": "确认仍为免费档、免绑卡、注册 5 credits、加卡 25 credits。",
+      "url": "https://lightning.ai/pricing"
+    },
+    {
+      "step": "注册并验证手机",
+      "detail": "按官网注册。手机号用于防滥用。不要添加支付方式。",
+      "url": "https://lightning.ai/"
+    },
+    {
+      "step": "使用免费 CPU Studio",
+      "detail": "先在免费 4 CPU Studio 安装依赖；该 Studio 每 4 小时需重启。"
+    },
+    {
+      "step": "谨慎使用 GPU",
+      "detail": "只用注册自带的 5 credits。加卡领取额外 25 credits 会引入扣费路径，不要为凑额度去绑卡。"
+    }
+  ],
+  "platform": "Lightning AI",
+  "product": "Lightning AI Free / Studios",
+  "type": "免费档",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "Lightning 官方定价页 lightning.ai/pricing 与文档 lightning.ai/docs/platform/overview/faq/billing、lightning.ai/docs/platform/build/ai-studio（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

@@ -1,5 +1,8 @@
 import { asList, normalize, redactSecrets } from "../shared/text";
-import { claimGuideOf, deadlineMs, isExpired, isSuperseded, titleOf, type Offer } from "./offers";
+import {
+  autoClaimView, claimGuideOf, deadlineMs, isExpired, isSuperseded, titleOf,
+  type ClaimStatus, type Offer,
+} from "./offers";
 import { categoryOf, platformOf, type CatalogKind } from "./platforms";
 
 export interface PlatformGroup {
@@ -18,12 +21,37 @@ export interface CatalogGroups {
 const compareNames = (first: string, second: string) =>
   first.localeCompare(second, "zh-CN", { sensitivity: "base", numeric: true });
 
+export const offersPerBatch = 30;
+
+export interface CatalogDirectory {
+  count: number;
+  pages: number;
+  platforms: { name: string; slug: string; count: number; status: ClaimStatus }[];
+}
+
+export interface SearchHit {
+  id: string;
+  slug: string;
+  rank: number;
+  status: ClaimStatus;
+  text: string;
+}
+
+export interface PlannedGroup {
+  name: string;
+  slug: string;
+  count: number;
+  status: ClaimStatus;
+  /** Null means every offer on the platform, matching a platform-name hit. */
+  ids: readonly string[] | null;
+}
+
 function slugify(name: string): string {
   return name.trim().toLowerCase().replace(/\s+/g, "-")
     .replace(/[^a-z0-9\u3400-\u9fff-]+/g, "-").replace(/-+/g, "-").replace(/^-|-$/g, "") || "platform";
 }
 
-function haystack(item: Offer): string {
+export function offerSearchText(item: Offer): string {
   const steps = claimGuideOf(item).flatMap(({ step, detail, note }) => [step, detail, note]);
   const names = [item.providers, item.agents, item.models].flatMap((list) =>
     asList(list).map((entry) => entry?.name));
@@ -88,9 +116,77 @@ export function filterGroups(groups: PlatformGroup[], query: string): PlatformGr
   if (!search) return groups;
   return groups.flatMap((group) => {
     if (normalize(group.name).includes(search)) return [group];
-    const offers = group.offers.filter((offer) => haystack(offer).includes(search));
+    const offers = group.offers.filter((offer) => offerSearchText(offer).includes(search));
     return offers.length ? [{ ...group, offers }] : [];
   });
+}
+
+export function claimStatusOf(offer: Offer): ClaimStatus {
+  return autoClaimView(offer)?.kind ?? "";
+}
+
+function statusOf(kinds: readonly ClaimStatus[]): ClaimStatus {
+  let status: ClaimStatus = "";
+  for (const kind of kinds) {
+    if (kind === "success") return kind;
+    if (kind === "needs-user" || (!status && kind === "failed")) status = kind;
+  }
+  return status;
+}
+
+export function planSearch(
+  platforms: readonly { name: string; slug: string; count: number; status: ClaimStatus }[],
+  hits: readonly SearchHit[] | undefined,
+  query: string,
+): { ready: boolean; groups: PlannedGroup[] } {
+  const search = normalize(query);
+  if (!search) {
+    return { ready: true, groups: platforms.map((platform) => ({ ...platform, ids: null })) };
+  }
+  if (!hits) return { ready: false, groups: [] };
+  const bySlug = new Map<string, SearchHit[]>();
+  for (const hit of hits) {
+    const list = bySlug.get(hit.slug);
+    if (list) list.push(hit);
+    else bySlug.set(hit.slug, [hit]);
+  }
+  const groups: PlannedGroup[] = [];
+  for (const platform of platforms) {
+    if (normalize(platform.name).includes(search)) {
+      groups.push({ ...platform, ids: null });
+      continue;
+    }
+    const matched = (bySlug.get(platform.slug) ?? []).filter((hit) => hit.text.includes(search));
+    if (!matched.length) continue;
+    matched.sort((left, right) => left.rank - right.rank);
+    groups.push({
+      ...platform,
+      count: matched.length,
+      status: statusOf(matched.map((hit) => hit.status)),
+      ids: matched.map((hit) => hit.id),
+    });
+  }
+  return { ready: true, groups };
+}
+
+export function plannedHits(groups: readonly PlannedGroup[], hits: readonly SearchHit[]): SearchHit[] {
+  const bySlug = new Map<string, SearchHit[]>();
+  for (const hit of hits) {
+    const list = bySlug.get(hit.slug);
+    if (list) list.push(hit);
+    else bySlug.set(hit.slug, [hit]);
+  }
+  const chosen: SearchHit[] = [];
+  for (const group of groups) {
+    const all = bySlug.get(group.slug) ?? [];
+    if (group.ids === null) chosen.push(...all);
+    else {
+      const wanted = new Set(group.ids);
+      chosen.push(...all.filter((hit) => wanted.has(hit.id)));
+    }
+  }
+  chosen.sort((left, right) => left.rank - right.rank);
+  return chosen;
 }
 
 export function groupBySlug(groups: readonly PlatformGroup[], slug: string) {

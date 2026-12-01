@@ -5,8 +5,8 @@
   "type": "额度",
   "deadline": null,
   "url": "https://x.com/awe0_io/status/2113673417941737664",
-  "summary": "没有显卡也能免费跑 Hugging Face 上 ZeroGPU 的 Spaces 应用。适合尝鲜生图和开源模型 demo。未登录每天 2 分钟、免费账号每天 5 分钟、PRO 40 分钟，额度每天重置，余量越多排队越优先。",
-  "source": "X @awe0_io",
+  "summary": "没有显卡也能免费跑 Hugging Face 上 ZeroGPU 的 Spaces 应用，适合尝鲜生图和开源模型 demo。2026-12-01 核验官方文档：共享硬件现为 NVIDIA RTX Pro 6000 Blackwell（默认 large 为半卡 48GB；xlarge 为整卡 96GB，消耗双倍每日额度）。未登录每天 2 分钟、免费账号每天 5 分钟、PRO 与 Team 成员 40 分钟、Enterprise 成员 60 分钟；额度在首次使用 GPU 后整 24 小时重置，余量越多排队越优先。免费个人账号需验证邮箱且账号满 30 天，最多可托管 2 个 ZeroGPU Space。PRO/Team/Enterprise 超出每日额度会按预付 credits 以每 10 分钟 1 美元自动扣费；免费档用尽即停，不会因此扣费。目前仅兼容 Gradio SDK。",
+  "source": "X @awe0_io；2026-12-01 官方文档 huggingface.co/docs/hub/spaces-zerogpu 核验并更新硬件与重置规则",
   "collected_at": "2026-10-24T01:50:00+08:00",
   "expired": false,
   "source_post_id": "2113673417941737664",
@@ -16,6 +16,10 @@
     {
       "name": "Hugging Face",
       "action_url": "https://huggingface.co/spaces/enzostvs/zero-gpu-spaces"
+    },
+    {
+      "name": "Hugging Face ZeroGPU 官方文档",
+      "action_url": "https://huggingface.co/docs/hub/spaces-zerogpu"
     }
   ],
   "agents": [],
@@ -47,7 +51,7 @@
     },
     {
       "step": "了解每日时长",
-      "detail": "官方说明：未登录每天约 2 分钟，免费账号每天约 5 分钟，PRO 约 40 分钟，每日重置。余量越多排队越优先。登录免费账号即可把 2 分钟提升到 5 分钟"
+      "detail": "官方文档（2026-12-01）：未登录每天 2 分钟，免费账号每天 5 分钟，PRO 与 Team 成员 40 分钟，Enterprise 成员 60 分钟。额度在首次使用 GPU 后整 24 小时重置，不是按日历日零点；余量越多排队越优先。共享硬件为 NVIDIA RTX Pro 6000 Blackwell（large 半卡 48GB；xlarge 整卡 96GB，消耗双倍每日额度）。免费账号需验证邮箱且账号满 30 天，最多可托管 2 个 ZeroGPU Space。PRO/Team/Enterprise 超出每日额度会按预付 credits 以每 10 分钟 1 美元自动扣费；免费档用尽即停，不会因此扣费。目前仅兼容 Gradio SDK。"
     },
     {
       "step": "验证是否成功",
@@ -55,7 +59,7 @@
     },
     {
       "step": "注意事项",
-      "detail": "这是共享 GPU 试用，不是长期专用卡，也不等于给了你一张万能 API Key"
+      "detail": "这是共享 GPU 试用，不是长期专用卡，也不等于给了你一张万能 API Key。仅兼容 Gradio SDK。付费档超额会按 credits 扣费；免费档用尽即停。"
     }
   ],
   "auto_claim": {

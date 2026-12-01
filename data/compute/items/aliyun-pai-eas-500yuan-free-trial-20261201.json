@@ -1,0 +1,40 @@
+{
+  "id": "aliyun-pai-eas-500yuan-free-trial-20261201",
+  "title": "阿里云 PAI-EAS 新用户免费试用：500 元抵扣金，有效期 1 个月（用尽未停会转按量）",
+  "deadline": null,
+  "url": "https://help.aliyun.com/zh/pai/product-overview/free-trial-guide",
+  "summary": "与 DSW 相互独立的新用户试用：EAS（模型在线服务）提供 500 元抵扣金，有效期 1 个月，可抵试用活动中的资源实例费和系统盘费。同一时间只能运行一个试用规格服务；QPS 连续 30 分钟为 0 时系统可能自动停止（不保证），需手动重启才能继续。官方列出试用规格及标价（试用期内显示价格但不扣费），含 CPU 与多款 GPU，例如 ecs.gn7i-c8g1.2xlarge.limit 10.50 元/小时、ecs.gn6i、ecs.gn6v、ecs.gn5 等，以创建页试用活动标签为准。门槛：同一实名下 EAS 新用户，且须在首次使用前领取。地域包括北京、上海、杭州、深圳、成都、河源等。扣费风险高：试用结束或额度用尽后若未手动停止/删除服务，将转按量并从余额扣费。不要把它当成会自动停的零费用硬停档。本轮不代为领取。",
+  "claim_steps": [
+    "确认从未创建过 EAS 并已实名，先在试用中心领取 EAS 试用",
+    "创建 EAS 时选择公共资源和试用活动规格",
+    "在「我的试用」跟踪 500 元余额和到期日",
+    "到期或不用时立即停止并删除服务，防止转按量"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方指南中的 EAS 段落",
+      "detail": "确认 500 元、1 个月和转按量风险。",
+      "url": "https://help.aliyun.com/zh/pai/product-overview/free-trial-guide"
+    },
+    {
+      "step": "先领取",
+      "detail": "在阿里云试用中心领取 EAS，不要先部署付费服务。"
+    },
+    {
+      "step": "按试用规格部署",
+      "detail": "资源规格对话框中选择试用活动标签页里的规格。"
+    },
+    {
+      "step": "到期释放",
+      "detail": "不用或到期必须手动停止/删除，不要依赖闲置自动停止。"
+    }
+  ],
+  "platform": "阿里云 PAI",
+  "product": "PAI-EAS 免费试用",
+  "type": "新用户免费试用",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "阿里云官方帮助中心 PAI 免费试用指南（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

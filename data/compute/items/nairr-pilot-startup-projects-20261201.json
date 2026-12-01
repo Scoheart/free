@@ -1,0 +1,35 @@
+{
+  "id": "nairr-pilot-startup-projects-20261201",
+  "title": "NAIRR Pilot Start-Up Projects：为期三个月的入门级科学计算资源分配（含 GPU 等，需申请）",
+  "deadline": null,
+  "url": "https://nairrpilot.org/getting-started",
+  "summary": "官方 Getting Started 将 Start-Up Projects 单列：可申请为期三个月的 SI 资源分配，定位为“不熟悉 NAIRR 资源的研究者的理想入口”。与 For Researchers 的常规研究申请不同，这是较短周期的入门分配；具体硬件和核时以申请页和资源目录为准，本轮不编造固定 GPU 小时数。需通过官方门户提交请求并接受审核。面向研究/教育用途，不是开放注册的消费级 GPU 云。扣费风险同研究分配：走官方通道，不要转为无预算的商业云扣费账户。以官方当轮说明为准。",
+  "claim_steps": [
+    "打开 Getting Started 中的 Start-Up Projects 入口",
+    "按三个月入门分配的说明提交请求",
+    "获批后按官方接入指南使用，到期停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官方入口",
+      "detail": "在 Getting Started 选择 Start-Up Projects。",
+      "url": "https://nairrpilot.org/getting-started"
+    },
+    {
+      "step": "提交三个月入门申请",
+      "detail": "按页面要求填写，等待审核。"
+    },
+    {
+      "step": "到期结束",
+      "detail": "分配期满后按指南结束作业，不要迁到需绑卡的付费云继续跑。"
+    }
+  ],
+  "platform": "NAIRR Pilot（NSF 等）",
+  "product": "NAIRR Pilot Start-Up Projects",
+  "type": "研究计划",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "NAIRR Pilot 官方 Getting Started 页（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

@@ -1,6 +1,6 @@
 import { Collapsible } from "radix-ui";
-import { Fragment, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { offersByDeadline, type PlatformGroup } from "./model";
+import { Fragment, useLayoutEffect, useRef, useState } from "react";
+import type { PlatformGroup } from "./model";
 import {
   autoClaimView, claimGuideOf, deadlineOf, fmtDeadlineBJ, itemUrl,
   statusLabels, summaryStatus, titleOf, type ClaimStatus, type GuideStep, type Offer,
@@ -205,27 +205,26 @@ export function CatalogDetail({ group, now, loadDetail }: {
   );
 }
 
-const offersPerBatch = 30;
-
-export function CatalogTimeline({ groups, now, loadDetail }: {
-  groups: PlatformGroup[];
+export function CatalogTimeline({ entries, now, hasMore, loadingMore, onMore, loadDetail }: {
+  entries: readonly { offer: Offer; platform: string }[];
   now: number;
+  hasMore: boolean;
+  loadingMore?: boolean;
+  onMore: () => void;
   loadDetail?: (id: string) => Promise<Offer>;
 }) {
-  const offers = useMemo(() => offersByDeadline(groups), [groups]);
-  const [limit, setLimit] = useState(offersPerBatch);
   return (
     <div className="detail-inner">
       <header className="platform-head">
         <h2>全部活动</h2>
         <p className="platform-meta">按截止时间排序</p>
       </header>
-      {offers.slice(0, limit).map(({ offer, platform }, index) => (
+      {entries.map(({ offer, platform }, index) => (
         <OfferCard key={offer.id ? offer.id + "-" + index : index} offer={offer} now={now} platform={platform} loadDetail={loadDetail} />
       ))}
-      {offers.length > limit && (
-        <button type="button" className="jump-kind timeline-more" onClick={() => setLimit((shown) => shown + offersPerBatch)}>
-          加载更多活动
+      {hasMore && (
+        <button type="button" className="jump-kind timeline-more" onClick={onMore} disabled={loadingMore}>
+          {loadingMore ? "正在加载…" : "加载更多活动"}
         </button>
       )}
     </div>

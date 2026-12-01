@@ -1,0 +1,40 @@
+{
+  "id": "google-for-startups-cloud-credits-20261201",
+  "title": "Google for Startups Cloud Program：最高 35 万美元云积分（两年，可作 GPU 等按量产品），须有账单账户",
+  "deadline": null,
+  "url": "https://cloud.google.com/startup",
+  "summary": "官方：Pre-Seed 到 Series A 的创业公司可申请该计划，宣传最高 35 万美元 Cloud credits、分两年发放。脚注：AI 创业公司第一年 100% 最高 25 万美元、第二年 20% 最高再 10 万美元；其他创业公司第一年 100% 最高 10 万美元、第二年 20% 最高再 10 万美元。FAQ 另有 Start（2,000 美元）档：成立 2 年内、已有可用 MVP、清晰商业模式并计划寻求风险投资。积分可用于 Google 自有、按量计费的一站式 Cloud 产品；不含订阅/预付年费产品，也不含 Marketplace 或 Model Garden 的第三方产品。申请需 18 位账单账户 ID、与官网域名一致的企业邮箱和有效公司网站。多数情况下 5–7 天回复。扣费风险高：必须已有 Google Cloud 账单账户；这与“试用期内不能向虚拟机加 GPU”的 300 美元 Free Trial 不是同一档。积分用尽或用于未覆盖的产品会扣费。本轮不代为申请。不要开设无预算限制的付费账户来换积分。",
+  "claim_steps": [
+    "确认融资阶段、公司网站与企业邮箱域名一致",
+    "阅读官方层级、排除行业和积分覆盖范围",
+    "准备账单账户 ID 后在 cloud.google.com/startup 申请",
+    "获批后设置预算，避免积分用尽后继续产生账单"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方计划",
+      "detail": "确认最高 35 万美元结构、Start 2,000 美元档和排除条款。",
+      "url": "https://cloud.google.com/startup"
+    },
+    {
+      "step": "准备申请材料",
+      "detail": "企业邮箱须与网站域名一致，并准备 18 位 Billing Account ID。"
+    },
+    {
+      "step": "提交申请",
+      "detail": "按页面申请，通常 5–7 天出结果。"
+    },
+    {
+      "step": "获批后控费",
+      "detail": "积分只覆盖符合条件的一站式按量产品。设置预算，用尽即停。"
+    }
+  ],
+  "platform": "Google Cloud",
+  "product": "Google for Startups Cloud Program",
+  "type": "创业计划额度",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "Google Cloud 官方 startup 页 cloud.google.com/startup（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

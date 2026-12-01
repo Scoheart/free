@@ -1,0 +1,58 @@
+{
+  "model": null,
+  "deadline": null,
+  "expired": false,
+  "collected_at": "2026-12-01T23:40:27+08:00",
+  "providers": [
+    {
+      "name": "NSCC ASPIRE 2A FAQ",
+      "action_url": "https://help.nscc.sg/aspire2a/faqs/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "compute",
+  "section": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须具备新加坡所列机构身份并完成账号审批，本环境不代为注册。项目分配另计费，不要当作免费续额。",
+    "at": "2026-12-01T23:40:27+08:00"
+  },
+  "id": "nscc-aspire2a-personal-quota-su-20261201",
+  "title": "NSCC ASPIRE 2A 个人配额：新加坡相关机构用户开户即获 10 万或 1 万 SU（可跑 A100，项目申请另计费）",
+  "platform": "NSCC Singapore",
+  "product": "ASPIRE 2A Personal Quota",
+  "type": "学术计划额度",
+  "url": "https://help.nscc.sg/aspire2a/faqs/",
+  "source": "NSCC 官方 ASPIRE 2A FAQ 3.1 与 1.6（2026-12-01 抓取）",
+  "summary": "官方 FAQ 3.1（2026-12-01 抓取）写明：个人配额在账户创建时授予相关机构用户，固定、不可转让、不可追加。利益相关机构（A*STAR、NTU、NUS、SUTD）为 100,000 SU 加 50 GB 存储；其他 IHL（SIT、SMU、SUSS、NP、NYP、RP、SP、TP）为 10,000 SU 加 50 GB 存储。FAQ 1.6：CPU 作业 1 SU = 1 ncpus·小时；GPU 作业 1 ngpus·小时 = 64 SU（不再另计 ncpus）。按该官方折算，10 万 SU 约合 1,562.5 张 GPU 卡时，1 万 SU 约合 156.25 张 GPU 卡时，本条以 SU 为准。GPU 节点官方规格含 NVIDIA A100 40GB。超出个人配额后只能通过获批项目提交作业。Call for Projects 页写明获批的 HPC 资源须按官方费率计费，且须有 HPC Compute Budget，经研究办公室开票——不要把项目分配当成免费额度。个人配额官方用语为开户时“granted”，未写须为该配额付费。登记：A*STAR/NTU/NUS/SUTD/SMU/SP/TP 等可走 SingAREN 联邦注册，其他机构经 https://new.nscc.sg 申请，账号须审批。面向新加坡科研教育用户，不是开放消费级 GPU 云。不要自动申请。",
+  "claim_steps": [
+    "确认本人属于官方列出的利益相关机构或 IHL，并阅读 FAQ 中个人配额与 SU 计费规则",
+    "按机构走 SingAREN 联邦注册，或经 new.nscc.sg 申请账号并等待审批",
+    "仅在个人配额内用 personal 项目提交作业；用 myusage 等官方方式核对余量",
+    "配额用尽后不要把须计费的 Call for Projects 当成免费续额"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方 FAQ 配额与 SU",
+      "detail": "3.1：利益相关机构 100,000 SU+50GB，其他所列 IHL 10,000 SU+50GB，固定不可追加。1.6：GPU 为 64 SU/卡时。",
+      "url": "https://help.nscc.sg/aspire2a/faqs/"
+    },
+    {
+      "step": "按机构注册",
+      "detail": "FAQ 2.1：A*STAR、NTU、NUS、SUTD、SMU、SP、TP 等可走联邦注册；其他请经 https://new.nscc.sg 申请，须审批。",
+      "url": "https://new.nscc.sg"
+    },
+    {
+      "step": "只使用个人配额并避开项目计费",
+      "detail": "用尽个人配额后，获批项目资源按 Call for Projects 政策计费。不要把项目申请当作免费续额。",
+      "url": "https://help.nscc.sg/aspire2a/nscc-call-for-project/"
+    }
+  ]
+}

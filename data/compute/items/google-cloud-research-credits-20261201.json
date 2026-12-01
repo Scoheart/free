@@ -1,0 +1,37 @@
+{
+  "id": "google-cloud-research-credits-20261201",
+  "title": "Google Cloud Research Credits：教职/博后/非营利实验室最多 5,000 美元，博士生最多 1,000 美元（365 天有效）",
+  "deadline": null,
+  "url": "https://edu.google.com/programs/credits/research/",
+  "summary": "官方申请页与 Cloud for Education 项目说明（2026-12-01 抓取）：资格限于获批国家名单内、经认证高等教育机构或合格非营利研究机构的教职、博士生与博士后。官方 FAQ 写明：教职、博士后与非营利实验室研究者奖励最多 5,000 美元 Google Cloud 额度；博士生最多 1,000 美元。额度自发放日起 365 天内有效，或用尽即止（以较早者为准）。可用于提案所述研究中的多数计算、存储与数据分析服务；不可用于 Maps Platform、支持套餐，也不可用于加密货币挖矿。须提交研究提案、拟用 GCP 工具、时间线与定价计算器估算。额度用尽或到期后，若账户已开通结算，可能转为自费，不要在无预算情况下继续跑或关闭保护。申请由国家名单限制。不要自动申请。以官方 FAQ 与获批通知为准。",
+  "claim_steps": [
+    "核对本人身份、机构与所在国家是否在官方资格与国家名单内",
+    "用定价计算器估算费用并准备 250 词以内研究提案",
+    "在官方 Research Credits 页提交申请，不要自动申请",
+    "若获批，在 365 天或额度用尽前仅用于提案研究；到期或用尽即停止，避免转入自费结算"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读申请页与项目 FAQ",
+      "detail": "教职/博后/非营利实验室最多 5,000 美元，博士生最多 1,000 美元；365 天或用尽即止。先确认国家名单。",
+      "url": "https://edu.google.com/programs/credits/research/"
+    },
+    {
+      "step": "查看额度用途与限制",
+      "detail": "官方 FAQ 说明可用于多数计算、存储与数据分析，不可用于 Maps、支持套餐与挖矿。",
+      "url": "https://support.google.com/google-cloud-higher-ed/answer/10723679?hl=en"
+    },
+    {
+      "step": "提交后按通知使用",
+      "detail": "获批后只用于提案研究。用尽或到期不要继续产生应结算费用。"
+    }
+  ],
+  "platform": "Google Cloud",
+  "product": "Google Cloud Research Credits",
+  "type": "研究计划",
+  "collected_at": "2026-12-01T23:20:35+08:00",
+  "expired": false,
+  "source": "Google for Education Research Credits 申请页与 Cloud for Education 项目说明 FAQ（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

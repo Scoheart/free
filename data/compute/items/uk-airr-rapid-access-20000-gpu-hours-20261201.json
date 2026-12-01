@@ -1,0 +1,36 @@
+{
+  "id": "uk-airr-rapid-access-20000-gpu-hours-20261201",
+  "title": "UK AIRR Rapid Access：英国注册中小微企业可申请最多 20,000 GPU 小时（3 个月内使用）",
+  "deadline": null,
+  "url": "https://www.gov.uk/government/publications/ai-research-resource/airr-rapid-access-route-ukri-guidance",
+  "summary": "UKRI 官方 Rapid Access 指南（页面标注 2026-09-28 更新，2026-12-01 仍开放）：仅面向在英国注册的微型、小型或中型企业，可申请最多 20,000 GPU 小时，须在 3 个月内使用。只提供算力、不提供现金。经同一 AIRR Portal 申请，评审节奏与 Gateway 类似（轻触式按月评审）。大型企业、高校与其他研究组织应走 Gateway 或其他开放路径，不要用本条套资格。Innovator 路径已关闭，本条不涵盖。非学术申请须遵守 subsidy-control。不要自动申请。",
+  "claim_steps": [
+    "确认本企业为英国注册的微型、小型或中型企业",
+    "阅读 Rapid Access 指南后经 AIRR Portal 提交申请",
+    "获批后在 3 个月内使用，最多 20,000 GPU 小时",
+    "到期或用尽即停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对中小微企业资格",
+      "detail": "本路径仅限英国注册 micro/small/medium 企业。高校与大型企业请改看 Gateway 等路径。",
+      "url": "https://www.gov.uk/government/publications/ai-research-resource/airr-rapid-access-route-ukri-guidance"
+    },
+    {
+      "step": "经 AIRR Portal 申请",
+      "detail": "按门户提交并等待按月轻触式评审。"
+    },
+    {
+      "step": "按窗口使用并停止",
+      "detail": "仅在获批的 3 个月与 2 万 GPU 小时上限内使用。"
+    }
+  ],
+  "platform": "UK AIRR（UKRI）",
+  "product": "AIRR Rapid Access Route",
+  "type": "研究计划",
+  "collected_at": "2026-12-01T23:20:35+08:00",
+  "expired": false,
+  "source": "UKRI AIRR Rapid Access 指南 https://www.gov.uk/government/publications/ai-research-resource/airr-rapid-access-route-ukri-guidance（标注 2026-09-28 更新，2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

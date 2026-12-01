@@ -1,0 +1,40 @@
+{
+  "id": "aliyun-pai-dlc-100-cu-free-trial-20261201",
+  "title": "阿里云 PAI-DLC 新用户免费试用：3 个月 100 计算时（含 A10/V100 规格），用尽未停会转按量",
+  "deadline": null,
+  "url": "https://help.aliyun.com/zh/pai/product-overview/free-trial-guide",
+  "summary": "与 DSW、EAS 相互独立的新用户试用：分布式训练 DLC 提供 100 计算时（CU-Hour），有效期 3 个月；同一时间只能运行一个 DLC 任务。支持地域包括北京、上海、杭州、深圳。支持规格包括 CPU ecs.g6.xlarge（约 0.569 CU/小时）以及 GPU ecs.gn7i-c8g1.2xlarge（约 6.94 CU/小时，A10）和 ecs.gn6v-c8g1.2xlarge（约 14.55 CU/小时，V100）。无资源时需换地域。门槛：同一实名下 DLC 新用户，必须先领取再创建任务。扣费风险高：资源包用尽或到期后任务/实例不会自动停止，会转按量付费。必须手动停止或删除任务。本轮不代为领取。",
+  "claim_steps": [
+    "确认从未创建过 DLC 并已实名，先领取 DLC 试用包",
+    "创建训练任务时选公共资源和试用规格",
+    "盯紧 100 计算时余量，完成后立即停止或删除任务",
+    "不要在额度用尽后继续跑任务"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方 DLC 段落",
+      "detail": "确认 100 计算时、3 个月和转按量说明。",
+      "url": "https://help.aliyun.com/zh/pai/product-overview/free-trial-guide"
+    },
+    {
+      "step": "先领取再创建",
+      "detail": "在试用中心领取 DLC 后再建任务。"
+    },
+    {
+      "step": "选择试用 GPU/CPU 规格",
+      "detail": "资源来源选公共资源，使用文档列出的试用规格。"
+    },
+    {
+      "step": "结束后释放",
+      "detail": "任务结束后立即停止或删除，避免转为按量。"
+    }
+  ],
+  "platform": "阿里云 PAI",
+  "product": "PAI-DLC 免费试用",
+  "type": "新用户免费试用",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "阿里云官方帮助中心 PAI 免费试用指南（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

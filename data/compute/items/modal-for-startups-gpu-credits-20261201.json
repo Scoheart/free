@@ -1,0 +1,40 @@
+{
+  "id": "modal-for-startups-gpu-credits-20261201",
+  "title": "Modal for Startups：符合条件的初创公司可申请一次性 GPU 算力 credits（官方要求支付方式，用尽后会继续扣费）",
+  "deadline": null,
+  "url": "https://modal.com/startups",
+  "summary": "官方：新客户且符合条件的初创公司可申请免费 credits，可用于全部计算资源（含热门 GPU），不能抵 Team/Enterprise 订阅费。额度一次性，同一档不可再申请；credits 有效期 1 年，过期不可恢复。资格示例：Seed 到 Series A 需来自合作 VC 网络的任意融资，或从任意基金获得超过 100 万美元 VC 融资；更高档为融资超过 3000 万美元或 Series B 以后。具体金额按牵引、融资和是否合作机构组合决定，官网未写固定数字。扣费风险高：FAQ 明确要求提供支付方式，以便 credits 用尽后应用不中断，也就是用尽后会开始扣费。不要为领取而绑卡；若必须绑卡，应先设置 Workspace budget 并在额度耗尽前关掉任务。本轮不代为申请。与已有的 Modal Starter 每月 30 美元、Modal for Builders 个人项目是不同计划。",
+  "claim_steps": [
+    "确认公司符合官方融资与“新客户”条件",
+    "阅读 startups 页关于支付方式和 1 年有效期的说明",
+    "若决定申请，通过官网表格提交，并准备在获批后设置花费上限",
+    "不要在未设预算的情况下添加支付方式或让任务在额度用尽后继续跑"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方计划",
+      "detail": "确认资格、一次性发放、1 年有效、必须支付方式等条款。",
+      "url": "https://modal.com/startups"
+    },
+    {
+      "step": "评估扣费风险",
+      "detail": "官方为防止任务中断而要求支付方式，额度用尽会扣费。先规划 budget。"
+    },
+    {
+      "step": "提交申请",
+      "detail": "按页面申请；两周无回复可联系 startups@modal.com。"
+    },
+    {
+      "step": "获批后设上限",
+      "detail": "在 Billing 查看到期日，设置 Workspace budget，用尽前停止任务。"
+    }
+  ],
+  "platform": "Modal",
+  "product": "Modal for Startups",
+  "type": "创业计划额度",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "Modal 官方 startups 页 modal.com/startups 与定价页 programs（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

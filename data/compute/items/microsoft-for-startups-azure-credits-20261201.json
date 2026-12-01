@@ -1,0 +1,37 @@
+{
+  "id": "microsoft-for-startups-azure-credits-20261201",
+  "title": "Microsoft for Startups：加入后可解锁 Azure 起步额度（官方页对金额与转按量表述有冲突，须绑卡）",
+  "deadline": null,
+  "url": "https://learn.microsoft.com/en-us/startups/build/getting-started/activate",
+  "summary": "官方 Activate 指南（适用于 2026-05-29 及之后加入、且无投资人代码的路径）：可解锁 1,000 美元起步 Azure 额度；须在接受协议后 90 天内完成激活。Azure 注册需要支付信息；该指南写明“除非超出 1,000 美元额度并选择转为按量付费，否则不会扣卡”，默认开启 spending protection。市场页（microsoft.com/en-us/startups）另写最高可达 150,000 美元、经企业验证可再解锁至 5,000 美元。同一文档体系下的 unlock-more-benefits 页仍出现 Milestone 1 为 200 美元、以及 90 天未完成企业验证或累计用量达到 200 美元将转为按量付费的表述，与 Activate 指南的 1,000 美元及“不会自动扣费”写法冲突——本条同时记录两边，请以控制台实际额度、支出保护和是否已转 PAYG 为准，不要只看市场页。投资人网络路径提到可使用 GPU 基础设施（视供应而定）；常规额度可用于 Azure 服务，但 GPU 虚拟机配额并不保证。必须绑卡，存在用尽或未验证后转按量的风险。不要自动申请。",
+  "claim_steps": [
+    "阅读官方 Activate 指南与 unlock-more-benefits 页，先理解金额冲突和转按量条件",
+    "仅在接受绑卡与支出保护设置的前提下，从 Microsoft for Startups 门户申请并激活",
+    "激活后立即在 Azure 门户确认额度、支出保护是否开启、是否已转为按量",
+    "不要为使用 GPU 而关闭支出保护或主动转 PAYG；额度用尽或到期即停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方激活说明",
+      "detail": "2026-05-29 及之后无投资人代码路径，官方 Activate 指南写起步 1,000 美元，须 90 天内激活。同时核对应 unlock-more-benefits 中仍出现的 200 美元与转 PAYG 表述。",
+      "url": "https://learn.microsoft.com/en-us/startups/build/getting-started/activate"
+    },
+    {
+      "step": "门户申请（需绑卡）",
+      "detail": "从 Microsoft for Startups 门户加入并创建/关联 Azure 订阅。注册需要支付信息。不要自动申请。",
+      "url": "https://www.microsoft.com/en-us/startups"
+    },
+    {
+      "step": "确认保护并停用",
+      "detail": "在门户核对应额度和 spending protection。不要关闭保护或选择转按量。用尽或到期即停止。"
+    }
+  ],
+  "platform": "Microsoft Azure",
+  "product": "Microsoft for Startups Founders Hub / Azure credits",
+  "type": "创业计划额度",
+  "collected_at": "2026-12-01T23:20:35+08:00",
+  "expired": false,
+  "source": "Microsoft Learn Activate 指南（2026-05-29 及之后路径）与 microsoft.com/en-us/startups、unlock-more-benefits（2026-12-01 抓取；官方金额与转 PAYG 表述存在冲突）",
+  "category": "compute",
+  "section": "compute"
+}

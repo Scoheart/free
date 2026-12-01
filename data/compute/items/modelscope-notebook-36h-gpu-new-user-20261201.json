@@ -1,0 +1,41 @@
+{
+  "id": "modelscope-notebook-36h-gpu-new-user-20261201",
+  "title": "魔搭 ModelScope Notebook：新用户绑定阿里云后领免费 GPU 36 小时（8 核 32G 内存 24G 显存）",
+  "deadline": null,
+  "url": "https://www.modelscope.cn/docs/notebook/intro",
+  "summary": "官方文档：ModelScope Notebook 与阿里云 PAI-DSW 合作，为每位新用户提供免费初始算力。CPU 环境 8 核 32G 可长期使用；GPU 环境 8 核、32GB 内存、24GB 显存，免费限额 36 小时。需先登录魔搭账号，再授权绑定阿里云账号（须勾选全部授权项）。提供约 100G 免费持久化存储（/mnt/workspace），365 天无活动可能清理。限制：仅能在 ModelScope Notebook 内使用；单次运行最长 10 小时；空闲超过 1 小时自动关闭，不关机也会继续消耗免费额度。额度用尽后可改用免费 CPU 环境；若走 Notebook 商业版或阿里云付费实例则开始计费。扣费风险：不要开通 PAI 商业版或付费 DSW。绑定阿里云账号本身可能涉及实名；若引导开通按量付费请停止。无日历截止，属新用户一次性 GPU 36 小时。",
+  "claim_steps": [
+    "阅读 modelscope.cn/docs/notebook/intro 确认仍提供 36 小时免费 GPU",
+    "注册并登录魔搭，按提示绑定阿里云账号并勾选全部授权",
+    "在「我的 Notebook」查看倒计时额度后启动 GPU 环境",
+    "空闲时手动关闭实例；不要跳转购买商业版"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方说明",
+      "detail": "确认 CPU 长期免费、GPU 新用户 36 小时等限制。",
+      "url": "https://www.modelscope.cn/docs/notebook/intro"
+    },
+    {
+      "step": "登录并绑定阿里云",
+      "detail": "先有魔搭账号，再按页面绑定阿里云，须勾选全部授权。",
+      "url": "https://www.modelscope.cn/my/mynotebook"
+    },
+    {
+      "step": "启动 GPU Notebook",
+      "detail": "在我的 Notebook 查看剩余时长后启动 GPU 环境。单次最长 10 小时，空闲 1 小时会关。"
+    },
+    {
+      "step": "避免付费",
+      "detail": "额度用尽改用 CPU 环境。不要购买 PAI-DSW 商业版。"
+    }
+  ],
+  "platform": "ModelScope（魔搭）",
+  "product": "ModelScope Notebook / PAI-DSW",
+  "type": "新用户免费额度",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "ModelScope 官方文档 modelscope.cn/docs/notebook/intro（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

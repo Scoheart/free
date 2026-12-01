@@ -1,0 +1,57 @@
+{
+  "model": null,
+  "deadline": null,
+  "expired": false,
+  "collected_at": "2026-12-01T23:40:27+08:00",
+  "providers": [
+    {
+      "name": "LUMI AI Factory Playground",
+      "action_url": "https://lumi-ai-factory.eu/playground-access-to-lumi-ai-factory/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_review"
+  ],
+  "category": "compute",
+  "section": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须经简短申请与资格/技术评估，本环境不代为提交。",
+    "at": "2026-12-01T23:40:27+08:00"
+  },
+  "id": "lumi-ai-factory-playground-5000-gpu-hours-20261201",
+  "title": "LUMI AI Factory Playground：欧盟中小企业/初创可申请 5,000 GPU 小时（1–3 个月，免费）",
+  "platform": "LUMI AI Factory（EuroHPC）",
+  "product": "Playground Access to LUMI AI Factory",
+  "type": "研究计划",
+  "url": "https://lumi-ai-factory.eu/playground-access-to-lumi-ai-factory/",
+  "source": "LUMI AI Factory 官方 Playground 页（2026-12-01 抓取）；父调用为开放中的 EuroHPC Playground Access",
+  "summary": "LUMI AI Factory 官方页（2026-12-01 抓取）写明：面向欧盟成员国及联系国的中小企业与初创公司，提供 5,000 GPU hours，硬件为 LUMI 分区 AMD MI250x；时长 1、2 或 3 个月；对符合资格、用于民用与创新目的的申请免费（Free of charge, subject to eligibility）。先到先得，无竞争性遴选，官方称最快可在 2 个工作日内获批；须提交简短申请并做资格与技术评估。结束后 3 个月内须提交 EuroHPC 标准结项报告；承诺公开非保密结果并致谢。学术机构、公共行政部门与大型企业不属于本套餐，应走 AI for Science、国家付费路径等。EuroHPC JU Playground 总页（2026-12-01 仍为 Open、常设截止）确认该模式对欧洲中小企业/初创开放，但总页系统 GPU 小时表为动态加载、本轮未能解析出其他系统的数字，因此本条只按 LUMI 官方公布的 5,000 小时收录，不把该数字套用到其他 AI Factory。MareNostrum5 ACC 与 MeluXina GPU 在 JU 页标注因需求过高暂不可用于 Playground。不要自动申请。",
+  "claim_steps": [
+    "确认本组织为欧盟或其联系国的中小企业或初创，且用途为民用/创新，不属于高校、公共机构或大企业套餐",
+    "阅读 LUMI Playground 页与 EuroHPC Playground 总页后，按官方模板提交简短申请",
+    "获批后在 1–3 个月窗口内使用最多 5,000 GPU 小时，并按要求在结束后 3 个月内提交结项报告",
+    "到期或用尽即停止，不要转到需付费的商业云继续跑"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读 LUMI 官方条款",
+      "detail": "核对 5,000 GPU hours、MI250x、1–3 个月、免费资格，以及高校/公共机构/大企业不适用。",
+      "url": "https://lumi-ai-factory.eu/playground-access-to-lumi-ai-factory/"
+    },
+    {
+      "step": "对照 EuroHPC 总调用",
+      "detail": "Playground 调用为 Open、常设。其他 AI Factory 系统的小时上限以总页表格为准，本轮未能解析，不要套用 LUMI 的 5,000 小时。",
+      "url": "https://www.eurohpc-ju.europa.eu/playground-access-ai-factories_en"
+    },
+    {
+      "step": "提交申请并按窗口使用",
+      "detail": "按官方模板提交简短申请，先到先得。获批后遵守小时与时长上限，并在分配结束后 3 个月内提交结项报告。"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "model": null,
+  "deadline": null,
+  "expired": false,
+  "collected_at": "2026-12-01T23:40:27+08:00",
+  "providers": [
+    {
+      "name": "Intel Tiber AI Cloud Learning",
+      "action_url": "https://console.cloud.intel.com/docs/tutorials/jupyter_learning.html"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "compute",
+  "section": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "无浏览器，不代为注册。请只使用官方写明目前免费的 JupyterLab Learning，不要启动按需计费实例。",
+    "at": "2026-12-01T23:40:27+08:00"
+  },
+  "id": "intel-tiber-jupyterlab-learning-free-gpu-20261201",
+  "title": "Intel Tiber AI Cloud JupyterLab Learning：官方现写免费共享 Gaudi/Max GPU 学习环境（单次最长 4 小时）",
+  "platform": "Intel Tiber AI Cloud",
+  "product": "JupyterLab Learning",
+  "type": "免费档",
+  "url": "https://console.cloud.intel.com/docs/tutorials/jupyter_learning.html",
+  "source": "Intel Tiber AI Cloud 官方 JupyterLab Learning 文档（2026-12-01 抓取）",
+  "summary": "官方 JupyterLab Learning 文档 Policy 节（2026-12-01 抓取）写明：JupyterLab 资源目前免费提供（currently provided free of charge），但该政策可随时变更，且仅适用于 JupyterLab 资源，不适用于其他 Intel Tiber AI Cloud 服务、软件或专业服务。学习环境为共享模式，可使用 Intel Gaudi 2 与 Intel Data Center GPU Max Series 等硬件的一部分 CPU/GPU/内存；若需要独占访问，须改用裸金属或虚拟机实例（这些实例另行计费，不要与本免费档混淆）。单次会话最长 4 小时，空闲 15 分钟会自动退出；可随时再开新会话。20 天未使用的账户可能被清除本地文件。注册走控制台邮箱开户。同一文档体系下的 GPU 实例价目表另列两类 Reservation (preview) 实例价格为 Free（Max Series 1550 八卡与 Flex Series 170 一卡），须提交预订并经 Intel 团队审核，但官方未写明批准后的使用时长或小时上限，本条不把 Preview 写成可引用的固定免费配额。不要启动按小时标价的按需 GPU/CPU 实例，以免产生费用。不要自动申请。",
+  "claim_steps": [
+    "阅读官方 JupyterLab Learning 文档中的 Fees 与 Sessions 条款，确认目前免费仅覆盖 JupyterLab 学习环境",
+    "在 Intel Tiber AI Cloud 控制台用邮箱注册并登录，不要启动标价按需实例",
+    "在控制台 Learning 菜单启动 Jupyter Notebook 或 JupyterLab，按文档在会话时长与空闲限制内使用",
+    "用毕主动 Log Out；不要申请或启动需付费的 Compute 实例"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方免费边界",
+      "detail": "确认目前免费仅针对 JupyterLab 资源，政策可变更；单次最长 4 小时、空闲 15 分钟退出。",
+      "url": "https://console.cloud.intel.com/docs/tutorials/jupyter_learning.html"
+    },
+    {
+      "step": "注册并只进入 Learning",
+      "detail": "用邮箱在控制台开户。从主菜单 Learning 启动 Notebook/JupyterLab。不要在 Compute → Instances 里启动按小时计费的实例。",
+      "url": "https://console.cloud.intel.com/docs/guides/get_started.html"
+    },
+    {
+      "step": "按会话限制使用并退出",
+      "detail": "共享 Gaudi 2 / Max Series GPU。用毕在 Jupyter 中 File → Log Out。Preview 免费预订实例时长未公布，本条不当作固定配额。"
+    }
+  ]
+}

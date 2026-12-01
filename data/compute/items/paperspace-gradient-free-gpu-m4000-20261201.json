@@ -1,0 +1,41 @@
+{
+  "id": "paperspace-gradient-free-gpu-m4000-20261201",
+  "title": "Paperspace Gradient 免费档：Notebook 可用免费 GPU（M4000），免费机最长自动关机 6 小时",
+  "deadline": null,
+  "url": "https://docs.digitalocean.com/products/paperspace/pricing/",
+  "summary": "Paperspace 已并入 DigitalOcean。官方定价页列出 Free GPU (M4000) 在 Free/Pro/Growth 计划中可用；免费机器提供有限 CPU/GPU，仅能用于私有工作区中的 Notebooks。Notebooks 功能页写明包含 free GPU plan，且免费档机器的自动关机超时上限为 6 小时。Free 计划含 5GB 存储，超出按 0.29 美元/GB/月计费。付费 GPU 机型按小时计费；关机后计算停止，但块存储、公网 IP 等附加资源在销毁前仍可能计费。入口为 Paperspace/DigitalOcean 账号。本轮未在上述官方页写明免费档必须绑卡；若注册或升级时要求信用卡，应停止。扣费风险：不要选付费机型或扩存储超过 5GB；不要关闭或延长到超过免费档允许的自动关机。无日历截止。",
+  "claim_steps": [
+    "阅读 DigitalOcean Paperspace 定价与 Notebooks 功能页，确认仍有 Free GPU (M4000)",
+    "注册或登录后创建 Gradient Notebook，只选择 Free GPU (M4000) 或 Free CPU",
+    "保持自动关机不超过 6 小时，存储控制在 5GB 内",
+    "若要求绑卡或选中付费机型，请停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价",
+      "detail": "确认 Free GPU (M4000) 仍在免费机器表中。",
+      "url": "https://docs.digitalocean.com/products/paperspace/pricing/"
+    },
+    {
+      "step": "阅读免费机限制",
+      "detail": "确认免费档自动关机最长 6 小时。",
+      "url": "https://docs.digitalocean.com/products/paperspace/notebooks/details/features/"
+    },
+    {
+      "step": "创建免费 Notebook",
+      "detail": "只选免费 GPU/CPU 机型，不要升级 Pro/Growth 或付费 GPU。"
+    },
+    {
+      "step": "避免附加费用",
+      "detail": "不要扩盘超过 5GB，不要保留付费公网 IP；不用时关机并检查是否还有计费资源。"
+    }
+  ],
+  "platform": "Paperspace（DigitalOcean）",
+  "product": "Gradient Notebooks Free GPU (M4000)",
+  "type": "免费档",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "DigitalOcean 官方文档 docs.digitalocean.com/products/paperspace/pricing/ 与 notebooks/details/features/（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

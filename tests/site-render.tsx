@@ -4,7 +4,8 @@ import { fileURLToPath } from "node:url";
 import { Tabs } from "radix-ui";
 import { renderToStaticMarkup } from "react-dom/server";
 import {
-  buildGroups, filterGroups, groupsInKind, offersByDeadline, type PlatformGroup,
+  buildGroups, claimStatusOf, filterGroups, groupsInKind, offerSearchText, offersByDeadline, offersPerBatch,
+  planSearch, plannedHits, type PlatformGroup, type SearchHit,
 } from "../web/src/catalog/model";
 import { isExpired, isSuperseded, summaryStatus, type Offer } from "../web/src/catalog/offers";
 import { categoryOf, platformOf } from "../web/src/catalog/platforms";
@@ -14,7 +15,7 @@ import { decideRoute, parseRouteHash, resolvePageForSlug, routeOnPage, sectionUr
 import { updatedLine, type VpsData } from "../web/src/vps/model";
 import { VpsContent } from "../web/src/vps/content";
 import { VpsPlatformTabs } from "../web/src/vps/filter";
-import { interpretVpsHash, listVpsPlatforms, viewVps } from "../web/src/vps/platforms";
+import { interpretVpsHash, listVpsPlatforms, viewVps, viewVpsPlatform } from "../web/src/vps/platforms";
 
 function renderDetail(group: PlatformGroup, now: number): string {
   return renderToStaticMarkup(<CatalogDetail group={group} now={now} />);
@@ -326,7 +327,10 @@ const elsewhere = publishedProviderList.concat(publishedAgentList, providerArchi
 check(computeOnlyIds.every((id) => computeItems.some((item) => item.id === id)), "seeded compute offers stay in data/compute");
 check(computeOnlyIds.every((id) => !elsewhere.some((item) => item.id === id)), "seeded compute offers are not on 模型 or Agent");
 check(computeOnlyIds.filter((id) => publishedComputeList.some((item) => item.id === id) || computeArchived.some((item) => item.id === id)).length === computeOnlyIds.length, "seeded ids are indexed under compute");
-check(publishedComputeList.length >= 10, "compute list has the seeded offers");
+check(publishedComputeList.length === 47, "compute list has 47 active offers " + publishedComputeList.length);
+check(computeItems.length === 48, "compute has 48 detail files");
+check(computeArchived.length === 1 && computeArchived[0]?.id === "boxes-dev-yc-launch-pro-3mo-20261122",
+  "compute has one expired offer");
 check(publishedComputeList.every((item) => item.section === "compute" && !Object.hasOwn(item, "claim_guide")), "compute list is slim");
 const computeGroups = buildGroups(publishedComputeList, Date.now());
 check(computeGroups.some((group) => group.slug === "modal"), "compute platform hash is #modal");
@@ -339,8 +343,11 @@ if (modalGroup) {
 const modalDetail = computeItems.find((item) => item.id === "modal-starter-30usd-monthly-compute-20261023");
 check(Boolean(modalDetail && modalDetail.claim_guide), "modal detail keeps the claim guide");
 check(categoryOf({ title: "Modal Starter", platform: "Modal", category: "compute" }) === "compute", "explicit compute stays compute");
+const emptyDirectory = { count: 0, pages: 0, platforms: [] };
 const emptyHtml = renderToStaticMarkup(
-  <CatalogPage page="compute" groups={[]} loadSection={async () => []} now={now} />,
+  <CatalogPage page="compute" directory={emptyDirectory} now={now}
+    loadPage={async () => []} loadPlatform={async () => []} loadSearch={async () => []}
+    loadDirectory={async () => emptyDirectory} />,
 );
 check(emptyHtml.indexOf("暂时没有进行中的免费活动") !== -1, "empty compute page is quiet");
 check(emptyHtml.indexOf("算力") !== -1, "empty compute page keeps the nav");
@@ -524,6 +531,60 @@ const liveVultrHtml = renderVps(deployedVps, "vultr");
 check(hasHeading(liveVultrHtml, "Vultr") && !hasHeading(liveVultrHtml, "Oracle Cloud") && liveVultrHtml.indexOf("示例数据") === -1, "vultr filter");
 const liveCleared = renderVps(deployedVps, "");
 check(hasHeading(liveCleared, "Oracle Cloud") && hasHeading(liveCleared, "搬瓦工") && hasHeading(liveCleared, "DMIT"), "clearing the live filter shows every vendor");
+
+function checkShards(topic: string, list: Offer[]) {
+  const directory = JSON.parse(readFileSync(join(repoRoot, "data", topic, "directory.json"), "utf8")) as {
+    count: number;
+    pages: number;
+    platforms: { name: string; slug: string; count: number; status: "" | "success" | "failed" | "needs-user" }[];
+  };
+  const groups = buildGroups(list, Date.now());
+  check(directory.platforms.map((platform) => platform.slug).join(",") === groups.map((group) => group.slug).join(","),
+    topic + " directory slugs match the timeline");
+  check(directory.count === groups.reduce((sum, group) => sum + group.offers.length, 0), topic + " directory count");
+  check(directory.pages === Math.ceil(directory.count / offersPerBatch), topic + " directory page count");
+  const ordered = offersByDeadline(groups);
+  const pageIds: string[] = [];
+  for (let index = 0; index < directory.pages; index += 1) {
+    const rows = JSON.parse(readFileSync(join(repoRoot, "data", topic, "pages", index + ".json"), "utf8")) as Offer[];
+    check(rows.length <= offersPerBatch, topic + " page " + index + " stays within a batch");
+    pageIds.push(...rows.map((offer) => offer.id || ""));
+  }
+  check(pageIds.join(",") === ordered.map(({ offer }) => offer.id).join(","), topic + " pages follow the deadline order");
+  const search = JSON.parse(readFileSync(join(repoRoot, "data", topic, "search.json"), "utf8")) as SearchHit[];
+  const byId = new Map(list.map((item) => [item.id, item]));
+  check(search.every((hit) => byId.has(hit.id) && offerSearchText(byId.get(hit.id)!) === hit.text
+    && claimStatusOf(byId.get(hit.id)!) === hit.status), topic + " search index matches list rows");
+  for (const query of ["groq", "试用", "openrouter", "modal", "免费", "no-such-offer"]) {
+    const filtered = offersByDeadline(filterGroups(groups, query)).map(({ offer }) => offer.id).join(",");
+    const plan = planSearch(directory.platforms, search, query);
+    const actual = plannedHits(plan.groups, search).map((hit) => hit.id).join(",");
+    check(plan.ready && filtered === actual, topic + " search plan matches " + query);
+  }
+  const bytes = readFileSync(join(repoRoot, "data", topic, "directory.json")).length;
+  check(bytes < 50_000, topic + " directory is " + bytes + " bytes");
+}
+checkShards("provider", publishedProviderList);
+checkShards("agent", publishedAgentList);
+checkShards("compute", publishedComputeList);
+
+const vpsDirectory = JSON.parse(readFileSync(join(repoRoot, "data", "vps", "directory.json"), "utf8")) as {
+  platforms: { name: string; slug: string; count: number }[];
+};
+check(readFileSync(join(repoRoot, "data", "vps", "directory.json")).length < 50_000, "vps directory stays under 50KB");
+check(vpsDirectory.platforms.map((platform) => platform.slug).join(",") === livePlatforms.map((platform) => platform.slug).join(","),
+  "vps directory slugs match the page");
+const dmitPlatform = vpsDirectory.platforms.find((platform) => platform.slug === "dmit");
+const dmitShard = JSON.parse(readFileSync(join(repoRoot, "data", "vps", "platforms", "dmit.json"), "utf8"));
+if (dmitPlatform) {
+  const fromShard = viewVpsPlatform({ ...deployedVps, ...dmitShard }, dmitPlatform);
+  const fromList = viewVps(deployedVps, "dmit");
+  check(fromShard.free.length === fromList.free.length && fromShard.vendors.length === fromList.vendors.length
+    && fromShard.official.length === fromList.official.length && fromShard.leads.length === fromList.leads.length,
+    "dmit shard matches the full VPS feed");
+} else {
+  check(false, "vps directory includes dmit");
+}
 
 if (failures.length) {
   console.error("SAMPLE RENDER FAILED");

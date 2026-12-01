@@ -1,0 +1,56 @@
+{
+  "model": null,
+  "deadline": null,
+  "expired": false,
+  "collected_at": "2026-12-01T23:40:27+08:00",
+  "providers": [
+    {
+      "name": "AMD Radeon Test Drive",
+      "action_url": "https://www.amd.com/en/developer/resources/cloud-access.html"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_review"
+  ],
+  "category": "compute",
+  "section": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须申请审核，仅远程托管评估、禁商用。本环境不代为申请。",
+    "at": "2026-12-01T23:40:27+08:00"
+  },
+  "id": "amd-radeon-test-drive-hosted-14d-20261201",
+  "title": "AMD Radeon Test Drive：Colfax/Comino 远程工作站免费评估，最长 14 天（仅评估、禁商用）",
+  "platform": "AMD",
+  "product": "Radeon Test Drive（Colfax / Comino 托管体验）",
+  "type": "免费试用",
+  "url": "https://www.amd.com/en/developer/resources/cloud-access.html",
+  "source": "AMD 官方 AI & HPC Cloud Access 页 Radeon Test Drive FAQ（2026-12-01 抓取）",
+  "summary": "官方对照表将 Radeon Test Drive 标为 Free (with approval)、时长最长 14 天（按申请）。FAQ 一方面写该计划用于在本地机器上评估 Radeon 工作站 GPU，另一方面明确提供远程托管体验：北美 Colfax Experience 可免费上手评估 ROCm 6.3，硬件为 Radeon PRO W7800/W7900，由 Colfax ProEdge TRX5400 工作站提供算力；欧洲 Comino Grando Experience 为液冷工作站上的 W7900。官方均写明仅限评估、严禁将计算时长用于商业用途，并保留随时取消远程访问的权利。本条只收录上述官方所述的远程托管体验，不包括需自行购买或本地部署显卡的情形。审核视应用场景，官方称约 1 周回复；获批邮件给出后续步骤。未公布固定 GPU 小时数。不要自动申请。日本 ELSA 渠道在总表出现，本轮未单独核到同等条款，不写入该渠道细节。",
+  "claim_steps": [
+    "阅读官方 Radeon Test Drive FAQ，只申请 Colfax 或 Comino 远程托管体验，不要把它理解成本地自购显卡计划",
+    "按所在地区与用途提交评估申请，说明行业、职责与拟用公共软件包",
+    "若约一周内获批，按邮件指示接入，仅在最长 14 天窗口内做非商用评估",
+    "到期或官方取消访问即停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方条款并区分本地与托管",
+      "detail": "只按 FAQ 中 Colfax/Comino 远程托管、免费、最长 14 天、仅评估禁商用的表述申请。",
+      "url": "https://www.amd.com/en/developer/resources/cloud-access.html"
+    },
+    {
+      "step": "提交评估申请",
+      "detail": "官方称约 1 周回复；注明行业、职责、拟用公共软件包和采购决策状态可能更优先。"
+    },
+    {
+      "step": "按邮件接入并到期停止",
+      "detail": "仅评估使用，禁止商用。官方保留随时取消远程访问的权利。"
+    }
+  ]
+}

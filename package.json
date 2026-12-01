@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "build": "npm run typecheck && node scripts/build-site.mjs",
     "preview": "vite preview",
-    "test": "tsx tests/site-render.tsx && python3 tests/test_build_vps.py && node scripts/verify-catalog.mjs"
+    "test": "tsx tests/site-render.tsx && tsx tests/lazy-load.tsx && python3 tests/test_build_vps.py && node scripts/verify-catalog.mjs"
   },
   "dependencies": {
     "radix-ui": "1.8.1",

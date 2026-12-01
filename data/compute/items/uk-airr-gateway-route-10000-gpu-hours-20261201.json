@@ -1,0 +1,36 @@
+{
+  "id": "uk-airr-gateway-route-10000-gpu-hours-20261201",
+  "title": "UK AIRR Gateway：英国合格机构可申请最多 10,000 GPU 小时（项目启动后 3 个月内使用）",
+  "deadline": null,
+  "url": "https://www.gov.uk/government/publications/ai-research-resource/airr-gateway-route-ukri-guidance",
+  "summary": "UKRI 官方 Gateway 指南（页面标注 2026-09-28 更新，2026-12-01 仍开放）：可为在 AIRR 服务上的项目申请最多 10,000 GPU 小时，须在项目启动后 3 个月内用完。只提供算力、不提供现金。合格申请方为英国组织：在 Companies House 注册的任意规模企业、慈善机构、非营利，以及符合 UKRI 资格的研究组织。经 AIRR Portal 申请；轻触式按月评审，官方目标是最多 2 个月内获得访问。非学术申请者须遵守 subsidy-control 规则。同系列 Innovator 路径（原 5 万–15 万小时 / 6 个月）已于 2026-01-16 截止，本条不涵盖。不要自动申请。以当页与门户为准。",
+  "claim_steps": [
+    "阅读 UKRI Gateway 指南，确认本机构属于英国合格组织",
+    "通过 AIRR Portal 按 Gateway 路径提交申请",
+    "获批后在项目启动后 3 个月内使用，最多 10,000 GPU 小时",
+    "到期或用尽即停止；不要转为需付费的商业云继续跑"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方指南",
+      "detail": "核对资格、1 万 GPU 小时上限、3 个月使用窗，以及非学术申请的 subsidy-control。不要申请已关闭的 Innovator。",
+      "url": "https://www.gov.uk/government/publications/ai-research-resource/airr-gateway-route-ukri-guidance"
+    },
+    {
+      "step": "经 AIRR Portal 申请",
+      "detail": "按门户说明提交。官方目标为轻触式按月评审、最多约 2 个月获得访问。"
+    },
+    {
+      "step": "按窗口使用并停止",
+      "detail": "仅在获批的 3 个月窗口与小时上限内使用。"
+    }
+  ],
+  "platform": "UK AIRR（UKRI）",
+  "product": "AIRR Gateway Route",
+  "type": "研究计划",
+  "collected_at": "2026-12-01T23:20:35+08:00",
+  "expired": false,
+  "source": "UKRI AIRR Gateway 指南 https://www.gov.uk/government/publications/ai-research-resource/airr-gateway-route-ukri-guidance（标注 2026-09-28 更新，2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

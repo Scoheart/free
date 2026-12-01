@@ -1,8 +1,10 @@
 // Build the slim indexes in data/<topic>/ from the detail files.
-// Detail files are the source of truth. list.json and expired.json are generated.
-// provider/index.json and agent/index.json are not read.
+// Detail files are the source of truth. list.json and expired.json are the full
+// slim indexes. directory.json, pages/, platforms/, and search.json are what the
+// browser fetches. provider/index.json and agent/index.json are not read.
 
 import { spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -288,9 +290,30 @@ export function writeVpsSource(dir, document) {
   writeJson(join(dir, "list.json"), assembleVps(meta, files));
 }
 
+function buildShards(root, now) {
+  const tsx = join(repoRoot(), "node_modules/tsx/dist/cli.mjs");
+  if (!existsSync(tsx)) throw new Error("tsx is required to build catalog shards. Run npm ci first.");
+  const result = spawnSync(process.execPath, [tsx, join(repoRoot(), "scripts/build-shards.ts"), root, String(now)], {
+    encoding: "utf8",
+  });
+  if (result.status !== 0) {
+    throw new Error(result.stderr || result.stdout || "Could not build catalog shards");
+  }
+}
+
+export function catalogVersion(root) {
+  const hash = createHash("sha256");
+  hash.update("lazy-1\0");
+  for (const topic of TOPICS) hash.update(readFileSync(join(root, "data", topic, "list.json")));
+  hash.update(readFileSync(join(root, "data", "vps", "list.json")));
+  return hash.digest("hex").slice(0, 12);
+}
+
 export function indexData(root = repoRoot(), now = Date.now()) {
   const topics = {};
   for (const topic of TOPICS) topics[topic] = writeTopic(root, topic, now);
   const vps = writeVpsList(root);
-  return { topics, vps };
+  buildShards(root, now);
+  const version = catalogVersion(root);
+  return { topics, vps, version };
 }

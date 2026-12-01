@@ -1,0 +1,41 @@
+{
+  "id": "google-tpu-research-cloud-trc-20261201",
+  "title": "Google TPU Research Cloud（TRC）：获批研究者可获临时免费 Cloud TPU 配额（配套 VM/存储可能产生费用）",
+  "deadline": null,
+  "url": "https://sites.research.google/trc/faq/",
+  "summary": "官方 FAQ：任何人都可以在 sites.research.google/trc 表达加入意向，获批后滚动发放邀请；接受邀请后，免费 Cloud TPU 配额会临时加到邀请者的 Google Cloud 项目，数分钟内可用。TPU 本身对 TRC 参与者免费，但其他 GCP 服务不免费。官方写明通常还要使用较小的 n1-standard-2 虚拟机来驱动 TPU，以及 GCS 存放训练数据，这些费用一般较低，但并非零费用。参与者需公开分享受 TRC 支持的研究、向 Google 提供反馈、遵守 Google AI Principles 并接受条款。扣费风险：必须有 GCP 项目；配套 VM 和存储会计费，若账单账户已绑卡或升级为付费账户，可能产生扣费。本轮不代为申请。不要为领取而开启无预算限制的付费账户。无固定日历截止，配额为临时发放。",
+  "claim_steps": [
+    "阅读 TRC FAQ，确认 TPU 免费但 VM/GCS 可能收费",
+    "在官网提交意向，等待滚动邀请，不要在未获批时升级乱开 GPU/大 VM",
+    "获批后再按邮件将免费 TPU 配额用到指定项目",
+    "为配套 VM/存储设置预算告警，用完即删资源"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方 FAQ",
+      "detail": "重点看“Is it really free?”：TPU 免费，VM 和 GCS 可能产生费用。",
+      "url": "https://sites.research.google/trc/faq/"
+    },
+    {
+      "step": "提交意向",
+      "detail": "在介绍页表达加入意向并等待邀请。",
+      "url": "https://sites.research.google/trc/about/"
+    },
+    {
+      "step": "获批后使用",
+      "detail": "按邀请把免费 TPU 配额加到 GCP 项目，遵循公开成果等要求。"
+    },
+    {
+      "step": "控制配套费用",
+      "detail": "不要为申请而打开无上限的付费账单。删除不用的 VM 和存储桶。"
+    }
+  ],
+  "platform": "Google Cloud",
+  "product": "TPU Research Cloud",
+  "type": "研究计划",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "Google TRC 官方 FAQ sites.research.google/trc/faq/ 与介绍页（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}
