@@ -5044,44 +5044,43 @@
   },
   {
     "id": "scaledown-50m-free-tokens-openrouter-20261013",
-    "title": "ScaleDown：任务专用小模型新账号送 5000 万免费 token，并已上线 OpenRouter（输出免费）",
+    "title": "ScaleDown：官方定价页仍写新账号 5000 万免费 token、免绑卡；文档现写 free for December",
     "model": "ScaleDown Summarize / Extract / Classify / Compress",
     "type": "额度",
     "deadline": null,
-    "url": "https://x.com/pengsonal/status/2109983552427495683",
-    "summary": "ScaleDown 推出四个任务专用的约束解码小模型（摘要 summarize、结构化抽取 extract、分类 classify、上下文压缩 compress），1M 上下文、支持文本和图片。适合在大模型前做摘要、抽取、分类以省 token，不是通用聊天模型。官方博客写明托管 API 给每个 agent / 新账号 5000 万免费 token；OpenRouter 上输出免费、输入按量计费；直连 API 的 Key 目前需联系销售；另一个入口是 OpenRouter，已上架 scaledown/summarize、scaledown/extract 等，输入约 $0.04/百万 token、输出 $0。截止：X 上有帖称“前 50 小时免费、周四早上结束”，但官方页面未给出具体截止时间，以官网为准。",
-    "source": "x @pengsonal + @painn_x + @OpenRouter + docs.scaledown.ai",
+    "url": "https://www.scaledown.ai/",
+    "summary": "本轮核验 ScaleDown 官方页面后更新（原条目写直连 Key 需联系销售，已过时）。官方定价页/首页仍写：API 为每百万 token $0.05，新账号起步 5000 万免费 token、无需信用卡，含 Compress / Summarize / Extract / Classify，1M 上下文、无档位。文档 Introduction 写「Log in or sign up at scaledown.ai and create a key from your dashboard. It’s self-serve, and free for December」，并列出第五款模型 Toolcall；Quickstart 写 OpenAI 兼容接口，Base URL 为 https://api.scaledown.ai/v1。不要把这句话理解成官方已取消 5000 万之后的 $0.05 计价：定价页本轮仍列出该单价。据 X 上的报道（例如 12/1 转述帖）称「整个 12 月免费、免绑卡」，与定价页并不完全一致，请以控制台余额与账单为准，不要假设本月无限额免费用。本轮 OpenRouter 官方模型目录仍有 scaledown/summarize、scaledown/extract，输入约 $0.04/百万 token、输出 $0；未再看到 classify/compress 的 OpenRouter 免费输出条目。注册入口为 https://scaledown.ai/auth。这是任务专用约束解码模型，不是通用聊天模型。",
+    "source": "本轮 2026-12-01 核验官方定价页 https://www.scaledown.ai/ 与 https://www.scaledown.ai/pricing 、文档 https://docs.scaledown.ai/introduction 及 quickstart；OpenRouter 模型目录；另有据 X 上的报道称整个 12 月免费。",
     "collected_at": "2026-10-13T20:54:17+08:00",
     "expired": false,
     "source_post_id": "2109983552427495683",
-    "product": "ScaleDown task-specific SLMs",
+    "product": "ScaleDown Constrained Decoding Models",
     "providers": [
       {
-        "name": "ScaleDown",
-        "action_url": "https://scaledown.ai/"
-      },
-      {
-        "name": "OpenRouter（ScaleDown）",
-        "action_url": "https://openrouter.ai/scaledown"
-      }
-    ],
-    "agents": [],
-    "models": [
-      {
-        "name": "scaledown/summarize",
-        "action_url": "https://openrouter.ai/scaledown/summarize"
-      },
-      {
-        "name": "scaledown/classify",
-        "action_url": "https://openrouter.ai/scaledown/classify"
+        "name": "ScaleDown 定价页",
+        "action_url": "https://www.scaledown.ai/pricing"
       },
       {
         "name": "ScaleDown 文档",
         "action_url": "https://docs.scaledown.ai/introduction"
+      },
+      {
+        "name": "OpenRouter（ScaleDown）",
+        "action_url": "https://openrouter.ai/scaledown/summarize"
       }
     ],
+    "agents": [],
+    "models": [
+      "Classify",
+      "Extract",
+      "Toolcall",
+      "Summarize",
+      "Compress",
+      "scaledown/summarize",
+      "scaledown/extract"
+    ],
     "scenes": [
-      "chat"
+      "api"
     ],
     "barriers": [
       "need_key"
@@ -5089,28 +5088,40 @@
     "platform": "ScaleDown",
     "claim_guide": [
       {
-        "step": "打开入口",
-        "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：ScaleDown：https://scaledown.ai/。OpenRouter（ScaleDown）：https://openrouter.ai/scaledown",
-        "url": "https://scaledown.ai/"
+        "step": "核对官方定价与文档",
+        "detail": "定价页仍写 5000 万免费 token、之后 $0.05/百万、免绑卡。文档 Introduction 另有 “free for December” 一句，不要据此认定本月可以无限额免费用。",
+        "url": "https://www.scaledown.ai/pricing"
       },
       {
-        "step": "登录或注册",
-        "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
-        "url": "https://scaledown.ai/"
+        "step": "自助注册并创建 Key",
+        "detail": "打开 https://scaledown.ai/auth 登录或注册，在控制台创建 Key。官方现写自助、不必找销售。",
+        "url": "https://scaledown.ai/auth",
+        "note": "不要绑卡或开通企业档。"
       },
       {
-        "step": "领取额度或创建 API Key",
-        "detail": "新账号 / 每个 agent 送 5000 万免费 token（托管 API）。OpenRouter 上输出免费、输入按量计费。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+        "step": "按文档调用",
+        "detail": "Base URL 使用 https://api.scaledown.ai/v1。文档列出 Classify、Extract、Toolcall、Summarize、Compress。",
+        "url": "https://docs.scaledown.ai/quickstart"
       },
       {
-        "step": "建议的密钥设置",
-        "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
-      },
-      {
-        "step": "验证是否成功",
-        "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+        "step": "可选 OpenRouter 入口",
+        "detail": "本轮仍能在 OpenRouter 看到 scaledown/summarize 与 scaledown/extract，输入约 $0.04/百万、输出 $0。",
+        "url": "https://openrouter.ai/scaledown/summarize"
       }
-    ]
+    ],
+    "claim_steps": [
+      "打开 https://www.scaledown.ai/pricing 与 https://docs.scaledown.ai/introduction，确认定价页仍写 5000 万免费 token、免绑卡，以及文档中的 free for December 表述",
+      "在 https://scaledown.ai/auth 注册或登录，于控制台自助创建 API Key，不要去联系销售或开通企业档",
+      "按文档把 Base URL 设为 https://api.scaledown.ai/v1，调用 Classify / Extract / Toolcall / Summarize / Compress",
+      "也可在 OpenRouter 使用仍在架的 scaledown/summarize 或 scaledown/extract（输入按量、输出 $0）；不要假设 classify/compress 仍在 OpenRouter",
+      "不要为这份起步赠额去绑卡或升级；赠额用尽后是否开始按 $0.05 计费以控制台为准，用尽即停、不要打开自动充值"
+    ],
+    "category": "providers",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "官方写自助注册、起步赠额免绑卡，但登录/注册需要本人在场，本轮不能代填凭据。文档虽写 free for December，定价页仍列出 $0.05/百万，不要为此去绑卡或打开自动充值。",
+      "at": "2026-12-01T22:20:00+08:00"
+    }
   },
   {
     "id": "sarashina-free-beta-api-20261013",
@@ -9691,15 +9702,15 @@
   },
   {
     "id": "huawei-codearts-daily-10m-tokens-20261017",
-    "title": "华为云码道 CodeArts：每天 1000 万免费 Token，可用 DeepSeek V4.1 Flash / GLM-5.3-Flash",
+    "title": "已结束：华为云码道「每天 1000 万免费 Token」已不再是现行官方表述（自 11/28 起改为积分套餐）",
     "model": "deepseek-v4.1-flash、glm-5.3-flash、deepseek-v4-flash-0731、deepseek-v4-pro-0813",
     "type": "额度",
-    "deadline": null,
+    "deadline": "2026-11-28T00:00:00+08:00",
     "url": "https://x.com/mjjwiki/status/2110933659100606574",
-    "summary": "华为云码道（CodeArts）代码智能体限时福利：所有用户每天登录码道 IDE、VS Code / JetBrains 插件、桌面端、网页端或小程序后自动到账 1000 万 Token，当天 24:00 清零不累计，只能在码道里用这几款福利模型（deepseek-v4.1-flash、glm-5.3-flash、deepseek-v4-flash-0731、deepseek-v4-pro-0813），不能导出成 API Key 给第三方工具。注意：有第三方核验称码道计费已改为积分制，以客户端显示为准。仅限码道内福利模型；结束时间另行通知；原帖还提到报名华为开发者大赛·小红书 Skill 创新赛可领 200 元代金券。",
-    "source": "x.com/mjjwiki；官方规则见华为云码道活动说明页",
+    "summary": "据华为云码道官方「积分计费模式正式上线」页（更新 2026-12-01）核验：自 2026-11-28 00:00:00（北京）起，个人订阅升级为多档积分套餐，按请求实时扣积分，用尽不能继续调用。个人体验版套餐价 0 元，但套餐积分额度为 0。本轮打开的现行官方计费页、个人订阅页和每日签到页均不再使用「每天 1000 万免费 Token」这一表述。免费路径已改为活动福利积分（新用户 300、每日签到、学生认证等），见同期新条目。本轮未找到一份官方公告逐字写「每天 1000 万 Token 于某日下线」；若仍有未升级的 Token 套餐存量用户，权益以控制台为准。Token 套餐存量用户仍可按原价续费，或升级到积分套餐（官方写升级送 10000 积分、30 天有效，这是升级礼，不是纯新用户白嫖）。",
+    "source": "华为云码道官方积分计费说明 https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0028.html（更新 2026-12-01）",
     "collected_at": "2026-10-17T20:50:00+08:00",
-    "expired": false,
+    "expired": true,
     "source_post_id": "2110933659100606574",
     "product": "华为云码道 CodeArts",
     "post_time_bj": "2026-10-16T11:19:38+08:00",
@@ -15444,15 +15455,15 @@
   },
   {
     "id": "fireworks-muse-glimmer-30b-free-sft-nov30-20261022",
-    "title": "Fireworks：Meta Muse Glimmer 30B 免费 SFT 微调（至 11/30）",
+    "title": "已结束：Fireworks Meta Muse Glimmer 30B 免费 SFT 微调（至 11/30 PT）",
     "model": "Meta Muse Glimmer 30B",
     "type": "限时",
     "deadline": "2026-11-30T23:59:59-08:00",
     "url": "https://x.com/chahvivi/status/2113021286524076331",
-    "summary": "Fireworks 训练产品负责人发帖：作为「Free Weights Club」首期活动，Meta 开源的 Muse Glimmer 30B 在 Fireworks 上用 SFT 微调免费，到 11 月 30 日，无需信用卡。推理/部署费用另计；可走托管训练（上传样本由平台跑）、Serverless Training API 自写循环，或装训练 skill 让编程 Agent 代劳；注意只免训练费，部署推理另计。门槛：Muse Glimmer 30B 的 SFT 微调免费，至 11/30（时区未说明，按美西时间估），无需绑卡或信用卡。截止北京时间 2026-12-01 15:59。",
-    "source": "X @chahvivi（Fireworks 训练产品负责人）帖，另有多位用户帖佐证至 11 月底免费",
+    "summary": "据 Fireworks 官方 cookbook 本轮核验：Muse Glimmer 30B 的 LoRA SFT 免费优惠只覆盖在 2026-12-01T00:00:00-08:00（北京 12/01 16:00）之前启动的任务，该时刻已过；此后除非传入 --allow-paid，否则拒绝启动。定价页仍写 free through November 30、无需信用卡，但未改成延期，也未补 Ended。10/20 博客列表仍写 through December 7，与定价页/文档冲突，不能只凭博客把延期落实。免费范围仅限该模型的 LoRA SFT；RL、DPO、全参训练、部署及训练之外的推理不在免费范围内。已在截止前启动、仍在跑的任务是否继续免费，本轮未在该页看到补充说明。",
+    "source": "Fireworks 官方 cookbook https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer 与定价页（本轮 2026-12-01 21:00 核验）",
     "collected_at": "2026-10-22T05:50:00+08:00",
-    "expired": false,
+    "expired": true,
     "source_post_id": "2113021286524076331",
     "post_time_bj": "2026-10-22T05:35:07+08:00",
     "product": "Fireworks AI",
@@ -15663,13 +15674,13 @@
   },
   {
     "id": "xfyun-maas-1024-spark-x26-4b-free-api-20261022",
-    "title": "讯飞星辰 MaaS：Spark-X2.6-4B API 限时免费，1024 开发者节据称首页送 10 亿 tokens",
+    "title": "讯飞星辰 MaaS：Spark-X2.6-4B API 限时免费至北京 2026-12-31 10:00",
     "model": "Spark-X2.6-4B（另：Spark-X2.6 293B-A30B 限时 6 折）",
     "type": "限时",
-    "deadline": null,
+    "deadline": "2026-12-31T10:00:00+08:00",
     "url": "https://x.com/xiangxiang103/status/2113140173538205953",
-    "summary": "科大讯飞 10/22 在 1024 开发者节主论坛发布星火 X2.6（293B-A30B MoE，1M 上下文，主打代码和智能体）。官方星火 API 页写明端侧 Spark-X2.6-4B API 限时免费，大模型 Spark-X2.6 为限时 6 折、不是免费。端侧 4B 版 Spark-X2.6-4B 的 API「限时免费」；大模型 Spark-X2.6 限时 6 折（输入 0.9 元、输出 3.6 元/百万 tokens），不是免费。需注册讯飞开放平台/星辰 MaaS 创建 Key。X 帖称星辰 MaaS 平台首页可领 10 亿 tokens，但目前仅有帖子说法、官方页面未能核实，领取前以控制台为准；多位用户称需实名认证、免绑卡、有效期 31 天、只能用于讯飞自家模型。官方未公布截止时间。",
-    "source": "X @xiangxiang103 帖；官方 https://xinghuo.xfyun.cn/sparkapi 价格说明（10 亿 tokens 未经官方核实）",
+    "summary": "据讯飞星辰 MaaS 官方模型列表本轮核验：端侧 Spark-X2.6-4B 的 discountText 为「限时免费」，截止文案为「限时优惠截止：北京时间2026-12-31 10:00:00」。旗舰 Spark-X2.6 同期文案是「限时6折」，不是免费。列表接口未返回 4B 的输入/输出单价或速率限制，本站不以第三方 0 元报价补数字。须注册讯飞开放平台/星辰 MaaS 并开通对应模型；多位用户称需实名认证，官方列表未写死，以控制台为准。同列表里 Spark-X2.6-1.7B 与 Spark-X2.5-4B 也标限时免费且同一截止，已另开条目，不并进本条。X 帖曾称首页可领 10 亿 tokens，官方页面此前未能核实，不能当成已可领。",
+    "source": "讯飞星辰 MaaS 官方站点 https://maas.xfyun.cn/ 与官方模型列表接口（本轮 2026-12-01 21:00 核验）",
     "collected_at": "2026-10-22T13:50:00+08:00",
     "expired": false,
     "source_post_id": "2113140173538205953",
@@ -28849,15 +28860,15 @@
   },
   {
     "id": "hiapi-black-friday-deepseek-v41-flash-10m-daily-20261111",
-    "title": "HiAPI 黑五：11/24–11/30 每天免费 1000 万 DeepSeek V4.1 Flash Token（需至少充值过一次）",
+    "title": "已结束：HiAPI 黑五每天 1000 万 DeepSeek V4.1 Flash Token（窗口至北京 12/01 15:59）",
     "platform": "HiAPI",
     "product": "HiAPI",
     "model": "DeepSeek V4.1 Flash（deepseek-v4.1-flash）",
     "type": "限时",
     "deadline": "2026-12-01T15:59:00+08:00",
     "url": "https://hiapi.ai/en/blog/free-deepseek-api-black-friday-2026",
-    "source": "hiapi.ai 官方博客（2026-11-10，中英文版）",
-    "summary": "据 hiapi.ai 官方博客：HiAPI 黑五活动在太平洋时间 11 月 24 日 00:00 至 11 月 30 日 23:59，凡至少成功充值过一次（金额不限）的账号，每天可免费用 1000 万 DeepSeek V4.1 Flash Token，每天 00:00 PT 重置、不结转。每账号每天 10M tokens（DeepSeek V4.1 Flash），00:00 PT 重置，当天未用不结转；活动时间北京 11/24 16:00 – 12/01 15:59；base；无需优惠码、无需排队；OpenAI 兼容接口。限额：10 RPM、2 并发；限 10 次/分钟、并发 2。截止北京时间 2026-12-01 15:59。",
+    "source": "HiAPI 官方活动页 https://hiapi.ai/zh/promotions/black-friday-2026 与英文页（本轮 2026-12-01 21:00 核验）",
+    "summary": "据 HiAPI 中英文官方活动页本轮核验：黑五活动已结束，标题现标「（已结束）」/「(Ended)」，并写看看正在进行的活动。官方窗口为北京时间 11 月 24 日 16:00 至 12 月 1 日 15:59（对应 Nov 24–30 PT）。此前凡至少成功充值过一次的账号，每天可免费用 1000 万 DeepSeek V4.1 Flash Token，每天 00:00 PT 重置、不结转。每天 1000 万 Token 与充值加赠已随活动结束。消费返还官方写 12 月 3 日发到余额，这是已结束活动的兑付，不是新优惠。不要为已结束的免费档再去充值。",
     "claim_steps": [
       "在 hiapi.ai 注册账号并创建 API Key",
       "活动开始前完成一次任意金额充值（这是领取门槛）",
@@ -28911,7 +28922,7 @@
       "deposit_hold"
     ],
     "collected_at": "2026-11-11T05:05:00+08:00",
-    "expired": false,
+    "expired": true,
     "auto_claim": {
       "status": "needs_user",
       "note": "需要先在 HiAPI 充值过一次才能参加黑五免费额度，不花钱所以没领；活动北京 11/24 16:00 开始",
@@ -29722,15 +29733,15 @@
   },
   {
     "id": "hetzner-experiments-inference-api-free-20261111",
-    "title": "Hetzner Experiments：实验性开源模型推理 API 实验期免费（OpenAI 兼容，欧盟机房）",
+    "title": "Hetzner Inference API：正式产品于 2026-12-01 上线，官方 FAQ 写无免费试用；实验档文档仍写免费至 12/8",
     "platform": "Hetzner",
     "product": "Hetzner Experiments Inference API",
     "model": "Qwen/Qwen3.6-35B-A3B-FP8 等开源模型",
     "type": "API",
     "deadline": "2026-12-08T23:59:59+01:00",
     "url": "https://experiments.hetzner.com/docs/inference",
-    "source": "Hetzner 官方社区教程 community.hetzner.com/tutorials/opencode-with-hetzner-inference-api-systemd-sandbox（作者 Hetzner Online，2026-07-15）；社区工具包 github.com/stdevMac/hetzner-inference README（称 free while experimental）；觉醒AI知识库 jxxy.net 2026-11-09 报道",
-    "summary": "据 Hetzner 官方实验文档（本轮 2026-11-30 核验 https://docs.hetzner.com/general/company-and-policy/experiments/inference/）：This Experiment will end on 8 December 2026；FAQ 写明只要仍处于 experimental status 就免费，状态变化会提前邮件通知。当前文档列出的模型包括 Qwen/Qwen3.6-35B-A3B-FP8 与 Qwen3.8-27B，上下文 262,144，支持文本和图像；官方 Base URL 为 https://inference.hetzner.com/v1。官方限额为每个 API key 每 60 秒输入 4M / 输出 100k tokens，另每 60 秒最多 10 次请求，超限返回 429。文档写无保证可用性和备份。此前 2026-11-04 邮件（2026-11-11 核验）称实验版不再发放新 Token、旧 Base URL 于 11/10 停用，并计划 12/8 结束实验后转正式付费产品，因此本条仍标过期：新用户已无法领取，不是本轮重新开放。",
+    "source": "Hetzner 官方产品页 https://www.hetzner.com/ai/inference-api/ 、2026-12-01 官方博客、产品 FAQ 与实验档文档；Hacker News 50712416",
+    "summary": "据 Hetzner 官方产品页、2026-12-01 官方博客与 FAQ 核验：8 月的免费推理实验已做成正式产品 Hetzner Inference API，于 2026-12-01 上线。官方 FAQ 原文写 “Is there a free trial? No.”，并建议为测试单独创建 Inference Token、设约 €1 的 spending cap。首发模型为 GLM 5.3、GLM 5.3 Flash、Kolibri 1、BGE M3；欧洲机房、按实际用量计费、无基础费用，兼容 OpenAI 与 Anthropic，base URL 为 https://inference.hetzner.com/v1。BGE M3 输出标为 free 是嵌入模型的计价方式，不是聊天模型免费。与此同时，实验档文档仍写 This Experiment will end on 8 December 2026，以及只要仍处于 experimental status 就免费、状态变化会提前邮件通知；实验档示例模型仍是 Qwen3.6-35B-A3B-FP8 与 Qwen3.8-27B，与正式产品名单不同。两套文档目前并立。本轮未登录控制台，不能断言旧实验 token 此刻是否仍免费用，也不要把「正式产品无试用」自动理解成实验档已提前关闭。不要为验证免费去创建付费资源或调高消费上限。",
     "claim_steps": [
       "用 Hetzner 账号登录 experiments.hetzner.com",
       "左侧 APPS 选 Inference，点 Create API Token",
@@ -35322,15 +35333,15 @@
   },
   {
     "id": "devin-swe2-free-selfserve-desktop-cli-nov30-20261113",
-    "title": "Devin Desktop / CLI：SWE-2 自助套餐免费用到 11/30 太平洋时间",
+    "title": "已结束：Devin Desktop / CLI 的 SWE-2 自助套餐免费期已过（至 11/30 太平洋时间）",
     "platform": "Devin（Cognition）",
     "product": "Devin Desktop / Devin CLI",
     "model": "SWE-2",
     "type": "限免",
     "deadline": "2026-11-30T23:59:59-08:00",
     "url": "https://docs.devin.ai/desktop/models",
-    "source": "Devin 官方模型文档 https://docs.devin.ai/desktop/models（2026-11-30 核验）",
-    "summary": "据 Devin 官方模型文档（本轮 2026-11-30 核验）：Cognition 自研编码模型 SWE-2 在自助套餐（文档写 self-serve plans；本站既有条目按 Pro / Max / Teams 理解）的 Devin Desktop 和 Devin CLI 里免费使用到 2026 年 11 月 30 日（太平洋时间），不含 Devin 云端会话。官方未写具体钟点，本站按太平洋时间当日 23:59 记录，请以客户端模型选择器为准。12 月 1 日至 12 月 31 日（太平洋时间）为折扣价：输入 $0.50、输出 $2.50、缓存读取 $0.05 每百万 token；之后恢复标价输入 $3、输出 $15、缓存读取 $0.30 每百万 token。这一项不是免费档专属权益；免费版用户可用的是另一条 SWE-2 Flash（Medium 档）。本条也不包含后出的 SWE-2.1 限免。产品内权益，不提供 API Key。",
+    "source": "Devin 官方模型文档 https://docs.devin.ai/desktop/models（本轮 2026-12-01 21:00 核验）",
+    "summary": "据 Devin 官方模型文档本轮核验：Cognition 自研编码模型 SWE-2 在自助套餐（Pro / Max / Teams）的 Devin Desktop 和 Devin CLI 里免费使用到 2026 年 11 月 30 日（太平洋时间），不含 Devin 云端会话。该窗口已过。文档写明 12 月 1 日至 12 月 31 日（太平洋时间）为折扣价：输入 $0.50、输出 $2.50、缓存读取 $0.05 每百万 token；之后恢复标价。这不是新的免费档。免费版用户可用的是另一条仍有效的 SWE-2 Flash（至 12/4 18:00 UTC）以及 SWE-2.1 限免（至 12/8 太平洋时间，不含 Ultrafast 与云端会话）。产品内权益，不提供 API Key。",
     "claim_steps": [
       "下载并登录 Devin Desktop 或安装 Devin CLI（需 Pro、Max 或 Teams 自助套餐）",
       "在模型选择器里选 SWE-2（Medium / High / Max 任一档）",
@@ -35380,7 +35391,7 @@
     ],
     "category": "agents",
     "collected_at": "2026-11-13T00:40:00+08:00",
-    "expired": false,
+    "expired": true,
     "auto_claim": {
       "status": "needs_user",
       "note": "桌面客户端/CLI 内权益，且需 Pro/Max/Teams 付费自助套餐，没有 API Key 可建；如你已有付费套餐，本人在 Devin Desktop 或 CLI 里选 SWE-2 即可。",
@@ -43373,15 +43384,15 @@
   },
   {
     "id": "siliconflow-xing41-preview-limited-free-20261129",
-    "title": "硅基流动：XingChenAGI/Xing4.1-Preview 官方模型页现标免费（输入/输出/缓存均为 ¥0；截止未公布）",
+    "title": "硅基流动：XingChenAGI/Xing4.1-Preview 限时免费至 12/15（12/16–12/20 为 2 折）",
     "platform": "硅基流动",
     "product": "硅基流动 API",
     "model": "XingChenAGI/Xing4.1-Preview",
     "type": "限免",
-    "deadline": "",
+    "deadline": "2026-12-15T23:59:59+08:00",
     "url": "https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview",
-    "source": "硅基流动官方模型页 https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview（本轮核验）",
-    "summary": "据硅基流动官方模型页本轮核验：天翼 AI 的 Xing4.1-Preview（模型 ID XingChenAGI/Xing4.1-Preview，MoE 总参 285B / 激活 17B，上下文 1,048,576 tokens，页面标注发布日期 2026-11-27）在线推理价格表将输入、输出和缓存命中均标为「免费 / M Tokens」。社区扫描时还看到「New | 限时免费」标签；本轮网页正文摘录里价格为免费，但官方未写出免费期截止日，也未写每人总量或是否必须实名、绑卡、预充值。模型页同时留有「按实际使用量计费」「按实际用量付费」等通用说明，免费期结束后可能恢复计费，不能把第三方传闻的结束日期当作官方截止。这与已收录的 TokenPlus 免费线路 teleai/xing4.1-preview:free 不是同一入口，也不同于硅基流动站内其他长期「免费」模型或 16 元实名券。调用需硅基流动账号和 API Key。国内平台常见实名要求，该模型页未写死，以控制台为准。",
+    "source": "硅基流动官方新闻 https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91 与模型页（本轮 2026-12-01 21:00 核验）",
+    "summary": "据硅基流动官方新闻中心 2026-12-01 稿核验：即日起至 12 月 15 日，可在硅基流动平台免费调用 Xing4.1-Preview（模型 ID XingChenAGI/Xing4.1-Preview，MoE 总参 285B / 激活 17B，上下文 1,048,576 tokens）；12 月 16 日至 12 月 20 日改为限时 2 折。本轮模型页仍将输入、输出和缓存命中标为「免费 / M Tokens」，并可见「New | 限时免费」。官方新闻未印 12/15、12/20 的具体钟点和时区，本站按北京日期理解，截止先记为 2026-12-15 23:59 北京，2 折期至 12/20；2 折的基准价本轮模型页未列出。模型页仍有「按实际使用量计费」等通用说明，免费期或折扣期结束后可能恢复计费。国内平台常见实名要求，该页未写死，以控制台为准。不要为这次限免去绑卡或预充值。这与 TokenPlus 的 teleai/xing4.1-preview:free 不是同一入口。",
     "claim_steps": [
       "打开 https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview，确认价格表仍为免费，并记下模型 ID XingChenAGI/Xing4.1-Preview",
       "登录或注册 https://cloud.siliconflow.cn/ 的硅基流动控制台；若控制台要求中国大陆手机号或实名，请本人完成，不要为这次调用去绑卡或充值",
@@ -44962,15 +44973,15 @@
   },
   {
     "id": "coderouter-tokenwatt-qwen-free-dec6-20261201",
-    "title": "CodeRouter × TokenWatt：Qwen3.8-27B / Qwen3.6 / pi LoRA 限时免费至 2026-12-07 00:00 UTC",
+    "title": "CodeRouter × TokenWatt：Qwen3.8-27B / Qwen3.6 / pi LoRA 限时免费延至 2027-01-05（1/6 00:00 UTC）；12/7 起每天 100 次",
     "platform": "CodeRouter / TokenWatt",
     "product": "TokenWatt",
     "model": "tokenwatt-qwen3.8-27b / tokenwatt-qwen3.6-35b-a3b / tokenwatt-qwen3.8-27b-pi",
     "type": "限时免费",
-    "deadline": "2026-12-07T00:00:00Z",
+    "deadline": "2027-01-06T00:00:00Z",
     "url": "https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code",
-    "source": "www.coderouter.io 官方博文与 changelog",
-    "summary": "据 CodeRouter 官方博文和 changelog：同一团队的 TokenWatt 在自有 GPU 上提供三款开源模型，点名调用在截止前不从余额或试用额度扣费。模型为 tokenwatt-qwen3.8-27b（Qwen3.8-27B FP8，262K）、tokenwatt-qwen3.6-35b-a3b（Qwen3.6-35B-A3B FP8，262K）和 tokenwatt-qwen3.8-27b-pi（harness-hub 的 Apache-2.0 pi LoRA）。每账户每个 UTC 日最多 300 次请求、同时 2 路，超出或 GPU 繁忙会 429。智能路由 auto 不会选用这些模型，必须点名。有 CodeRouter 账号即可，changelog 写明含免费试用档；自 11/20 起新账号试用须一次人机验证，自 11/21 起同一收件箱（含 Gmail 加点、+tag）只给一次试用。官方免费文案未要求绑卡；changelog 另提到付费侧有自动充值，不要打开自动充值。截止以 changelog 为准：2026-12-07 00:00 UTC（北京时间 12/07 08:00）之前为 $0；博文标题写 until December 6, 2026 (UTC)，以 changelog 时刻为准。之后按 TokenWatt 标价计费。批量注册用过的邮箱域名可能不给试用。这是官网仍在展示、库存此前未收的活动，不是今早才首发。",
+    "source": "CodeRouter 官方博文 https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code（本轮 2026-12-01 21:00 核验，文中含 Update, December 1, 2026）",
+    "summary": "据 CodeRouter 官方博文 2026-12-01 更新核验：tokenwatt-qwen3.8-27b、tokenwatt-qwen3.6-35b-a3b、tokenwatt-qwen3.8-27b-pi 三款模型再免 30 天，至 2027 年 1 月 5 日（2027-01-06 00:00 UTC，北京时间 1 月 6 日 08:00）。原文写从 12 月 7 日起限额改为每账号每天 100 次请求、同时 1 路；Direct 模式若已预存余额，超出当天 100 次免费的请求会按标价计费，而不再只返回 429。点名调用在免费期内不从余额或试用额度扣费；智能路由 auto 不会选用这些模型，必须点名。有 CodeRouter 账号即可，changelog 写明含免费试用档。官方免费文案未要求绑卡。同页后段仍残留 “Until December 6, 2026 (UTC)” 以及 Limits 节每天 300 次、并发 2，与 12/01 更新段并存；按更新段文意，原窗口与原限额维持到 12/7 00:00 UTC，之后进入延期并改用每天 100 次、并发 1。changelog 另提到付费侧有自动充值，不要打开自动充值。自 11/20 起新账号试用须一次人机验证，自 11/21 起同一收件箱只给一次试用。",
     "claim_steps": [
       "打开 https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code 和 https://www.coderouter.io/changelog 核对仍在免费期内",
       "注册或登录 CodeRouter，完成新人机验证（若出现）后进入控制台创建 API Key",
@@ -45033,15 +45044,15 @@
   },
   {
     "id": "openkodo-dsv41-flash-eco-free-dec3-20261201",
-    "title": "OpenKodo：已有 Go/Pro 订阅可免费调用 DeepSeek V4.1 Flash Eco 至 12/3 23:59（曼谷）",
+    "title": "OpenKodo：已有 Go/Pro 订阅可免费调用 DeepSeek V4.1 Flash Eco 至 12/3 23:59（曼谷）；官方 12/1 下午称暂时不可用",
     "platform": "OpenKodo",
     "product": "OpenKodo",
     "model": "DeepSeek V4.1 Flash Eco",
     "type": "限时免费",
     "deadline": "2026-12-03T23:59:00+07:00",
     "url": "https://openkodo.dev/free",
-    "source": "openkodo.dev 官方活动页",
-    "summary": "据 OpenKodo 官方活动页：已有 Go 或 Pro 订阅（月付或年付）的用户，可在 2026-11-26 至 2026-12-03 23:59（曼谷时间，UTC+7）免费调用 DeepSeek V4.1 Flash Eco，不从套餐额度扣费。公平使用为每 5 小时 500 次请求或 1000 万 tokens；文案同时写该模型不限量且不占用套餐窗口。这不是新用户免费用，也不是免订阅。官方本页未写免绑卡；不要为这次限免新开或升级付费订阅。仅该模型在活动期内不扣积分，其他模型规则不变。本页未给出 API 中的准确模型 id、base_url 或建 key 路径。",
+    "source": "openkodo.dev 官方活动页；另据 X 上的报道 @OpenKodo 官方账号（本轮 2026-12-01 21:00 核验）",
+    "summary": "据 OpenKodo 官方活动页：已有 Go 或 Pro 订阅（月付或年付）的用户，可在 2026-11-26 至 2026-12-03 23:59（曼谷时间，UTC+7）免费调用 DeepSeek V4.1 Flash Eco，不从套餐额度扣费。公平使用为每 5 小时 500 次请求或 1000 万 tokens。这不是新用户免费用，也不是免订阅；不要为这次限免新开或升级付费订阅。据 X 上的报道，官方账号 @OpenKodo 于北京时间 2026-12-01 15:30 再次宣布 DeepSeek V4.1 Flash Eco temporarily unavailable，15:39 称不得不暂停；本轮将该账号看到当晚 20:42 的官方帖全部核对，没有发现宣布已经恢复的新正文。活动页截止日在本轮官方帖中未见改口。仅该模型在活动期内不扣积分，其他模型规则不变。本页未给出 API 中的准确模型 id、base_url 或建 key 路径。",
     "claim_steps": [
       "打开 https://openkodo.dev/free 确认仍在活动期内，且你已有 Go 或 Pro 订阅",
       "不要为了这次限免去新开或升级付费订阅",
@@ -45575,5 +45586,743 @@
     },
     "expired": false,
     "collected_at": "2026-12-01T15:17:38+08:00"
+  },
+  {
+    "id": "meganova-artemis-skyfall-preview-free-dec2-20261201",
+    "title": "MegaNova：Artemis 31B v1.2 / Skyfall 31B v4.2 限时免费预览至 2026-12-02（UTC）；仅 Tier 2+ 每日额度",
+    "platform": "MegaNova AI",
+    "product": "MegaNova 免费预览",
+    "model": "TheDrummer/Artemis-31B-v1.2 / TheDrummer/Skyfall-31B-v4.2",
+    "type": "限时免费",
+    "deadline": "2026-12-02T23:59:59Z",
+    "url": "https://blog.meganova.ai/free-quota-reminder-artemis-31b-v1-2-skyfall-31b-v4-2-preview/",
+    "source": "MegaNova 官方博客 2026-12-01 提醒文与 2026-11-26 感恩节博文，以及档位页 https://docs.meganova.ai/tiers（本轮核验）",
+    "summary": "据 MegaNova 官方博客本轮核验：TheDrummer 的角色扮演微调模型 Artemis 31B v1.2 与 Skyfall 31B v4.2（均为 64K 上下文）正在免费预览，将于 2026-12-02（UTC）结束。官方两篇博文都只写 December 2, 2026 (UTC)，没有印 00:00 或 23:59 的精确时刻，本站按当天 UTC 结束理解。预览期内 Tier 2 每天 50 次免费请求，Tier 3 及以上每天 100 次；官方未写 Tier 1 可领该预览额度。档位页写 Tier 1 免费注册、免绑卡，但 Tier 2 须 $1 deposit 解锁，Tier 3/4 须已消费 $10/$100。不能写成免绑卡即可领这份预览。12/01 提醒文有一处把 Skyfall 写成 v1.2，11/26 博文与同页另一处均为 v4.2。首次宣布在 11/26，本轮 12/01 官方仍在提醒。结束后的单价本轮打开的档位页未单列。与已收录的 MegaNova Tier 1 通用免费档不是同一权益。",
+    "claim_steps": [
+      "打开 https://blog.meganova.ai/free-quota-reminder-artemis-31b-v1-2-skyfall-31b-v4-2-preview/ 与 https://docs.meganova.ai/tiers，确认预览仍在、且你的档位至少是 Tier 2",
+      "不要为领这份预览去付 $1 押金或升级档位，除非你本人决定承担该费用",
+      "若已是 Tier 2+，在控制台或 API 调用 TheDrummer/Artemis-31B-v1.2 与 TheDrummer/Skyfall-31B-v4.2",
+      "Base URL 以官方文档为准（已有条目所用地址为 https://api.meganova.ai/v1）"
+    ],
+    "claim_guide": [
+      {
+        "step": "核对官方提醒与档位",
+        "detail": "阅读 12/01 提醒博文和档位页，确认截止仍写 December 2, 2026 (UTC)，以及预览额度只给 Tier 2+。",
+        "url": "https://blog.meganova.ai/free-quota-reminder-artemis-31b-v1-2-skyfall-31b-v4-2-preview/"
+      },
+      {
+        "step": "确认当前档位",
+        "detail": "在 MegaNova 控制台查看自己是不是 Tier 2 或更高。Tier 1 官方写免绑卡，但不能按官方数字领取该预览。",
+        "url": "https://docs.meganova.ai/tiers",
+        "note": "不要为这次预览去付 $1 押金，除非你本人决定。"
+      },
+      {
+        "step": "调用模型",
+        "detail": "在控制台或 API 使用模型名 TheDrummer/Artemis-31B-v1.2 与 TheDrummer/Skyfall-31B-v4.2。",
+        "note": "12/01 文有一处 Skyfall 写成 v1.2，请以 v4.2 为准。"
+      },
+      {
+        "step": "注意每日限额",
+        "detail": "Tier 2 每天 50 次，Tier 3+ 每天 100 次。不要打开付费升级来突破限额。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "MegaNova AI",
+        "action_url": "https://docs.meganova.ai/tiers"
+      }
+    ],
+    "agents": [],
+    "models": [
+      "TheDrummer/Artemis-31B-v1.2",
+      "TheDrummer/Skyfall-31B-v4.2"
+    ],
+    "scenes": [
+      "api"
+    ],
+    "barriers": [
+      "need_account",
+      "deposit_hold"
+    ],
+    "category": "providers",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "该预览只给 Tier 2 及以上，官方写 Tier 2 须 $1 押金。按零费用门槛不能代为付押金或升级档位。你已有 MegaNova 账号的话，可先在控制台确认当前档位；若仍是 Tier 1，请本人决定是否付押金。",
+      "at": "2026-12-01T21:12:20+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T21:12:20+08:00"
+  },
+  {
+    "id": "huawei-codearts-points-welfare-dec31-20261201",
+    "title": "华为云码道：积分制下新用户 300 积分、每日签到 50/100/150 积分、学生认证 4000 积分（至 12/31）",
+    "platform": "华为云码道",
+    "product": "华为云码道 CodeArts Agent",
+    "model": "码道内置模型（智速模式、Kimi-K3.1-Pro、GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017 等）",
+    "type": "活动积分",
+    "deadline": "2026-12-31T23:59:59+08:00",
+    "url": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html",
+    "source": "华为云码道官方个人订阅页、每日签到活动页与积分计费说明（本轮 2026-12-01 21:00 核验，计费说明更新 2026-12-01）",
+    "summary": "据华为云码道官方「个人订阅」页（更新 2026-11-28）与「积分计费模式正式上线」页（更新 2026-12-01）核验：个人体验版套餐价 0 元，但套餐积分额度为 0，免费调用主要靠活动福利积分。这是产品内代码智能体的积分类额度，不是开放平台通用 API token 包，也不能导出成第三方 Key。新用户注册送 300 积分，发放起 30 天有效，领取窗至 2026-12-31 00:00（北京）；学生认证送 4000 积分，发放起 90 天有效，领取窗同样至 2026-12-31 00:00（北京）。每日签到：体验版/轻享版 50 积分、畅享版/优享版 100 积分、尊享版 150 积分，当日领取当日有效，活动至 2026-12-31 23:59:59（北京）。须已升级到积分计费个人版才能参与每日签到。本轮打开的三份官方页未要求为领取福利积分先绑信用卡；华为云账号或实名要求未在这三页写死，以控制台为准。体验版积分用尽后不能买积分包，不能继续发起请求，除非变更到付费档。从 Token 套餐升级到积分套餐自动得 10000 积分是升级礼，不是纯新用户白嫖，不要为此升级付费套餐。积分与 token 的换算按模型消耗系数，本轮未折成具体 token 数。",
+    "claim_steps": [
+      "打开 https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html 与 https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html 确认活动仍在领取窗内",
+      "登录华为云码道个人版，并确认已切换到积分计费模式",
+      "新用户积分与学生认证按个人订阅页说明领取；每日签到在码道 IDE/插件右上角「限时福利」→「每日领取」，或网页/桌面/控制台头像 →「活动福利」→「每日领取」",
+      "不要为领取积分去开通付费档或购买积分包"
+    ],
+    "claim_guide": [
+      {
+        "step": "阅读官方说明",
+        "detail": "确认新用户 300、学生 4000 的领取窗是 2026-12-31 00:00 北京，每日签到是 2026-12-31 23:59:59 北京，不要混用。",
+        "url": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html"
+      },
+      {
+        "step": "登录码道个人版",
+        "detail": "使用已有华为云账号登录码道。若控制台要求实名或手机号，请本人完成，不要绑信用卡。",
+        "note": "须已升级到积分计费模式才能参与每日签到。"
+      },
+      {
+        "step": "领取新用户或学生积分",
+        "detail": "按「个人订阅」页列出的入口领取。学生 4000 积分需完成学生认证，不要伪造资格。",
+        "url": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html"
+      },
+      {
+        "step": "每日签到",
+        "detail": "在码道 IDE 或插件右上角点「限时福利」→「每日领取」；网页/桌面/控制台则是头像 →「活动福利」→「每日领取」。当日积分当日有效。",
+        "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+      },
+      {
+        "step": "只在码道内使用",
+        "detail": "这些积分只能在码道里调用内置模型，不能导出成通用 API Key。",
+        "note": "体验版积分用尽后不要为续用去开通付费档。"
+      }
+    ],
+    "providers": [],
+    "agents": [
+      {
+        "name": "华为云码道",
+        "action_url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+      }
+    ],
+    "models": [
+      "智速模式",
+      "Kimi-K3.1-Pro",
+      "GLM-5.3-Flash",
+      "DeepSeek-V4.1-Flash-1017"
+    ],
+    "scenes": [
+      "coding-agent",
+      "ide"
+    ],
+    "barriers": [
+      "need_client",
+      "realname_uncertain"
+    ],
+    "category": "agents",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "这是码道产品内积分，须登录华为云并可能完成实名或学生认证；本轮定时任务不能安全代填凭据，未代领取。不要为此开通付费档。",
+      "at": "2026-12-01T21:12:20+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T21:12:20+08:00"
+  },
+  {
+    "id": "xfyun-maas-spark-x26-17b-x25-4b-free-dec31-20261201",
+    "title": "讯飞星辰 MaaS：Spark-X2.6-1.7B 与 Spark-X2.5-4B 限时免费至北京 2026-12-31 10:00",
+    "platform": "讯飞星辰 MaaS",
+    "product": "讯飞星辰 MaaS",
+    "model": "spark-x2.6-1.7b / spark-x2.5-4b",
+    "type": "限时免费",
+    "deadline": "2026-12-31T10:00:00+08:00",
+    "url": "https://maas.xfyun.cn/",
+    "source": "讯飞星辰 MaaS 官方站点与官方模型列表接口 https://maas.xfyun.cn/api/v1/gpt-finetune/model/base/list-v2（本轮 2026-12-01 21:00 核验）",
+    "summary": "据讯飞星辰 MaaS 官方模型列表本轮核验：Spark-X2.6-1.7B（spark-x2.6-1.7b）与 Spark-X2.5-4B（spark-x2.5-4b）的 discountText 均为「限时免费」，截止文案为「限时优惠截止：北京时间2026-12-31 10:00:00」。同列表里 Spark-X2.6-4B 也是限时免费、同一截止，已在既有条目中更新，不并进本条。旗舰 Spark-X2.6 同期文案是「限时6折」，是付费折扣，不在本条范围内。官方列表未给出这两款模型的请求次数、token 上限或输入/输出单价，本站不以第三方 0 元报价补数字。须在讯飞星辰 MaaS 开通对应模型服务；是否还要先创建 API Key 或实名，本轮未登录控制台，以控制台为准。本轮打开的列表接口与开放平台年终钜惠页未写调用这两款限免模型必须先绑卡；年终钜惠本身是付费套餐折扣，与本条不是同一活动。官方未说明截止后是恢复标价还是下架限免标签。",
+    "claim_steps": [
+      "打开 https://maas.xfyun.cn/ 确认 Spark-X2.6-1.7B 与 Spark-X2.5-4B 仍标「限时免费」且截止未过",
+      "登录或注册讯飞星辰 MaaS，开通这两款模型；若要求实名或手机号，请本人完成，不要绑卡",
+      "在控制台创建 API Key，调用模型名 spark-x2.6-1.7b 与 spark-x2.5-4b",
+      "不要去买年终钜惠付费套餐来「解锁」这两款限免模型"
+    ],
+    "claim_guide": [
+      {
+        "step": "打开官方模型页",
+        "detail": "在星辰 MaaS 首页或模型列表里确认这两款仍写限时免费，截止为北京 2026-12-31 10:00:00。",
+        "url": "https://maas.xfyun.cn/"
+      },
+      {
+        "step": "登录并开通模型",
+        "detail": "使用讯飞开放平台/星辰 MaaS 账号开通 Spark-X2.6-1.7B 与 Spark-X2.5-4B。若弹出实名或手机号验证，请本人完成。",
+        "note": "不要绑卡，也不要购买年终钜惠套餐。"
+      },
+      {
+        "step": "创建 API Key",
+        "detail": "在控制台创建 Key。能设额度上限就设较低上限，能设过期就设约 7 天。密钥不要发到聊天或网页里。"
+      },
+      {
+        "step": "按模型名调用",
+        "detail": "使用官方控制台给出的调用地址，模型名分别为 spark-x2.6-1.7b 与 spark-x2.5-4b。",
+        "note": "官方列表未公布速率或单价，若出现计费或要加卡，立即停止。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "讯飞星辰 MaaS",
+        "action_url": "https://maas.xfyun.cn/"
+      }
+    ],
+    "agents": [],
+    "models": [
+      "spark-x2.6-1.7b",
+      "spark-x2.5-4b"
+    ],
+    "scenes": [
+      "api"
+    ],
+    "barriers": [
+      "need_key",
+      "realname_uncertain"
+    ],
+    "category": "providers",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "国内讯飞平台常见手机号和实名要求，本轮未登录控制台，不能安全代填凭据，未代开通或建 key。不要购买付费套餐。",
+      "at": "2026-12-01T21:12:20+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T21:12:20+08:00"
+  },
+  {
+    "id": "vmodel-10usd-signup-credit-no-card-20261201",
+    "title": "VModel：新用户注册送 $10 免费额度，官方写免绑卡（图/视频/文本模型通用）",
+    "platform": "VModel",
+    "product": "VModel API",
+    "model": "官方写 all models（image, video, text 等）",
+    "type": "注册赠金",
+    "deadline": null,
+    "url": "https://vmodel.ai/docs/api/pricing.html",
+    "source": "VModel 官方 Pricing & Billing 文档 https://vmodel.ai/docs/api/pricing.html（本轮 2026-12-01 21:00 核验）",
+    "summary": "据 VModel 官方定价文档本轮核验：新用户注册即获 $10 free credit，官方写 No credit card required，并写 Valid for all models (image, video, text, etc.)，网页与 API 统一计费。用尽后服务暂停，须在控制台手动充值才能继续。文档下文写 Manual top-ups via account dashboard after free credits expire，说明赠金会过期，但未写出天数。这是官网仍在展示的长期注册赠金，不是 12/01 才新宣布的限时活动。本轮未逐一核对模型目录，也未注册领取。不要打开自动充值或订阅。",
+    "claim_steps": [
+      "打开 https://vmodel.ai/docs/api/pricing.html 确认仍写新用户 $10、免绑卡、用尽即停",
+      "在 https://vmodel.ai/ 注册账号（优先用 Google 登录，否则用邮箱）",
+      "在控制台查看 $10 是否到账，再创建 API Key；能设额度上限就设较低上限",
+      "若注册或建 key 时弹出绑卡、自动充值或订阅，立即停止"
+    ],
+    "claim_guide": [
+      {
+        "step": "核对官方定价页",
+        "detail": "确认仍写 $10 free credit for new users、No credit card required，以及用尽后服务暂停、须手动充值。",
+        "url": "https://vmodel.ai/docs/api/pricing.html"
+      },
+      {
+        "step": "注册账号",
+        "detail": "打开 https://vmodel.ai/ 注册。优先使用 Google 登录；不支持再用邮箱。不要勾选营销订阅。",
+        "url": "https://vmodel.ai/"
+      },
+      {
+        "step": "确认赠金到账",
+        "detail": "在账户或账单页查看是否显示 $10 免费额度。官方未写有效天数，到账后尽快在过期前使用。"
+      },
+      {
+        "step": "创建 API Key",
+        "detail": "在控制台创建 Key。能设额度上限就设较低上限，能设过期就设约 7 天。密钥不要发到聊天或网页里。",
+        "note": "若出现绑卡、自动充值或订阅，立即停止。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "VModel",
+        "action_url": "https://vmodel.ai/docs/api/pricing.html"
+      }
+    ],
+    "agents": [],
+    "models": [],
+    "scenes": [
+      "api"
+    ],
+    "barriers": [
+      "need_signup",
+      "need_key"
+    ],
+    "category": "providers",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "官方写免绑卡、用尽即停，但注册或 Google 登录需要本人在场，本轮不能安全代填凭据，未代注册。赠金有效天数官网未写清。不要打开自动充值。",
+      "at": "2026-12-01T21:12:20+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T21:12:20+08:00"
+  },
+  {
+    "id": "hiapi-signup-bonus-200-credits-20261201",
+    "title": "HiAPI：新用户注册自动送 200 credits，官方写不过期、不必兑换码（展示窗写到 2035-01-01）",
+    "platform": "HiAPI",
+    "product": "HiAPI",
+    "model": "官方写可用于 API、Playground 与生图，未在该页列出模型清单",
+    "type": "注册赠金",
+    "deadline": "2035-01-01T00:00:00+08:00",
+    "url": "https://hiapi.ai/en/promotions/signup-bonus-200",
+    "source": "HiAPI 官方活动页 https://hiapi.ai/en/promotions/signup-bonus-200 与中文页、促销总目录（本轮 2026-12-01 21:00 核验）",
+    "summary": "据 HiAPI 中英文官方活动页本轮核验：新用户注册时自动获得 200 credits，不必兑换码，可用于 API 调用、Playground 试模型和生图。官方写 credits remains valid indefinitely（到账后不过期）。活动展示窗印的是 Oct 20, 2026 – Jan 1, 2035，这是活动展示期，不是 credits 过期日。该页未说明 200 credits 的法币等值，也未写是否必须绑卡，不能自行补成免绑卡。用尽后如何续用，该页未展开。这是官网仍在展示的长期注册赠金，不是今天新宣布。与已结束的黑五每天 1000 万 DeepSeek Token 不是同一活动。不要为这笔赠金去充值或打开自动充值。",
+    "claim_steps": [
+      "打开 https://hiapi.ai/en/promotions/signup-bonus-200 或中文页 https://hiapi.ai/zh/promotions/signup-bonus-200 确认活动仍在展示",
+      "注册 HiAPI 账号；若弹出绑卡或付款，立即停止",
+      "注册后在控制台查看 200 credits 是否自动到账，再创建 API Key",
+      "不要为赠金去充值，也不要打开自动充值"
+    ],
+    "claim_guide": [
+      {
+        "step": "打开官方活动页",
+        "detail": "确认仍写注册自动送 200 credits、不必兑换码、credits 不过期。",
+        "url": "https://hiapi.ai/en/promotions/signup-bonus-200"
+      },
+      {
+        "step": "注册账号",
+        "detail": "按官网注册流程创建账号。该页未写是否必须绑卡；若要求添加支付方式或充值，立即停止。",
+        "url": "https://hiapi.ai/zh/promotions/signup-bonus-200"
+      },
+      {
+        "step": "确认到账",
+        "detail": "在控制台余额或账单页查看 200 credits 是否自动到账。官方写不必兑换码。"
+      },
+      {
+        "step": "创建 API Key",
+        "detail": "在控制台创建 Key。能设额度上限就设较低上限。密钥不要发到聊天或网页里。",
+        "note": "不要为赠金充值或打开自动充值。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "HiAPI",
+        "action_url": "https://hiapi.ai/en/promotions/signup-bonus-200"
+      }
+    ],
+    "agents": [],
+    "models": [],
+    "scenes": [
+      "api"
+    ],
+    "barriers": [
+      "need_signup",
+      "card_uncertain"
+    ],
+    "category": "providers",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "官方写注册自动到账且 credits 不过期，但未写清是否必须绑卡，零费用边界未完全核实；本轮也不能安全代填登录凭据，未代注册。不要为赠金充值。",
+      "at": "2026-12-01T21:12:20+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T21:12:20+08:00"
+  },
+  {
+    "id": "neura-compute-2usd-email-trial-credits-20261201",
+    "title": "Neura Compute：新账号完成邮箱验证后可获一次 $2 trial credits（受每日发放名额限制；官方写暂不支持银行卡）",
+    "platform": "Neura Compute",
+    "product": "Neura Compute API",
+    "model": "官方未在本轮打开的文档中列出固定模型名单",
+    "type": "注册赠金",
+    "deadline": null,
+    "url": "https://app.neuracomputes.com/docs",
+    "source": "据 X 上的报道 @NeuraCompute（https://x.com/NeuraCompute/status/2127412596366000274），并已回官方文档、开发者页与支付说明核验",
+    "summary": "据 X 上的报道 @NeuraCompute（官方账号，北京时间 2026-11-30 22:41），并回官方文档核验：新账号完成邮箱验证后，可一次性获得 $2 trial credits；钱包账号没有这笔试用金。发放受平台每日 trial allowance 限制，只创建账号并不预留名额，验证前名额可能变化。官方文档写 Card payments are not available yet，充值目前走 Base 链 USDC（1 credit = $1）。官方未写试用金过期日。提供 OpenAI 兼容接口。这很可能是常设注册赠金，目录里此前没有 Neura 条目。本轮未注册、未领取。不要为试用去链上充值。",
+    "claim_steps": [
+      "打开 https://app.neuracomputes.com/docs 与 https://app.neuracomputes.com/developers 确认试用条款仍在",
+      "注册账号并完成邮箱验证（不要只建钱包账号）",
+      "在控制台查看 $2 trial credits 是否到账；若当日名额已满，不要反复注册",
+      "在控制台生成 API Key，Base URL 使用 https://app.neuracomputes.com/v1",
+      "不要走 USDC 充值来「验证」试用金"
+    ],
+    "claim_guide": [
+      {
+        "step": "阅读官方文档",
+        "detail": "确认新账号邮箱验证后仍是一次 $2 trial credits，且写明暂不支持银行卡。",
+        "url": "https://app.neuracomputes.com/docs"
+      },
+      {
+        "step": "注册并验证邮箱",
+        "detail": "在官网注册，使用可收信的邮箱并完成验证。官方写钱包账号没有这笔试用金。",
+        "url": "https://app.neuracomputes.com/developers",
+        "note": "名额按当日 trial allowance 分配，验证前可能变化。"
+      },
+      {
+        "step": "确认试用金到账",
+        "detail": "在控制台查看是否显示 $2 trial credits。若未到账，可能是当日名额已满，不要刷号。"
+      },
+      {
+        "step": "创建 API Key 并调用",
+        "detail": "在控制台生成 Key。Base URL 为 https://app.neuracomputes.com/v1。能设额度上限就设较低上限。",
+        "note": "不要为试用去进行 USDC 链上充值。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Neura Compute",
+        "action_url": "https://app.neuracomputes.com/docs"
+      }
+    ],
+    "agents": [],
+    "models": [],
+    "scenes": [
+      "api"
+    ],
+    "barriers": [
+      "need_signup",
+      "need_email",
+      "quota_limited"
+    ],
+    "category": "providers",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "官方写暂不支持银行卡，试用金在邮箱验证后发放，但注册和验证需要本人在场，本轮不能安全代填凭据，未代注册。不要为试用去链上充值。",
+      "at": "2026-12-01T21:12:20+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T21:12:20+08:00"
+  },
+  {
+    "id": "baidu-ernie-unlimited-svg-open-weights-20261201",
+    "title": "百度文心 Unlimited SVG：开源权重上线（MIT），图像转可编辑 SVG",
+    "platform": "开源权重",
+    "product": "Unlimited SVG",
+    "model": "baidu/Unlimited-SVG",
+    "type": "开源权重",
+    "deadline": null,
+    "url": "https://huggingface.co/baidu/Unlimited-SVG",
+    "source": "据 X 上的报道（X News 与社区合集），并已核验 Hugging Face 模型卡、项目页与 LICENSE",
+    "summary": "据 X 上的报道，并回 Hugging Face 模型卡 https://huggingface.co/baidu/Unlimited-SVG、项目页 https://unlimited-svg.github.io/ 与 LICENSE 核验：百度于 2026-12-01 发布开源权重模型 Unlimited SVG，把图像重绘为结构化、可编辑的 SVG。模型卡 changelog 写 2026/12/01 发布；基于 DeepSeek-OCR；2048×2048 输入压成 1024 个 vision tokens；MoE 每个 token 约激活 0.5B 参数，模型卡写总参数 3B。许可为 MIT License，版权行写 Copyright (c) 2026 Baidu。这是本地可跑的开源权重，不是云端免费 API 额度，官网未写绑卡或托管调用限额。与已有的文心 ERNIE 5.5 Flash Preview 开源条目不是同一个模型。",
+    "claim_steps": [
+      "打开 https://huggingface.co/baidu/Unlimited-SVG 阅读模型卡并确认 MIT 许可",
+      "也可对照项目页 https://unlimited-svg.github.io/ 与 GitHub 上的 LICENSE",
+      "按模型卡下载权重并自行部署",
+      "不要把未核到的托管 API 当成免费额度"
+    ],
+    "claim_guide": [
+      {
+        "step": "打开 Hugging Face 模型卡",
+        "detail": "确认仓库 baidu/Unlimited-SVG 公开，许可证为 MIT，changelog 写 2026/12/01 发布。",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG"
+      },
+      {
+        "step": "对照项目页与许可",
+        "detail": "可打开 https://unlimited-svg.github.io/ 了解用途，并阅读 https://raw.githubusercontent.com/baidu/Unlimited-SVG/main/LICENSE。",
+        "url": "https://unlimited-svg.github.io/"
+      },
+      {
+        "step": "下载权重",
+        "detail": "按模型卡说明下载权重与推理代码，在本地自行部署。",
+        "note": "这不是云端免费推理额度，无需注册或创建 API Key。"
+      },
+      {
+        "step": "不要寻找未核到的托管接口",
+        "detail": "本轮未核到官方免费托管 API，不要把第三方中转当成官方入口。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Hugging Face",
+        "action_url": "https://huggingface.co/baidu/Unlimited-SVG"
+      }
+    ],
+    "agents": [],
+    "models": [
+      "baidu/Unlimited-SVG"
+    ],
+    "scenes": [
+      "open-weights",
+      "image"
+    ],
+    "barriers": [],
+    "category": "providers",
+    "auto_claim": {
+      "status": "success",
+      "note": "开源权重可直接下载，无需注册或创建 API Key。本轮核验 Hugging Face 仓库 baidu/Unlimited-SVG 公开，许可证 MIT。不是云端免费推理额度。",
+      "at": "2026-12-01T21:12:20+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T21:12:20+08:00"
+  },
+  {
+    "id": "heygen-voice-turbo-free-3-generations-20261201",
+    "title": "HeyGen Voice Turbo Free：每个 standard direct API workspace 共 3 次免费生成（官方已去掉 11/30 限期）",
+    "platform": "HeyGen",
+    "product": "HeyGen Voice Turbo Free",
+    "model": "heygen-voice-1-turbo-free",
+    "type": "免费体验",
+    "deadline": null,
+    "url": "https://developers.heygen.com/docs/models/heygen-voice.md",
+    "source": "HeyGen 官方开发者文档 https://developers.heygen.com/docs/models/heygen-voice.md 与语音文档（本轮 2026-12-01 21:00 核验）",
+    "summary": "据 HeyGen 官方开发者文档本轮核验：原「HeyGen Voice Turbo Free 免费到 2026 年 11 月 30 日」的表述已从文档删除，改为 Turbo Free includes 3 free generations for each standard direct API workspace，模型 ID 为 heygen-voice-1-turbo-free；3 次用完后改用 heygen-voice-1-turbo。文档写 Turbo Free requests have no charge，超额返回 insufficient_credit。这是额度缩为每工作区 3 次的常设体验，不是重新开放无限期免费，也不应把已结束的 11/30 限时条重新打开。博客相对下午扫描未再改，仍可见 First 3 generations free / $0 for 3 generations / No credit card 等表述。须注册并创建 API Key。不要订阅付费档，也不要为继续使用去改调付费模型。",
+    "claim_steps": [
+      "打开 https://developers.heygen.com/docs/models/heygen-voice.md 确认仍写每 workspace 3 次免费生成",
+      "注册或登录 HeyGen 开发者账号，在控制台创建 API Key",
+      "调用模型 heygen-voice-1-turbo-free；不要改用 heygen-voice-1-turbo 或 heygen-voice-1 来「续用」",
+      "若要求绑卡、订阅或购买 Professional Clone slot，立即停止"
+    ],
+    "claim_guide": [
+      {
+        "step": "阅读官方文档",
+        "detail": "确认 Turbo Free 仍是每个 standard direct API workspace 共 3 次，模型名为 heygen-voice-1-turbo-free。",
+        "url": "https://developers.heygen.com/docs/models/heygen-voice.md"
+      },
+      {
+        "step": "注册并创建 API Key",
+        "detail": "登录 HeyGen 开发者控制台创建 Key。能设额度上限就设较低上限。密钥使用 X-Api-Key，不要发到聊天或网页里。",
+        "url": "https://developers.heygen.com/docs/voices/heygen-voice-speech"
+      },
+      {
+        "step": "调用免费模型名",
+        "detail": "使用 heygen-voice-1-turbo-free。文档写这 3 次请求 no charge，超额返回 insufficient_credit。",
+        "note": "不要改用 heygen-voice-1-turbo 或付费模型继续生成。"
+      },
+      {
+        "step": "不要开通付费能力",
+        "detail": "若页面引导订阅、绑卡或购买 Professional Clone slot，立即停止。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "HeyGen",
+        "action_url": "https://developers.heygen.com/docs/models/heygen-voice.md"
+      }
+    ],
+    "agents": [],
+    "models": [
+      "heygen-voice-1-turbo-free"
+    ],
+    "scenes": [
+      "api",
+      "tts"
+    ],
+    "barriers": [
+      "need_key"
+    ],
+    "category": "providers",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "官方现写每 workspace 3 次免费生成，但注册和建 key 需要本人在场，本轮不能安全代填凭据，未代领取。不要改用付费模型或订阅档。",
+      "at": "2026-12-01T21:12:20+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T21:12:20+08:00"
+  },
+  {
+    "id": "tokenrouter-dsv41-flash-1017-free-20261201",
+    "title": "TokenRouter：deepseek/deepseek-v4.1-flash-1017-free 官方标价输入输出均为 $0（未公布截止日）",
+    "platform": "TokenRouter",
+    "product": "TokenRouter 免费自托管推理",
+    "model": "deepseek/deepseek-v4.1-flash-1017-free",
+    "type": "限时免费",
+    "deadline": null,
+    "url": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/",
+    "source": "本轮 2026-12-01 核验 TokenRouter 官方模型页、功能指南、服务条款（Last Updated: Nov 25, 2026）与官方博客/文档中的 Base URL；第三方汇总称感恩节特别活动且免绑卡，官方页未写截止日，也未明确宣布免绑卡。",
+    "summary": "据 TokenRouter 官方模型页本轮核验：模型 ID deepseek/deepseek-v4.1-flash-1017-free 的 Input Price 与 Output Price 均为 $0.0000，页面标注 Free Self-hosted Inference，并写明免费算力有限、稳定性和并发不做保证。必须使用带 -free 后缀的模型名；同页的 deepseek/deepseek-v4.1-flash-1017 仍是付费价（本轮显示有折扣价），不要用错 ID。官方博客与 Codex 接入文档把 OpenAI 兼容 Base URL 写成 https://api.tokenrouter.com/v1。官方未在模型页公布截止日期或免费额度上限；第三方（如 aifree.dev 11/25 文）把它写成感恩节特别活动、结束日未知，不能当成官方截止。服务条款写注册 ATR ID 时可能需要提供 billing information，官方并未清楚写免绑卡，第三方「无需绑卡」不能直接当作官方承诺。功能指南的个人版提到要在 Balance 页保持余额充足，那是针对付费模型；调用本条 $0 模型前不要去充值或绑卡。这是聚合网关，不是 DeepSeek 官方接口。",
+    "claim_steps": [
+      "打开 https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/ 确认输入输出仍为 $0.0000",
+      "注册 TokenRouter 账号并在控制台创建 API Key；若注册流程要求填写支付/绑卡信息，立即停止，不要为这条免费模型去加卡或充值",
+      "使用 Base URL https://api.tokenrouter.com/v1 ，模型名必须是 deepseek/deepseek-v4.1-flash-1017-free，不要用去掉 -free 的付费 ID",
+      "官方写免费算力有限、稳定性和并发不保证；不要把该网关的其他模型当成免费"
+    ],
+    "claim_guide": [
+      {
+        "step": "核对官方模型页",
+        "detail": "确认 deepseek/deepseek-v4.1-flash-1017-free 的输入与输出仍是 $0.0000，并阅读 Free compute capacity is limited 的提示。",
+        "url": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/"
+      },
+      {
+        "step": "注册并创建 Key",
+        "detail": "在 TokenRouter 注册个人账号后到 API Keys 创建密钥。服务条款写注册时可能要求 billing information。",
+        "url": "https://www.tokenrouter.com/",
+        "note": "若出现绑卡、充值或强制账单信息，不要继续。本条官方未写必须绑卡才能调用 $0 模型。"
+      },
+      {
+        "step": "按官方文档调用",
+        "detail": "OpenAI 兼容 Base URL 为 https://api.tokenrouter.com/v1，模型字段填 deepseek/deepseek-v4.1-flash-1017-free。",
+        "url": "https://www.tokenrouter.com/blog/is-there-an-openai-compatible-api-gateway/"
+      },
+      {
+        "step": "不要充值或调用付费模型",
+        "detail": "同页的非 -free 模型按标价收费。不要为保持 Balance 去充值。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "TokenRouter 模型页",
+        "action_url": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/"
+      },
+      {
+        "name": "TokenRouter 文档",
+        "action_url": "https://www.tokenrouter.com/docs/tokenrouter-feature-guide/"
+      }
+    ],
+    "agents": [],
+    "models": [
+      "deepseek/deepseek-v4.1-flash-1017-free"
+    ],
+    "scenes": [
+      "api"
+    ],
+    "barriers": [
+      "need_key",
+      "card_unclear",
+      "third_party"
+    ],
+    "category": "providers",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "需要注册并创建 API Key。官方条款可能要求 billing information，绑卡条件未写清，按零费用门槛不能代为注册或填支付信息。",
+      "at": "2026-12-01T22:20:00+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T22:20:00+08:00"
+  },
+  {
+    "id": "oneaiapikey-10usd-signup-and-free-lane-20261201",
+    "title": "One AI API Key：新账号免绑卡送 $10，另有 :free 模型每天 100 次 / 300 万 tokens",
+    "platform": "One AI API Key",
+    "product": "One AI API Key 注册赠额与免费车道",
+    "model": "step-5:free 等 :free 模型",
+    "type": "注册赠金",
+    "deadline": null,
+    "url": "https://oneaiapikey.com/docs/billing",
+    "source": "本轮 2026-12-01 核验官方账单文档 https://oneaiapikey.com/docs/billing 与免费模型页 https://oneaiapikey.com/models/free。另有据 X 上的报道描述未绑卡 $10 与每日限额，已回官方页核对。",
+    "summary": "据 One AI API Key 官方账单文档与免费模型页本轮核验：每个新账号一次性送 $10.00 注册赠额，官方写无需绑卡，可用于定价表上的全部文本/图像/视频模型及工具调用；同一人、同一网络或同一设备浏览器不得重复领，也不能通过 VPN、代理或 Tor 注册。另有一批模型 ID 以 :free 结尾，不另计费，所有账号（含 Chat 与 API）共享每天 100 次请求、300 万 tokens，于 00:00 UTC（印度 05:30）重置，超出返回 429（daily_limit_free）。每人限 1 个 API Key，免费车道同时只能跑 1 个请求，第二路返回 429 free_lane_busy。Step 5、未审查模型及文档所列部分旗舰按 3 次请求计（每天约 33 次），Claude Sonnet 按 2 次计。官方写 $10 赠额先用于有定价的模型；赠额用尽后，标价为 $0 的 :free 模型仍可按每日限额继续用。免费模型页本轮列出 48 个 :free ID，并提到 Step 5 已上架免费车道（1M 上下文、图像输入；文档写 2026-12-02 在其服务器上测到约 120 tok/s）。这是第三方聚合网关，不是各模型官方接口；页面还预告 Claude 等闭源模型，不要把未上架或来源不明的闭源免费调用当成官方授权。在线充值入口官方写尚未开放，若要加额度需走站内 Email to buy 或写信给 support，不要为此付费。联系邮箱在页脚还写了个人 Gmail，请自行判断风险。",
+    "claim_steps": [
+      "打开 https://oneaiapikey.com/docs/billing 与 https://oneaiapikey.com/models/free，确认 $10 注册赠额与 :free 每日限额仍在",
+      "用 Google（Gmail）登录注册，官方写免绑卡；不要开 VPN/代理，也不要重复注册",
+      "在控制台复制唯一的 API Key，Base URL 使用 https://api.oneaiapikey.com/v1，调用 :free 模型时 ID 必须带 :free 后缀",
+      "不要走 Email to buy 或给个人邮箱转账来充值；赠额用尽后只继续用官方标价 $0 的 :free 车道，并遵守每天 100 次 / 300 万 tokens 与单并发限制"
+    ],
+    "claim_guide": [
+      {
+        "step": "阅读官方账单与免费模型页",
+        "detail": "确认新账号仍送 $10、免绑卡，以及 :free 车道每天 100 次 / 300 万 tokens、00:00 UTC 重置。",
+        "url": "https://oneaiapikey.com/docs/billing"
+      },
+      {
+        "step": "用 Google 登录",
+        "detail": "官方免费页写 Sign in with Google (Gmail)，一键、免绑卡。不要用 VPN/代理/Tor，也不要为了再领 $10 开第二个号。",
+        "url": "https://oneaiapikey.com/models/free",
+        "note": "需要你本人完成 Google 登录，本轮不能代登录。"
+      },
+      {
+        "step": "创建并保存 API Key",
+        "detail": "在控制台复制 API Key。官方写每人只有 1 个 Key，免费车道同时只能 1 个请求。",
+        "note": "密钥只显示时请自行妥善保存，不要发到聊天或网页里。"
+      },
+      {
+        "step": "调用免费模型",
+        "detail": "OpenAI 兼容地址为 https://api.oneaiapikey.com/v1，模型名必须带 :free，例如 step-5:free。Step 5 与未审查模型按 3 次请求计。",
+        "url": "https://oneaiapikey.com/models/free",
+        "note": "这是第三方网关。不要为加额度去邮件付款。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "One AI API Key 账单文档",
+        "action_url": "https://oneaiapikey.com/docs/billing"
+      },
+      {
+        "name": "One AI API Key 免费模型页",
+        "action_url": "https://oneaiapikey.com/models/free"
+      }
+    ],
+    "agents": [],
+    "models": [
+      "step-5:free",
+      "gpt-6-luna:free",
+      "deepseek-deepseek-v4.1-flash:free",
+      "z-ai-glm-5.3-flash:free",
+      "moonshotai-kimi-k3.1-pro:free"
+    ],
+    "scenes": [
+      "api",
+      "chat"
+    ],
+    "barriers": [
+      "need_key",
+      "need_google",
+      "third_party",
+      "new_user_only"
+    ],
+    "category": "providers",
+    "auto_claim": {
+      "status": "needs_user",
+      "note": "官方写免绑卡，但必须用 Google 登录，本轮不能代为完成授权。不要通过邮件通道充值，也不要为再领 $10 而重复注册。",
+      "at": "2026-12-01T22:20:00+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T22:20:00+08:00"
+  },
+  {
+    "id": "allenai-olmicro-open-weights-20261130",
+    "title": "Ai2 Olmicro：275M–2.7B 开源权重混合基座模型套件（Apache-2.0），含中间检查点",
+    "platform": "开源权重",
+    "product": "Olmicro",
+    "model": "allenai/olmicro-2.7b-base 等",
+    "type": "开源权重",
+    "deadline": null,
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "source": "本轮 2026-12-01 核验 Ai2 官方 Hugging Face 博文（Published November 30, 2026）、模型卡 allenai/olmicro-2.7b-base、集合页与 Hugging Face API 的 license 字段。",
+    "summary": "据 Ai2 官方 Hugging Face 博文本轮核验：2026-11-30 发布完全开放的基座模型套件 Olmicro，共五个规模：275M、450M、810M、1.4B、2.7B。官方写面向研究与实验，不是现成的对话模型；共享同一混合架构（约 4:1 的 Gated DeltaNet 循环层与全注意力层、无位置编码），上下文最长 64K tokens，并公开训练数据、代码、评估和 1,707 个中间检查点。博文写最大的 2.7B 在 OlmoBaseEval 上平均 56.5，与 SmolLM3 3B 的 56.7 接近，但训练 token 更少。Hugging Face 模型卡 API 将许可证标为 Apache-2.0（tags 含 license:apache-2.0）；本轮请求 raw LICENSE 文件返回 404，许可以模型卡为准。仓库示例为 allenai/olmicro-2.7b-base（main 为最终权重，中间检查点在分支上）。模型卡明确这些是未经指令微调、也未经安全微调的基座模型，可能输出不正确、有偏或有害文本，训练数据以英语为主。这是开源权重下载，不是云端免费推理额度；模型卡写 This model isn't deployed by any Inference Provider。与已收录的其他开源基座不是同一套件。",
+    "claim_steps": [
+      "打开官方博文 https://huggingface.co/blog/allenai/olmicro 阅读发布说明与规格",
+      "打开集合 https://huggingface.co/collections/allenai/olmicro 或模型卡 https://huggingface.co/allenai/olmicro-2.7b-base，确认 Apache-2.0 后下载权重与检查点",
+      "代码与复现说明见 https://github.com/allenai/olmicro ，技术报告见 https://allenai.org/papers/olmicro",
+      "按模型卡自行部署；不要把未提供的托管推理当成免费 API。这些是基座模型，不是对话助手"
+    ],
+    "claim_guide": [
+      {
+        "step": "阅读官方博文",
+        "detail": "确认发布日期为 2026-11-30，了解五个规模、64K 上下文和检查点说明。",
+        "url": "https://huggingface.co/blog/allenai/olmicro"
+      },
+      {
+        "step": "打开模型卡与集合",
+        "detail": "在 Hugging Face 确认许可证为 Apache-2.0 后下载。2.7B 仓库为 allenai/olmicro-2.7b-base。",
+        "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
+        "note": "本轮未在仓库根目录取到 LICENSE 文件，许可以模型卡/API 标注的 Apache-2.0 为准。"
+      },
+      {
+        "step": "对照代码与论文",
+        "detail": "需要训练复现或插件时打开 GitHub 与技术报告。",
+        "url": "https://github.com/allenai/olmicro"
+      },
+      {
+        "step": "自行部署",
+        "detail": "按模型卡安装依赖并本地加载。这不是免费托管 API，也不是已经对齐过的聊天模型。"
+      }
+    ],
+    "providers": [
+      {
+        "name": "Ai2 / Hugging Face 博文",
+        "action_url": "https://huggingface.co/blog/allenai/olmicro"
+      },
+      {
+        "name": "Olmicro 集合",
+        "action_url": "https://huggingface.co/collections/allenai/olmicro"
+      }
+    ],
+    "agents": [],
+    "models": [
+      "allenai/olmicro-275m-base",
+      "allenai/olmicro-450m-base",
+      "allenai/olmicro-810m-base",
+      "allenai/olmicro-1.4b-base",
+      "allenai/olmicro-2.7b-base"
+    ],
+    "scenes": [
+      "open-weights"
+    ],
+    "barriers": [],
+    "category": "providers",
+    "auto_claim": {
+      "status": "success",
+      "note": "开源权重可直接下载，无需注册或创建 API Key。本轮核验 Hugging Face 模型卡 API 将许可证标为 Apache-2.0，仓库公开。不是云端免费推理额度。",
+      "at": "2026-12-01T22:20:00+08:00"
+    },
+    "expired": false,
+    "collected_at": "2026-12-01T22:20:00+08:00"
   }
 ]
