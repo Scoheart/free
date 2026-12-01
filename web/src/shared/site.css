@@ -675,7 +675,8 @@ a.kind { color: var(--muted); text-decoration: none; }
   margin: 0.75rem 0 0;
 }
 
-.jump-kind {
+.jump-kind,
+.guide-load {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -686,9 +687,13 @@ a.kind { color: var(--muted); text-decoration: none; }
   border-radius: 999px;
   background: var(--surface);
   color: var(--accent-ink);
+  font: inherit;
   font-weight: 650;
   text-decoration: none;
+  cursor: pointer;
 }
+
+.guide-load:disabled { opacity: 0.72; cursor: progress; }
 
 .foot {
   grid-column: 1 / -1;

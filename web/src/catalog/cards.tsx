@@ -105,23 +105,67 @@ function ClaimSteps({ steps }: { steps: GuideStep[] }) {
   );
 }
 
-function OfferCard({ offer, now, platform }: { offer: Offer; now: number; platform?: string }) {
-  const summary = redactSecrets(offer.summary).trim();
-  const rawTerms = redactSecrets(offer.free_terms).trim();
+function GuidePanel({ offer, loadDetail }: {
+  offer: Offer;
+  loadDetail?: (id: string) => Promise<Offer>;
+}) {
+  const inline = claimGuideOf(offer);
+  const [loaded, setLoaded] = useState<GuideStep[] | null>(null);
+  const [state, setState] = useState<"idle" | "loading" | "error">("idle");
+  const steps = inline.length ? inline : loaded;
+  if (steps && steps.length) return <ClaimSteps steps={steps} />;
+  if (!offer.has_guide) return null;
+
+  const label = state === "loading" ? "正在加载领取步骤…"
+    : state === "error" ? "领取步骤加载失败，点此重试"
+    : loaded && !loaded.length ? "没有领取步骤"
+    : "查看领取步骤";
+  return (
+    <section className="block steps-block">
+      <button className="guide-load" type="button" disabled={state === "loading" || Boolean(loaded && !loaded.length)}
+        onClick={() => {
+          if (!loadDetail || !offer.id || state === "loading") return;
+          setState("loading");
+          loadDetail(offer.id).then((detail) => {
+            const next = claimGuideOf(detail);
+            setLoaded(next);
+            setState("idle");
+          }).catch(() => setState("error"));
+        }}>
+        {label}
+      </button>
+    </section>
+  );
+}
+
+function OfferCard({ offer, now, platform, loadDetail }: {
+  offer: Offer;
+  now: number;
+  platform?: string;
+  loadDetail?: (id: string) => Promise<Offer>;
+}) {
+  const [loaded, setLoaded] = useState<Offer | null>(null);
+  const shown = loaded ?? offer;
+  const openDetail = loadDetail ? async (id: string) => {
+    const next = await loadDetail(id);
+    setLoaded(next);
+    return next;
+  } : undefined;
+  const summary = redactSecrets(shown.summary).trim();
+  const rawTerms = redactSecrets(shown.free_terms).trim();
   const terms = normalize(rawTerms) === normalize(summary) ? "" : rawTerms;
-  const deadline = deadlineOf(offer);
+  const deadline = deadlineOf(shown);
   const beijing = fmtDeadlineBJ(deadline);
   const urgent = Math.ceil((Date.parse(deadline) - now) / 86_400_000) <= 2;
-  const href = safeUrl(goUrl(offer));
-  const source = safeUrl(itemUrl(offer));
-  const steps = claimGuideOf(offer);
+  const href = safeUrl(goUrl(shown));
+  const source = safeUrl(itemUrl(shown));
 
   return (
-    <article className="offer" data-kind={categoryOf(offer)}>
+    <article className="offer" data-kind={categoryOf(shown)}>
       <div className="offer-top">
         <div className="offer-heading">
           {platform && <p className="offer-platform">{redactSecrets(platform)}</p>}
-          <h3 className="offer-title">{redactSecrets(titleOf(offer))}</h3>
+          <h3 className="offer-title">{redactSecrets(titleOf(shown))}</h3>
           {beijing ? <p className={urgent ? "deadline soon" : "deadline"}>截止 {beijing}</p>
             : <p className="deadline quiet">未标明截止时间</p>}
         </div>
@@ -130,14 +174,18 @@ function OfferCard({ offer, now, platform }: { offer: Offer; now: number; platfo
           {source !== href && <ExternalLink url={source} className="source">来源</ExternalLink>}
         </div>
       </div>
-      <ClaimBadge offer={offer} />
+      <ClaimBadge offer={shown} />
       {(summary || terms) && <OfferIntro summary={summary} terms={terms} />}
-      {steps.length > 0 && <ClaimSteps steps={steps} />}
+      <GuidePanel offer={shown} loadDetail={openDetail} />
     </article>
   );
 }
 
-export function CatalogDetail({ group, now }: { group: PlatformGroup; now: number }) {
+export function CatalogDetail({ group, now, loadDetail }: {
+  group: PlatformGroup;
+  now: number;
+  loadDetail?: (id: string) => Promise<Offer>;
+}) {
   const status = summaryStatus(group.offers);
   return (
     <div className="detail-inner">
@@ -150,14 +198,20 @@ export function CatalogDetail({ group, now }: { group: PlatformGroup; now: numbe
           {status && <span className="dot-label">{statusLabels[status]}</span>}
         </p>
       </header>
-      {group.offers.map((offer, index) => <OfferCard key={offer.id ? offer.id + "-" + index : index} offer={offer} now={now} />)}
+      {group.offers.map((offer, index) => (
+        <OfferCard key={offer.id ? offer.id + "-" + index : index} offer={offer} now={now} loadDetail={loadDetail} />
+      ))}
     </div>
   );
 }
 
 const offersPerBatch = 30;
 
-export function CatalogTimeline({ groups, now }: { groups: PlatformGroup[]; now: number }) {
+export function CatalogTimeline({ groups, now, loadDetail }: {
+  groups: PlatformGroup[];
+  now: number;
+  loadDetail?: (id: string) => Promise<Offer>;
+}) {
   const offers = useMemo(() => offersByDeadline(groups), [groups]);
   const [limit, setLimit] = useState(offersPerBatch);
   return (
@@ -167,7 +221,7 @@ export function CatalogTimeline({ groups, now }: { groups: PlatformGroup[]; now:
         <p className="platform-meta">按截止时间排序</p>
       </header>
       {offers.slice(0, limit).map(({ offer, platform }, index) => (
-        <OfferCard key={offer.id ? offer.id + "-" + index : index} offer={offer} now={now} platform={platform} />
+        <OfferCard key={offer.id ? offer.id + "-" + index : index} offer={offer} now={now} platform={platform} loadDetail={loadDetail} />
       ))}
       {offers.length > limit && (
         <button type="button" className="jump-kind timeline-more" onClick={() => setLimit((shown) => shown + offersPerBatch)}>

@@ -928,7 +928,9 @@
   }
 
   function goUrl(item) {
-    var direct, host, claim;
+    var direct, host, claim, prepared;
+    prepared = item && item.go ? String(item.go).trim() : "";
+    if (prepared) return prepared;
     direct = String(item.url || item.link || item.source_url || "");
     host = hostnameOf(direct);
     if (direct && host && !SOURCE_HOSTS[host]) return direct;
@@ -1331,6 +1333,11 @@
         "</span></summary>";
       html += renderGuide(guide);
       html += "</details></section>";
+    } else if (item.has_guide && item.id) {
+      html +=
+        '<section class="block steps-block"><button type="button" class="guide-load" data-id="' +
+        escapeHtml(item.id) +
+        '">查看领取步骤</button></section>';
     }
     html += "</article>";
     return html;
@@ -1432,10 +1439,10 @@
     return url;
   }
 
-  function prepareCatalog() {
+  function prepareCatalog(items) {
     var now, all, allGroups;
     now = Date.now();
-    all = typeof ITEMS !== "undefined" && Array.isArray(ITEMS) ? ITEMS : [];
+    all = Array.isArray(items) ? items : [];
     allGroups = buildGroups(all, now);
     return {
       now: now,
@@ -1860,6 +1867,45 @@
     return html;
   }
 
+  var catalogItems = null;
+  var detailLoads = {};
+
+  function catalogBase() {
+    return currentPage() === "home" ? "catalog/" : "../catalog/";
+  }
+
+  function loadCatalogList() {
+    if (catalogItems) return Promise.resolve(catalogItems);
+    return fetch(catalogBase() + "list.json", { cache: "no-cache" })
+      .then(function (response) {
+        if (!response.ok) throw new Error("Could not load site data");
+        return response.json();
+      })
+      .then(function (value) {
+        if (!Array.isArray(value)) throw new Error("Expected a catalog list");
+        catalogItems = value;
+        return value;
+      });
+  }
+
+  function loadOfferDetail(id) {
+    if (detailLoads[id]) return detailLoads[id];
+    detailLoads[id] = fetch(catalogBase() + "items/" + encodeURIComponent(id) + ".json", { cache: "no-cache" })
+      .then(function (response) {
+        if (!response.ok) throw new Error("Could not load offer");
+        return response.json();
+      })
+      .then(function (value) {
+        if (!value || typeof value !== "object") throw new Error("Expected an offer");
+        return value;
+      })
+      .catch(function (error) {
+        delete detailLoads[id];
+        throw error;
+      });
+    return detailLoads[id];
+  }
+
   function bootVps() {
     var parsed, detail, stats, data;
     parsed = parseRouteHash(readHash());
@@ -1878,13 +1924,17 @@
   }
 
   function bootHome() {
-    var prepared, decided, page, slug;
-    prepared = prepareCatalog();
-    decided = decideRoute(parseRouteHash(readHash()), prepared.byKind);
-    page = decided.page || "provider";
-    slug = page === "provider" || page === "agent" ? decided.slug || "" : "";
-    if (slug && !resolvePageForSlug(slug, prepared.byKind)) slug = "";
-    if (typeof location !== "undefined") location.replace(sectionUrl(page, slug, "home"));
+    loadCatalogList().then(function (items) {
+      var prepared, decided, page, slug;
+      prepared = prepareCatalog(items);
+      decided = decideRoute(parseRouteHash(readHash()), prepared.byKind);
+      page = decided.page || "provider";
+      slug = page === "provider" || page === "agent" ? decided.slug || "" : "";
+      if (slug && !resolvePageForSlug(slug, prepared.byKind)) slug = "";
+      if (typeof location !== "undefined") location.replace(sectionUrl(page, slug, "home"));
+    }).catch(function () {
+      if (typeof location !== "undefined") location.replace(sectionUrl("provider", "", "home"));
+    });
   }
 
   function bootCatalog() {
@@ -1900,7 +1950,17 @@
     railEl = document.getElementById("tab-rail");
     if (!tabsEl || !detailEl) return;
 
-    prepared = prepareCatalog();
+    if (!catalogItems) {
+      detailEl.innerHTML = '<div class="empty" role="status"><p>正在加载数据…</p></div>';
+      loadCatalogList().then(function () {
+        bootCatalog();
+      }).catch(function () {
+        detailEl.innerHTML = '<div class="empty" role="alert"><p>暂时无法加载数据。请刷新页面重试。</p></div>';
+      });
+      return;
+    }
+
+    prepared = prepareCatalog(catalogItems);
     now = prepared.now;
     all = prepared.all;
     allGroups = prepared.allGroups;
@@ -2160,9 +2220,42 @@
     }
 
     document.addEventListener("click", function (e) {
-      var node, textEl;
+      var node, textEl, section, id;
       node = e.target;
       while (node && node !== document) {
+        if (node.classList && node.classList.contains("guide-load")) {
+          id = node.getAttribute("data-id");
+          section = node.parentNode;
+          if (!id || !section || node.disabled) return;
+          node.disabled = true;
+          node.textContent = "正在加载领取步骤…";
+          loadOfferDetail(id).then(function (detail) {
+            var steps = claimGuideOf(detail);
+            var article = section.closest ? section.closest("article") : null;
+            var claimRow = article && article.querySelector ? article.querySelector(".auto-claim-row") : null;
+            var claimHtml = renderAutoClaim(detail);
+            if (claimHtml) {
+              if (claimRow) claimRow.outerHTML = claimHtml;
+              else if (section.insertAdjacentHTML) section.insertAdjacentHTML("beforebegin", claimHtml);
+            }
+            if (!steps.length) {
+              node.disabled = true;
+              node.textContent = "没有领取步骤";
+              return;
+            }
+            section.outerHTML =
+              '<section class="block steps-block"><details class="steps" open><summary class="steps-summary"><span class="steps-label">领取步骤</span><span class="steps-count">' +
+              steps.length +
+              "</span></summary>" +
+              renderGuide(steps) +
+              "</details></section>";
+            applyFolds();
+          }).catch(function () {
+            node.disabled = false;
+            node.textContent = "领取步骤加载失败，点此重试";
+          });
+          return;
+        }
         if (node.classList && node.classList.contains("fold-toggle")) {
           textEl = node.previousSibling;
           while (textEl && textEl.nodeType !== 1) textEl = textEl.previousSibling;

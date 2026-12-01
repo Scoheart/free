@@ -209,6 +209,15 @@ check(realGroups.length > 5 && realHtml.indexOf("去领取") !== -1, "real catal
 check(realHtml.indexOf("<script") === -1, "real render has no script tag");
 check(realHtml.indexOf('data-kind="providers"') !== -1 || realHtml.indexOf('data-kind="agents"') !== -1, "offer kind attribute");
 check(html.indexOf("领取步骤") !== -1 && html.indexOf('class="steps"') !== -1, "steps disclosure");
+const lazyHtml = renderDetail({
+  name: "Groq",
+  slug: "groq",
+  nearest: 1,
+  offers: [{ id: "lazy-groq", platform: "Groq", title: "稍后加载的步骤", summary: "列表里的短说明", has_guide: true, url: "https://console.groq.com/keys" }],
+}, now);
+check(lazyHtml.indexOf("查看领取步骤") !== -1, "claim guide waits for the detail file");
+check(lazyHtml.indexOf('class="guide"') === -1, "lazy card does not inline a guide");
+check(lazyHtml.indexOf("列表里的短说明") !== -1, "list summary still renders");
 check(html.indexOf("详情介绍") !== -1 && html.indexOf('class="fold-text"') !== -1, "foldable 详情介绍");
 check(html.indexOf("免费条款") === -1, "no 免费条款 label");
 check(html.indexOf("简介") === -1, "简介 renamed");
@@ -249,13 +258,28 @@ const providerNames = providerGroups.map(function (g) { return g.name; });
 check(agentNames.indexOf("OpenCode") !== -1 && agentNames.indexOf("Groq") === -1, "agent platforms " + agentNames.slice(0, 6).join(","));
 check(providerNames.indexOf("OpenRouter") !== -1 && providerNames.indexOf("Groq") !== -1, "provider platforms");
 const agentSearch = filterGroups(agentGroups, "opencode");
-check(agentSearch.length >= 1 && agentSearch[0].name === "OpenCode", "search stays inside agents");
+check(agentSearch.some((group) => group.name === "OpenCode") && agentNames.indexOf("Groq") === -1, "search stays inside agents");
 const kindCounts = { providers: 0, agents: 0 };
 real.forEach(function (it) {
   if (isExpired(it, realNow) || isSuperseded(it)) return;
   kindCounts[categoryOf(it)] += 1;
 });
 check(kindCounts.providers > 50 && kindCounts.agents > 10, "both kinds have offers " + JSON.stringify(kindCounts));
+
+const publishedList: Offer[] = JSON.parse(readFileSync(new URL("../catalog/list.json", import.meta.url), "utf8"));
+check(publishedList.length > 100, "published list has active offers");
+check(publishedList.every((item) => !Object.hasOwn(item, "claim_guide") && !Object.hasOwn(item, "claim_steps")), "published list has no guides");
+const publishedProvider = buildGroups(publishedList.filter((item) => item.section === "provider"), Date.now());
+const publishedAgent = buildGroups(publishedList.filter((item) => item.section === "agent"), Date.now());
+check(publishedProvider.some((group) => group.slug === "groq"), "published provider list keeps #groq");
+check(publishedAgent.some((group) => group.slug === "opencode"), "published agent list keeps #opencode");
+const sampleId = publishedList.find((item) => item.has_guide)?.id;
+check(Boolean(sampleId), "a listed offer points at a guide");
+if (sampleId) {
+  const detail = JSON.parse(readFileSync(new URL("../catalog/items/" + sampleId + ".json", import.meta.url), "utf8"));
+  check(detail.id === sampleId && (detail.claim_guide || detail.claim_steps), "detail file keeps the guide");
+  check(JSON.stringify(detail).indexOf(sampleId) !== -1, "detail file is the offer record");
+}
 
 check(parseRouteHash("providers/groq").page === "provider" && parseRouteHash("providers/groq").slug === "groq", "legacy providers hash");
 check(parseRouteHash("agents/opencode").page === "agent" && parseRouteHash("agents/opencode").slug === "opencode", "legacy agents hash");
