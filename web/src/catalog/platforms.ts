@@ -109,6 +109,8 @@ export function categoryOf(item: Offer): CatalogKind {
 }
 
 export function goUrl(item: Offer): string {
+  const prepared = typeof item.go === "string" ? item.go.trim() : "";
+  if (prepared) return prepared;
   const direct = itemUrl(item);
   const host = hostnameOf(direct);
   if (host && !Object.hasOwn(SOURCE_HOSTS, host)) return direct;

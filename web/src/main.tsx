@@ -1,5 +1,5 @@
 import { createRoot, type Root } from "react-dom/client";
-import { loadItems, loadVps } from "./feeds";
+import { loadDetail, loadItems, loadVps } from "./feeds";
 import { otherCatalog, parseRouteHash, sectionUrl, type CatalogPage as CatalogSection, type Page } from "./routes";
 import { PageFooter, PageHeader } from "./shared/ui";
 import "./shared/site.css";
@@ -65,7 +65,7 @@ async function start(root: Root, page: Page) {
         });
         return otherRequest;
       }
-      root.render(<CatalogPage page={page} groups={groups} loadOther={loadOther} now={now} />);
+      root.render(<CatalogPage page={page} groups={groups} loadOther={loadOther} now={now} loadDetail={loadDetail} />);
     }
   } catch {
     root.render(<LoadingPage page={page} failed />);

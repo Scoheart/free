@@ -45,13 +45,24 @@ Vite 使用相对资源路径。同一份构建产物支持域名根路径和 `/
 
 ## 数据源
 
+扫描仍把模型和 Agent 写进一份 `items.json`。这是构建读取的源文件，不需要手改每一条的详情。`provider/index.json` 和 `agent/index.json` 里已经单独提交的条目会在构建时并进去；同一个 id 以栏目文件为准，栏目也由那份文件决定。只出现在 `items.json` 里的条目，`category` 为 agent 时进 Agent，否则进模型。构建只拆文件，不改写条目内容。
+
+`./build-site.sh` 在 `dist/catalog/` 写出站点实际加载的文件：
+
+| 文件 | 内容 |
+| --- | --- |
+| `catalog/list.json` | `/provider/` 和 `/agent/` 第一次只请求这一份。进行中的条目，只要列表、搜索和平台筛选用得到的短字段，不含 `claim_guide` / `claim_steps` |
+| `catalog/items/<id>.json` | 一条活动一个文件，文件名是条目 id。打开「查看领取步骤」时再请求 |
+| `catalog/expired.json` | 已过期或已被取代的短列表。页面默认不请求它 |
+
+`items.json` 和两份栏目 JSON 留在仓库里给扫描和测试用，不复制进 `dist/`，首屏也不会下载。以前那份把全部活动写进一个文件的 `data.js` 不再生成。
+
 | 文件 | 数据 |
 | --- | --- |
-| `provider/index.json` | 模型、网关和 API 额度条目数组 |
-| `agent/index.json` | 编程 Agent、CLI 和 IDE 条目数组 |
+| `items.json` | 扫描写入的模型和 Agent 条目 |
+| `provider/index.json` | 已按模型栏目提交的条目，构建时覆盖同 id |
+| `agent/index.json` | 已按 Agent 栏目提交的条目，构建时覆盖同 id |
 | `vps/index.json` | VPS 免费情报、库存和黑五数据对象 |
-
-日更将条目写入对应栏目的文件，然后运行 `./build-site.sh`。模型和 Agent 的条目格式相同，所属栏目由文件决定。页面首次打开时加载当前栏目的 JSON。旧链接需要定位到另一个栏目，或搜索在当前栏目没有结果时，页面按需读取另一个栏目。
 
 ## VPS 数据
 
@@ -126,4 +137,4 @@ npm run dev
 
 Netlify 的跳转规则写在 `web/public/_redirects`，构建时复制到发布目录。运行 `npm run preview` 可预览产物。
 
-两种部署都在对应栏目目录下提供 `index.json`。构建也从这三份 JSON 生成 `data.js` 和 `vps-data.js` 供已有消费者加载。
+Netlify 发布整个 `dist/`。其中 `/vps/` 仍使用 `vps/index.json`，并另外写出 `vps-data.js` 给原来的 VPS 页面。模型和 Agent 只从 `dist/catalog/` 读取。

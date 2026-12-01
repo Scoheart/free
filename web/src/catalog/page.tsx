@@ -3,7 +3,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
   countOffers, filterGroups, groupBySlug, type CatalogGroups, type PlatformGroup,
 } from "./model";
-import { summaryStatus } from "./offers";
+import { summaryStatus, type Offer } from "./offers";
 import { CatalogDetail, CatalogTimeline, StatusDot } from "./cards";
 import { PageFooter, PageHeader, useMobileLayout } from "../shared/ui";
 import { kindFor, otherCatalog, parseRouteHash, routeOnPage, sectionUrl, type CatalogPage as Section } from "../routes";
@@ -103,11 +103,12 @@ function CatalogEmpty({ query, matchPage, found, clearPlatform }: {
   );
 }
 
-export function CatalogPage({ page, groups: base, loadOther, now }: {
+export function CatalogPage({ page, groups: base, loadOther, now, loadDetail }: {
   page: Section;
   groups: PlatformGroup[];
   loadOther: () => Promise<PlatformGroup[]>;
   now: number;
+  loadDetail?: (id: string) => Promise<Offer>;
 }) {
   const [otherGroups, setOtherGroups] = useState<PlatformGroup[]>();
   const catalog = useMemo<CatalogGroups>(() => page === "provider"
@@ -211,8 +212,8 @@ export function CatalogPage({ page, groups: base, loadOther, now }: {
       <div className="layout">
         <Tabs.Content value={selected} key={selected} asChild>
           <main className="detail" aria-label={platform ? redactSecrets(platform.name) : "全部活动"}>
-            {match && <CatalogDetail group={match} now={now} />}
-            {!platform && groups.length > 0 && <CatalogTimeline groups={groups} now={now} key={query} />}
+            {match && <CatalogDetail group={match} now={now} loadDetail={loadDetail} />}
+            {!platform && groups.length > 0 && <CatalogTimeline groups={groups} now={now} loadDetail={loadDetail} key={query} />}
             {visible.length === 0 && (
               <CatalogEmpty query={query} matchPage={other} found={matches}
                 clearPlatform={platform && groups.length > 0 ? () => select("") : undefined} />

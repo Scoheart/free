@@ -52,6 +52,9 @@ export interface Offer {
   claim_guide?: GuideInput[];
   claim_steps?: GuideInput[] | string;
   auto_claim?: { status?: string; note?: string; at?: string } | null;
+  section?: "provider" | "agent" | string;
+  has_guide?: boolean;
+  go?: string;
 }
 
 export function titleOf(item: Offer): string {
