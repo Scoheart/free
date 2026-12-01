@@ -43,6 +43,20 @@ Vite 使用相对资源路径。同一份构建产物支持域名根路径和 `/
 
 写错栏目也会纠正：`/agent/#groq` 会到 `/provider/#groq`，因为 Groq 在模型页。`/vps/#providers/groq` 同样会离开 VPS 页。
 
+VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小写，空白换成 `-`，再去掉其余符号。中文原样保留。
+
+- `/vps/#dmit` 是 DMIT
+- `/vps/#oracle-cloud` 是 Oracle Cloud
+- `/vps/#vultr` 是 Vultr
+- `/vps/#搬瓦工` 是搬瓦工
+- `/vps/#bandwagonhost` 是黑五里的 BandwagonHost
+
+`#vps/dmit` 会打开 `/vps/#dmit`。选「全部平台」会清掉 hash，三个栏目都回来。没有对应厂商时，页面说明没有这个平台，并可以回到全部。
+
+`#free`、`#stock`、`#bf` 仍滚到免费方案、补货监控和黑五优惠，不当成平台。
+
+厂商来自免费方案的 `provider`、补货监控的 `name`、黑五官方的 `provider`。搬瓦工和 BandwagonHost 在数据里是两个名字，所以是两个平台。第三方线索没有厂商字段；正文提到当前平台时才留下。筛掉的栏目会藏起来，不再显示空的「暂时没有」。
+
 ## 数据源
 
 扫描仍把模型和 Agent 写进一份 `items.json`。这是构建读取的源文件，不需要手改每一条的详情。`provider/index.json` 和 `agent/index.json` 里已经单独提交的条目会在构建时并进去；同一个 id 以栏目文件为准，栏目也由那份文件决定。只出现在 `items.json` 里的条目，`category` 为 agent 时进 Agent，否则进模型。构建只拆文件，不改写条目内容。

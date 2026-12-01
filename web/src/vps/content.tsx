@@ -2,6 +2,7 @@ import { Fragment, type ReactNode } from "react";
 import { ExternalLink } from "../shared/ui";
 import { asList, beijingTime, hostnameOf, linkLabel, normalize, safeUrl, textOf } from "../shared/text";
 import type { Conditions, FreeOffer, Lead, OfficialSale, StockPlan, Vendor, VpsData } from "./model";
+import { viewVps } from "./platforms";
 
 type Definition = [label: string, value: string];
 
@@ -190,37 +191,58 @@ function VpsSection({ id, label, title, description, children }: {
   </section>;
 }
 
-export function VpsContent({ data }: { data: VpsData }) {
-  const free = asList(data.free_vps);
-  const vendors = asList(data.stock?.providers);
-  const notes = asList(data.stock?.source_notes).map(textOf).filter(Boolean);
-  const sale = data.black_friday;
-  const official = asList(sale?.official);
-  const leads = asList(sale?.leads);
-  const dateNote = textOf(sale?.date_note);
+function SectionLink({ id, children }: { id: string; children: string }) {
+  return <a href={"#" + id} onClick={(event) => {
+    event.preventDefault();
+    document.getElementById(id)?.scrollIntoView();
+  }}>{children}</a>;
+}
+
+export function VpsContent({ data, slug = "", onClear }: { data: VpsData; slug?: string; onClear?: () => void }) {
+  const view = viewVps(data, slug);
+  const sample = String(data.sample).toLowerCase() === "true";
+  const { filtering, free, vendors, notes, official, leads, dateNote } = view;
+  const showFree = !filtering || free.length > 0;
+  const showStock = !filtering || vendors.length > 0;
+  const showSale = !filtering || official.length > 0 || leads.length > 0;
+  const jumps = [
+    showFree ? ["free", "免费方案"] : undefined,
+    showStock ? ["stock", "补货监控"] : undefined,
+    showSale ? ["bf", "黑五优惠"] : undefined,
+  ].flatMap((link) => link ? [link] : []);
   return (
     <div className="detail-inner vps-inner">
-      {String(data.sample).toLowerCase() === "true" && <p className="sample-banner" role="status">示例数据，等待首次同步</p>}
-      <nav className="vps-jump" aria-label="本页"><a href="#free">免费方案</a><a href="#stock">补货监控</a><a href="#bf">黑五优惠</a></nav>
-      <VpsSection id="free" label="免费方案" title="免费 VPS" description="一直免费、试用额度、学生额度，以及没有完整 root 的 PaaS。">
-        {free.length ? free.map((offer, index) => <FreeCard key={offer?.id ?? index} offer={offer ?? {}} />)
-          : <p className="quiet-line">暂时没有免费 VPS 情报。</p>}
-      </VpsSection>
-      <VpsSection id="stock" label="库存" title="补货监控" description="DMIT 和搬瓦工。有货是绿色，缺货是灰色。">
-        {notes.map((note, index) => <p className="source-note" key={index}>{note}</p>)}
-        {vendors.length ? vendors.map((vendor, index) => <VendorCard vendor={vendor ?? {}} key={vendor?.id ?? index} />)
-          : <p className="quiet-line">暂时没有补货记录。</p>}
-      </VpsSection>
-      <VpsSection id="bf" label="优惠" title="黑五优惠" description="现在能下单、预告未开卖，或今年不办。可下单的套餐跟在官方来源后面。">
-        {dateNote && <p className="date-note">{dateNote}</p>}
-        {official.length ? official.map((entry, index) => <SaleCard sale={entry ?? {}} key={index} />)
-          : <p className="quiet-line">暂时没有官方黑五状态。</p>}
-        <section className="leads">
-          <h3>第三方线索</h3><p className="disclaimer">仅线索，未经官方确认</p>
-          {leads.length ? leads.map((lead, index) => <LeadCard lead={lead ?? {}} key={index} />)
-            : <p className="quiet-line">这次没有单独的第三方线索。</p>}
-        </section>
-      </VpsSection>
+      {sample && <p className="sample-banner" role="status">示例数据，等待首次同步</p>}
+      {filtering && !view.hasMatch ? (
+        <div className="empty">
+          <p>{view.platform ? "此平台没有匹配的内容。" : "没有这个平台。"}</p>
+          {onClear && <button type="button" className="jump-kind" onClick={onClear}>查看全部平台</button>}
+        </div>
+      ) : <>
+        {jumps.length > 1 && <nav className="vps-jump" aria-label="本页">
+          {jumps.map(([id, label]) => <SectionLink id={id} key={id}>{label}</SectionLink>)}
+        </nav>}
+        {showFree && <VpsSection id="free" label="免费方案" title="免费 VPS" description="一直免费、试用额度、学生额度，以及没有完整 root 的 PaaS。">
+          {free.length ? free.map((offer, index) => <FreeCard key={offer?.id ?? index} offer={offer ?? {}} />)
+            : <p className="quiet-line">暂时没有免费 VPS 情报。</p>}
+        </VpsSection>}
+        {showStock && <VpsSection id="stock" label="库存" title="补货监控"
+          description={filtering ? "有货是绿色，缺货是灰色。" : "DMIT 和搬瓦工。有货是绿色，缺货是灰色。"}>
+          {notes.map((note, index) => <p className="source-note" key={index}>{note}</p>)}
+          {vendors.length ? vendors.map((vendor, index) => <VendorCard vendor={vendor ?? {}} key={vendor?.id ?? index} />)
+            : <p className="quiet-line">暂时没有补货记录。</p>}
+        </VpsSection>}
+        {showSale && <VpsSection id="bf" label="优惠" title="黑五优惠" description="现在能下单、预告未开卖，或今年不办。可下单的套餐跟在官方来源后面。">
+          {dateNote && <p className="date-note">{dateNote}</p>}
+          {official.length ? official.map((entry, index) => <SaleCard sale={entry ?? {}} key={index} />)
+            : !filtering && <p className="quiet-line">暂时没有官方黑五状态。</p>}
+          {(leads.length > 0 || !filtering) && <section className="leads">
+            <h3>第三方线索</h3><p className="disclaimer">仅线索，未经官方确认</p>
+            {leads.length ? leads.map((lead, index) => <LeadCard lead={lead ?? {}} key={index} />)
+              : <p className="quiet-line">这次没有单独的第三方线索。</p>}
+          </section>}
+        </VpsSection>}
+      </>}
     </div>
   );
 }

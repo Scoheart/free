@@ -51,7 +51,7 @@ export function resolvePageForSlug(slug: string, catalog: CatalogGroups): Catalo
 
 export function decideRoute(parsed: RouteHash, catalog: CatalogGroups): { page: Section | ""; slug: string } {
   const { page, slug } = parsed;
-  if (page === "vps") return { page, slug: "" };
+  if (page === "vps") return { page, slug };
   if (!page) return { page: resolvePageForSlug(slug, catalog), slug };
   const other = otherCatalog(page);
   const belongsHere = hasPlatform(catalog[kindFor(page)], slug);
@@ -61,7 +61,7 @@ export function decideRoute(parsed: RouteHash, catalog: CatalogGroups): { page: 
 
 export function routeOnPage(parsed: RouteHash, page: CatalogPage, catalog: CatalogGroups): { redirect: Section | ""; slug: string } {
   const decided = decideRoute(parsed, catalog);
-  if (decided.page === "vps") return { redirect: "vps", slug: "" };
+  if (decided.page === "vps") return { redirect: "vps", slug: decided.slug };
   const local = hasPlatform(catalog[kindFor(page)], parsed.slug);
   const explicitElsewhere = parsed.page && parsed.page !== page;
   const otherHasSlug = explicitElsewhere && hasPlatform(catalog[kindFor(otherCatalog(page))], parsed.slug);
