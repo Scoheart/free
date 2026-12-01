@@ -1,0 +1,73 @@
+{
+  "id": "e2b-hobby-free-100usd-sandbox-credits-20261111",
+  "title": "E2B Hobby 免费档：注册送一次性 $100 云沙箱额度（免绑卡，给 AI Agent 跑代码）",
+  "platform": "E2B",
+  "product": "E2B Hobby",
+  "model": null,
+  "type": "额度",
+  "deadline": null,
+  "url": "https://e2b.dev/pricing",
+  "source": "E2B 官方定价页（2026-11-11 19:10 北京抓取）；据 X 上的报道（@jhl880617，11/11）",
+  "summary": "E2B 是给 AI Agent 用的云沙箱平台（Agent 可以在隔离的云端 Linux 里执行代码），Claude Code、Codex 这类 Agent 和自建 Agent 都能接。官方定价页写明 Hobby 档免费、免绑卡，附 $100 额度：沙箱单次最长 1 小时，最多 10 个并发，按秒计 CPU 和内存，自带 10GB 磁盘。限制：$100 是一次性额度，用完要按量付费或升级 Pro（$150/月）；只抵沙箱算力，不含模型调用费用。",
+  "claim_steps": [
+    "打开 E2B 官网注册（支持 Google / GitHub）",
+    "注册后自动进入 Hobby 免费档并获得 $100 额度",
+    "在控制台创建 API Key",
+    "安装 E2B SDK 用 Key 启动沙箱"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册账号",
+      "detail": "打开 E2B 注册页，用 Google 或 GitHub 登录",
+      "url": "https://e2b.dev/auth/sign-up",
+      "note": "免绑卡"
+    },
+    {
+      "step": "确认额度",
+      "detail": "登录控制台，在用量 / 账单页确认 Hobby 档 $100 额度已到账",
+      "url": "https://e2b.dev/dashboard",
+      "note": ""
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台 API Keys 页面新建 Key 并保存",
+      "url": "https://e2b.dev/dashboard",
+      "note": ""
+    },
+    {
+      "step": "安装 SDK",
+      "detail": "按文档安装 Python 或 JS SDK，设置 E2B_API_KEY 环境变量",
+      "url": "https://e2b.dev/docs",
+      "note": ""
+    },
+    {
+      "step": "启动沙箱",
+      "detail": "用 SDK 创建沙箱运行代码，或接到你的 Agent 框架里",
+      "url": "https://e2b.dev/docs",
+      "note": "单次最长 1 小时"
+    }
+  ],
+  "providers": [
+    {
+      "name": "E2B",
+      "action_url": "https://e2b.dev/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "compute",
+  "collected_at": "2026-11-11T19:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已用 Google 注册，但建 key 前要求绑卡付 $5（退回为额度）验证，需你本人决定",
+    "at": "2026-11-11 19:25 北京"
+  },
+  "section": "compute"
+}

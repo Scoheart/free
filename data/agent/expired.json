@@ -1,0 +1,305 @@
+[
+  {
+    "id": "antigravity-models-leave-nov30-20261130",
+    "section": "agent",
+    "title": "已结束：Google Antigravity：11/30 下架已在官方模型页落实（Claude 4.6 与 GPT-OSS-120b 已从表中消失，Argon / 3.8 Flash 仅企业档；Hydrogen 仍为免费档默认）",
+    "model": "Gemini 4 Hydrogen（下架后免费档仅明确保留此项）",
+    "product": "Antigravity",
+    "platform": "Google Antigravity",
+    "category": "agents",
+    "summary": "这是官方下架说明的结果更新，不是新的免费赠额。本轮打开官方模型页时，此前将于 2026 年 11 月 30 日移除的脚注已不在页面上。GPT-OSS-120b、Claude Sonnet 4.6、Claude Opus 4.6 在本页已检索不到。Gemini 4 Argon 与 Gemini 3.8 Flash 仍出现在可用性表中，但 Free、Plus、Pro、Ultra 列均不可用，仅 Enterprise 可用。Gemini 4 Hydrogen 官方仍写在所有方案可用，并仍是 Free、Google AI Plus 以及标准 Google AI Pro 试用账号的默认模型。官方另写 Gemini 4 Neon 不在 Free 和 Plus 提供。本页未宣布免费档用量数字同时改变，也未新写免费档必须绑卡。原下架说明未写精确时刻与时区；按原条目截止 2026-11-30T23:59:59+08:00 已过，现将本条标为结束。",
+    "deadline": "2026-11-30T23:59:59+08:00",
+    "url": "https://antigravity.google/docs/models/",
+    "type": "官方变更",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-30T23:59:57+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "autoclaw-weekly-perks-m11w3-100m-tokens-20261117",
+    "section": "agent",
+    "title": "智谱 AutoClaw 一周福利 M11W3：登录领 100M Tokens（至 11/22 23:59）",
+    "product": "AutoClaw",
+    "platform": "智谱 AutoClaw",
+    "category": "agents",
+    "summary": "据智谱 AutoClaw（澳龙）官方博客，北京时间 11 月 16 日 00:00 至 11 月 22 日 23:59 登录 AutoClaw，即可领取 100M Tokens（相当于 10,000 积分），每个账号限领一次。奖励在 11 月 22 日 23:59 失效，越早领可用时间越长。这是接在 11 月 15 日到期的双十一福利之后的新一轮周福利，不是旧活动延期。需要安装并登录 AutoClaw 客户端；官方这篇是国内站活动说明，没有写国际站额度，也没有写绑卡要求。",
+    "deadline": "2026-11-22T23:59:59+08:00",
+    "url": "https://autoclaw.zhipuai.cn/blog/news/M11W3/",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-17T00:14:00+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "autoclaw-weekly-perks-m11w4-100m-tokens-20261121",
+    "section": "agent",
+    "title": "智谱 AutoClaw 一周福利 M11W4：登录领 100M Tokens（11/23–11/29）",
+    "product": "AutoClaw 一周福利",
+    "platform": "智谱 AutoClaw",
+    "category": "agents",
+    "summary": "智谱 AutoClaw 官方博客于 2026 年 11 月 20 日（页面标注 2026-11-20T05:36:29Z，约北京时间 13:36）发布下一周福利 M11W4：北京时间 11 月 23 日 00:00 至 11 月 29 日 23:59 期间登录 AutoClaw，可领取 100M Tokens（公告写明相当于 10,000 积分），每个账号限领一次；奖励于 11 月 29 日 23:59 失效。这是应用内登录领取，不是对外 API 额度。同源页面 autoclaw.zhipuai.cn 正文一致。与此前 11 月 16 日至 22 日的 M11W3 不是同一期。官方未写绑卡要求。 本轮核验时中文活动页仍写领取 100M Tokens（10,000 积分），英文页写 50M Tokens（5,000 Credits），中英不一致，请以登录后控制台实际到账为准。",
+    "deadline": "2026-11-29T23:59:59+08:00",
+    "url": "https://autoclaw.z.ai/cn/blog/news/M11W4/",
+    "type": "登录领取",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-21T00:20:29+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "devin-swe2-free-selfserve-desktop-cli-nov30-20261113",
+    "section": "agent",
+    "title": "已结束：Devin Desktop / CLI 的 SWE-2 自助套餐免费期已过（至 11/30 太平洋时间）",
+    "model": "SWE-2",
+    "product": "Devin Desktop / Devin CLI",
+    "platform": "Devin（Cognition）",
+    "category": "agents",
+    "summary": "据 Devin 官方模型文档本轮核验：Cognition 自研编码模型 SWE-2 在自助套餐（Pro / Max / Teams）的 Devin Desktop 和 Devin CLI 里免费使用到 2026 年 11 月 30 日（太平洋时间），不含 Devin 云端会话。该窗口已过。文档写明 12 月 1 日至 12 月 31 日（太平洋时间）为折扣价：输入 $0.50、输出 $2.50、缓存读取 $0.05 每百万 token；之后恢复标价。这不是新的免费档。免费版用户可用的是另一条仍有效的 SWE-2 Flash（至 12/4 18:00 UTC）以及 SWE-2.1 限免（至 12/8 太平洋时间，不含 Ultrafast 与云端会话）。产品内权益，不提供 API Key。",
+    "deadline": "2026-11-30T23:59:59-08:00",
+    "url": "https://docs.devin.ai/desktop/models",
+    "type": "限免",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-13T00:40:00+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "envato-minimax-h3-unlimited-24h-nov19-20261114",
+    "section": "agent",
+    "title": "Envato：MiniMax H3 视频模型对所有人 24 小时不限量免费（11/19 8AM EST 起）",
+    "model": "MiniMax H3",
+    "product": "Envato AI Video",
+    "platform": "Envato",
+    "category": "agents",
+    "summary": "据 X 上的报道，Envato 官方账号宣布：MiniMax H3 视频模型将对所有人限时 24 小时不限量免费，从 11 月 19 日 8AM EST（北京时间 11 月 19 日 21:00）开始，到北京时间 11 月 20 日 21:00 结束。官方写明先注册免费账号即可在窗口期内使用，但帖末有星号，没有写清公平使用细则。Envato Elements 的 AI Video 页日常把 MiniMax H3 列在可选模型里，不过常规说明是付费订阅才能用 AI Video；这次免费窗是否全面对免费号开放，以活动开始后的实际页面为准。这是网页里的视频生成，不是可导出的 API Key。官方未说明是否要绑卡。",
+    "deadline": "2026-11-20T21:00:00+08:00",
+    "url": "https://x.com/envato/status/2121226572002664928",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-14T00:25:00+08:00"
+    },
+    "has_guide": true,
+    "expired": true,
+    "go": "https://elements.envato.com/ai/ai-video-generator/"
+  },
+  {
+    "id": "global-ai-builders-challenge-momen-adaption-20261112",
+    "section": "agent",
+    "title": "Global AI Builder’s Challenge：符合条件的学生参赛者可领 Momen $100 + Adaption $500 平台额度（11/21–11/28）",
+    "product": "Global AI Builder’s Challenge",
+    "platform": "Devpost",
+    "category": "agents",
+    "summary": "据 Refactor The World 在 Devpost 上的官方黑客松页面，这是面向 13 岁以上学生的免费线上活动，公司或专业机构不得参赛。活动于 2026 年 11 月 21 日 00:00 太平洋时间开始，提交截止为 11 月 28 日 15:00 太平洋时间（北京时间 11 月 29 日 07:00）。符合条件的参赛者可获合作方平台额度：Momen 向合格参赛者提供 100 美元平台额度，仅 11 月 21 日至 28 日太平洋时间有效，须年满 18 岁，或 13 至 17 岁取得家长或监护人同意；Adaption Labs 向 18 岁及以上合格参赛者提供 500 美元平台额度和 3 个月 Adaption Plus，官方写明领取不需要支付卡。领取说明会另行发给合格参赛者。名次奖和 Best Use of Momen 的额外额度不属于全员报名即送。页面当前显示 Submissions open soon，可先在 Devpost 报名。",
+    "deadline": "2026-11-29T07:00:00+08:00",
+    "url": "https://global-ai-builders-challenge.devpost.com/",
+    "type": "活动",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-12T20:17:00+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "miora-minimax-h3-image-free-week-nov17-20261112",
+    "section": "agent",
+    "title": "Miora：MiniMax H3-Image 限免一周（11/11–11/17），网页创作工作室可用",
+    "model": "MiniMax H3-Image",
+    "product": "Miora（Agentic Creative Studio）",
+    "platform": "Miora",
+    "category": "agents",
+    "summary": "据 X 上的报道：Miora 官方账号 @Miora_Design 宣布 MiniMax H3-Image 先在 Miora 网页创作工作室上线，11 月 11 日至 17 日一周免费使用；MiniMax 官方账号 @MiniMax_AI 回复确认「Free through Nov 17」。帖中未写每天可生成张数、是否要绑卡，也未说明时区，本条把截止记为北京时间 2026-11-17 23:59，实际以产品内提示为准。这与已收录的 fal 渠道（至 11/23、每 24 小时最多 5 张、仅 Playground/Sandbox）以及 MiniMax Code 活动期内每人 10 张不是同一入口，也不是 MiniMax 开放平台 API。Miora 官网前端定价文案还写免费用户注册送 1000 积分（90 天有效，每用户一次），并估算约可出 50 张图，但这是站内常设新用户赠送，不能据此推断 H3-Image 限免周的张数。海外版登录入口文案包括 Google、GitHub、X 和邮箱；页面流程里可能出现邀请码或候补名单，遇到就停下。免费导出可能带平台水印。",
+    "deadline": "2026-11-17T23:59:59+08:00",
+    "url": "https://miora.design/",
+    "type": "限免",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-12 16:20 北京"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "moomoo-qoder-ai-trading-agent-challenge-sg-pro-1500-credits-20261111",
+    "section": "agent",
+    "title": "已结束：Moomoo SG × Qoder AI 交易 Agent 挑战赛：获批参赛者送 1 个月 Qoder Pro + 1500 Credits（新加坡，需审核）",
+    "model": "Qoder Pro 内置模型",
+    "product": "Moomoo x Qoder AI Trading Agent Challenge",
+    "platform": "Qoder",
+    "category": "agents",
+    "summary": "阿里云新加坡联合 Moomoo 举办的 AI 交易 Agent 挑战赛：用 Qoder 和 Qoder Cloud Agents 搭建交易 Agent，接 Moomoo MCP 在模拟盘（初始 10 万美元虚拟资金）里测试策略，奖品总值超过 8,500 新元（现金、交易券和 Qoder Credits）。每位获批参赛者都能拿到 1 个月免费 Qoder Pro（价值 $20）加 1,500 Credits（价值 $20），激活绑定报名用的邮箱。门槛：报名需主办方审核；活动在新加坡，11 月 16 日 18:00–21:00 有线下开幕工作坊；开发与交易窗口 11 月 17–28 日，11 月 30 日 23:59（新加坡时间，与北京时间相同）前提交演示。限制：Credits 只能在 Qoder 里用，不是通用 API；参赛还需要 Moomoo 账号。",
+    "deadline": "2026-11-30T23:59:00+08:00",
+    "url": "https://luma.com/oezyv35j",
+    "type": "黑客松",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-11 19:15 北京"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "poppixs-newuser-500-coins-nov30-20261112",
+    "section": "agent",
+    "title": "已结束：POPPIXS：11/30 前新注册送 500 硬币（30 天有效），可在网页里做动画和生图",
+    "model": "Seedream 5.5（及其他官网列出的图像/视频模型）",
+    "product": "POPPIXS 动画版",
+    "platform": "POPPIXS",
+    "category": "agents",
+    "summary": "据 X 上的报道（POPPIXS 官方账号 @poppixs）及日本官方通稿（PR TIMES，发布方为ユーナメディアパートナー株式会社）：日本 AI 动画平台 POPPIXS 动画版上线字节跳动 Seedream 5.5。2026 年 11 月 30 日前新注册账号，可获 500 枚平台硬币，自到账日起 30 天有效；通稿未写是否要绑卡、手机号或实名，也未说明 500 硬币能生成多少张图或多少秒视频，使用限制以站点内展示为准。通稿另写订阅会员在 2026 年 12 月 11 日 23:00（日本时间，北京时间 22:00）前用 Seedream 5.5 生图消耗硬币为 0、并称该模型生图限时无限制，但明确订阅费仍须另行支付；官网价目列出创作者档约 ¥5,980/月（税入），这不是免费领取，不要为这条去开通订阅。这是网页创作平台上的额度，通稿未提供开放 API。新注册赠币截止：2026-11-30 日本时间结束（北京时间 22:59）。",
+    "deadline": "2026-11-30T22:59:59+08:00",
+    "url": "https://anime.poppixs.ai/",
+    "type": "新用户赠送",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-12 16:20 北京"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "qoder-cn-hungerg-0credits-20261125",
+    "section": "agent",
+    "title": "已结束：Qoder 国内版：匿身模型 HungerG 限时 0 Credits（11/24 00:00–12/01 00:00 北京，个人用户）",
+    "model": "HungerG",
+    "product": "Qoder 国内版 HungerG",
+    "platform": "Qoder",
+    "category": "agents",
+    "summary": "据 Qoder 国内版官方活动文档此前核验，并对照国际版本轮仍在线的活动页：国内版活动时间为 2026-11-23 24:00 至 2026-11-30 24:00 北京时间，面向个人用户；企业订阅不适用。活动期间调用 HungerG 不消耗 Credits，思考强度开到最大也不扣积分；无需单独领取，余额为 0 也可直接选用。国际版本轮文档写明存在较高的每日公平使用上限（付费用户更高），触顶后当日不能再靠消耗 Credits 继续用 HungerG。国内版若仍写不设每日次数上限，以各站当时文档为准，但不要按「无限」去打满。仅覆盖 Qoder CN / Qoder CN IDE。官方可按资源调整规则。文档未要求为该活动绑卡。这与国际版是同期、相近规则的独立活动页，不是另一档新赠金。国际版 FAQ 写明活动结束后按公布 Credit 费率计费。北京时间 2026-12-01 00:00 之后不要再把 HungerG 当成免费模型使用，以免消耗积分。 据 X 上的报道，Qoder 官方账号 @qoder_ai_ide 于北京时间 2026-12-01 00:28 宣布 HungerG 已从模型列表下架（It is retired from the model list today），并称其是 Step 5 的早期版本；Step 5 现已在 Qoder 上线，Launch price 为 0.18x Credits（四折），官方未说免费。阶跃星辰官方账号随后确认。社区此前「免费用到当晚」的说法已被官方下架声明取代。本条活动窗已结束。",
+    "deadline": "2026-12-01T00:00:00+08:00",
+    "url": "https://docs.qoder.cn/events/hungerg-free",
+    "type": "编程 Agent 限时免费模型",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-25T00:21:35+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "qoder-intl-hungerg-0credits-20261124",
+    "section": "agent",
+    "title": "已结束：Qoder 国际版：匿身模型 HungerG 限时 0 Credits（11/24 00:00–12/01 00:00 北京，个人用户）",
+    "model": "HungerG",
+    "product": "Qoder International HungerG",
+    "platform": "Qoder",
+    "category": "agents",
+    "summary": "据 Qoder 国际版官方活动文档本轮核验：活动时间为 2026-11-23 24:00 至 2026-11-30 24:00（文中写明新加坡时间 UTC+8，即北京时间 11/24 00:00 至 12/01 00:00），面向 Qoder 国际版个人用户（Free、Pro Trial、Lite、Pro、Pro+、Ultra 的新老账号）；Teams 与 Enterprise 不可见该模型。活动期内调用 HungerG 不消耗 Credits，思考强度开到 Max 也不扣积分；免费号和 Credits 为 0 的账号也可直接在模型列表选用，无需单独领取。官方写明每账号有较高的每日公平使用上限（付费用户上限更高、高峰排队优先），日常使用通常触达不到，触顶后当日不能再靠消耗 Credits 继续用 HungerG，须改用其他模型或等次日重置。此前条目写「无每日用量上限」，已按官方文档更正。仅覆盖 Qoder 与 Qoder IDE，不含 JetBrains 插件、CLI、QoderWake、Cloud Agents、Mobile、Web。高峰可能排队。官方保留按资源调整规则或周期的权利。文档未要求为该活动绑卡。官方 FAQ 写明：活动结束后将按该模型当时公布的 Credit 费率计费。北京时间 2026-12-01 00:00 之后不要再把 HungerG 当成免费模型使用，以免消耗积分。 据 X 上的报道，Qoder 官方账号 @qoder_ai_ide 于北京时间 2026-12-01 00:28 宣布 HungerG 已从模型列表下架（It is retired from the model list today），并称其是 Step 5 的早期版本；Step 5 现已在 Qoder 上线，Launch price 为 0.18x Credits（四折），官方未说免费。阶跃星辰官方账号随后确认。社区此前「免费用到当晚」的说法已被官方下架声明取代。本条活动窗已结束。",
+    "deadline": "2026-12-01T00:00:00+08:00",
+    "url": "https://docs.qoder.com/events/hungerg-free.md",
+    "type": "编程 Agent 限时免费模型",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-24T00:19:26+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "qwen-code-1x-qoder-login-500-free-credits-20261111",
+    "section": "agent",
+    "title": "Qwen Code 1.0 Preview：用 Qoder 账号登录领 500 免费 Credits（Qwen Code 专属，30 天有效，11/11–11/24 可领）",
+    "model": "Qwen4-Max-Preview 等 Qoder 账号可用模型（以客户端为准）",
+    "product": "Qwen Code 1.0 Preview（Qoder 登录）",
+    "platform": "Qoder",
+    "category": "agents",
+    "summary": "阿里 11 月 11 日发布开源编程 Agent「Qwen Code 1.0 Preview」，把 Qoder 的 Agent 运行框架并入 Qwen Code，新版支持用 Qwen 账号或 Qoder 账号登录。LINUX DO 上 Qwen Code 贡献者 sorrycc 分享：装 1.x 预览版后用 Qoder 账号登录并关联 GitHub，就会到账 500 Credits，不用绑卡、不用付费。据 X 上的报道和截图，这批是 Qwen Code 专属额度，30 天有效（约 12 月 11 日过期），领取窗口为 11 月 11 日至 24 日，可用来跑 Qwen4 等模型。注意：这不是官方公告，官方文档和 GitHub 发布说明都没写赠送额度；只有 1.x 预览版才有 Qoder 登录入口，旧版 0.x 没有；需要 Qoder 账号并关联 GitHub；额度只能在 Qwen Code 里用，不是可导出的 API Key。另外 dev.to 评测提醒，Qwen 官方 OAuth 免费档 2026 年 4 月已结束，额度用完后要自己接付费模型。",
+    "deadline": "2026-11-24T23:59:59+08:00",
+    "url": "https://linux.do/t/topic/3155773",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-11 19:20 北京"
+    },
+    "has_guide": true,
+    "expired": true,
+    "go": "https://github.com/QwenLM/qwen-code/releases/tag/v1.0.0-preview"
+  },
+  {
+    "id": "testmu-kanecli-hackathon-10000-credits-nov19-20261115",
+    "section": "agent",
+    "title": "KaneCLI 线上黑客松：TestMu AI 新账号送 10,000 Kane CLI 积分（1 个月有效，提交截止 11/19）",
+    "product": "Kane CLI",
+    "platform": "TestMu AI",
+    "category": "agents",
+    "summary": "据 KaneCLI Online Hackathon 官方页，TestMu AI 办的线上黑客松（11 月 12–19 日）要求用任意 AI 编程 Agent 做应用、用 Kane CLI 做验证；每个新注册的 TestMu AI 账号送 10,000 Kane CLI 免费积分，有效期一个月，不需要付费套餐，不够可在 Slack 里申请加额。Kane CLI 是用自然语言描述流程、在真实浏览器或 iOS/安卓模拟器里跑通过/失败测试的命令行工具，不是通用模型 API。参赛门槛：年满 18 岁、全球可参加、单人或最多 4 人组队；作品仓库须在 11/12 之后新建、公开 GitHub 仓库 + YouTube 演示视频 + 至少两条公开帖子。提交截止 11 月 19 日 23:59 IST（北京时间 11/20 02:29）。奖金共 3000 美元现金，第二、三名另有 250 美元 OpenAI 额度。官方未写是否要绑卡。",
+    "deadline": "2026-11-20T02:29:00+08:00",
+    "url": "https://www.kaneclihack.sh/",
+    "type": "黑客松额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-15T00:15:00+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "trae-bao-member-free-1000-queries-nov15-20261112",
+    "section": "agent",
+    "title": "TRAE 中国版：会员续享 TRAE 宝限免一周，问答和下任务不扣积分（限 1000 次 Query，至 11/15）",
+    "model": "TRAE 内置模型",
+    "product": "TRAE 宝（开发者个人助理）",
+    "platform": "TRAE（中国版）",
+    "category": "agents",
+    "summary": "字节旗下 AI 编程工具 TRAE 中国版此前的 TRAE 宝全员限免已于 11 月 8 日结束，官方宣布 11 月 9 日 0 点至 11 月 15 日 23:59 期间由会员继续享受限免：在桌面端用开发者个人助理「TRAE 宝」问答、下达任务（写功能、修 bug、审 PR、整理文档等）不消耗积分。限额：活动期间限免 Query 共 1000 次，用完后继续执行的任务会开始扣个人积分。门槛：只限已开通 TRAE 会员的用户（免费用户不含），需要 TRAE 桌面端 3.4.13 及以上版本；暂不支持视频生成。",
+    "deadline": "2026-11-15T23:59:59+08:00",
+    "url": "https://docs.trae.cn/ide_use-trae-bao-for-free-with-no-credits-required",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-12 08:05 北京"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "zcode-weekend-build-10-500m-glm53-flash-20261122",
+    "section": "agent",
+    "title": "智谱 ZCode 本轮 Weekend Build：再送 5 亿 GLM-5.3-Flash Tokens（至 11/23 09:00 北京）",
+    "model": "GLM-5.3-Flash",
+    "product": "ZCode Weekend Build",
+    "platform": "智谱 ZCode",
+    "category": "agents",
+    "summary": "多条社区帖与优惠聚合站称，智谱桌面编程 Agent ZCode 本轮 Weekend Build 再次向每个账号（含免费档、免绑卡）发放 5 亿 GLM-5.3-Flash Tokens。额度自北京时间 11 月 20 日 23:00 生效，未用完部分在 11 月 23 日（周一）09:00 作废。只能在 ZCode 客户端内使用，不能导出 API Key；需把供应商切到 Start Plan 再选 GLM-5.3-Flash，高峰可能排队，上下文据称 100 万并支持图片。这是既有每日 3 亿领取之外的周末加码，与已过期的第八、九轮不是同一期。本轮未见到官方账号发帖，请以客户端领取页为准。",
+    "deadline": "2026-11-23T09:00:00+08:00",
+    "url": "https://zcode.z.ai/",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-22T00:24:27+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "zcode-weekend-build-9-500m-glm53-flash-20261114",
+    "section": "agent",
+    "title": "智谱 ZCode Weekend Build 第九轮：免费号可领 5 亿 GLM-5.3-Flash Tokens（至 11/16 09:00）",
+    "model": "GLM-5.3-Flash",
+    "product": "ZCode",
+    "platform": "智谱 ZCode",
+    "category": "agents",
+    "summary": "据 X 上的报道，多条互相印证的社区帖称智谱 ZCode Weekend Build 第九轮已开：每个账号可领 5 亿 GLM-5.3-Flash Tokens，免费账号也能领，不用买 Coding Plan。额度只能在 ZCode 客户端里用，导不出 API Key。北京时间 2026-11-13 23:00 生效，11 月 16 日（周一）09:00 清零，不结转。生效后需要把供应商标到 Start Plan（有帖还提到切换渠道），否则会扣自己套餐的额度。本轮扫描窗口内未见官方账号发帖，细节以客户端活动卡为准。截止北京时间 2026-11-16 09:00。",
+    "deadline": "2026-11-16T09:00:00+08:00",
+    "url": "https://x.com/NFT_Chen/status/2121231616190173592",
+    "type": "活动",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-14T00:25:00+08:00"
+    },
+    "has_guide": true,
+    "expired": true,
+    "go": "https://zcode.z.ai/"
+  }
+]

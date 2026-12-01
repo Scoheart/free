@@ -1,0 +1,46 @@
+{
+  "id": "synteq-serveros-vps-first-month",
+  "group": "free",
+  "record": {
+    "id": "synteq-serveros-vps-first-month",
+    "provider": "Synteq",
+    "type": "trial",
+    "type_label": "试用额度",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "据 X 上的报道与 ServerOS 官方落地页：符合条件的 Synteq 新用户可获首月 VPS 免费。ServerOS 写明由 Synteq 提供机器，服务器落在用户自己的 Synteq 账户上。Synteq VPS 产品页写 unmanaged、完整 root SSH、KVM 独立内核。落地页未写免费档固定配置，只说在 Synteq 控制台自选一台。Synteq 付费 VPS 为可配置 CPU/内存/NVMe，机房包括 Spokane、Chicago、Dallas、Valley Forge、Sofia；BuiltByBit 上 ServerOS 团队帖把本次合作地点写成 NA east / NA west。免费月之后的价格需自行查看。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": null,
+      "card_notes": "ServerOS 落地页未写是否必须绑卡。BuiltByBit 上 ServerOS 团队（liamdevss）写明：For eligible new Synteq customers. Check the offer terms and pricing after the free month before signing up。Synteq 官方 changelog 写添加卡片会有 1 美元预授权并立刻撤销。因计费与到期转付费规则要以注册后条款为准，且这是一个月试用，不自动申请。",
+      "region_limits": "BuiltByBit 帖写 NA east / NA west；Synteq VPS 产品页另列 Sofia, Bulgaria 等机房。免费首月是否限美国机房，公开落地页没有写清。",
+      "idle_reclaim": "",
+      "deadline": "首月免费，之后按 Synteq 付费价。公开页未写领取截止日或名额。",
+      "deadline_note": "这是限时一个月的新用户促销，不是长期免费档。"
+    },
+    "official_url": "https://serveros.com/synteq",
+    "posts": [
+      {
+        "url": "https://x.com/dylanndevs/status/2123511570122588254",
+        "time_beijing": "2026-11-20 04:19:45",
+        "author": "@dylanndevs",
+        "role": "primary_x_announcement_links_official"
+      },
+      {
+        "url": "https://x.com/TheServerOS/status/2123511838310801848",
+        "time_beijing": "2026-11-20 04:20:49",
+        "author": "@TheServerOS",
+        "role": "official_account_quote"
+      },
+      {
+        "url": "https://serveros.com/synteq",
+        "time_beijing": "2026-11-20 07:58 对照官网落地页与跳转",
+        "author": "official",
+        "role": "official_landing_and_referral"
+      }
+    ],
+    "notes": "限时一个月的新用户 VPS 促销，不是可自动申请的长期免费机。已对照 ServerOS 落地页和 BuiltByBit 官方说明。绑卡与到期转付费细节公开页未完全写清。"
+  }
+}

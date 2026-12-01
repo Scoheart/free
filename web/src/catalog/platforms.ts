@@ -2,7 +2,7 @@ import { asList, hostnameOf, normalize } from "../shared/text";
 import { AGENT_VENUES, FORCE_PROVIDER, HOST_LABELS, SOURCE_HOSTS } from "./platform-directory";
 import { itemUrl, type Offer, type OfferLink } from "./offers";
 
-export type CatalogKind = "providers" | "agents";
+export type CatalogKind = "providers" | "agents" | "compute";
 
 const specialNames: Record<string, string> = {
   ai: "AI", api: "API", llm: "LLM", openai: "OpenAI", openrouter: "OpenRouter",
@@ -90,6 +90,7 @@ function leadIsCodingTool(lead: string): boolean {
 export function categoryOf(item: Offer): CatalogKind {
   const explicit = normalize(item.category ?? item.kind);
   if (explicit === "agent" || explicit === "agents") return "agents";
+  if (explicit === "compute" || explicit === "computes") return "compute";
   if (explicit === "provider" || explicit === "providers") return "providers";
 
   const platform = platformOf(item);

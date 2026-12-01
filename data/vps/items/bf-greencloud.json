@@ -1,0 +1,28 @@
+{
+  "id": "bf-greencloud",
+  "group": "official",
+  "record": {
+    "provider": "GreenCloud",
+    "status": "official_no_black_friday_this_year",
+    "status_label": "今年不办",
+    "status_kind": "off",
+    "orderable_now": false,
+    "summary": "官方 LowEndTalk 帖（发布者 NDTN，Patron Provider）明确：GreenCloud will NOT be holding a Black Friday sale this year。十三周年庆是本季唯一大促，活动窗口 2026-10-26 至 2026-10-31（UTC+0），现已结束。本轮官网首页本机 curl HTTP 200，标题仍是 “GreenCloud - Affordable KVM and Windows VPS”，未见黑五或周年庆。https://greencloudvps.com/blackfriday 本轮本机 curl HTTP 404。按官方时间窗口，活动应已于 10 月 31 日结束，现无可下单官方黑五套餐。",
+    "sources": [
+      {
+        "type": "official_account_post",
+        "url": "https://lowendtalk.com/discussion/222534",
+        "title": "GreenCloud is Turning 13! | Exclusive Deals, Giveaways, Quizzes & Games!",
+        "fetched_beijing": "2026-11-20 08:52:00"
+      },
+      {
+        "type": "official_page",
+        "url": "https://greencloudvps.com/",
+        "title": "GreenCloud - Affordable KVM and Windows VPS",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      }
+    ],
+    "sale_hub": "https://greencloudvps.com/billing/store/13th-birthday-sale",
+    "plans": []
+  }
+}

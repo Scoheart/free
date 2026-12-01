@@ -1,0 +1,251 @@
+{
+  "id": "bf-ovhcloud",
+  "group": "official",
+  "record": {
+    "provider": "OVHcloud",
+    "status": "official_sale_live",
+    "status_label": "现在能下单",
+    "status_kind": "now",
+    "orderable_now": true,
+    "summary": "官方活动窗口仍是 2026-11-17 13:00 GMT 至 2026-12-01 13:00 GMT（北京时间 21:00–21:00），Cyber Monday 并入同一场。本轮本机 curl 成功打开英文黑五页 https://www.ovhcloud.com/en/black-friday/（HTTP 200）。英文黑五页 HTML 仍未见 KS-LE-1、KS-LE-4、KS-LE-5、KS-LE-6、SYS-LE-1、SYS-LE-2、SYS-STOR-LE-1；可见套餐价格与上次记录相同。https://us.ovhcloud.com/deals/ 本轮 HTTP 200，标题仍是 “Black Friday 2026: Up to 20% Off Servers”。US 站 KS-LE-4、KS-LE-6、SYS-LE-2、SYS-STOR-LE-1 仍为 Sold out，其余已记录可下单套餐未见售罄后再补货，亦无新的限量款。SYS-LE-1 仍仅出现在条款名单中，没有带价格的卡片。",
+    "sources": [
+      {
+        "type": "official_page",
+        "url": "https://www.ovhcloud.com/en/black-friday/",
+        "title": "OVHcloud Black Friday 2026: discounted dedicated servers, domain names and hosting plans | OVHcloud Worldwide",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      },
+      {
+        "type": "official_page",
+        "url": "https://eco.ovhcloud.com/en/kimsufi/ks-le-1/",
+        "title": "Kimsufi Limited Edition 1 server | Dedicated Server | OVHcloud ECO",
+        "fetched_beijing": "2026-11-21 00:59:03"
+      },
+      {
+        "type": "official_page",
+        "url": "https://eco.ovhcloud.com/en/soyoustart/sys-2/",
+        "title": "SYS-2",
+        "fetched_beijing": "2026-11-21 00:59:03"
+      },
+      {
+        "type": "official_page",
+        "url": "https://www.ovhcloud.com/en/vps/",
+        "title": "VPS - Your virtual private server in the cloud | OVHcloud Worldwide",
+        "fetched_beijing": "2026-11-21 00:59:03"
+      },
+      {
+        "type": "official_page",
+        "url": "https://us.ovhcloud.com/deals/",
+        "title": "Black Friday 2026: Up to 20% Off Servers",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      }
+    ],
+    "sale_hub": "https://www.ovhcloud.com/en/black-friday/",
+    "plans": [
+      {
+        "name": "KS-LE-1",
+        "price": "$16.60/month",
+        "specs": "Intel Xeon E3-1245v2 4c/8t 3.4/3.8GHz，RAM 16–32GB DDR3，存储 2x480GB SSD SATA 至 3x2TB HDD，500Mbps 公网",
+        "url": "https://eco.ovhcloud.com/en/kimsufi/ks-le-1/"
+      },
+      {
+        "name": "KS-LE-2",
+        "price": "$18.90/month",
+        "specs": "Intel Xeon E5-1620v2 4c/8t 3.7/3.9GHz，RAM 32–64GB DDR3 ECC，存储 2x450GB 至 2x4TB，500Mbps 公网",
+        "url": "https://eco.ovhcloud.com/en/kimsufi/ks-le-2/"
+      },
+      {
+        "name": "KS-LE-3",
+        "price": "$23.60/month",
+        "specs": "Intel Xeon E-2274G 4c/8t 4/4.9GHz，RAM 32GB DDR4 ECC，存储 2x4TB 至 2x480GB + 2x8TB，500Mbps 公网",
+        "url": "https://eco.ovhcloud.com/en/kimsufi/ks-le-3/"
+      },
+      {
+        "name": "KS-LE-4",
+        "price": "$26/month",
+        "specs": "Intel Xeon E3-1270v6 4c/8t 3.8/4.2GHz，RAM 32–64GB DDR4 ECC，存储 2x1.92TB 至 2x450GB + 2x4TB，500Mbps 公网",
+        "url": "https://eco.ovhcloud.com/en/kimsufi/ks-le-4/"
+      },
+      {
+        "name": "KS-LE-5",
+        "price": "$29.50/month",
+        "specs": "Intel Xeon E5-1650v4 6c/12t 3.6/4GHz，RAM 64–128GB DDR4 ECC，存储 2x450GB 至 2x450GB + 2x4TB，500Mbps 公网",
+        "url": "https://eco.ovhcloud.com/en/kimsufi/ks-le-5/"
+      },
+      {
+        "name": "KS-LE-6",
+        "price": "$31.90/month",
+        "specs": "AMD EPYC 7351P 16c/32t 2.4/2.9GHz，RAM 128GB，存储 3x1TB 至 2x512GB + 2x4TB，500Mbps 公网",
+        "url": "https://eco.ovhcloud.com/en/kimsufi/ks-le-6/"
+      },
+      {
+        "name": "SYS-LE-1",
+        "price": "$40.20/month",
+        "specs": "Intel Xeon E-2236 6c/12t 3.4/4.8GHz，RAM 64GB，存储 2x960GB，1Gbps 公网/私网",
+        "url": "https://eco.ovhcloud.com/en/soyoustart/sys-le-1/"
+      },
+      {
+        "name": "SYS-LE-2",
+        "price": "$71/month",
+        "specs": "Intel Xeon E-2288G 8c/16t 3.7/5GHz，RAM 128GB，存储 3x1.92TB，1Gbps 公网/私网",
+        "url": "https://eco.ovhcloud.com/en/soyoustart/sys-le-2/"
+      },
+      {
+        "name": "SYS-STOR-LE-1",
+        "price": "$39/month",
+        "specs": "Intel Xeon D-2141I 8c/16t 2.2/3GHz，RAM 32GB，存储 1x512GB + 4x12TB 至 4x14TB + 1x512GB，1Gbps 公网/私网",
+        "url": "https://eco.ovhcloud.com/en/soyoustart/sys-stor-le-1/"
+      },
+      {
+        "name": "Rise-LE-1",
+        "price": "$41.30/month",
+        "specs": "AMD Ryzen 7 PRO 3700 8c/16t 3.6/4.4GHz，RAM 32–64GB，存储 2x960GB 至 3x4TB，1Gbps 公网/私网",
+        "url": "https://eco.ovhcloud.com/en/rise/rise-le-1/"
+      },
+      {
+        "name": "Rise-LE-2",
+        "price": "$47.20/month",
+        "specs": "AMD Ryzen 5 5600X 6c/12t 3.7/4.6GHz，RAM 32–128GB，存储 2x512GB 至 2x1.92TB，1Gbps 公网/私网",
+        "url": "https://eco.ovhcloud.com/en/rise/rise-le-2/"
+      },
+      {
+        "name": "Rise-LE-3",
+        "price": "$59/month",
+        "specs": "AMD Ryzen 7 5800X 8c/16t 3.8/4.7GHz，RAM 32GB，存储 2x960GB，1Gbps 公网/私网",
+        "url": "https://eco.ovhcloud.com/en/rise/rise-le-3/"
+      },
+      {
+        "name": "Rise-2",
+        "price": "$72/month",
+        "specs": "Intel Xeon-E 2388G 8c/16t 3.2/4.6GHz，RAM 32–128GB DDR4 ECC，存储 2x512GB 至 4x3.84TB SSD NVMe，1Gbps 公网/私网",
+        "url": "https://eco.ovhcloud.com/en/rise/rise-2/"
+      },
+      {
+        "name": "Rise-4",
+        "price": "$150.45/month the first year (was $177)",
+        "specs": "AMD EPYC 7313 16c/32t 3/3.7GHz，RAM 64GB–1TB DDR4 ECC，存储 2x960GB 至 4x3.84TB SSD NVMe，1Gbps 公网/私网",
+        "url": "https://eco.ovhcloud.com/en/rise/rise-4/"
+      },
+      {
+        "name": "Rise-STOR",
+        "price": "$183/month",
+        "specs": "AMD Ryzen 7 Pro 3700 8c/16t 3.6/4.4GHz，RAM 32–128GB DDR4 ECC，存储 4x14TB 至 6x14TB HDD SAS，1Gbps 公网/私网",
+        "url": "https://eco.ovhcloud.com/en/rise/rise-stor/"
+      },
+      {
+        "name": "SYS-2",
+        "price": "$33.68/month the first year (was $42.10)",
+        "specs": "Intel Xeon-D 2141I 8c/16t 2.2/3GHz，RAM 32–128GB DDR4 ECC，存储 2x512GB 至 2x1.92TB SSD NVMe，1Gbps 公网 / 500Mbps 私网",
+        "url": "https://eco.ovhcloud.com/en/soyoustart/sys-2/"
+      },
+      {
+        "name": "SYS-3",
+        "price": "$39.53/month the first year (was $46.50)",
+        "specs": "Intel Xeon-E 2288G 8c/16t 3.7/5GHz，RAM 32–128GB DDR4 ECC，存储 2x960GB 至 3x1.92TB SSD NVMe，1Gbps 公网 / 500Mbps 私网",
+        "url": "https://eco.ovhcloud.com/en/soyoustart/sys-3/"
+      },
+      {
+        "name": "SYS-GAME-1",
+        "price": "$47.01/month the first year (was $55.30)",
+        "specs": "AMD Ryzen 5 3600X 6c/12t 3.8/4.4GHz，RAM 32–64GB DDR4 ECC，存储 2x512GB SSD NVMe，500Mbps 公网",
+        "url": "https://eco.ovhcloud.com/en/soyoustart/sys-game-1/"
+      },
+      {
+        "name": "Game-1 (2026)",
+        "price": "From $281.35/month the first year (was $331)",
+        "specs": "AMD Ryzen 7 9800X3D 8c/16t 4.7/5.2GHz，RAM 64–256GB DDR5，存储 2x960GB SSD NVMe，1Gbps 公网",
+        "url": "https://www.ovhcloud.com/en/bare-metal/game/game-1/"
+      },
+      {
+        "name": "Game-2 (2026)",
+        "price": "From $315.35/month the first year (was $371)",
+        "specs": "AMD Ryzen 9 9950X3D 16c/32t 4.3/5.7GHz，RAM 64–256GB DDR5，存储 2x960GB SSD NVMe，1Gbps 公网",
+        "url": "https://www.ovhcloud.com/en/bare-metal/game/game-2/"
+      },
+      {
+        "name": "Advance-5 (2026)",
+        "price": "From $677/month",
+        "specs": "Intel Xeon 6527P 24c/48t 3/4.2GHz，RAM 128GB–1TB DDR5 ECC，存储 2x960GB 至 2x960GB + 2x15.36TB SSD NVMe，3Gbps 公网 / 25Gbps 私网",
+        "url": "https://www.ovhcloud.com/en/bare-metal/advance/adv-5-new-gen/"
+      },
+      {
+        "name": "Advance-5 (2024)",
+        "price": "From $467/month",
+        "specs": "AMD EPYC 8224P 24c/48t 2.55/3GHz，RAM 96–576GB DDR5 ECC，存储 2x960GB 至 8x7.68TB SSD NVMe，3Gbps 公网 / 25Gbps 私网",
+        "url": "https://www.ovhcloud.com/en/bare-metal/advance/adv-5/"
+      },
+      {
+        "name": "Scale range - 2024",
+        "price": "From $638/month",
+        "specs": "精选 Scale 2024 独立服务器；5Gbps 公网 / 50Gbps 私网",
+        "url": "https://www.ovhcloud.com/en/bare-metal/prices/#filterType=range_element&filterValue=scale"
+      },
+      {
+        "name": "VPS 2027 + 备份选项最长免 3 个月",
+        "price": "From $4.54/month；备份选项原价从 $0.40 / $1.40 起，现最长免 3 个月",
+        "specs": "不限流量；最多 8 vCores / 24GB RAM / 200GB NVMe；带宽最高 3Gbps；28 个地点",
+        "url": "https://www.ovhcloud.com/en/vps/"
+      },
+      {
+        "name": "Public Cloud US$200 free credit",
+        "price": "US$200 free credit",
+        "specs": "适用于 Public Cloud 各产品线（AI、Object Storage、Kubernetes、Savings Plans 等）",
+        "url": "https://www.ovhcloud.com/en/public-cloud/ai-machine-learning/"
+      },
+      {
+        "name": "Public VCF as-a-Service Starter/Advanced",
+        "price": "$334/month；Starter/Advanced 首月免费",
+        "specs": "16 vCPU / 64GB RAM / 1TB storage / 16 public IPs",
+        "url": "https://www.ovhcloud.com/en/public-vcf-aas/"
+      },
+      {
+        "name": ".com + .net",
+        "price": "$14.26 for the 1st year (was $22.18)",
+        "specs": "同时注册这两个后缀；含 DNS / DNSSEC",
+        "url": "https://order.ca.ovhcloud.com/us/order/webcloud/#/webCloud/domain/select?selection=~()"
+      },
+      {
+        "name": ".io",
+        "price": "$19.16 for the 1st year (was $62.99)",
+        "specs": "1 年注册；含 DNS / DNSSEC",
+        "url": "https://order.ca.ovhcloud.com/us/order/webcloud/#/webCloud/domain/select?selection=~()"
+      },
+      {
+        "name": "Starter Web Hosting",
+        "price": "$1.89/month ($22.68 for 12 months)",
+        "specs": "1 个免费域名*，1GB 磁盘，2 个邮箱，1x250MB 数据库，一键 CMS，Quantum SSL",
+        "url": "https://www.ovhcloud.com/en/web-hosting/eco/"
+      },
+      {
+        "name": "Personal web hosting",
+        "price": "$3.59/month ($43.08 for 12 months)",
+        "specs": "1 个免费域名*，100GB 磁盘，10 个邮箱，5x1GB 数据库，一键 CMS，Quantum SSL",
+        "url": "https://www.ovhcloud.com/en/web-hosting/eco/"
+      },
+      {
+        "name": "Professional web hosting",
+        "price": "$2.39/month ($28.68 for 12 months)",
+        "specs": "1 个免费域名*，250GB 磁盘，100 个邮箱，10x2GB 数据库，一键 CMS，Quantum SSL",
+        "url": "https://www.ovhcloud.com/en/web-hosting/business/"
+      },
+      {
+        "name": "Performance web hosting",
+        "price": "$8.29/month ($99.48 for 12 months)",
+        "specs": "1 个免费域名*，500GB 磁盘，1000 个邮箱，20x2GB 数据库，含 CDN，一键 CMS，Quantum SSL",
+        "url": "https://www.ovhcloud.com/en/web-hosting/business/"
+      },
+      {
+        "name": "50 GB Hosted Exchange",
+        "price": "$6.20/month/account the first month (was $7.29；首月 15% off)",
+        "specs": "法国托管，每账户 50GB，99.99% 可用性",
+        "url": "https://www.ovhcloud.com/en/emails-exchange/"
+      },
+      {
+        "name": "300 GB Hosted Exchange",
+        "price": "$13.25/month/account the first month (was $15.59；首月 15% off)",
+        "specs": "法国托管，每账户 300GB，99.99% 可用性",
+        "url": "https://www.ovhcloud.com/en/emails-exchange/"
+      }
+    ]
+  }
+}

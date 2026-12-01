@@ -1,0 +1,74 @@
+{
+  "id": "hackernoon-decentralize-ai-hackathon-70usd-nosana-gpu-20261113",
+  "title": "HackerNoon Decentralize AI 黑客松：合格参赛者领 $70 Nosana GPU 算力额度（前 500 名，至 2027 年 2 月）",
+  "platform": "Nosana",
+  "product": "Decentralize AI Hackathon（HackerNoon）",
+  "model": "Nosana GPU",
+  "type": "黑客松额度",
+  "deadline": null,
+  "url": "https://decentralizeai.tech/claim/nosana",
+  "source": "Decentralize AI Hackathon 官网 decentralizeai.tech（奖品页、FAQ、Nosana 额度申领页）；据 X 上的报道（2026-11-12）",
+  "summary": "HackerNoon 联合 Nosana、Arweave、MEXC 举办的 Decentralize AI 黑客松，2026 年 6 月到 2027 年 2 月分两轮进行，目前在第二轮，全球开放、免费报名。据官网，每位合格参赛者可领 70 美元的 Nosana 去中心化 GPU 算力额度（限前 500 名），获奖的 15 个项目再各得 450 美元算力，另有 Arweave 存储额度、AR 现金和 MX 代币奖励。门槛：要提交一份清晰的、使用去中心化基础设施的 AI 项目提案（含 GitHub 仓库），承诺在 Nosana 上部署或测试，并在 HackerNoon 上发文记录；每个团队只能由一人申领一次，经审核后通过邮件发放额度。额度只能用于本次黑客松项目；Nosana 默认部署会持续运行直到额度耗尽，按 RTX 5090 每小时约 0.48 美元计，70 美元大约只够 145 小时。官网没有写第二轮的具体截止日期。",
+  "claim_steps": [
+    "写好使用去中心化基础设施的 AI 项目提案，并准备 GitHub 仓库",
+    "打开 Nosana 额度申领页，填项目信息、Nosana 部署承诺、团队与联系方式后提交",
+    "等审核通过后按邮件说明领取额度，并在 HackerNoon 发文提交参赛"
+  ],
+  "claim_guide": [
+    {
+      "step": "了解规则",
+      "detail": "先看奖品页和 FAQ，确认项目方向属于去中心化 AI 基础设施",
+      "url": "https://decentralizeai.tech/faq",
+      "note": "只做原型或「即将推出」的项目不符合要求"
+    },
+    {
+      "step": "准备提案",
+      "detail": "写好项目提案（最多 5000 字符）和模型/工作负载说明，准备 GitHub 仓库地址",
+      "url": "https://decentralizeai.tech/prizes",
+      "note": ""
+    },
+    {
+      "step": "提交申领表",
+      "detail": "在 Nosana 额度申领页填写项目信息，选择会在 Nosana 上部署，填团队、邮箱、电话和国家后提交",
+      "url": "https://decentralizeai.tech/claim/nosana",
+      "note": "每个团队只能一人申领一次，限前 500 名"
+    },
+    {
+      "step": "领取额度",
+      "detail": "审核通过后按邮件里的说明登录 Nosana 使用额度",
+      "url": "https://deploy.nosana.com/deployments/create",
+      "note": "部署时把策略改成 Simple 并设置容器超时，闲置就停掉，否则额度几天就烧完"
+    },
+    {
+      "step": "发文参赛",
+      "detail": "在 HackerNoon 用活动标签发布项目文章，按轮次提交评奖",
+      "url": "https://hackernoon.com/tagged/decentralize-ai-hackathon",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "Nosana",
+      "action_url": "https://decentralizeai.tech/claim/nosana"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "hackathon",
+    "gpu"
+  ],
+  "barriers": [
+    "hackathon",
+    "need_review"
+  ],
+  "category": "compute",
+  "collected_at": "2026-11-13T04:30:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要写项目提案、附 GitHub 仓库，申领表要填电话，审核后邮件发额度，不适合自动申请。",
+    "at": "2026-11-13T04:20:00+08:00"
+  },
+  "section": "compute"
+}

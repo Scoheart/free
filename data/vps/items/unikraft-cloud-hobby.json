@@ -1,0 +1,34 @@
+{
+  "id": "unikraft-cloud-hobby",
+  "group": "free",
+  "record": {
+    "id": "unikraft-cloud-hobby",
+    "provider": "Unikraft Cloud",
+    "type": "paas",
+    "type_label": "非 root 的 PaaS",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "官网定价页 https://unikraft.com/pricing（2026-11-21 04:00 北京时间对照 HTML）：Hobby 卡片写 $0/month，对照表写 Free forever。Running instances：共 2 台、合计 2 vCPU / 4GiB 内存（是套餐总池，不是每台各 2 核 4G）。Standby instances：共 5 台，Storage 8GiB。Image Storage 10GiB。Hobby 含 Scale-to-Zero、Template Instances/Volumes、Instance Snapshots、Autoscale。不是带完整 root 的独立 VPS，是把任意 Dockerfile 跑成硬件隔离 microVM 的托管平台，也适合 Agent 沙盒。官方 AGENTS.md / llms-full.txt 写创建免费账号无需信用卡。申请入口 https://console.unikraft.cloud/signup（定价页另有 https://console.unikraft.com/signup）。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官方 llms-full.txt：Hobby: Free, no credit card required。官方 AGENTS.md：Create a free account (no credit card required)。官方条款（https://unikraft.com/company/legal/terms/ ）写：免费档按所选计划免费提供服务，容量与限制以网站（含定价页）为准；付费档才收取定价页费用，且付费订阅会按账期自动续订。升级/降级由客户发起（升级立即生效，降级下一账期生效）。厂商可提前至少 30 天通知变更费用或套餐范围，客户不同意可在变更生效前终止。不得承诺厂商永不改规则。",
+      "region_limits": "官方文档/AGENTS.md 用 metro 选择机房，示例为 fra / fra0（法兰克福）。本轮未在定价页看到完整官方区域名单。第三方汇总曾列出 Dallas、Frankfurt、San Francisco、Singapore、Washington DC，未经本轮官网完整复核，仅作参考。",
+      "idle_reclaim": "官方将 Scale-to-Zero 列为各档（含 Hobby）功能：空闲后可在毫秒级缩到零并保留状态，由 Standby 配额约束（Hobby 5 台 / 8GiB 存储）。本轮未在官网看到“闲置 N 天删除账号/实例”的明确回收期限。官方配额文档 https://unikraft.com/docs/platform/quotas 说明账号有 hard 上限，超限不能再开，而不是页面上的按量超额单价。",
+      "deadline": "",
+      "deadline_note": "官网对照表将 Hobby 标为 Free forever，$0/month，不是限时试用。官方条款把免费档写成 free of charge under a free plan。不得承诺厂商永不改规则。"
+    },
+    "official_url": "https://unikraft.com/pricing",
+    "posts": [
+      {
+        "url": "https://x.com/xuzitianniuniu/status/2123824697481785736",
+        "time_beijing": "2026-11-21 01:04:01",
+        "author": "@xuzitianniuniu",
+        "role": "x_claim_hobby_always_free_two_instances_sg_fra"
+      }
+    ],
+    "notes": "不是独立 VPS。官网明确 Hobby 长期 $0/月、Free forever、免绑卡；条款写免费档不收费、限制以定价页为准，付费才计费并自动续订。符合本轮可自动申请的长期免费标准，本定时任务不注册，交给主对话立即用机器人邮箱和用户 Gmail 各申请一份。不得承诺厂商永不改规则。"
+  }
+}

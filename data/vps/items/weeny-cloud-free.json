@@ -1,0 +1,46 @@
+{
+  "id": "weeny-cloud-free",
+  "group": "free",
+  "record": {
+    "id": "weeny-cloud-free",
+    "provider": "weeny.cloud",
+    "type": "always_free",
+    "type_label": "一直免费",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "1 vCPU / 1GB 持久化 Linux 服务器，root+SSH；前 7 天 4GB 试用后回到 1GB 免费档；应用走 onweeny.com HTTPS 子域，带 made with weeny 徽章；自定义域名和常驻运行为付费档 $3/月起"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "",
+      "region_limits": "",
+      "idle_reclaim": "",
+      "deadline": "",
+      "deadline_note": ""
+    },
+    "official_url": "https://weeny.cloud/free",
+    "posts": [
+      {
+        "url": "https://x.com/Ylj158852/status/2120405029458977245",
+        "time_beijing": "2026-11-11 14:35:28",
+        "author": "@Ylj158852",
+        "role": ""
+      },
+      {
+        "url": "https://x.com/theo_mccabe/status/2122274860567347408",
+        "time_beijing": "2026-11-16 18:25:31",
+        "author": "@theo_mccabe",
+        "role": "capacity_drop_announcement"
+      },
+      {
+        "url": "https://weeny.cloud/countdown",
+        "time_beijing": "2026-11-16 19:55 核实",
+        "author": "official",
+        "role": "official_countdown"
+      }
+    ],
+    "notes": "用户自己发来链接；X 长文，关键词扫描漏掉；2026-11-16 19:55 核实官网倒计时：周一 16 日 13:00 UK（21:00 北京时间）开放更多免费服务器，名额有限。用户两份账号已注册并加入候补，本轮只提醒补货、不重复注册。"
+  }
+}

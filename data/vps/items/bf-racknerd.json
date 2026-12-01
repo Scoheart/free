@@ -1,0 +1,143 @@
+{
+  "id": "bf-racknerd",
+  "group": "official",
+  "record": {
+    "provider": "RackNerd",
+    "status": "official_sale_live",
+    "status_label": "现在能下单",
+    "status_kind": "now",
+    "orderable_now": true,
+    "summary": "官方商店黑五分类 https://my.racknerd.com/index.php?rp=/store/black-friday-2026 本轮本机 curl HTTP 200，15 款及价格与 2026-11-20 01:59:55 首次确认时相同，仍可下单。www.racknerd.com/blackfriday 本轮本机 curl HTTP 200，打开营销页 “Black Friday 2026 Hosting Deals | RackNerd”。www.racknerd.com/specials/ 本轮 302 到 https://www.racknerd.com/BlackFriday/。商店 Special Promos 本轮本机 curl HTTP 200，年付五档（$21.99/$35.99/$59.99/$89.99/$119.99），不是新优惠。博客最新可见文章仍是 2026-11-13 的 HAProxy vs Nginx: Choosing the Right Load Balancer，未见黑五公告。",
+    "sources": [
+      {
+        "type": "official_page",
+        "url": "https://www.racknerd.com/specials/",
+        "title": "Black Friday 2026 Hosting Deals | RackNerd",
+        "fetched_beijing": "2026-11-21 11:59:41"
+      },
+      {
+        "type": "official_page",
+        "url": "https://www.racknerd.com/blackfriday",
+        "title": "Black Friday 2026 Hosting Deals | RackNerd",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      },
+      {
+        "type": "official_page",
+        "url": "https://blog.racknerd.com/",
+        "title": "RackNerd Blog - Introducing Infrastructure Stability",
+        "fetched_beijing": "2026-11-21 11:59:41"
+      },
+      {
+        "type": "official_page",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday",
+        "title": "Shopping Cart - RackNerd LLC",
+        "fetched_beijing": "2026-11-21 11:59:41"
+      },
+      {
+        "type": "official_page",
+        "url": "https://my.racknerd.com/index.php?rp=/store/special-promos",
+        "title": "Shopping Cart - RackNerd LLC",
+        "fetched_beijing": "2026-11-21 11:59:41"
+      },
+      {
+        "type": "official_page",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026",
+        "title": "Shopping Cart - RackNerd LLC",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      }
+    ],
+    "sale_hub": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026",
+    "plans": [
+      {
+        "name": "1 GB KVM VPS (Black Friday 2026)",
+        "price": "$15.98/year",
+        "specs": "1 vCPU / 1 GB RAM / 20 GB SSD RAID-10 / 3000GB 月流量 / 1Gbps / 1 IPv4；机房：New York、Los Angeles DC03、Dallas TX、Seattle（配置页）",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/1-gb-kvm-vps-black-friday-2026"
+      },
+      {
+        "name": "2.5 GB KVM VPS (Black Friday 2026)",
+        "price": "$27.98/year",
+        "specs": "2 vCPU / 2.5 GB RAM / 30 GB SSD RAID-10 / 6000GB 月流量 / 1Gbps / 1 IPv4；多机房",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/2560-mb-kvm-vps-black-friday-2026"
+      },
+      {
+        "name": "4 GB KVM VPS (Black Friday 2026)",
+        "price": "$47.98/year",
+        "specs": "4 vCPU / 4 GB RAM / 60 GB SSD RAID-10 / 10,000GB 月流量 / 1Gbps / 1 IPv4；多机房",
+        "url": "https://my.racknerd.com/cart.php?a=add&pid=970"
+      },
+      {
+        "name": "6 GB KVM VPS (Black Friday 2026)",
+        "price": "$74.98/year",
+        "specs": "6 vCPU / 6 GB RAM / 85 GB SSD RAID-10 / 15,000GB 月流量 / 1Gbps / 1 IPv4；多机房",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/6-gb-kvm-vps-black-friday-2026"
+      },
+      {
+        "name": "8 GB KVM VPS (Black Friday 2026)",
+        "price": "$94.98/year",
+        "specs": "6 vCPU / 8 GB RAM / 140 GB SSD RAID-10 / 20,000GB 月流量 / 1Gbps / 1 IPv4；多机房",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/8-gb-kvm-vps-black-friday-2026"
+      },
+      {
+        "name": "DEDICATED - Intel Xeon E3-1230 V2 / 16 GB RAM / 256 GB SSD",
+        "price": "$64.00/month",
+        "specs": "Intel Xeon E3-1230 V2 4c/8t 3.30/3.70GHz / 16 GB RAM / 256 GB SSD / 30 TB 月流量 / 1Gbps /29（5 个可用 IP）；美国先到先得机房",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/dedicated-intel-xeon-e3-1230-v2-16-gb-ram-256-gb-ssd"
+      },
+      {
+        "name": "DEDICATED - Dual Xeon L5520 / 48 GB RAM / 1 TB HDD",
+        "price": "$75.00/month",
+        "specs": "Dual Intel Xeon L5520 8c/16t 2.26/2.48GHz / 48 GB RAM / 1 TB SATA HDD / 30 TB 月流量 / 1Gbps /29；西雅图",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/dedicated-dual-xeon-l5520-48-gb-ram-1-tb-hdd"
+      },
+      {
+        "name": "DEDICATED - Dual Xeon E5-2660 / 64 GB RAM / 1 TB SSD",
+        "price": "$139.00/month",
+        "specs": "Dual Intel Xeon E5-2660 16c/32t 2.20/3.00GHz / 64 GB RAM / 1 TB SSD / 不限流量 1Gbps /29；西雅图",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/dedicated-dual-xeon-e5-2660-64-gb-ram-1-tb-ssd"
+      },
+      {
+        "name": "DEDICATED - Dual Xeon E5-2683 V4 / 128 GB RAM / 2 TB SSD",
+        "price": "$199.00/month",
+        "specs": "Dual Intel Xeon E5-2683 V4 32c/64t 2.10/3.00GHz / 128 GB RAM / 2 TB SSD / 不限流量 1Gbps /29；西雅图",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/dedicated-dual-xeon-e5-2683-v4-128-gb-ram-2-tb-ssd"
+      },
+      {
+        "name": "SHARED - 35 GB (AdminBolt Control Panel)",
+        "price": "$9.49/year",
+        "specs": "35 GB SSD / 5 TB 月流量 / 最多 6 个托管域名 / AdminBolt / Dallas",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/shared-35gb-adminbolt-control-panel"
+      },
+      {
+        "name": "SHARED - 90 GB (AdminBolt Control Panel)",
+        "price": "$21.99/year",
+        "specs": "90 GB SSD / 15 TB 月流量 / 无限附加域名 / AdminBolt / Dallas",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/shared-90-gb-adminbolt-control-panel"
+      },
+      {
+        "name": "SHARED - 200 GB (AdminBolt Control Panel)",
+        "price": "$49.88/year",
+        "specs": "200 GB SSD / 40 TB 月流量 / 无限附加域名 / AdminBolt / Dallas",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/shared-200-gb-adminbolt-control-panel"
+      },
+      {
+        "name": "RESELLER - 80 GB (AdminBolt Control Panel)",
+        "price": "$29.88/year",
+        "specs": "80 GB SSD / 5 TB 月流量 / 最多 15 个托管账户 / AdminBolt / Dallas",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/reseller-80-gb-adminbolt-control-panel"
+      },
+      {
+        "name": "RESELLER - 115 GB (AdminBolt Control Panel)",
+        "price": "$54.88/year",
+        "specs": "115 GB SSD / 20 TB 月流量 / 最多 25 个托管账户 / AdminBolt / Dallas",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/reseller-115-gb-adminbolt-control-panel"
+      },
+      {
+        "name": "RESELLER - 185 GB (AdminBolt Control Panel)",
+        "price": "$84.88/year",
+        "specs": "185 GB SSD / 30 TB 月流量 / 最多 50 个托管账户 / AdminBolt / Dallas",
+        "url": "https://my.racknerd.com/index.php?rp=/store/black-friday-2026/reseller-185-gb-adminbolt-control-panel"
+      }
+    ]
+  }
+}

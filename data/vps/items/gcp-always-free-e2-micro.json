@@ -1,0 +1,34 @@
+{
+  "id": "gcp-always-free-e2-micro",
+  "group": "free",
+  "record": {
+    "id": "gcp-always-free-e2-micro",
+    "provider": "Google Cloud",
+    "type": "always_free",
+    "type_label": "一直免费",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "有回复称 Google Cloud 免费档提供 1 台 e2-micro，仅限美国区域。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": null,
+      "card_notes": "GCP 账号常见需要绑卡，但本轮未打开官网确认 always-free e2-micro 的当前条款。另有大量帖在推销新用户 $300 / 90 天试用（明确要绑卡），那是试用不是 Always Free，不单独当作可长期白嫖 VPS。",
+      "region_limits": "帖称仅美国区域。",
+      "idle_reclaim": "",
+      "deadline": "",
+      "deadline_note": ""
+    },
+    "official_url": "https://cloud.google.com/free",
+    "posts": [
+      {
+        "url": "https://x.com/grok/status/2120006675276976627",
+        "time_beijing": "2026-11-10 12:12:33",
+        "author": "@grok",
+        "role": "mentions_e2_micro_us_only"
+      }
+    ],
+    "notes": "线索来自 X，官方条款未在本轮打开复核。"
+  }
+}

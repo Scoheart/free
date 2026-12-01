@@ -1,16 +1,17 @@
 # 免费 · Free
 
-模型、编程 Agent、VPS 的免费额度放在同一个静态站里。三个路径：
+模型、编程 Agent、算力、VPS 的免费额度放在同一个静态站里。四个路径：
 
 | 路径 | 内容 |
 | --- | --- |
 | `/provider/` | 模型、网关、API 额度（原来的 Providers） |
 | `/agent/` | 编程 Agent、CLI、IDE 的免费额度（原来的 Agents） |
+| `/compute/` | 免费 GPU、云沙箱和按量算力 |
 | `/vps/` | 免费 VPS、DMIT / 搬瓦工补货、黑五优惠 |
 
-`/` 打开 `/provider/`。手机上三个 tab 固定在顶部。
+`/` 打开 `/provider/`。手机上四个 tab 固定在顶部：模型 · Agent · 算力 · VPS。
 
-页面标题是「免费 · 模型」「免费 · Agent」「免费 · VPS」。根页面是「免费 · Free」。
+页面标题是「免费 · 模型」「免费 · Agent」「免费 · 算力」「免费 · VPS」。根页面是「免费 · Free」。
 
 ## 地址
 
@@ -27,6 +28,7 @@ Vite 使用相对资源路径。同一份构建产物支持域名根路径和 `/
 
 - `/provider/#groq`
 - `/agent/#opencode`
+- `/compute/#modal`
 
 带不带目录斜杠都可以。服务器如果把 `/provider` 补成 `/provider/`，hash 会留下来，结果一样。
 
@@ -59,30 +61,26 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 
 ## 数据源
 
-扫描仍把模型和 Agent 写进一份 `items.json`。这是构建读取的源文件，不需要手改每一条的详情。`provider/index.json` 和 `agent/index.json` 里已经单独提交的条目会在构建时并进去；同一个 id 以栏目文件为准，栏目也由那份文件决定。只出现在 `items.json` 里的条目，`category` 为 agent 时进 Agent，否则进模型。构建只拆文件，不改写条目内容。
+详情文件是源数据。扫描按栏目写入 `data/<topic>/items/<id>.json`，不要再写一份总的 `items.json`。构建根据这些详情生成 `list.json` 和 `expired.json`，页面第一次只请求对应栏目的列表。
 
-`./build-site.sh` 在 `dist/catalog/` 写出站点实际加载的文件：
-
-| 文件 | 内容 |
+| 路径 | 内容 |
 | --- | --- |
-| `catalog/list.json` | `/provider/` 和 `/agent/` 第一次只请求这一份。进行中的条目，只要列表、搜索和平台筛选用得到的短字段，不含 `claim_guide` / `claim_steps` |
-| `catalog/items/<id>.json` | 一条活动一个文件，文件名是条目 id。打开「查看领取步骤」时再请求 |
-| `catalog/expired.json` | 已过期或已被取代的短列表。页面默认不请求它 |
+| `data/provider/items/<id>.json` | 模型条目全文。新的模型扫描写到这里 |
+| `data/agent/items/<id>.json` | Agent 条目全文。新的 Agent 扫描写到这里 |
+| `data/compute/items/<id>.json` | 算力条目全文。`category` 用 `compute` |
+| `data/vps/items/<id>.json` | 一条免费方案、一家补货厂商、一条黑五官方或线索 |
+| `data/<topic>/list.json` | 进行中的短索引。不含 `claim_guide` / `claim_steps` |
+| `data/<topic>/expired.json` | 已过期或已被取代的短索引。模型、Agent、算力有这份；页面默认不请求 |
+| `data/vps/meta.json` | VPS 的更新时间、分组顺序和栏目说明。`list.json` 由它和详情拼出来 |
+| `data/vps/list.json` | 页面实际加载的免费方案、补货和黑五对象 |
 
-`items.json` 和两份栏目 JSON 留在仓库里给扫描和测试用，不复制进 `dist/`，首屏也不会下载。以前那份把全部活动写进一个文件的 `data.js` 不再生成。
-
-| 文件 | 数据 |
-| --- | --- |
-| `items.json` | 扫描写入的模型和 Agent 条目 |
-| `provider/index.json` | 已按模型栏目提交的条目，构建时覆盖同 id |
-| `agent/index.json` | 已按 Agent 栏目提交的条目，构建时覆盖同 id |
-| `vps/index.json` | VPS 免费情报、库存和黑五数据对象 |
+`/provider/` 请求 `data/provider/list.json`，打开「查看领取步骤」再请求 `data/provider/items/<id>.json`。Agent 和算力同样。`/vps/` 请求 `data/vps/list.json`。旧的 `catalog/`、`items.json`、`provider/index.json`、`agent/index.json`、`vps.json` 和 `vps-data.js` 不再作为数据源，构建也不会把栏目索引里多出来的条目并进列表。
 
 ## VPS 数据
 
 当 `"sample": true` 时，页面会显示「示例数据，等待首次同步」。下面的生成脚本写入 `"sample": false` 的监控数据。
 
-`vps/index.json` 顶层字段如下。
+`data/vps/list.json` 顶层字段如下。详情在 `data/vps/items/`，分组顺序和更新时间在 `data/vps/meta.json`。
 
 | 字段 | 含义 |
 | --- | --- |
@@ -108,7 +106,7 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 ## 从监控目录更新 VPS 数据
 
 ```bash
-python3 scripts/build_vps.py --in /path/to/vps-watch --out vps/index.json
+python3 scripts/build_vps.py --in /path/to/vps-watch --out data/vps
 ```
 
 `--in` 里只读这三个文件（`schema_version` 1，时间字段是北京时间 `*_beijing`）：
@@ -151,4 +149,4 @@ npm run dev
 
 Netlify 的跳转规则写在 `web/public/_redirects`，构建时复制到发布目录。运行 `npm run preview` 可预览产物。
 
-Netlify 发布整个 `dist/`。其中 `/vps/` 仍使用 `vps/index.json`，并另外写出 `vps-data.js` 给原来的 VPS 页面。模型和 Agent 只从 `dist/catalog/` 读取。
+Netlify 发布整个 `dist/`。四个栏目都从 `dist/data/<topic>/` 读取。构建会把仓库里的 `data/` 复制进去，并先按详情文件重写各栏目的 `list.json`。

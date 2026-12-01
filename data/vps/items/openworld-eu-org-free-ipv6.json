@@ -1,0 +1,40 @@
+{
+  "id": "openworld-eu-org-free-ipv6",
+  "group": "free",
+  "record": {
+    "id": "openworld-eu-org-free-ipv6",
+    "provider": "OpenWorld",
+    "type": "other",
+    "type_label": "free_renewable_vps",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "作者 LowEndTalk 发布帖（https://lowendtalk.com/discussion/220420/free-openworld-eu-org-free-ipv6-vps ，版主批准）写明免费档：1 vCore（可能是 i7-4510U 或 i7-2600）、512MB 内存、5GB 磁盘；1 个公网 IPv6（Route64）、1 个 NAT IPv4（Cloudflare WARP）；带宽约 50Mbps，每周 50GB 流量、超限降到 1Mbps；地点洪都拉斯（帖称或将加加拿大）。系统 Alpine 3.24 / Debian 13 / Ubuntu 26.04。root SSH，LXC 容器带完整 systemd。官网 FAQ 确认：每档含 NAT IPv4，免费档另有独立公网 IPv6；可 SSH root。官网 FAQ 未写具体核数/内存/磁盘数字，规格以作者原帖为准。据 X 上的报道 @qqlin99 2026-11-20 11:58 北京时间称今早连放两波（第 26、27 波各 1 台），抢到 Ubuntu 26.04、1 核 512M，没有公网 IPv4、只有 IPv6，创建完是 STOPPED，需手动点 Start。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官网首页与 FAQ：no card required just Discord；The free tier is permanent as long as you renew it — no trial, no card required。付费升级走 PayPal，由用户主动选择。服务条款有通用 Billing 条款（按所选计划计费、逾期可能停机），免费档续期官方写明是 free。不得承诺厂商永不改规则。",
+      "region_limits": "作者原帖：Location Honduras，名额有限。节点满时面板提示 No available servers in the selected location。",
+      "idle_reclaim": "未续期：官网 FAQ 写自动挂起，作者原帖写删除。CPU 持续 35%+ 满 5 分钟会限到 10%。每周流量超 50GB 带宽限到 1Mbps。SMTP 端口封锁。TOS 禁止挖矿、滥发邮件、公开代理/VPN 滥用等。",
+      "deadline": "",
+      "deadline_note": "官网将免费档定位为只要续期就长期免费，不是限时试用。这是个人爱好项目，作者原帖写可能随时下线、无保障。不得承诺厂商永不改规则。"
+    },
+    "official_url": "https://openworld.eu.org/",
+    "posts": [
+      {
+        "url": "https://x.com/qqlin99/status/2123626984911815010",
+        "time_beijing": "2026-11-20 11:58:22",
+        "author": "@qqlin99",
+        "role": "x_claim_grabbed_wave27_ubuntu_1c512m_ipv6_only"
+      },
+      {
+        "url": "https://x.com/qqlin99/status/2123762674425303127",
+        "time_beijing": "2026-11-20 20:57:33",
+        "author": "@qqlin99",
+        "role": "renewal_calendar_mentions_openworld_ascs_domcloud_vyce"
+      }
+    ],
+    "notes": "官方长期可续期免费 LXC 容器，免绑卡。符合长期免费且官方写明不自动转付费的安全条件，但申请入口是 Discord 登录，不是邮箱注册。本定时任务不注册；交给主对话尝试申请，若没有已授权的 Discord 会话或名额已满，停止并报告阻塞，不要绑卡或付款。限量且需每 7 天在网页续期。 2026-11-20 约 19:01 America/New_York（2026-11-21 08:01 北京时间）实际打开 https://openworld.eu.org/login ，选择 Discord 登录后跳转 discord.com 出现证书警告，页面为 chrome-error://chromewebdata/；未绕过证书警告，未登录、未注册、未领机。当时 Discord 会话状态未知。 不得承诺厂商永不改规则。"
+  }
+}

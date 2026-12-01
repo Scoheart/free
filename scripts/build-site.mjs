@@ -1,31 +1,16 @@
 import { spawnSync } from "node:child_process";
 import { existsSync, readdirSync, renameSync } from "node:fs";
-import { copyFile, cp, mkdir, mkdtemp, readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
+import { copyFile, cp, mkdir, mkdtemp, readdir, readFile, rename, rm } from "node:fs/promises";
 import { randomUUID } from "node:crypto";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { build } from "vite";
-import { splitCatalog, writeCatalog } from "./split-catalog.mjs";
-import { verifyCatalog } from "./verify-catalog.mjs";
+import { indexData } from "./data-index.mjs";
+import { verifyData } from "./verify-catalog.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const dist = join(root, "dist");
 const assetsDir = "site-assets";
-const feeds = [
-  { json: "items.json", valid: Array.isArray },
-  { json: "provider/index.json", valid: Array.isArray },
-  { json: "agent/index.json", valid: Array.isArray },
-  { json: "vps/index.json", valid: (value) => value && typeof value === "object" && !Array.isArray(value) },
-];
-const publishedFeeds = new Set(["vps/index.json"]);
-const legacyScripts = ["vps-data.js"];
-
-async function readFeed(feed) {
-  const raw = await readFile(join(root, feed.json));
-  const value = JSON.parse(raw.toString("utf8"));
-  if (!feed.valid(value)) throw new Error("Unexpected JSON shape in " + feed.json);
-  return { ...feed, raw, value };
-}
 
 async function mirrorFile(output, file) {
   const destination = join(root, file);
@@ -51,10 +36,8 @@ async function mirrorPages(output) {
 
   // Install bundles before HTML points at them. The JSON feeds are already in the page folders.
   await Promise.all(names.map((name) => mirrorFile(output, join(assetsDir, name))));
-  await Promise.all(legacyScripts.map((script) => mirrorFile(output, script)));
   await rm(join(root, "data.js"), { force: true });
-  await rm(join(root, "catalog"), { recursive: true, force: true });
-  await cp(join(output, "catalog"), join(root, "catalog"), { recursive: true });
+  await cp(join(output, "data"), join(root, "data"), { recursive: true });
   await Promise.all(pages.map((page) => mirrorFile(output, page)));
 
   const previous = await readdir(join(root, assetsDir), { withFileTypes: true });
@@ -104,7 +87,7 @@ function installOutput(output, previous) {
   }
 }
 
-const snapshots = await Promise.all(feeds.map(readFeed));
+indexData(root);
 const scratch = await mkdtemp(join(root, ".build-site-"));
 const output = join(scratch, "output");
 const previous = join(scratch, "previous-dist");
@@ -112,20 +95,15 @@ let installed = false;
 
 try {
   await build({ configFile: join(root, "vite.config.ts"), build: { outDir: output } });
-  await Promise.all(snapshots.map(async ({ json, raw }) => {
-    if (!(await readFile(join(root, json))).equals(raw)) throw new Error(json + " changed during the build");
-    if (publishedFeeds.has(json)) await writeFile(join(output, json), raw);
-  }));
-  const vps = snapshots.find((feed) => feed.json === "vps/index.json");
-  if (!vps) throw new Error("Missing VPS feed");
-  const catalogDir = join(output, "catalog");
-  writeCatalog(catalogDir, splitCatalog(root));
-  const catalogReport = verifyCatalog(catalogDir);
-  console.log(
-    "目录 list " + catalogReport.listBytes + " 字节，进行中 " + catalogReport.active +
-    "，归档 " + catalogReport.archived + "，详情 " + catalogReport.details,
-  );
-  await writeFile(join(output, "vps-data.js"), "const VPS = " + JSON.stringify(vps.value) + ";\n");
+  await cp(join(root, "data"), join(output, "data"), { recursive: true });
+  const reports = verifyData(output);
+  for (const topic of ["provider", "agent", "compute"]) {
+    const report = reports[topic];
+    console.log(
+      topic + " list " + report.listBytes + " 字节，进行中 " + report.active +
+      "，归档 " + report.archived + "，详情 " + report.details,
+    );
+  }
   await copyFile(join(root, ".nojekyll"), join(output, ".nojekyll"));
   await readFile(join(output, "_redirects"));
 

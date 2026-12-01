@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "sample": false,
+  "updated_at_beijing": "2026-11-22 23:56",
+  "scanned_at_beijing": {
+    "stock": "2026-11-22 23:46:10",
+    "black_friday": "2026-11-22 23:46:10",
+    "free_vps": "2026-11-22 23:56"
+  },
+  "stock_source_notes": [],
+  "date_note": "今年黑五为 2026-11-27。今天是 2026-11-22。RackNerd 官方商店黑五分类 https://my.racknerd.com/index.php?rp=/store/black-friday-2026 本轮本机 curl HTTP 200，同一 15 款及价格，与 2026-11-20 01:59:55 首次确认时相同。www.racknerd.com/blackfriday 本轮本机 curl HTTP 200，打开营销页。",
+  "order": {
+    "free": [
+      "oracle-cloud-always-free",
+      "cloady-free-tier",
+      "simular-box-free-cloud-pc",
+      "instabox-free-cloud-pc",
+      "azure-student-credit",
+      "gcp-always-free-e2-micro",
+      "weeny-cloud-free",
+      "vyce-cloud-vps-mini",
+      "redu-cloud-free-vm",
+      "vpsfree-io-free-nat",
+      "altare-always-free",
+      "cloudzyro-launch-free",
+      "vultr-free-tier",
+      "akamai-cloud-100-credit",
+      "natbox-io-free-trial",
+      "orkestr-eu-starter-sandbox",
+      "abasthan-free-first-app",
+      "zode-dev-free-credit",
+      "railway-free-vm-no-signup",
+      "hoody-free-machine",
+      "1free-eu-vps-s-trial",
+      "infrlo-free-paas",
+      "pandastack-free-credit",
+      "omc-cloud-30d-trial",
+      "vuexec-free-vps-launch",
+      "synteq-apps-free",
+      "synteq-serveros-vps-first-month",
+      "lxi-be-free-hosting",
+      "volcano-hobby-agent-cloud",
+      "unikraft-cloud-hobby",
+      "openworld-eu-org-free-ipv6",
+      "ascs-cloud-free-ipv6",
+      "tensorlake-sandbox-free",
+      "domcloud-free-plan",
+      "liberclaw-free-agent",
+      "northflank-developer-sandbox",
+      "betterclaw-free-agent",
+      "dataonline-free-hosting-1gb",
+      "sandscale-free-sandbox",
+      "neoheberg-vps-free",
+      "seus-light-servers",
+      "waifly-free-hosting",
+      "freestyle-vms-free"
+    ],
+    "stock": [
+      "dmit",
+      "bandwagonhost"
+    ],
+    "official": [
+      "bf-greencloud",
+      "bf-netcup",
+      "bf-ovhcloud",
+      "bf-racknerd",
+      "bf-dmit",
+      "bf-bandwagonhost"
+    ],
+    "leads": [
+      "lead-https-topvpslist-com-best-black-friday-vps-deals-2026",
+      "lead-https-gkmix-com-black-friday-vps-deals-2026"
+    ]
+  }
+}

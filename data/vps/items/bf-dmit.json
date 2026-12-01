@@ -1,0 +1,46 @@
+{
+  "id": "bf-dmit",
+  "group": "official",
+  "record": {
+    "provider": "DMIT",
+    "status": "no_official_announcement_found",
+    "status_label": "预告未开卖",
+    "status_kind": "soon",
+    "orderable_now": false,
+    "summary": "本轮本机 curl https://www.dmit.io/ 为 Cloudflare 403；WebFetch 打开常规首页，未见黑五或促销。https://www.dmit.io/black-friday 本机 curl 为 Cloudflare 403，WebFetch HTTP 404。https://www.dmit.io/index.php?rp=/store/promotions 本机 curl HTTP 404。公告页 https://www.dmit.io/index.php?rp=/announcements 本机 curl HTTP 200，仍是 “No announcements to display”。@dmitnews 最新仍是 483（11-17 19:28 北京，154 段 IP 费用提醒），不是补货或黑五公告。现无可下单官方黑五套餐。",
+    "sources": [
+      {
+        "type": "official_page",
+        "url": "https://www.dmit.io/",
+        "title": "DMIT - High Performance VM in DMIT.IO Cloud Infrastructure Services",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      },
+      {
+        "type": "official_page",
+        "url": "https://www.dmit.io/index.php?rp=/announcements",
+        "title": "Announcements - DMIT, Inc.",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      },
+      {
+        "type": "official_page",
+        "url": "https://www.dmit.io/index.php?rp=/store/promotions",
+        "title": "404 - Page Not Found - DMIT, Inc.",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      },
+      {
+        "type": "official_page",
+        "url": "https://www.dmit.io/black-friday",
+        "title": "404 Not Found",
+        "fetched_beijing": "2026-11-21 11:59:41"
+      },
+      {
+        "type": "official_account",
+        "url": "https://t.me/s/dmitnews",
+        "title": "DMIT活动推送 – Telegram",
+        "fetched_beijing": "2026-11-21 11:59:41"
+      }
+    ],
+    "sale_hub": "",
+    "plans": []
+  }
+}

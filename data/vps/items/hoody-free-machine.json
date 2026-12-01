@@ -1,0 +1,40 @@
+{
+  "id": "hoody-free-machine",
+  "group": "free",
+  "record": {
+    "id": "hoody-free-machine",
+    "provider": "Hoody",
+    "type": "other",
+    "type_label": "其他",
+    "specs": [
+      {
+        "label": "as_claimed_from_official",
+        "value": "免费档 1 台 Free Machine（与其他免费用户共享硬件和内核）：总额度 2 核 / 3 GB 内存 / 20 GB 存储 / 双向各 10 Mbit/s，最多 3 台 Debian 13 Linux 电脑（含已停止的）共享该额度，不是每台各有一份。每台电脑 2 个快照，5 个 Bot URL，5 个 Realm，默认 3 个代理别名。可通过浏览器桌面/终端/VS Code 或 ssh hoody.com 使用，服务带 HTTPS 链接。免费档不含嵌套虚拟机（需裸金属）。Free/Plus/Pro 流量不按量计费、无月度配额。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官网定价页与服务条款写明无需银行卡、没有试用期、没有固定到期日。文档写 It never expires。电脑本身不按用量计费。触及电脑/别名上限会拒绝创建而不是扣费；CPU/网速超限会变慢；内存不足可能杀进程；磁盘满则写入失败。付费 AI 模型只从单独充值的 AI Balance 扣，Free Machine 不含预付 AI 余额。条款 §1.1(f-8)：除非用户主动选择付费方案并同意付费，否则不会扣费或划扣余额；既不作为、也不因已保存支付方式而视为同意扣费。",
+      "region_limits": "免费档领取时可通过 API 请求首选地域，取决于容量和回退，不能保证。Plus/Pro 可选法国、德国、芬兰、新加坡、孟买、加拿大、美东、美西。",
+      "idle_reclaim": "条款 §1.1(f-2)：当前没有固定到期；若将来有闲置回收政策，须按条款变更程序先公布再生效。主机可能因维护、安全或容量被重启、迁移或重新编号，可能几乎不提前通知。",
+      "deadline": "",
+      "deadline_note": "官方定位无固定到期、不是试用。但条款明确：不承诺免费档会一直存在、限额不变或永远免费。厂商可关闭或改为付费方案；关闭或转换时，除非用户主动选择付费方案，否则不扣费，未选择则按关闭处理并可导出。EEA/英国/瑞士消费者关闭或转换至少提前 30 天通知（不可抗力等例外除外）。每人仅限 1 台 Free Machine，禁止为多领而开多个免费账号。须符合资格并视容量。出站 SMTP 默认封锁，IP/性能不保证，非生产用途。不得承诺厂商永不改规则。"
+    },
+    "official_url": "https://hoody.com/pricing/",
+    "posts": [
+      {
+        "url": "https://x.com/SwordXyj/status/2123069886695907822",
+        "time_beijing": "2026-11-18 23:04",
+        "author": "@SwordXyj",
+        "role": "first_seen_accurate_shared_limits"
+      },
+      {
+        "url": "https://x.com/jackluos3lpo/status/2123028121347928494",
+        "time_beijing": "2026-11-18 20:18",
+        "author": "@jackluos3lpo",
+        "role": "earlier_mention_incorrect_per_machine_limits"
+      }
+    ],
+    "notes": "据 X 上的报道。不是传统独立公网 root VPS，是托管在共享主机上的 Linux 电脑。已对照官网定价、文档和条款，符合长期免费且不自动转付费或超额扣费的申请标准（不绑卡、不充值）。条款禁止同一顾客为多领免费机开多个账号，自动申请最多尝试一份。"
+  }
+}

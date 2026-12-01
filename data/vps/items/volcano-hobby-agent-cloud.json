@@ -1,0 +1,34 @@
+{
+  "id": "volcano-hobby-agent-cloud",
+  "group": "free",
+  "record": {
+    "id": "volcano-hobby-agent-cloud",
+    "provider": "Volcano",
+    "type": "paas",
+    "type_label": "非 root 的 PaaS",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "官网定价页 https://volcano.dev/pricing（2026-11-20 19:56 北京时间对照）：HOBBY $0/month, no credit card needed。每月包含：10 万次 function/frontend views、10 万条 realtime events、512MB 文件存储、1GB Postgres、无限用户；沙盒运行时最多 5 GB-hours/月，基线内存 1GB，单次会话最长 1 小时，每账号最多 5 个并发沙盒；流量最多 10GB/月；构建最多 240 分钟/月。另有 functions、durable functions、auth、storage、realtime 与托管前端。不是带 root 的独立 VPS，是 Agent/应用云平台（BaaS/PaaS）加短时沙盒。Product Hunt 2026-11-20 上架，团队为 Kong。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官网 FAQ：Do I need a credit card to start? No. HOBBY is free and needs no card。What happens when I reach an allowance? On HOBBY, that resource pauses shortly after it reaches the allowance, until the next monthly window or an upgrade；HOBBY never bills you。付费档 SUPERAGENT $17/月（年付）会在额度后用 credits 计费，自动申请不适用于该档。不得承诺厂商永不改规则。",
+      "region_limits": "本轮打开的定价页与 Plans and limits 文档未写明机房国家限制。HOBBY 多项资源为月度上限（max），用尽后暂停至下一周期或升级；未用完额度不结转。",
+      "idle_reclaim": "沙盒按设定的 VM 寿命到期关闭，活动不会延长；HOBBY 最长 1 小时（max_duration_seconds 30-3600）。可暂停会话以保存状态、停止运行时计费后再恢复。平台定价表有 Auto-shutdown due to inactivity 一行，markdown 未标清 HOBBY 是否启用，未把它写成已确认的闲置回收规则。",
+      "deadline": "",
+      "deadline_note": "官网将 HOBBY 定位为 $0/month 的常设免费档，不是限时试用；额度按账号注册纪念日每月重置。沙盒本身是短时会话，不是永久在线的免费机器。"
+    },
+    "official_url": "https://volcano.dev/pricing",
+    "posts": [
+      {
+        "url": "https://www.producthunt.com/products/volcano-3",
+        "time_beijing": "2026-11-20 Product Hunt 当日 Featured（hunted.space 转述官方 Product Hunt 页）",
+        "author": "Product Hunt / Kong",
+        "role": "product_hunt_launch_today"
+      }
+    ],
+    "notes": "不是独立 VPS。官方 HOBBY 长期 $0/月、免绑卡，超额暂停且官网写明 HOBBY never bills you；但沙盒最长 1 小时、每月仅 5 GB-hours，属于短时开发机/计量平台免费档，不符合本轮自动申请的常驻长期免费机标准（与 Railway 60 分钟开发机同类排除）。本轮不自动申请、不提醒。不得承诺厂商永不改规则。"
+  }
+}

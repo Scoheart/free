@@ -1,0 +1,52 @@
+{
+  "id": "simular-box-free-cloud-pc",
+  "group": "free",
+  "record": {
+    "id": "simular-box-free-cloud-pc",
+    "provider": "Simular Box",
+    "type": "other",
+    "type_label": "free_cloud_pc_not_vps",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "约 4 核 / 7–7.7GB 内存 / 40GB 硬盘，Ubuntu 24.04（有帖还写 XFCE、kernel 6.8）。官网 2026-11-18 00:02 北京时间确认：免费档是一次性 5,000 credits（约 50 小时；100 credits/小时，1,000 credits=$1），90 天内有效，不再每日重置。此前帖文所称「每天 1000 credits，00:00 UTC 重置」已过时。付费档 S $19/月含 5,000 credits/月（闲置休眠）；M $39/月含 10,000 credits/月（不休眠）。定价见 https://box.simular.ai/billing"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "多条实测称 Google 邮箱登录即可，未绑卡、账单为 0。一账号一台免费 box。",
+      "region_limits": "未在帖中看到明确区域限制。",
+      "idle_reclaim": "官网确认：闲置会休眠（M 档除外）；连续 14 天休眠会删机及文件/存档，任意一次唤醒会重置该计数。无固定公网入口/域名，不适合当网站服务器。",
+      "deadline": "",
+      "deadline_note": ""
+    },
+    "official_url": "https://box.simular.ai/",
+    "posts": [
+      {
+        "url": "https://x.com/jomagonmar/status/2120130235270353166",
+        "time_beijing": "2026-11-10 20:23:32",
+        "author": "@jomagonmar",
+        "role": "hands_on_specs_and_no_card"
+      },
+      {
+        "url": "https://x.com/TheSoloFactory/status/2120163865560305946",
+        "time_beijing": "2026-11-10 22:37:10",
+        "author": "@TheSoloFactory",
+        "role": "14-day_idle_wipe"
+      },
+      {
+        "url": "https://x.com/Xxxxx0803/status/2122689707851276526",
+        "time_beijing": "2026-11-17 21:53:00",
+        "author": "@Xxxxx0803",
+        "role": "claimed_rule_change_5000_credits"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50521067",
+        "time_beijing": "2026-11-17 02:32:36",
+        "author": "Show HN / founder taro666",
+        "role": "founder_comment_5_usd_50_hours"
+      }
+    ],
+    "notes": "多条帖明确说这不是 VPS，是给 AI agent 用的云端桌面。2026-11-18 00:02 北京时间已对照官网确认免费额度规则变更（见 specs），用户此前已注册，本轮不作为新项目提醒。"
+  }
+}

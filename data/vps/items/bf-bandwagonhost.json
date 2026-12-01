@@ -1,0 +1,34 @@
+{
+  "id": "bf-bandwagonhost",
+  "group": "official",
+  "record": {
+    "provider": "BandwagonHost",
+    "status": "no_official_announcement_found",
+    "status_label": "预告未开卖",
+    "status_kind": "soon",
+    "orderable_now": false,
+    "summary": "本轮本机 curl https://bandwagonhost.com/ 与国内镜像 https://bwh81.net/ 均为 HTTP 200，标题仍是 “Mass VPS hosting on Enterprise equipment - BandwagonHost VPS”，内容相同，首页新闻仍是机房/系统更新，未见黑五或促销入口。页面源码中仅有 2021 年黑五折扣码的 HTML 注释（BWH2021BF），对用户不可见，不视为官宣。https://bandwagonhost.com/blackfriday 与 https://bwh81.net/blackfriday 本轮本机 curl HTTP 404。现无可下单官方黑五套餐。",
+    "sources": [
+      {
+        "type": "official_page",
+        "url": "https://bandwagonhost.com/",
+        "title": "Mass VPS hosting on Enterprise equipment - BandwagonHost VPS",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      },
+      {
+        "type": "official_page",
+        "url": "https://bwh81.net/",
+        "title": "Mass VPS hosting on Enterprise equipment - BandwagonHost VPS",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      },
+      {
+        "type": "official_page",
+        "url": "https://bandwagonhost.com/blackfriday",
+        "title": "404 Not Found",
+        "fetched_beijing": "2026-11-21 12:58:48"
+      }
+    ],
+    "sale_hub": "",
+    "plans": []
+  }
+}

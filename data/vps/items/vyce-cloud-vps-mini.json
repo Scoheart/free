@@ -1,0 +1,34 @@
+{
+  "id": "vyce-cloud-vps-mini",
+  "group": "free",
+  "record": {
+    "id": "vyce-cloud-vps-mini",
+    "provider": "Vyce",
+    "type": "always_free",
+    "type_label": "一直免费",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "Vps-Mini：1 核 / 2GB 内存 / 6GB 硬盘，root SSH，公网 IPv6，浏览器终端。另有 Vps-Plus $1.99/月、Vps-Pro $3.99/月（非免费）。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官网 FAQ：免费档不收费、不用绑卡；用 GitHub 登录，且账号至少满 30 天。",
+      "region_limits": "2026-11-12 16:05 北京时间打开官网：Europe Full right now，Asia Full right now，USA Coming soon。帖称优先欧洲机房；社区另有亚洲/美国可选、亚洲为隧道 IPv6 延迟高的说法，以官网当时显示为准。",
+      "idle_reclaim": "",
+      "deadline": "",
+      "deadline_note": "无固定到期日，但依赖续期和库存。"
+    },
+    "official_url": "https://vyce.cloud/",
+    "posts": [
+      {
+        "url": "https://x.com/qqlin99/status/2120785634466115667",
+        "time_beijing": "2026-11-12 15:47:52",
+        "author": "@qqlin99",
+        "role": "primary_for_this_round"
+      }
+    ],
+    "notes": "本轮首次记入。官网条款已对照。限量且本轮查看时欧亚均满，适合注册后蹲库存。未把 @qqlin99 加入 watch_accounts（仅一条低互动帖）。"
+  }
+}

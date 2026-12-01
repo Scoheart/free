@@ -1,0 +1,71 @@
+{
+  "id": "fireworks-muse-glimmer-30b-free-sft-nov30-20261022",
+  "title": "已结束：Fireworks Meta Muse Glimmer 30B 免费 SFT 微调（至 11/30 PT）",
+  "model": "Meta Muse Glimmer 30B",
+  "type": "限时",
+  "deadline": "2026-11-30T23:59:59-08:00",
+  "url": "https://x.com/chahvivi/status/2113021286524076331",
+  "summary": "据 Fireworks 官方 cookbook 本轮核验：Muse Glimmer 30B 的 LoRA SFT 免费优惠只覆盖在 2026-12-01T00:00:00-08:00（北京 12/01 16:00）之前启动的任务，该时刻已过；此后除非传入 --allow-paid，否则拒绝启动。定价页仍写 free through November 30、无需信用卡，但未改成延期，也未补 Ended。10/20 博客列表仍写 through December 7，与定价页/文档冲突，不能只凭博客把延期落实。免费范围仅限该模型的 LoRA SFT；RL、DPO、全参训练、部署及训练之外的推理不在免费范围内。已在截止前启动、仍在跑的任务是否继续免费，本轮未在该页看到补充说明。",
+  "source": "Fireworks 官方 cookbook https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer 与定价页（本轮 2026-12-01 21:00 核验）",
+  "collected_at": "2026-10-22T05:50:00+08:00",
+  "expired": true,
+  "source_post_id": "2113021286524076331",
+  "post_time_bj": "2026-10-22T05:35:07+08:00",
+  "product": "Fireworks AI",
+  "providers": [
+    {
+      "name": "Fireworks AI",
+      "action_url": "https://app.fireworks.ai/dashboard/fine-tuning"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Fireworks 模型库",
+      "action_url": "https://fireworks.ai/models"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Fireworks",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开 Fireworks 控制台。本条目是 Muse Glimmer 30B 的免费 SFT 微调（Free Weights Club），不是通用聊天免费层",
+      "url": "https://app.fireworks.ai/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "优先用 Google 登录，也常见 GitHub 或邮箱",
+      "url": "https://app.fireworks.ai/"
+    },
+    {
+      "step": "完成账号门槛",
+      "detail": "2026-11-10 实测：用谷歌账号可以登入，但继续开密钥或进入相关功能前，页面要求手机号接收短信验证码。请自行在页面完成验证，不要寻找绕过方法",
+      "note": "需要手机短信验证"
+    },
+    {
+      "step": "找到免费微调入口",
+      "detail": "通过验证后，到微调相关页面（控制台中的 Fine-tuning / 训练产品）。条目提到可走托管训练（上传样本由平台跑）、Serverless Training API，或使用训练 skill 让编程 Agent 代劳",
+      "url": "https://app.fireworks.ai/dashboard/fine-tuning"
+    },
+    {
+      "step": "确认只免训练费",
+      "detail": "条款写明 Muse Glimmer 30B 的 SFT 微调免费，无需信用卡。推理和部署费用另计。不要把免费范围理解成模型推理也免费"
+    },
+    {
+      "step": "如需 API Key",
+      "detail": "若后续调用 Serverless Training API，在控制台的 API Keys 页面创建密钥。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    }
+  ],
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "申请停在手机验证，需要你本人完成短信验证",
+    "at": "2026-11-10"
+  }
+}

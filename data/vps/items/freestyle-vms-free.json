@@ -1,0 +1,27 @@
+{
+  "id": "freestyle-vms-free",
+  "group": "free",
+  "record": {
+    "id": "freestyle-vms-free",
+    "provider": "Freestyle",
+    "type": "other",
+    "type_label": "其他",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "官方文档 https://www.freestyle.sh/docs/vms/pricing-and-limits 与产品页 https://www.freestyle.sh/products/vms（2026-11-22 23:55 北京时间对照）：Free 档 0 美元，最多同时 10 台 VM；每月包含 200 vCPU-hours、400 GiB-hours 内存、60,000 GiB-hours 存储、50 GB 流量。默认可创建到 4 vCPU / 8 GiB / 32 GB。支持 Persistent VMs。按分配时长计量，暂停后不算计算资源只计存储。这是计量制 Agent/开发 VM，不是无限常开的独立 VPS。一直开着默认规格会很快用完当月小时额度。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "官方文档：Free never bills for usage。给 Free 账号加卡会先扣 1 美元做验证再全额退回，银行到账可能要几天；这不是订阅，也不增加额度。Hobby 50 美元/月、Pro 500 美元/月才是付费档，超出包含用量继续计费。Free 档用尽月度额度后受影响的 VM 会暂停，等到额度重置后才能再启动，不会进入付费超量。本扫描禁止绑卡，也不应去加卡验证。不得承诺厂商永不改规则。",
+      "region_limits": "本轮打开的定价/限额页未写可用区域限制。",
+      "idle_reclaim": "暂停的 VM 不再占用计算配额，只保留存储。Free 档月度计算额度用尽后，相关 VM 暂停，下个周期重置后需手动 resume。未用完的包含额度按月重置、不结转。",
+      "deadline": "",
+      "deadline_note": "官网将 Free 定位为 0 美元且从不对用量计费的常设档，不是标明截止日期的试用；但额度是每月小时数，默认规格无法作为常驻 24/7 机器用满一个月。"
+    },
+    "official_url": "https://www.freestyle.sh/docs/vms/pricing-and-limits",
+    "posts": [],
+    "notes": "官方长期 0 美元、Free 档不对用量扣费（用尽暂停到下月）的计量 VM。因按小时计费额度、默认 4 vCPU 无法常开，属于短时/额度型开发机，不符合本轮自动申请的常驻长期免费机标准（与 Railway/Sandscale 同类排除）。本轮不自动申请、不提醒。不得承诺厂商永不改规则。"
+  }
+}

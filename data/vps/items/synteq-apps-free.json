@@ -1,0 +1,34 @@
+{
+  "id": "synteq-apps-free",
+  "group": "free",
+  "record": {
+    "id": "synteq-apps-free",
+    "provider": "Synteq Apps",
+    "type": "paas",
+    "type_label": "非 root 的 PaaS",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "官网 https://synteq.com/apps 免费档（页面对照表写 as of 11/19/2026）：0.25 vCPU / 512MB RAM / 含 250GB 流量，Always on，可用自定义域名。营销对照表与 FAQ 写每团队 1 个免费应用；同页套餐列表另有一条「2 apps per team」，以 FAQ/文档「one app per team」为准。不是带完整 root 的独立 VPS，是托管容器/microVM 应用平台。官方文档写免费档没有控制台 shell（Console is not available on Free），也不能开 Autoscaling。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": true,
+      "card_notes": "官方文档 Deploying and configuring an app（Updated October 19, 2026）：第一个应用在免费档未满且支付方式能解锁时会从 Free 开始，若档案里还没有支付方式，会在 Done 时要求绑卡。Running and scaling an app：Moving to Free requires a card or PayPal on file。Changelog 1.1.1：添加卡片时会做 1 美元预授权并立刻撤销，不是实际扣费。本轮不自动申请（须绑卡）。",
+      "region_limits": "创建应用时选 primary location，文档写只列出有容量的机房。未在本轮看到免费档的固定区域名单。",
+      "idle_reclaim": "",
+      "deadline": "",
+      "deadline_note": "官网 FAQ：「The Free plan runs one app per team at no cost. It stays on」。这是公开的长期免费档文案，不是限时试用。不得承诺厂商永不改规则。"
+    },
+    "official_url": "https://synteq.com/apps",
+    "posts": [
+      {
+        "url": "https://synteq.com/apps",
+        "time_beijing": "2026-11-20 07:58 对照官网产品页与文档；产品页对照表日期为 2026-11-19",
+        "author": "official",
+        "role": "official_apps_pricing_and_docs"
+      }
+    ],
+    "notes": "官方长期免费 PaaS，但解锁或改到 Free 须卡或 PayPal，且 Free 档超额计费规则未写清，不符合本轮自动申请条件。不是独立 VPS。"
+  }
+}

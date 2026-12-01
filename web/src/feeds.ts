@@ -3,6 +3,7 @@ import type { CatalogPage } from "./routes";
 import type { VpsData } from "./vps/model";
 
 const details = new Map<string, Promise<Offer>>();
+const lists = new Map<CatalogPage, Promise<Offer[]>>();
 
 function pageUrl(file: string): string {
   return new URL(file, window.location.href).href;
@@ -14,46 +15,38 @@ async function readJson(file: string): Promise<unknown> {
   return response.json();
 }
 
-let listRequest: Promise<Offer[]> | undefined;
-
-export function loadList(): Promise<Offer[]> {
-  listRequest ??= readJson("../catalog/list.json").then((value) => {
-    if (!Array.isArray(value)) throw new Error("Expected a catalog list");
-    return value;
-  }).catch((error) => {
-    listRequest = undefined;
-    throw error;
-  });
-  return listRequest;
+export function loadItems(section: CatalogPage): Promise<Offer[]> {
+  let pending = lists.get(section);
+  if (!pending) {
+    pending = readJson("../data/" + section + "/list.json").then((value) => {
+      if (!Array.isArray(value)) throw new Error("Expected a catalog list");
+      return (value as Offer[]).filter((item) => item?.section === section);
+    }).catch((error) => {
+      lists.delete(section);
+      throw error;
+    });
+    lists.set(section, pending);
+  }
+  return pending;
 }
 
-function sectionOf(item: Offer): CatalogPage {
-  if (item.section === "agent" || item.section === "provider") return item.section;
-  const category = String(item.category || item.kind || "").toLowerCase();
-  return category === "agent" || category === "agents" ? "agent" : "provider";
-}
-
-export async function loadItems(section: CatalogPage): Promise<Offer[]> {
-  const items = await loadList();
-  return items.filter((item) => sectionOf(item) === section);
-}
-
-export function loadDetail(id: string): Promise<Offer> {
-  const existing = details.get(id);
+export function loadDetail(section: CatalogPage, id: string): Promise<Offer> {
+  const key = section + "\0" + id;
+  const existing = details.get(key);
   if (existing) return existing;
-  const pending = readJson("../catalog/items/" + encodeURIComponent(id) + ".json").then((value) => {
+  const pending = readJson("../data/" + section + "/items/" + encodeURIComponent(id) + ".json").then((value) => {
     if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Expected an offer");
     return value as Offer;
   }).catch((error) => {
-    details.delete(id);
+    details.delete(key);
     throw error;
   });
-  details.set(id, pending);
+  details.set(key, pending);
   return pending;
 }
 
 export async function loadVps(): Promise<VpsData> {
-  const value = await readJson("../vps/index.json");
+  const value = await readJson("../data/vps/list.json");
   if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Expected a VPS object");
   return value as VpsData;
 }

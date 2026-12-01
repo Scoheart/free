@@ -1,4 +1,6 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { Tabs } from "radix-ui";
 import { renderToStaticMarkup } from "react-dom/server";
 import {
@@ -6,7 +8,7 @@ import {
 } from "../web/src/catalog/model";
 import { isExpired, isSuperseded, summaryStatus, type Offer } from "../web/src/catalog/offers";
 import { categoryOf, platformOf } from "../web/src/catalog/platforms";
-import { PlatformTabs } from "../web/src/catalog/page";
+import { CatalogPage, PlatformTabs } from "../web/src/catalog/page";
 import { CatalogDetail } from "../web/src/catalog/cards";
 import { decideRoute, parseRouteHash, resolvePageForSlug, routeOnPage, sectionUrl } from "../web/src/routes";
 import { updatedLine, type VpsData } from "../web/src/vps/model";
@@ -205,8 +207,19 @@ check(filtered.length === 1 && filtered[0].name === "Cohere", "search matches of
 const byName = filterGroups(groups, "groq");
 check(byName.length === 1 && byName[0].offers.length === 1, "search matches platform");
 
-const providerItems: Offer[] = JSON.parse(readFileSync(new URL("../provider/index.json", import.meta.url), "utf8"));
-const agentItems: Offer[] = JSON.parse(readFileSync(new URL("../agent/index.json", import.meta.url), "utf8"));
+const repoRoot = fileURLToPath(new URL("..", import.meta.url));
+function readDetails(topic: string): Offer[] {
+  const dir = join(repoRoot, "data", topic, "items");
+  return readdirSync(dir).filter((name) => name.endsWith(".json")).sort().map((name) => {
+    return JSON.parse(readFileSync(join(dir, name), "utf8"));
+  });
+}
+function readIndex(topic: string, name: string): Offer[] {
+  return JSON.parse(readFileSync(join(repoRoot, "data", topic, name), "utf8"));
+}
+const providerItems: Offer[] = readDetails("provider");
+const agentItems: Offer[] = readDetails("agent");
+const computeItems: Offer[] = readDetails("compute");
 const real = providerItems.concat(agentItems);
 const realGroups = buildGroups(real, Date.now());
 const realHtml = realGroups.map(function (g) { return renderDetail(g, Date.now()); }).join("\n");
@@ -265,27 +278,72 @@ check(agentNames.indexOf("OpenCode") !== -1 && agentNames.indexOf("Groq") === -1
 check(providerNames.indexOf("OpenRouter") !== -1 && providerNames.indexOf("Groq") !== -1, "provider platforms");
 const agentSearch = filterGroups(agentGroups, "opencode");
 check(agentSearch.some((group) => group.name === "OpenCode") && agentNames.indexOf("Groq") === -1, "search stays inside agents");
-const kindCounts = { providers: 0, agents: 0 };
+const kindCounts = { providers: 0, agents: 0, compute: 0 };
 real.forEach(function (it) {
   if (isExpired(it, realNow) || isSuperseded(it)) return;
   kindCounts[categoryOf(it)] += 1;
 });
 check(kindCounts.providers > 50 && kindCounts.agents > 10, "both kinds have offers " + JSON.stringify(kindCounts));
 
-const publishedList: Offer[] = JSON.parse(readFileSync(new URL("../catalog/list.json", import.meta.url), "utf8"));
+const publishedProviderList = readIndex("provider", "list.json");
+const publishedAgentList = readIndex("agent", "list.json");
+const publishedComputeList = readIndex("compute", "list.json");
+const publishedList = publishedProviderList.concat(publishedAgentList);
 check(publishedList.length > 100, "published list has active offers");
 check(publishedList.every((item) => !Object.hasOwn(item, "claim_guide") && !Object.hasOwn(item, "claim_steps")), "published list has no guides");
-const publishedProvider = buildGroups(publishedList.filter((item) => item.section === "provider"), Date.now());
-const publishedAgent = buildGroups(publishedList.filter((item) => item.section === "agent"), Date.now());
+check(!publishedProviderList.some((item) => item.id === "omniroute-free-gateway-20261009"), "provider index extras stay out of the live list");
+check(!publishedAgentList.some((item) => item.id === "atomic-agent-desktop-local-free-20261008"), "agent index extras stay out of the live list");
+const publishedProvider = buildGroups(publishedProviderList, Date.now());
+const publishedAgent = buildGroups(publishedAgentList, Date.now());
 check(publishedProvider.some((group) => group.slug === "groq"), "published provider list keeps #groq");
 check(publishedAgent.some((group) => group.slug === "opencode"), "published agent list keeps #opencode");
 const sampleId = publishedList.find((item) => item.has_guide)?.id;
 check(Boolean(sampleId), "a listed offer points at a guide");
 if (sampleId) {
-  const detail = JSON.parse(readFileSync(new URL("../catalog/items/" + sampleId + ".json", import.meta.url), "utf8"));
+  const topic = publishedProviderList.some((item) => item.id === sampleId) ? "provider" : "agent";
+  const detail = JSON.parse(readFileSync(join(repoRoot, "data", topic, "items", sampleId + ".json"), "utf8"));
   check(detail.id === sampleId && (detail.claim_guide || detail.claim_steps), "detail file keeps the guide");
   check(JSON.stringify(detail).indexOf(sampleId) !== -1, "detail file is the offer record");
 }
+const computeOnlyIds = [
+  "hf-zerogpu-free-5min-daily-20261024",
+  "modal-starter-30usd-monthly-compute-20261023",
+  "modal-for-builders-compute-credits-20261111",
+  "e2b-hobby-free-100usd-sandbox-credits-20261111",
+  "prized-new-account-30usd-credit-20261111",
+  "boxes-dev-yc-launch-pro-3mo-20261122",
+  "daytona-200-free-compute-20261124",
+  "docker-sandboxes-250-credit-20261015",
+  "novita-agent-sandbox-100-credits-90d-20261021",
+  "hackernoon-decentralize-ai-hackathon-70usd-nosana-gpu-20261113",
+  "aws-sagemaker-studio-social-signin-free-credits-no-card-20261020",
+  "superserve-new-account-free-trial-20261130",
+];
+const providerArchived = readIndex("provider", "expired.json");
+const agentArchived = readIndex("agent", "expired.json");
+const computeArchived = readIndex("compute", "expired.json");
+const elsewhere = publishedProviderList.concat(publishedAgentList, providerArchived, agentArchived);
+check(computeOnlyIds.every((id) => computeItems.some((item) => item.id === id)), "seeded compute offers stay in data/compute");
+check(computeOnlyIds.every((id) => !elsewhere.some((item) => item.id === id)), "seeded compute offers are not on 模型 or Agent");
+check(computeOnlyIds.filter((id) => publishedComputeList.some((item) => item.id === id) || computeArchived.some((item) => item.id === id)).length === computeOnlyIds.length, "seeded ids are indexed under compute");
+check(publishedComputeList.length >= 10, "compute list has the seeded offers");
+check(publishedComputeList.every((item) => item.section === "compute" && !Object.hasOwn(item, "claim_guide")), "compute list is slim");
+const computeGroups = buildGroups(publishedComputeList, Date.now());
+check(computeGroups.some((group) => group.slug === "modal"), "compute platform hash is #modal");
+const modalGroup = computeGroups.find((group) => group.slug === "modal");
+if (modalGroup) {
+  const modalHtml = renderDetail(modalGroup, Date.now());
+  check(modalHtml.indexOf("查看领取步骤") !== -1, "compute card loads the claim guide on demand");
+  check(modalHtml.indexOf("Modal") !== -1, "compute card names Modal");
+}
+const modalDetail = computeItems.find((item) => item.id === "modal-starter-30usd-monthly-compute-20261023");
+check(Boolean(modalDetail && modalDetail.claim_guide), "modal detail keeps the claim guide");
+check(categoryOf({ title: "Modal Starter", platform: "Modal", category: "compute" }) === "compute", "explicit compute stays compute");
+const emptyHtml = renderToStaticMarkup(
+  <CatalogPage page="compute" groups={[]} loadSection={async () => []} now={now} />,
+);
+check(emptyHtml.indexOf("暂时没有进行中的免费活动") !== -1, "empty compute page is quiet");
+check(emptyHtml.indexOf("算力") !== -1, "empty compute page keeps the nav");
 
 check(parseRouteHash("providers/groq").page === "provider" && parseRouteHash("providers/groq").slug === "groq", "legacy providers hash");
 check(parseRouteHash("agents/opencode").page === "agent" && parseRouteHash("agents/opencode").slug === "opencode", "legacy agents hash");
@@ -320,6 +378,12 @@ check(routeOnPage(parseRouteHash("groq"), "agent", routeKinds).redirect === "pro
 check(sectionUrl("provider", "groq", "home") === "provider/#groq", "home provider url");
 check(sectionUrl("agent", "opencode", "provider") === "../agent/#opencode", "provider to agent url");
 check(sectionUrl("vps", "", "agent") === "../vps/", "agent to vps url");
+check(sectionUrl("compute", "modal", "home") === "compute/#modal", "home compute url");
+check(sectionUrl("compute", "modal", "agent") === "../compute/#modal", "agent to compute url");
+check(parseRouteHash("compute/modal").page === "compute" && parseRouteHash("compute/modal").slug === "modal", "compute platform hash");
+const computeRoute = { providers: routeKinds.providers, agents: routeKinds.agents, compute: computeGroups };
+check(routeOnPage(parseRouteHash("modal"), "compute", computeRoute).redirect === "" && routeOnPage(parseRouteHash("modal"), "compute", computeRoute).slug === "modal", "compute page keeps #modal");
+check(routeOnPage(parseRouteHash("groq"), "compute", computeRoute).redirect === "provider", "compute page sends a model slug back");
 check(parseRouteHash("vps/dmit").page === "vps" && parseRouteHash("vps/dmit").slug === "dmit", "vps platform hash");
 check(parseRouteHash("vps").page === "vps" && parseRouteHash("vps").slug === "", "vps hash without a platform");
 const vpsDecided = decideRoute(parseRouteHash("vps/dmit"), routeKinds);
@@ -343,10 +407,12 @@ check(hashFree.type === "section" && hashFree.id === "free", "#free stays a sect
 check(interpretVpsHash("#stock").type === "section" && interpretVpsHash("#bf").type === "section", "stock and bf stay section jumps");
 check(hashProvider.type === "redirect" && hashProvider.page === "provider" && hashProvider.slug === "groq", "vps page still redirects provider hashes");
 check(hashAgent.type === "redirect" && hashAgent.page === "agent" && hashAgent.slug === "opencode", "vps page still redirects agent hashes");
+const hashCompute = interpretVpsHash("#compute/modal");
+check(hashCompute.type === "redirect" && hashCompute.page === "compute" && hashCompute.slug === "modal", "vps page redirects compute hashes");
 check(hashChinese.type === "platform" && hashChinese.slug === "搬瓦工", "chinese platform hash decodes");
 check(hashEmpty.type === "platform" && hashEmpty.slug === "", "empty hash clears the vps platform");
 
-const deployedVps: VpsData = JSON.parse(readFileSync(new URL("../vps/index.json", import.meta.url), "utf8"));
+const deployedVps: VpsData = JSON.parse(readFileSync(join(repoRoot, "data", "vps", "list.json"), "utf8"));
 check(renderVps(deployedVps).includes("补货监控"), "repository VPS feed renders");
 const vps: VpsData = {
   sample: true,

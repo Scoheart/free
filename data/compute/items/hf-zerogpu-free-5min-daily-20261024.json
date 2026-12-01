@@ -1,0 +1,68 @@
+{
+  "id": "hf-zerogpu-free-5min-daily-20261024",
+  "title": "Hugging Face ZeroGPU：免费账号每天 5 分钟共享 GPU，跑 Spaces 上的生图等模型",
+  "model": "Hugging Face ZeroGPU Spaces（各类开源生图/AI 模型）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/awe0_io/status/2113673417941737664",
+  "summary": "没有显卡也能免费跑 Hugging Face 上 ZeroGPU 的 Spaces 应用。适合尝鲜生图和开源模型 demo。未登录每天 2 分钟、免费账号每天 5 分钟、PRO 40 分钟，额度每天重置，余量越多排队越优先。",
+  "source": "X @awe0_io",
+  "collected_at": "2026-10-24T01:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2113673417941737664",
+  "post_time_bj": "2026-10-24T00:46:27+08:00",
+  "product": "Hugging Face ZeroGPU",
+  "providers": [
+    {
+      "name": "Hugging Face",
+      "action_url": "https://huggingface.co/spaces/enzostvs/zero-gpu-spaces"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "image",
+    "chat"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "Hugging Face",
+  "claim_guide": [
+    {
+      "step": "打开 Hugging Face",
+      "detail": "打开 Hugging Face。部分功能（gated 模型、更多 ZeroGPU 时长）需要登录，另一些可以免注册试用",
+      "url": "https://huggingface.co/"
+    },
+    {
+      "step": "登录或注册（如需账号）",
+      "detail": "若要登录：2026-11-10 实测，当时登录页只看到用户名和密码输入，没有 Google 按钮。若你访问时出现「Continue with Google」可优先用谷歌。否则使用已有 Hugging Face 账号，或用邮箱注册后再登录。不要在登录页以外的地方随意粘贴密码",
+      "url": "https://huggingface.co/login",
+      "note": "实测登录页可能只有账号密码，不见谷歌按钮"
+    },
+    {
+      "step": "打开 ZeroGPU Spaces",
+      "detail": "打开 ZeroGPU 相关 Spaces 列表或具体的生图/模型 Demo",
+      "url": "https://huggingface.co/spaces/enzostvs/zero-gpu-spaces"
+    },
+    {
+      "step": "了解每日时长",
+      "detail": "官方说明：未登录每天约 2 分钟，免费账号每天约 5 分钟，PRO 约 40 分钟，每日重置。余量越多排队越优先。登录免费账号即可把 2 分钟提升到 5 分钟"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在某个 ZeroGPU Space 里成功跑完一次推理，并在页面看到剩余时长或排队信息，即表示免费额度在生效"
+    },
+    {
+      "step": "注意事项",
+      "detail": "这是共享 GPU 试用，不是长期专用卡，也不等于给了你一张万能 API Key"
+    }
+  ],
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "登录页只支持账号密码，未能自动完成申请",
+    "at": "2026-11-10"
+  },
+  "category": "compute",
+  "section": "compute"
+}

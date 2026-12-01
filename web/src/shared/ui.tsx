@@ -21,19 +21,20 @@ export function ExternalLink({ url, className, children }: { url: unknown; class
 }
 
 const sections = [
-  ["provider", "模型"], ["agent", "Agent"], ["vps", "VPS"],
+  ["provider", "模型"], ["agent", "Agent"], ["compute", "算力"], ["vps", "VPS"],
 ] as const;
 
 const leads: Record<Section, string> = {
   provider: "查看还没过期的模型、网关和 API 额度。离截止最近的排在前面。",
   agent: "编程 Agent、CLI 和 IDE 里还能用的免费额度，附领取步骤。",
+  compute: "免费 GPU、云沙箱和按量算力额度，按平台汇总，附领取步骤。",
   vps: "免费机器、两家补货监控，以及黑五优惠。价格和库存以下单页为准。",
 };
 
 export function PageHeader({ page, stats, counts }: {
   page: Section;
   stats?: string;
-  counts?: Partial<Record<"provider" | "agent", number>>;
+  counts?: Partial<Record<"provider" | "agent" | "compute", number>>;
 }) {
   return (
     <header className="top">

@@ -1,0 +1,34 @@
+{
+  "id": "zode-dev-free-credit",
+  "group": "free",
+  "record": {
+    "id": "zode-dev-free-credit",
+    "provider": "Zode",
+    "type": "other",
+    "type_label": "其他",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "给 coding agent 用的 Linux microVM（Cloud Hypervisor on KVM），有独立内核、root 和 Docker。免费档一次性 $10 额度、免绑卡，同时最多 2 台。未指定规格时为 small：2 vCPU / 4GB / 50GB 盘。文档价 small/default/large/xlarge 为 $0.0175/$0.035/$0.070/$0.140 每小时；官网首页写 $0.0225/$0.045/$0.09/$0.18，以文档 https://docs.zode.dev/ 为准。文档称 $10 大约可跑 440 小时 small。磁盘前 48 小时免费，之后 $0.10/GB/月。按秒计费，休眠后不算计算费。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "个人 workspace 开始即可得 $10，无需绑卡；额度用完后沙盒停止，继续用要在 Billing 加卡。Team workspace 初始为 $0，绑第一张卡后才给 $10。",
+      "region_limits": "目前仅 eu-central（Google Cloud europe-west1，比利时）。官网称 US East 即将推出。",
+      "idle_reclaim": "",
+      "deadline": "",
+      "deadline_note": "一次性 $10 额度，用完即止；官方 Quickstart 未写该额度本身的过期日。"
+    },
+    "official_url": "https://zode.dev/",
+    "posts": [
+      {
+        "url": "https://www.producthunt.com/products/zode",
+        "time_beijing": "2026-11-16",
+        "author": "Product Hunt / Jonathan Emmanuel",
+        "role": "product_hunt_launch_today"
+      }
+    ],
+    "notes": "是按量计费的 agent 沙盒/微虚拟机，不是永久免费常驻 VPS。免费档只有一次性额度。"
+  }
+}

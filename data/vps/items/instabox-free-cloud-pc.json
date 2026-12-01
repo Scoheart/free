@@ -1,0 +1,46 @@
+{
+  "id": "instabox-free-cloud-pc",
+  "group": "free",
+  "record": {
+    "id": "instabox-free-cloud-pc",
+    "provider": "InstaBox",
+    "type": "other",
+    "type_label": "其他",
+    "specs": [
+      {
+        "label": "as_claimed",
+        "value": "常见说法：4 核 / 8G（或约 7.8G）/ 20G 数据盘；有帖细化为 Debian 13，系统盘 16G + 数据盘 20G。每月约 100G 出站流量。"
+      }
+    ],
+    "free_conditions": {
+      "card_required": false,
+      "card_notes": "多条称不绑卡，有帖写标注 never billed。免费档通常 1 台。",
+      "region_limits": "未在本轮检索到明确区域限制。",
+      "idle_reclaim": "单次运行最长约 8 小时；闲置约 30 分钟自动暂停。",
+      "deadline": "",
+      "deadline_note": ""
+    },
+    "official_url": "",
+    "posts": [
+      {
+        "url": "https://x.com/songting2026/status/2120143893450924371",
+        "time_beijing": "2026-11-10 21:17:49",
+        "author": "@songting2026",
+        "role": "free_tier_specs_no_card"
+      },
+      {
+        "url": "https://x.com/cbirdliu1978/status/2120127750740521219",
+        "time_beijing": "2026-11-10 20:13:40",
+        "author": "@cbirdliu1978",
+        "role": "roundup_instabox_simular_cloady"
+      },
+      {
+        "url": "https://x.com/bldcampage/status/2120112312447336802",
+        "time_beijing": "2026-11-10 19:12:19",
+        "author": "@bldcampage",
+        "role": "tos_restriction"
+      }
+    ],
+    "notes": "多条帖提醒这不是完整公网 VPS；空闲会暂停。 据 X 上的报道 @bldcampage 2026-11-18 19:12 北京时间：新 run 显示 120 min max runtime 不是降配，每次免费 run 从 120 分钟起、随使用延长到 480；空闲机显示的是 480 上限。与已记录的单次最长约 8 小时一致。"
+  }
+}
