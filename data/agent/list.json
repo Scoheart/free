@@ -257,23 +257,6 @@
     "has_guide": true
   },
   {
-    "id": "docker-sandboxes-250-credit-20261015",
-    "section": "agent",
-    "title": "Docker Cloud Sandboxes：新注册送 $250 沙箱算力额度，活动延长至 2027/1/31（需绑卡）",
-    "product": "Docker Cloud Sandboxes",
-    "platform": "Docker",
-    "category": "agents",
-    "summary": "Docker 的云端沙箱（每个沙箱是一台带独立内核的 microVM，让 AI 编程 Agent 在云上持续跑任务）新用户赠金活动延长了：官方活动页现写明，2027 年 1 月 31 日（美西时间）前注册 Docker Agentic Platform 即得 $250 算力额度，替代平时的 $25。按 Medium 规格（4 vCPU、8GB，每小时 $0.28）算，大约能 4 个 Agent 并行每天跑 7 小时跑满 30 天。据 X 上的报道，额度领取后 6 个月过期。门槛：注册时必须绑信用卡，超出额度的部分才扣费；只限新注册用户。限制：只抵沙箱算力，模型 API 和 Agent 订阅费用另算。截止：北京时间 2027 年 2 月 1 日 15:59。",
-    "deadline": "2027-02-01T15:59:00+08:00",
-    "url": "https://www.docker.com/c/sbx-promo/",
-    "type": "额度",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-11-11 19:15 北京"
-    },
-    "has_guide": true
-  },
-  {
     "id": "doubao-desktop-newuser-30day-trial-checkin-8800-20261112",
     "section": "agent",
     "title": "豆包电脑版：新用户首次登录领 30 天免费体验套餐，所有用户每日签到领额度（30 天累计 8800）",
@@ -287,22 +270,6 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-12 04:35 北京"
-    },
-    "has_guide": true
-  },
-  {
-    "id": "e2b-hobby-free-100usd-sandbox-credits-20261111",
-    "section": "agent",
-    "title": "E2B Hobby 免费档：注册送一次性 $100 云沙箱额度（免绑卡，给 AI Agent 跑代码）",
-    "product": "E2B Hobby",
-    "platform": "E2B",
-    "category": "agents",
-    "summary": "E2B 是给 AI Agent 用的云沙箱平台（Agent 可以在隔离的云端 Linux 里执行代码），Claude Code、Codex 这类 Agent 和自建 Agent 都能接。官方定价页写明 Hobby 档免费、免绑卡，附 $100 额度：沙箱单次最长 1 小时，最多 10 个并发，按秒计 CPU 和内存，自带 10GB 磁盘。限制：$100 是一次性额度，用完要按量付费或升级 Pro（$150/月）；只抵沙箱算力，不含模型调用费用。",
-    "url": "https://e2b.dev/pricing",
-    "type": "额度",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-11-11 19:25 北京"
     },
     "has_guide": true
   },
@@ -752,22 +719,6 @@
     "has_guide": true
   },
   {
-    "id": "prized-new-account-30usd-credit-20261111",
-    "section": "agent",
-    "title": "Prized：新用户免绑卡送 $30 AI Agent 云沙箱额度",
-    "product": "Prized",
-    "platform": "Prized",
-    "category": "agents",
-    "summary": "Prized 是面向 AI Agent 的云沙箱和云主机平台：可用 HTTP API 或命令行按秒创建 Firecracker 微虚拟机跑代码，也可开一台常驻 Linux 云主机给 Claude Code、Codex 等继续工作。据 X 上的报道（@jhl880617，11/11）新用户注册送 $30 额度、免绑卡；官方定价页和账单文档写明，新工作区发放一次 $30 免费额度，同一人（同一邮箱或同一 Google/GitHub 账号）只能领一次，用完不自动补充。额度只抵云主机和沙箱算力，不含模型调用费用。仅用免费额度时：沙箱最多同时 10 个，单个最高 2 vCPU / 4 GB 内存、累计运行最长 60 分钟，暂停后可保留至上次使用后 30 天；云主机同时只能开 1 台，且限于 Nano 到 Small 规格。官方未公布该新用户额度本身的截止日，条款写明活动可能调整或结束。须年满 18 岁。",
-    "url": "https://prized.dev/pricing",
-    "type": "额度",
-    "auto_claim": {
-      "status": "success",
-      "at": "2026-11-11 20:18 北京"
-    },
-    "has_guide": true
-  },
-  {
     "id": "qoder-developer-pass-ultra-oss-20261129",
     "section": "agent",
     "title": "Qoder Developer Pass Ultra：开源贡献者可申请 1 个月 Ultra（含 20,000 Credits）；已付费个人用户改发 3 个月叠加包",
@@ -881,22 +832,6 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-12 12:20 北京"
-    },
-    "has_guide": true
-  },
-  {
-    "id": "superserve-new-account-free-trial-20261130",
-    "section": "agent",
-    "title": "Superserve：新账号首个沙箱有限免费试用，起步免绑卡（试用额度数字未公布）",
-    "product": "Superserve",
-    "platform": "Superserve",
-    "category": "agents",
-    "summary": "据 X 上的报道 @Pengpry，并回 Superserve 官方 Quickstart 与定价页核验：官方写 Start free, no card required；新账号对第一个 sandbox 有 limited free trial，试用积分用尽后必须加卡并选择套餐才能继续。试用额度的具体数字或天数官方未公布，不能写成固定时长，也不能写成暂停就不扣钱。这是给 Agent 用的云沙箱，不是通用大模型赠金。付费 Developer 为每月 20 美元（含 20 美元用量），余额低于 2 美元时 Auto Reload 会加 5 美元，存在自动扣费路径。不要为了续用去加卡或打开自动充值。未见活动日历截止。",
-    "url": "https://docs.superserve.ai/quickstart",
-    "type": "免费试用",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-11-30T21:28:10+08:00"
     },
     "has_guide": true
   },

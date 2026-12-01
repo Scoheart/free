@@ -305,6 +305,27 @@ if (sampleId) {
   check(detail.id === sampleId && (detail.claim_guide || detail.claim_steps), "detail file keeps the guide");
   check(JSON.stringify(detail).indexOf(sampleId) !== -1, "detail file is the offer record");
 }
+const computeOnlyIds = [
+  "hf-zerogpu-free-5min-daily-20261024",
+  "modal-starter-30usd-monthly-compute-20261023",
+  "modal-for-builders-compute-credits-20261111",
+  "e2b-hobby-free-100usd-sandbox-credits-20261111",
+  "prized-new-account-30usd-credit-20261111",
+  "boxes-dev-yc-launch-pro-3mo-20261122",
+  "daytona-200-free-compute-20261124",
+  "docker-sandboxes-250-credit-20261015",
+  "novita-agent-sandbox-100-credits-90d-20261021",
+  "hackernoon-decentralize-ai-hackathon-70usd-nosana-gpu-20261113",
+  "aws-sagemaker-studio-social-signin-free-credits-no-card-20261020",
+  "superserve-new-account-free-trial-20261130",
+];
+const providerArchived = readIndex("provider", "expired.json");
+const agentArchived = readIndex("agent", "expired.json");
+const computeArchived = readIndex("compute", "expired.json");
+const elsewhere = publishedProviderList.concat(publishedAgentList, providerArchived, agentArchived);
+check(computeOnlyIds.every((id) => computeItems.some((item) => item.id === id)), "seeded compute offers stay in data/compute");
+check(computeOnlyIds.every((id) => !elsewhere.some((item) => item.id === id)), "seeded compute offers are not on 模型 or Agent");
+check(computeOnlyIds.filter((id) => publishedComputeList.some((item) => item.id === id) || computeArchived.some((item) => item.id === id)).length === computeOnlyIds.length, "seeded ids are indexed under compute");
 check(publishedComputeList.length >= 10, "compute list has the seeded offers");
 check(publishedComputeList.every((item) => item.section === "compute" && !Object.hasOwn(item, "claim_guide")), "compute list is slim");
 const computeGroups = buildGroups(publishedComputeList, Date.now());

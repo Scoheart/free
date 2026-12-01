@@ -566,20 +566,6 @@
     "go": "https://aws.amazon.com/free/"
   },
   {
-    "id": "aws-sagemaker-studio-social-signin-free-credits-no-card-20261020",
-    "section": "provider",
-    "title": "AWS SageMaker Studio：Google/GitHub/Apple 账号直接注册，送 Free Tier 额度，多数情况免绑卡",
-    "model": "SageMaker JumpStart 上的开源模型（微调/评测/部署）",
-    "product": "Amazon SageMaker Studio · AWS Free Tier credits",
-    "platform": "AWS",
-    "summary": "AWS 官方公告：SageMaker Studio 新用户可以用 Google、GitHub 或 Apple 账号简化注册，直接进入配好的 Studio 环境，按 AWS Free Tier 发放免费额度，多数情况下不需要信用卡。Free Tier 额度（帖称 $100 + 任务最多 $100），多数情况免信用卡；可直接微调、评测、部署基础模型，已验证用户默认有 G5/G6/G6e/G4dn GPU 配额；社区帖称开户即到账 $100、完成任务最多再拿 $100（与 AWS Free Plan 规则一致，以官网为准）；额度用完可升级付费并设消费上限。门槛：新用户在 SageMaker Studio 页点 Get started，用 Google/GitHub/Apple/Amazon 账号注册。",
-    "url": "https://x.com/knightleijun/status/2112349379017240739",
-    "type": "额度",
-    "has_guide": true,
-    "category": "providers",
-    "go": "https://aws.amazon.com/sagemaker/studio/"
-  },
-  {
     "id": "axforge-3m-tokens-every-30-days-20261119",
     "section": "provider",
     "title": "AxForge：新账号每 30 天 300 万 serverless Token（须验卡，官方写不扣费）",
@@ -1441,22 +1427,6 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://www.databricks.com/try-databricks"
-  },
-  {
-    "id": "daytona-200-free-compute-20261124",
-    "section": "provider",
-    "title": "Daytona：$200 free compute（免信用卡试用，按量后付费与自动充值风险未写清）",
-    "product": "Daytona free compute",
-    "platform": "Daytona",
-    "category": "providers",
-    "summary": "据 Daytona 官方定价页：宣传 Build for free, pay as you scale，含 $200 in free compute included，并写 Sign up for a free trial - no credit card required；同页也写 Pay as you go with usage-based pricing。另有创业项目最高 $50k credits 需单独申请，不是自动到账的 $200。官方计费文档确认钱包分免费余额与付费余额，免费额度不适用于 GPU；文档中出现支付方式与 Automatic top-up；Tier 1 只需验证邮箱，Tier 2 起要绑卡并 top-up $25。注册后 $200 是否自动到账，以及未绑卡用尽后是硬停还是引导付费，官方页仍未写清。因此不能把它当成已确认的零费用硬停档。不要添加支付方式，也不要打开自动充值。",
-    "url": "https://www.daytona.io/pricing",
-    "type": "云开发环境试用额度",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-11-24T00:19:26+08:00"
-    },
-    "has_guide": true
   },
   {
     "id": "deapi-5usd-free-credits-new-users-20261025",
@@ -2408,23 +2378,6 @@
     "go": "https://console.groq.com/keys"
   },
   {
-    "id": "hackernoon-decentralize-ai-hackathon-70usd-nosana-gpu-20261113",
-    "section": "provider",
-    "title": "HackerNoon Decentralize AI 黑客松：合格参赛者领 $70 Nosana GPU 算力额度（前 500 名，至 2027 年 2 月）",
-    "model": "Nosana GPU",
-    "product": "Decentralize AI Hackathon（HackerNoon）",
-    "platform": "Nosana",
-    "category": "providers",
-    "summary": "HackerNoon 联合 Nosana、Arweave、MEXC 举办的 Decentralize AI 黑客松，2026 年 6 月到 2027 年 2 月分两轮进行，目前在第二轮，全球开放、免费报名。据官网，每位合格参赛者可领 70 美元的 Nosana 去中心化 GPU 算力额度（限前 500 名），获奖的 15 个项目再各得 450 美元算力，另有 Arweave 存储额度、AR 现金和 MX 代币奖励。门槛：要提交一份清晰的、使用去中心化基础设施的 AI 项目提案（含 GitHub 仓库），承诺在 Nosana 上部署或测试，并在 HackerNoon 上发文记录；每个团队只能由一人申领一次，经审核后通过邮件发放额度。额度只能用于本次黑客松项目；Nosana 默认部署会持续运行直到额度耗尽，按 RTX 5090 每小时约 0.48 美元计，70 美元大约只够 145 小时。官网没有写第二轮的具体截止日期。",
-    "url": "https://decentralizeai.tech/claim/nosana",
-    "type": "黑客松额度",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-11-13T04:20:00+08:00"
-    },
-    "has_guide": true
-  },
-  {
     "id": "halesis-for-startups-daily-tokens-20261201",
     "section": "provider",
     "title": "Halesis for Startups：符合条件的早期创业团队可申请每日 100 万至 1000 万 tokens",
@@ -2563,24 +2516,6 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://chat.hf.co"
-  },
-  {
-    "id": "hf-zerogpu-free-5min-daily-20261024",
-    "section": "provider",
-    "title": "Hugging Face ZeroGPU：免费账号每天 5 分钟共享 GPU，跑 Spaces 上的生图等模型",
-    "model": "Hugging Face ZeroGPU Spaces（各类开源生图/AI 模型）",
-    "product": "Hugging Face ZeroGPU",
-    "platform": "Hugging Face",
-    "summary": "没有显卡也能免费跑 Hugging Face 上 ZeroGPU 的 Spaces 应用。适合尝鲜生图和开源模型 demo。未登录每天 2 分钟、免费账号每天 5 分钟、PRO 40 分钟，额度每天重置，余量越多排队越优先。",
-    "url": "https://x.com/awe0_io/status/2113673417941737664",
-    "type": "额度",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-11-10"
-    },
-    "has_guide": true,
-    "category": "providers",
-    "go": "https://huggingface.co/spaces/enzostvs/zero-gpu-spaces"
   },
   {
     "id": "hiapi-signup-bonus-200-credits-20261201",
@@ -3410,36 +3345,6 @@
     "category": "providers"
   },
   {
-    "id": "modal-for-builders-compute-credits-20261111",
-    "section": "provider",
-    "title": "Modal for Builders：个人 AI 项目申请算力 credits（多数 $1,000–$5,000，含 GPU）",
-    "model": "任意（Modal 上的推理/训练/沙箱）",
-    "product": "Modal for Builders",
-    "platform": "Modal",
-    "summary": "据 X 上的报道，Modal 11/11 凌晨推出 Modal for Builders，为做 AI 项目的个人开发者发放算力 credits。与面向融资公司的 Modal for Startups 不同。人工审核，多数 $1,000–$5,000（可能少于申请额）；需 Modal 账号；另有常规免费档 $30/月；官网写明：任何有具体 AI 项目想在 Modal 上做的人都可申请，不要求粉丝量或过往作品；多数项目在 $1,000–$5,000，大额按阶段发放，可用于推理、训练、Sandboxes、批处理和 GPU；人工审核、只支持少量项目，通过后邮件通知；鼓励完成后公开 demo 并标注 Modal。无截止日。",
-    "url": "https://modal.com/builders",
-    "type": "额度",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-11-11T09:05:00+08:00"
-    },
-    "has_guide": true,
-    "category": "providers"
-  },
-  {
-    "id": "modal-starter-30usd-monthly-compute-20261023",
-    "section": "provider",
-    "title": "Modal Starter：每月含 $30 算力额度（GPU/CPU 按秒计费，免月费）",
-    "product": "Modal Starter included compute",
-    "platform": "Modal",
-    "summary": "社区帖并经 Modal 官方定价页核实：Starter 计划 $0/月，工作区每月含 $30 Included compute（GPU/CPU/Memory 按秒），额度按月重置。适合挂 Whisper、Flux、轻量推理等 serverless 任务。超用/Shared Endpoints token 另计；注册即可用，超额度才付费；A100/H100/L40S 等均可按秒租；注意 Shared Endpoints 的 token 计费不在这 $30 内（自 2026-09-01 起首请求即计费）。截止：长期政策无截止。",
-    "url": "https://x.com/hodu382759/status/2113590461231423789",
-    "type": "额度",
-    "has_guide": true,
-    "category": "providers",
-    "go": "https://modal.com/pricing"
-  },
-  {
     "id": "modulate-audio-api-1000-free-credits-20261020",
     "section": "provider",
     "title": "Modulate 语音 AI API：注册送 1,000 免费额度，无需绑卡（转写约 400 小时）",
@@ -3677,23 +3582,6 @@
     "type": "API",
     "has_guide": true,
     "category": "providers"
-  },
-  {
-    "id": "novita-agent-sandbox-100-credits-90d-20261021",
-    "section": "provider",
-    "title": "Novita：新用户填问卷送 $100 Agent Sandbox 额度，90 天有效，免绑卡",
-    "model": "Novita Agent Sandbox",
-    "platform": "Novita",
-    "summary": "Novita 新用户注册后完成账号设置问卷即得 $100 Sandbox 推广额度（不需信用卡，90 天有效），可抵 CPU、内存和存储。免费档最多 5 个并发沙箱、单次 1 小时，适合跑 agent 代码和浏览器自动化。注意额度只用于 Sandbox，不能抵模型 API 调用。",
-    "url": "https://x.com/linkeverythingy/status/2112763684682441013",
-    "type": "额度",
-    "auto_claim": {
-      "status": "success",
-      "at": "2026-11-10"
-    },
-    "has_guide": true,
-    "category": "providers",
-    "go": "https://novita.ai/sandbox"
   },
   {
     "id": "novita-apodex-11-mini-free-api-20261111",

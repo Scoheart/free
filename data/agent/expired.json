@@ -55,24 +55,6 @@
     "expired": true
   },
   {
-    "id": "boxes-dev-yc-launch-pro-3mo-20261122",
-    "section": "agent",
-    "title": "Boxes.dev YC 上线：新团队绑卡可免 3 个月 Pro（官方写到 11/21，每月 300 box-hours）",
-    "product": "launch-yc Pro 优惠",
-    "platform": "boxes.dev",
-    "category": "agents",
-    "summary": "YC 公司 boxes.dev 为编码 Agent（Claude Code / Codex 等）提供云端 Linux 开发机。官方 Billing 文档写明：经 boxes.dev/launch-yc 新建团队可获 3 个月 Pro，首个 Pro 席位每月含 300 box-hours；该入口要求绑卡以防滥用，但官方称加卡不会自动开通续费或超额扣款，Pro 在优惠结束时停止，除非在 Billing 里手动打开续费。不绑卡可改领更小的 20 box-hours 试用。模型 Token 需自带 Claude 或 ChatGPT 套餐/Key，平台不卖模型额度。优惠明确写到 November 21，时区未标明；本轮收录时仍是 11 月 21 日美国太平洋时间白天。已有团队或账号不能用此优惠改计费。官方称加卡后仍可随时在 Billing 里删卡，优惠期内 Pro 会保留到结束。",
-    "deadline": "2026-11-21T23:59:59-08:00",
-    "url": "https://boxes.dev/help/billing-and-usage",
-    "type": "限时免费",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-11-22T00:24:27+08:00"
-    },
-    "has_guide": true,
-    "expired": true
-  },
-  {
     "id": "devin-swe2-free-selfserve-desktop-cli-nov30-20261113",
     "section": "agent",
     "title": "已结束：Devin Desktop / CLI 的 SWE-2 自助套餐免费期已过（至 11/30 太平洋时间）",
