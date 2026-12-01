@@ -13,6 +13,14 @@ interface CatalogGroups {
 
 export const catalogPages: readonly CatalogPage[] = ["provider", "agent", "compute"];
 
+export const sectionTitles: Record<Section, string> = { provider: "模型", agent: "Agent", compute: "算力", vps: "VPS" };
+
+export function sectionFromPath(pathname: string): { base: string; page: Section } | undefined {
+  const match = /^(.*\/)(provider|agent|compute|vps)(?:\/(?:index\.html)?)?$/.exec(pathname);
+  if (match) return { base: match[1], page: match[2] as Section };
+}
+
+
 export interface RouteHash {
   page: Section | "";
   slug: string;

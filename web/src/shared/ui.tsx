@@ -1,5 +1,6 @@
-import { useSyncExternalStore, type ReactNode } from "react";
-import { sectionUrl, type Section } from "../routes";
+import { useContext, useSyncExternalStore, type ReactNode } from "react";
+import { sectionTitles, sectionUrl, type Section } from "../routes";
+import { followSection, SiteNavigationContext } from "../site/navigation";
 import { safeUrl } from "./text";
 
 const mobileWidth = "(max-width: 860px)";
@@ -28,9 +29,7 @@ export function ExternalLink({ url, className, children }: { url: unknown; class
   return <a className={className} href={href} target="_blank" rel="noopener noreferrer">{children}</a>;
 }
 
-const sections = [
-  ["provider", "模型"], ["agent", "Agent"], ["compute", "算力"], ["vps", "VPS"],
-] as const;
+const sections = ["provider", "agent", "compute", "vps"] as const;
 
 const leads: Record<Section, string> = {
   provider: "查看还没过期的模型、网关和 API 额度。离截止最近的排在前面。",
@@ -44,6 +43,7 @@ export function PageHeader({ page, stats, counts }: {
   stats?: string;
   counts?: Partial<Record<"provider" | "agent" | "compute", number>>;
 }) {
+  const navigation = useContext(SiteNavigationContext);
   return (
     <header className="top">
       <div className="brand">
@@ -53,15 +53,24 @@ export function PageHeader({ page, stats, counts }: {
       </div>
       <div className="top-side">
         <nav className="kind-switch" aria-label="栏目">
-          {sections.map(([section, title]) => (
+          {sections.map((section) => (
             <a className="kind" key={section} href={sectionUrl(section, "", page)}
-              aria-current={section === page ? "page" : undefined}>
-              {title}
+              aria-current={section === page ? "page" : undefined}
+              aria-busy={navigation?.pending === section || undefined}
+              onClick={(event) => followSection(event, navigation)}>
+              {sectionTitles[section]}
               {section !== "vps" && counts?.[section] !== undefined && <span className="kind-count">{counts[section]}</span>}
             </a>
           ))}
         </nav>
-        <p className="stats" id="stats" aria-live="polite">{stats}</p>
+        <p className="stats" id="stats" aria-live="polite">
+          {navigation?.pending ? "正在切换到 " + sectionTitles[navigation.pending] + "…" : stats}
+        </p>
+        {navigation?.retry && (
+          <div className="navigation-error" role="alert">
+            栏目加载失败 <button type="button" onClick={navigation.retry}>重试</button>
+          </div>
+        )}
       </div>
     </header>
   );

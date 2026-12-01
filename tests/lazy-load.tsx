@@ -145,6 +145,12 @@ check(detail.id === "a" && Array.isArray(detail.claim_guide), "the guide still c
 check(urls.every((url) => !url.includes("/list.json")), "later catalog fetches still skip list.json");
 
 urls.length = 0;
+feeds.seedCatalog("agent", { count: 1, pages: 1, platforms: [] }, [{ id: "embedded" }]);
+check((await feeds.loadDirectory("agent")).count === 1, "section navigation reuses the embedded directory");
+check((await feeds.loadOfferPage("agent", 0))[0]?.id === "embedded", "section navigation reuses embedded offers");
+check(urls.length === 0, "embedded section data requires no repeat request");
+
+urls.length = 0;
 location.href = "https://example.test/vps/";
 location.pathname = "/vps/";
 location.hash = "#dmit";

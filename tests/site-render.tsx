@@ -13,7 +13,7 @@ import { PlatformTabs } from "../web/src/catalog/platform-tabs";
 import { indexSearch, searchCatalog, type SearchRow } from "../web/src/catalog/search";
 import { normalize } from "../web/src/shared/text";
 import { CatalogDetail } from "../web/src/catalog/cards";
-import { decideRoute, parseRouteHash, resolvePageForSlug, routeOnPage, sectionUrl } from "../web/src/routes";
+import { decideRoute, parseRouteHash, resolvePageForSlug, routeOnPage, sectionFromPath, sectionUrl } from "../web/src/routes";
 import { updatedLine, type VpsData } from "../web/src/vps/model";
 import { VpsContent } from "../web/src/vps/content";
 import { VpsPlatformTabs } from "../web/src/vps/filter";
@@ -354,6 +354,10 @@ const emptyHtml = renderToStaticMarkup(
 check(emptyHtml.indexOf("暂时没有进行中的免费活动") !== -1, "empty compute page is quiet");
 check(emptyHtml.indexOf("算力") !== -1, "empty compute page keeps the nav");
 
+check(sectionFromPath("/provider/")?.page === "provider", "recognize the public catalog route");
+check(sectionFromPath("/free/agent/index.html")?.base === "/free/", "preserve the GitHub Pages base during navigation");
+check(sectionFromPath("/free/compute")?.page === "compute", "recognize a route without a final slash");
+check(sectionFromPath("/free/data/provider/list.json") === undefined, "keep resource URLs out of section navigation");
 check(parseRouteHash("providers/groq").page === "provider" && parseRouteHash("providers/groq").slug === "groq", "legacy providers hash");
 check(parseRouteHash("agents/opencode").page === "agent" && parseRouteHash("agents/opencode").slug === "opencode", "legacy agents hash");
 check(parseRouteHash("groq").page === "" && parseRouteHash("groq").slug === "groq", "bare platform hash");

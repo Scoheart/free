@@ -62,6 +62,13 @@ function topicFile(section: CatalogPage, file: string): string {
   return "../data/" + section + "/" + file;
 }
 
+export function seedCatalog(section: CatalogPage, directory: CatalogDirectory, firstPage: Offer[] | undefined) {
+  jsonCache.set(pageUrl(topicFile(section, "directory.json")), Promise.resolve(directory));
+  if (firstPage && directory.pages > 0) {
+    jsonCache.set(pageUrl(topicFile(section, "pages/0.json")), Promise.resolve(firstPage));
+  }
+}
+
 export function loadDirectory(section: CatalogPage): Promise<CatalogDirectory> {
   return cachedJson(topicFile(section, "directory.json"), (value) => {
     if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Expected a directory");

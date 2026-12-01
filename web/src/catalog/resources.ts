@@ -7,8 +7,13 @@ import { indexSearch, type SearchIndex } from "./search";
 
 type Resource<T> = { status: "ready"; value: T } | { status: "error" };
 
-export function useCatalogResource<T>(key: string | null, load: (key: string) => Promise<T>) {
-  const [resources, setResources] = useState(() => new Map<string, Resource<T>>());
+export function useCatalogResource<T>(
+  key: string | null,
+  load: (key: string) => Promise<T>,
+  initial?: { key: string; value: T },
+) {
+  const [resources, setResources] = useState(() =>
+    new Map<string, Resource<T>>(initial ? [[initial.key, { status: "ready", value: initial.value }]] : []));
   const pending = useRef(new Set<string>());
   const resource = key === null ? undefined : resources.get(key);
 

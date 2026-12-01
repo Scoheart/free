@@ -1,7 +1,8 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { loadDirectory } from "../feeds";
-import { catalogPages, parseRouteHash, routeOnPage, sectionUrl, type CatalogPage } from "../routes";
+import { catalogPages, parseRouteHash, routeOnPage, sectionFromPath, sectionUrl, type CatalogPage } from "../routes";
 import type { CatalogDirectory } from "./model";
+import { SiteNavigationContext } from "../site/navigation";
 
 function writeHash(slug: string, push: boolean) {
   const hash = slug ? "#" + encodeURIComponent(slug) : "";
@@ -11,8 +12,9 @@ function writeHash(slug: string, push: boolean) {
   else window.history.replaceState({ slug }, "", url);
 }
 
-export function useCatalogRoute(page: CatalogPage, directory: CatalogDirectory) {
-  const [slug, setSlug] = useState("");
+export function useCatalogRoute(page: CatalogPage, directory: CatalogDirectory, initialSlug = "") {
+  const [slug, setSlug] = useState(initialSlug);
+  const navigate = useContext(SiteNavigationContext)?.navigate;
   const [pending, setPending] = useState(false);
   const pushed = useRef<() => void>(undefined);
 
@@ -22,6 +24,7 @@ export function useCatalogRoute(page: CatalogPage, directory: CatalogDirectory) 
     let lastHash: string | undefined;
 
     async function sync() {
+      if (sectionFromPath(window.location.pathname)?.page !== page) return;
       const hash = window.location.hash;
       if (hash === lastHash) return;
       lastHash = hash;
@@ -39,14 +42,16 @@ export function useCatalogRoute(page: CatalogPage, directory: CatalogDirectory) 
         }
       }
 
-      if (current !== revision || window.location.hash !== hash) return;
+      if (current !== revision || window.location.hash !== hash ||
+          sectionFromPath(window.location.pathname)?.page !== page) return;
       const route = routeOnPage(parsed, page, {
         providers: directories.provider?.platforms ?? [],
         agents: directories.agent?.platforms ?? [],
         compute: directories.compute?.platforms ?? [],
       });
       if (route.redirect) {
-        window.location.replace(sectionUrl(route.redirect, route.slug, page));
+        const url = new URL(sectionUrl(route.redirect, route.slug, page), window.location.href);
+        if (!navigate?.(url, "replace")) window.location.replace(url);
         return;
       }
       setSlug(route.slug);
@@ -71,14 +76,15 @@ export function useCatalogRoute(page: CatalogPage, directory: CatalogDirectory) 
       window.removeEventListener("hashchange", onNavigate);
       window.removeEventListener("popstate", onNavigate);
     };
-  }, [directory, page]);
+  }, [directory, navigate, page]);
 
   const select = useCallback((next: string) => {
+    if (sectionFromPath(window.location.pathname)?.page !== page) return;
     writeHash(next, true);
     pushed.current?.();
     setSlug(next);
     setPending(false);
-  }, []);
+  }, [page]);
 
   return { slug, pending, select };
 }

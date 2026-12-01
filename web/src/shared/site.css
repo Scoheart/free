@@ -1015,3 +1015,20 @@ body[data-page="home"] {
   text-decoration: none;
 }
 
+
+.kind[aria-busy="true"] {
+  color: var(--accent-ink);
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+
+.navigation-error {
+  color: var(--bad);
+  font-size: 0.82rem;
+}
+
+.navigation-error button {
+  border: 0;
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+}

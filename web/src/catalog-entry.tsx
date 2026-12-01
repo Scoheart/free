@@ -1,8 +1,8 @@
 import { createRoot, hydrateRoot } from "react-dom/client";
 import { CatalogPage, type CatalogSnapshot } from "./catalog/page";
-import { loadDirectory, loadPlatformOffers } from "./feeds";
+import { loadPlatformOffers, seedCatalog } from "./feeds";
 import { parseRouteHash, sectionUrl, type CatalogPage as Section } from "./routes";
-import { LoadingPage } from "./shared/loading-page";
+import { SiteApp } from "./site/app";
 import "./shared/site.css";
 
 function readSnapshot(): CatalogSnapshot | undefined {
@@ -16,31 +16,25 @@ function readSnapshot(): CatalogSnapshot | undefined {
   }
 }
 
-async function mount(node: HTMLElement, page: Section) {
+function mount(node: HTMLElement, page: Section) {
   const route = parseRouteHash(window.location.hash);
   if (route.page === "vps") {
     window.location.replace(sectionUrl("vps", route.slug, page));
     return;
   }
   const snapshot = readSnapshot();
-  if (snapshot) {
-    if ((!route.page || route.page === page) && snapshot.directory.platforms.some(({ slug }) => slug === route.slug)) {
-      void loadPlatformOffers(page, route.slug).catch(() => {});
-    }
-    hydrateRoot(node, <CatalogPage page={page} {...snapshot} />);
+  if (!snapshot) {
+    createRoot(node).render(<SiteApp initialPage={page} />);
     return;
   }
 
-  const root = createRoot(node);
-  root.render(<LoadingPage page={page} />);
-  try {
-    const directory = await loadDirectory(page);
-    root.render(<CatalogPage page={page} now={Date.now()} directory={directory} />);
-  } catch {
-    root.render(<LoadingPage page={page} failed />);
+  seedCatalog(page, snapshot.directory, snapshot.firstPage);
+  if ((!route.page || route.page === page) && snapshot.directory.platforms.some(({ slug }) => slug === route.slug)) {
+    void loadPlatformOffers(page, route.slug).catch(() => {});
   }
+  hydrateRoot(node, <SiteApp initialPage={page} initialContent={<CatalogPage key={page} page={page} {...snapshot} />} />);
 }
 
 const node = document.getElementById("root");
 const page = document.body.dataset.page;
-if (node && (page === "provider" || page === "agent" || page === "compute")) void mount(node, page);
+if (node && (page === "provider" || page === "agent" || page === "compute")) mount(node, page);

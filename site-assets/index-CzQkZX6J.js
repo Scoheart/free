@@ -1,0 +1,1 @@
+import{n as e,o as t}from"./site-Cz98sQfj.js";import{T as n,o as r,t as i}from"./app-Bpf6Me-0.js";var a=n(),o=r(),s=document.getElementById(`root`);if(s){let n=e(window.location.hash);n.page&&n.page!==`vps`?window.location.replace(t(n.page,n.slug,`vps`)):(0,a.createRoot)(s).render((0,o.jsx)(i,{initialPage:`vps`}))}

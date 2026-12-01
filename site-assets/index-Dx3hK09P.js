@@ -1,0 +1,1 @@
+import{n as e,o as t}from"./site-Cz98sQfj.js";var{page:n,slug:r}=e(window.location.hash);window.location.replace(t(n||`provider`,r,`home`));

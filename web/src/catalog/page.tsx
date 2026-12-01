@@ -1,8 +1,9 @@
-import { startTransition, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { startTransition, useCallback, useContext, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactElement } from "react";
 import { loadDetail, loadPlatformOffers, loadSearchIndex } from "../feeds";
-import { sectionUrl, type CatalogPage as Section } from "../routes";
+import { sectionTitles, sectionUrl, type CatalogPage as Section } from "../routes";
 import { normalize } from "../shared/text";
 import { PageFooter, PageHeader } from "../shared/ui";
+import { followSection, SiteNavigationContext } from "../site/navigation";
 import { CatalogDetail, CatalogTimeline } from "./cards";
 import { activeOffers, offersPerBatch, type CatalogDirectory } from "./model";
 import { useCatalogRoute } from "./navigation";
@@ -12,7 +13,6 @@ import { useCatalogResource, useRelatedCatalogs, useTimeline } from "./resources
 import { indexSearch, searchCatalog } from "./search";
 
 const prerenderedOffers = 8;
-const titles: Record<Section, string> = { provider: "模型", agent: "Agent", compute: "算力" };
 
 interface RelatedMatch {
   page: Section;
@@ -26,6 +26,7 @@ function Empty({ query, page, matches, clearPlatform }: {
   matches: RelatedMatch[];
   clearPlatform?: () => void;
 }) {
+  const navigation = useContext(SiteNavigationContext);
   return (
     <div className="empty">
       <p>{clearPlatform ? "此平台没有匹配的活动。" : query
@@ -34,8 +35,9 @@ function Empty({ query, page, matches, clearPlatform }: {
       {clearPlatform && <button type="button" className="jump-kind" onClick={clearPlatform}>查看全部平台</button>}
       {matches.map(({ page: matchPage, count, slug }) => (
         <p className="empty-switch" key={matchPage}>
-          {titles[matchPage]} 里有 {count} 项匹配。
-          <a className="jump-kind" href={sectionUrl(matchPage, slug, page)}>切换到 {titles[matchPage]}</a>
+          {sectionTitles[matchPage]} 里有 {count} 项匹配。
+          <a className="jump-kind" href={sectionUrl(matchPage, slug, page)}
+            onClick={(event) => followSection(event, navigation)}>切换到 {sectionTitles[matchPage]}</a>
         </p>
       ))}
     </div>
@@ -48,23 +50,35 @@ export interface CatalogSnapshot {
   firstPage?: Offer[];
 }
 
-export function CatalogPage({ page, directory, now, firstPage }: CatalogSnapshot & { page: Section }) {
+interface CatalogPageProps extends CatalogSnapshot {
+  page: Section;
+  initialPlatform?: { slug: string; offers: Offer[] };
+  prerendered?: boolean;
+}
+
+interface Results {
+  element: ReactElement;
+  slug: string;
+  query: string;
+}
+
+export function CatalogPage({ page, directory, now, firstPage, initialPlatform, prerendered = true }: CatalogPageProps) {
   // Keep the first client render identical to the generated HTML, then use the visit time for expiration.
   const [asOf, setAsOf] = useState(now);
   useEffect(() => { setAsOf(Date.now()); }, []);
 
-  const { slug, pending: resolvingRoute, select } = useCatalogRoute(page, directory);
+  const { slug, pending: resolvingRoute, select } = useCatalogRoute(page, directory, initialPlatform?.slug);
   const [query, setQuery] = useState("");
   const [searchFocused, setSearchFocused] = useState(false);
   const [shown, setShown] = useState(offersPerBatch);
-  const [preview, setPreview] = useState((firstPage?.length ?? 0) > prerenderedOffers);
+  const [preview, setPreview] = useState(prerendered && (firstPage?.length ?? 0) > prerenderedOffers);
   const panel = useRef<HTMLElement>(null);
   const search = useDeferredValue(normalize(query));
   const browsing = !search && !resolvingRoute;
   const showingPreview = preview && browsing && !slug;
 
   useEffect(() => {
-    if (!firstPage || firstPage.length <= prerenderedOffers) return;
+    if (!prerendered || !firstPage || firstPage.length <= prerenderedOffers) return;
     // Paint the prerendered rows and tabs before mounting the rest of the first page.
     let nextFrame = 0;
     const frame = requestAnimationFrame(() => {
@@ -74,18 +88,12 @@ export function CatalogPage({ page, directory, now, firstPage }: CatalogSnapshot
       cancelAnimationFrame(frame);
       cancelAnimationFrame(nextFrame);
     };
-  }, [firstPage]);
-
-  useEffect(() => {
-    const detail = panel.current;
-    if (!detail) return;
-    detail.scrollTop = 0;
-    if (detail.parentElement) detail.parentElement.scrollTop = 0;
-  }, [search, slug]);
+  }, [firstPage, prerendered]);
 
   const timeline = useTimeline(page, directory.pages, firstPage, browsing && !slug, asOf);
   const platformLoader = useCallback((selected: string) => loadPlatformOffers(page, selected), [page]);
-  const platform = useCatalogResource(browsing && slug ? slug : null, platformLoader);
+  const platform = useCatalogResource(browsing && slug ? slug : null, platformLoader,
+    initialPlatform && { key: initialPlatform.slug, value: initialPlatform.offers });
   const searchLoader = useCallback(() => loadSearchIndex(page), [page]);
   const searchFeed = useCatalogResource(searchFocused || search ? page : null, searchLoader);
   const searchRows = searchFeed.resource?.status === "ready" ? searchFeed.resource.value : undefined;
@@ -142,6 +150,27 @@ export function CatalogPage({ page, directory, now, firstPage }: CatalogSnapshot
   const moreSearch = useCallback(() => setShown((count) => count + offersPerBatch), []);
   const detailLoader = useCallback((id: string) => loadDetail(page, id), [page]);
 
+  const committed = useRef<Results>(undefined);
+  const ready = status === "ready" ? {
+    slug,
+    query: search,
+    element: group ? <CatalogDetail group={group} now={asOf} loadDetail={detailLoader} />
+      : !slug && (entries.length > 0 || (!search && hasMore)) ? (
+        <CatalogTimeline entries={entries} now={asOf} hasMore={hasMore} loadingMore={!search && timeline.loading}
+          errorMore={!search && timeline.error} onMore={search ? moreSearch : timeline.more} loadDetail={detailLoader} />
+      ) : <Empty query={search} page={page} matches={matches}
+        clearPlatform={slug && plan?.groups.length ? () => choosePlatform("") : undefined} />,
+  } : undefined;
+  const visible = ready ?? committed.current;
+
+  useLayoutEffect(() => { if (ready) committed.current = ready; }, [ready]);
+  useLayoutEffect(() => {
+    const detail = panel.current;
+    if (!detail) return;
+    detail.scrollTop = 0;
+    if (detail.parentElement) detail.parentElement.scrollTop = 0;
+  }, [visible?.query, visible?.slug]);
+
   const stats = !search ? directory.count + " 项进行中 · " + directory.platforms.length + " 个平台"
     : searchStatus === "error" ? "搜索加载失败"
     : !plan ? "正在搜索…"
@@ -152,7 +181,7 @@ export function CatalogPage({ page, directory, now, firstPage }: CatalogSnapshot
   return (
     <div className="app catalog-app">
       <div className="chrome">
-        <PageHeader page={page} stats={stats} counts={counts} />
+        <PageHeader page={page} stats={status === "loading" && visible ? "正在加载活动…" : stats} counts={counts} />
         <aside className="sidebar">
           <div className="search-wrap" role="search">
             <label className="sr" htmlFor="q">搜索平台或活动</label>
@@ -165,22 +194,18 @@ export function CatalogPage({ page, directory, now, firstPage }: CatalogSnapshot
           </div>
           <p className="legend" aria-hidden="true"><span className="dot success" />已领取
             <span className="dot needs-user" />待操作<span className="dot failed" />失败</p>
-          <PlatformPicker groups={options} slug={slug} label={titles[page] + " 平台"} onSelect={choosePlatform} preview={showingPreview} />
+          <PlatformPicker groups={options} slug={slug} label={sectionTitles[page] + " 平台"} onSelect={choosePlatform} preview={showingPreview} />
         </aside>
       </div>
       <div className="layout">
-        <main ref={panel} className="detail" role="tabpanel" id={catalogPanelId} aria-labelledby={platformTabId(slug)} tabIndex={0}>
-          {status === "loading" ? <div className="empty" role="status"><p>正在加载数据…</p></div>
-            : status === "error" ? <div className="empty" role="alert">
-              <p>暂时无法加载数据。</p>
-              <button type="button" className="jump-kind" onClick={retry}>重试</button>
-            </div>
-            : group ? <CatalogDetail group={group} now={asOf} loadDetail={detailLoader} />
-            : !slug && (entries.length > 0 || (!search && hasMore)) ? (
-              <CatalogTimeline entries={entries} now={asOf} hasMore={hasMore} loadingMore={!search && timeline.loading}
-                errorMore={!search && timeline.error} onMore={search ? moreSearch : timeline.more} loadDetail={detailLoader} />
-            ) : <Empty query={search} page={page} matches={matches}
-              clearPlatform={slug && plan?.groups.length ? () => choosePlatform("") : undefined} />}
+        <main ref={panel} className="detail" role="tabpanel" id={catalogPanelId} tabIndex={0}
+          aria-labelledby={platformTabId(visible?.slug ?? slug)} aria-busy={status === "loading" || undefined}>
+          {status === "loading" && !visible && <div className="empty" role="status"><p>正在加载数据…</p></div>}
+          {status === "error" && <div className="empty" role="alert">
+            <p>暂时无法加载数据。</p>
+            <button type="button" className="jump-kind" onClick={retry}>重试</button>
+          </div>}
+          {visible?.element}
         </main>
         <PageFooter page={page} />
       </div>
