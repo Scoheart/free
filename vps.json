@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "sample": false,
-  "updated_at_beijing": "2026-11-30 23:57",
+  "updated_at_beijing": "2026-12-01 15:54",
   "scanned_at_beijing": {
-    "stock": "2026-11-30 23:46:34",
-    "black_friday": "2026-11-30 23:46:34",
-    "free_vps": "2026-11-30 23:57"
+    "stock": "2026-12-01 15:52:47",
+    "black_friday": "2026-12-01 15:52:47",
+    "free_vps": "2026-12-01 15:54"
   },
   "free_vps": [
     {
@@ -2432,6 +2432,475 @@
         }
       ],
       "notes": "据 X 上的报道 @hodu382759 2026-11-30 23:50 北京时间；已对照 Nest 官网与官方 Wiki。官方确认免费、默认 2C/2G/16G，打开的页面未见绑卡或自动转付费；但仅面向青少年（官方 Readme：13–18 岁），申请须本人年龄/身份验证，审核最长 72 小时。不符合本任务自动申请条件（须本人验证且有年龄限制），不自动申请。已记入网站并准确标注限制。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "velixir-free-paas",
+      "provider": "velixir",
+      "type": "paas",
+      "type_label": "非 root 的 PaaS",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://velixir.net/free 与 https://velixir.net/pricing ：Free 档 0.25 vCPU / 256 MB RAM / 1 GB 临时盘，每团队 1 个会休眠的 Web 应用，闲置后缩到零、下次请求唤醒（有冷启动）。不是带 root 的独立 VPS，是托管 PaaS。付费档从 €3.49/月起（Hobby，始终在线）。托管 Postgres 与 Valkey 是另付费服务。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网与计费文档 https://velixir.net/docs/billing ：Free 档 €0、无期限、不必绑卡；「Apps on the Free plan cost nothing」。新账号另送 €3.49 起步额度（免卡，约够 Hobby 一个月，30 天过期）；首次绑卡会改发 €14.99 首月额度（每卡一次）。计费是预付余额按小时扣，没有月费订阅。余额耗尽后发邮件，24 小时后暂停应用，再 7 天仍不充值则永久删除团队资源。自动充值要绑卡，不要开。不要创建付费数据库/缓存，也不要把应用升到 Hobby，以免吃掉起步额度并在额度过期后被停。带宽不按 GB 计费，仅有约每月 10 TB 出站的公平使用软限制，超限会先联系而不是扣费。",
+        "region_limits": "欧盟数据驻留，文档写跑在 EU Central。Free 应用默认不能出站连外部数据库端口或 SMTP；可用 HTTPS API。容器磁盘是临时的，休眠或重新部署会清空。",
+        "idle_reclaim": "闲置后 scale to zero，下次请求唤醒；磁盘内容在休眠/部署后不保留。",
+        "deadline": "",
+        "deadline_note": "官网写 Free plan is €0 and has no time limit / Free forever, one app per account。"
+      },
+      "official_url": "https://velixir.net/free",
+      "posts": [
+        {
+          "url": "https://x.com/404jsh/status/2127370877742227533",
+          "time_beijing": "2026-11-30 19:55",
+          "author": "@404jsh",
+          "role": "alive_list_mentions_velixir_warsaw"
+        }
+      ],
+      "notes": "据 X 上的报道 @404jsh 2026-11-30 19:55 北京时间「存活清单」提到 Velixir（波兰华沙）。已对照官网，不是独立 VPS。可在不绑卡、不加点付费服务的前提下申请 Free 档。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "voroa-free-plan",
+      "provider": "Voroa",
+      "type": "paas",
+      "type_label": "非 root 的 PaaS",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://getvoroa.com/docs/free-instances/ 与 https://getvoroa.com/pricing/ ：Free 工作区 ₹0/月，免绑卡。每个免费服务 Nano 规格 0.1 共享 vCPU / 512 MB，孟买机房。每工作区最多 15 个服务、1 个免费数据库、每月 750 运行小时（免费服务与免费库共用）、5 GB 出站、500 构建分钟、2 个自定义域名。Web 服务空闲 15 分钟休眠，下次请求唤醒。不是带 root 的独立 VPS，是印度区 GitHub 部署 PaaS。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网首页与定价写 No credit card required / no card required。官方用量文档 https://getvoroa.com/docs/usage-and-billing/ ：纯 Free 工作区额度用尽后，带宽超限会停掉免费服务、构建分钟用尽会暂停构建，等到下月 1 日 IST 0 点自动恢复；不因此扣费。若同一 Free 工作区里还跑了付费服务，超出带宽会在月末按定价页计费——因此不要在同一工作区开付费服务。小时数用尽后仪表盘会出现 Keep it running（最小付费档价格），需确认才会扣费，不要点。条款 https://getvoroa.com/terms （2026-07-07）写付费套餐在结账时需主动勾选并授权循环扣款（框默认不勾）。须年满 18 岁。",
+        "region_limits": "应用跑在印度孟买。一人/一企业一个账号，禁止为绕过限额开多号。",
+        "idle_reclaim": "免费 Nano Web 服务空闲 15 分钟休眠；无健康检查、Dockerfile 构建、多副本、后台 Worker、Cron、静态站不休眠。",
+        "deadline": "",
+        "deadline_note": "官网写 Free ₹0/mo，额度按自然月（IST）重置，不是限时试用。条款把免费档写成也可用来评估服务，以定价页与 free-instances 文档为准。"
+      },
+      "official_url": "https://getvoroa.com/docs/free-instances/",
+      "posts": [
+        {
+          "url": "https://x.com/404jsh/status/2127370877742227533",
+          "time_beijing": "2026-11-30 19:55",
+          "author": "@404jsh",
+          "role": "alive_list_mentions_voroa_mumbai"
+        }
+      ],
+      "notes": "据 X 上的报道 @404jsh 2026-11-30 19:55 北京时间「存活清单」提到 Voroa（印度孟买）。已对照官网。可在不绑卡、不开付费服务、不点 Keep it running 的前提下申请 Free 档。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "boxybsd-free-ipv6-vps",
+      "provider": "BoxyBSD",
+      "type": "other",
+      "type_label": "free_renewable_vps",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://boxybsd.com/（对照时间见 noted_at）：非营利项目，提供面向学习/探索的免费 BSD 系虚拟机（FreeBSD / OpenBSD / NetBSD 等）。Personal 档 €0/月：1 vCPU / 1 GB 内存 / 10 GB SSD / IPv6；另有面向开源项目的 Project 档 €0/月：4 vCPU / 16 GB / 100 GB SSD / IPv6，本轮官网标注 Out of stock。IPv6 默认附带额外 /64；IPv4 需另行付费（官网写 incur additional costs，可能含税）。机房列表含多伦多、巴黎、鲁贝、法兰克福、Limburg、米兰、东京、阿姆斯特丹、Eygelshoven、基辅、纽约、新加坡。提供 NAT64、可选双栈负载均衡与额外 IPv6 子网。不是 Linux 发行版默认机，是 BSD 虚拟机；官网称 Dedicated VM with guaranteed resources。"
+        },
+        {
+          "label": "project_oos",
+          "value": "Project 档本轮官网显示 Out of stock。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网将 Personal / Project 标为 €0/mo 且写 completely free with IPv6。本轮打开的首页与登录页未要求为免费档绑卡。IPv4 与部分附加服务需付费，开通前以结算页为准。不得承诺厂商永不改规则。",
+        "region_limits": "官网定位为 Beginners, Learners & BSD-Community members，用于教育与探索而非商业营利。仅列 IPv6 为免费默认；IPv4 需付费。机房在欧、北美、亚洲多地，以申请时可选节点为准。",
+        "idle_reclaim": "本轮打开的官方首页未写闲置回收或到期转付费。容量与附加服务可能随时变化。Project 档本轮售罄。",
+        "deadline": "",
+        "deadline_note": "官网将免费 IPv6 盒子定位为 €0/月，不是标明截止日期的限时试用。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://boxybsd.com/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网首页与登录页。这是本轮较接近独立 VPS 的新项：免卡 IPv6 BSD 虚拟机，Personal 1C/1G/10G；Project 4C/16G/100G 本轮售罄。IPv4 要付费。只记录，不申请。不得承诺厂商永不改规则。"
+    },
+    {
+      "id": "heliohost-johnny-free-hosting",
+      "provider": "HelioHost",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://heliohost.org/ 与 https://heliohost.org/signup/、Wiki https://wiki.helionet.org/Signing_Up（对照时间见 noted_at）：501(c)(3) 非营利共享虚拟主机，自有硬件位于硅谷机房。免费档为 Johnny：官网写 unmetered / Unlimited bandwidth（以不影响他人为限）、每天 200 GB memory、每天 10k CPU、最多 5 个域名；支持 PHP/Node.js/.NET 等。Plesk 面板。不是带 root 的独立 VPS（VPS 从 $4/月起）。本轮打开的官方注册页与首页未写明免费档磁盘容量。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "Johnny 为免费注册档；Tommy 需一次性捐赠 $2 后方可随时开通；Morty 为付费（$1+/月）。本轮打开的 Johnny 说明未要求信用卡。不得承诺厂商永不改规则。",
+        "region_limits": "机房在美国硅谷。免费注册仅限每日两个时间窗，且经常秒满。",
+        "idle_reclaim": "Wiki 有停权/活跃政策专页（Why Was My Account Suspended?、Suspension Policy），本轮未逐条打开。以官网当时条款为准。",
+        "deadline": "",
+        "deadline_note": "官方将其定位为长期免费共享主机，不是限时试用。注册窗口与容量会变。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://heliohost.org/signup/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网与 Wiki。共享主机不是 root VPS；Johnny 免卡但每天仅两段开放且经常秒满。磁盘容量官方页本轮未写清。只记录，不申请。"
+    },
+    {
+      "id": "awardspace-free-hosting",
+      "provider": "AwardSpace",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://www.awardspace.com/free-hosting/（对照时间见 noted_at）：宣传 Free Forever. No Credit Card。可托管 1 个域名并另加最多 3 个免费子域名；一键安装 WordPress/Joomla（Zacky）；宣传 100% Ad-Free、基于浏览器的文件管理器。不是 root VPS，是共享虚拟主机。本轮成功打开的官方免费页未写明磁盘与月流量数字（第三方对照页常写 1 GB / 每月 5 GB，本目录不以第三方数字入库）。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官方免费页标题区写明 No Credit Card。付费共享主机是另购项。不得承诺厂商永不改规则。",
+        "region_limits": "本轮打开的免费页未写机房国家限制。",
+        "idle_reclaim": "官方宣传长期免费。本轮打开的页面未写闲置删除期限（第三方有“12 个月无流量/一年续期”之说，未经本轮官网原文核对）。",
+        "deadline": "",
+        "deadline_note": "官网定位为 Free Forever，不是标明截止日期的限时试用。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://www.awardspace.com/free-hosting/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网免费页。共享主机，官方写免卡、长期免费；磁盘/流量以当时官方页为准，本轮页上未给出数字。只记录，不申请。"
+    },
+    {
+      "id": "profreehost-free-hosting",
+      "provider": "ProFreeHost",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://profreehost.com/（对照时间见 noted_at）：5 GB 磁盘、Unlimited Bandwidth、MySQL、PHP 最高到 8.4、MySQL 8.0/MariaDB 11.4、免费子域名、Softaculous（300+ 脚本）、自称无强制广告。不是 root VPS，是共享虚拟主机。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网写 You will never be asked for a payments in any form. No limited time access, no credit cards. 以及 Just fill the simple details on register page。不得承诺厂商永不改规则。",
+        "region_limits": "本轮打开的首页未写机房或地区限制。",
+        "idle_reclaim": "官网写 Your websites stays forever，本轮打开的首页未写闲置删除条款，以当时条款为准。",
+        "deadline": "",
+        "deadline_note": "官网定位为 $0.00 for life / Free forever，不是限时试用。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://profreehost.com/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网首页。共享主机，官方写免卡、长期免费、5GB 盘。只记录，不申请。"
+    },
+    {
+      "id": "byet-host-free-hosting",
+      "provider": "Byet Host",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://byet.host/（对照时间见 noted_at）：Free 档 $0/forever，5 GB NVMe、Unlimited bandwidth、PHP 8.3、MySQL 8、免费 SSL、400+ Softaculous、FTP、可用免费子域名（如 mysite.byethost7.com）也可自定义域名、无强制广告。VistaPanel。不是 root VPS。付费档与 Cloud VPS 由 iFastNet 提供；与目录中已出现的 InfinityFree 同属 iFastNet 体系，但是不同域名与面板，本轮仍单独记录并注明关系。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网写 No ads. No credit card. No expiration date. 不得承诺厂商永不改规则。",
+        "region_limits": "本轮打开的首页未写地区限制。付费升级走 iFastNet。",
+        "idle_reclaim": "官网宣传 doesn't expire / no expiration date。闲置细则以条款为准，本轮未打开完整 TOS。",
+        "deadline": "",
+        "deadline_note": "官网定位为长期免费，不是限时试用。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://byet.host/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网。共享主机，免卡 5GB NVMe。与已出现的 InfinityFree 同属 iFastNet，已在条目中注明，避免当成全新独立厂商。只记录，不申请。"
+    },
+    {
+      "id": "x10hosting-free-shared",
+      "provider": "x10Hosting",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://x10hosting.com/（对照时间见 noted_at）：x10 Basic 永远 $0。500 MB 起始空间、3 个域名（可自带或用 .x10.mx / .x10.bz / .elementfx.com / .x10.network 等免费后缀）、3 个邮箱、2 个 MySQL、PHP+MySQL、DirectAdmin、300+ 应用安装器。不是 root VPS。官网写活跃且合规的站点可申请提高配额，但仍受条款约束。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网写 no trial clock, no credit card，以及 x10 Basic costs $0, has no trial clock, and does not require a credit card。付费升级可选。不得承诺厂商永不改规则。",
+        "region_limits": "本轮打开的首页未写机房国家。免费档为社区支持。",
+        "idle_reclaim": "官网强调无试用倒计时。第三方有“30 天登录/21 天移除”等说法，本轮未在打开的官方首页见到原文，不以第三方为准。",
+        "deadline": "",
+        "deadline_note": "官网定位为 since 2004 的长期免费档。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://x10hosting.com/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网。共享主机，官方写免卡、500MB 起始空间。只记录，不申请。"
+    },
+    {
+      "id": "freehostia-chocolate-free",
+      "provider": "FreeHostia",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://www.freehostia.com/（对照时间见 noted_at）：Chocolate 免费档——5 个托管域名、250 MB 磁盘、每月 6 GB 流量、3 个邮箱、1 个 MySQL 5 库（10 MB）、一键安装器。宣传 ads-free。不是 root VPS。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": null,
+        "card_notes": "本轮打开的官方首页介绍了免费档规格，但未用原文写明是否必须绑卡。因此分类标为 unclear，不以第三方“免卡”断言为准。",
+        "region_limits": "本轮打开的首页未写地区限制。",
+        "idle_reclaim": "本轮打开的首页未写闲置或有效期（第三方有一年有效/免费续期之说，未经本轮官网原文核对）。",
+        "deadline": "",
+        "deadline_note": "官方将其作为免费方案介绍，但有效期与绑卡条件在本轮打开的首页上写得不清。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://www.freehostia.com/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网首页。共享主机，规格明确（250MB/6GB 流量），但绑卡与闲置条款官方首页未写清，标 unclear。只记录，不申请。"
+    },
+    {
+      "id": "tinkerhost-free-hosting",
+      "provider": "TinkerHost",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://tinkerhost.net/（对照时间见 noted_at）：宣传 forever free 主机，含 FTP、MySQL、免费 SSL、可自定义域名、WordPress/脚本安装器、Site.Pro 站点构建器。对比表写免费档有 400 个 MySQL、Unlimited Domains。不是 root VPS。本轮打开的首页与 /pricing、/hosting 未给出可引用的官方磁盘/流量数字（/pricing 与 /hosting 返回 404）。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网 FAQ 写免费档由广告和付费服务养活，从不强迫免费用户升级。首页未要求为免费档绑卡。不得承诺厂商永不改规则。",
+        "region_limits": "本轮打开的首页未写机房限制。",
+        "idle_reclaim": "官方 FAQ：不会过期；要保持站点活跃，每月只需 5 次访问（five hits per month）。删除前会发邮件通知。",
+        "deadline": "",
+        "deadline_note": "官网定位为长期免费，不是试用。每月 5 次访问保活。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://tinkerhost.net/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网首页与 FAQ。共享主机，免卡、每月 5 次访问保活；磁盘容量官方页本轮未写清。只记录，不申请。"
+    },
+    {
+      "id": "neocities-free-static",
+      "provider": "Neocities",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://neocities.org/supporter（对照时间见 noted_at）：Free 档 1 GB 存储、每月 200 GB 流量、免费子域名与子域 SSL、站点编辑器、无广告。自定义域名、自定义域名证书、多站点、SFTP/WebDAV 等属于 Supporter（$5/月）。只提供静态站点，不是 root VPS，也不能跑服务端进程。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "免费档先 Create a free site；Supporter 才是 $5/月付费升级。本轮打开的对照页未要求为免费档绑卡。不得承诺厂商永不改规则。",
+        "region_limits": "免费档无自定义域名（须升级 Supporter）。有全球 Anycast CDN。",
+        "idle_reclaim": "本轮打开的定价对照页未写闲置删除期限。",
+        "deadline": "",
+        "deadline_note": "官网将 Free 与 $5/月 Supporter 并列，免费档不是限时试用。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://neocities.org/supporter",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网定价对照表。静态托管，免卡 1GB/200GB 流量，免费档不能绑自己的域名。只记录，不申请。"
+    },
+    {
+      "id": "flypod-free-static",
+      "provider": "flypod",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://flypod.dev/pricing（对照时间见 noted_at）：Free 档 $0 forever。每月 300 次部署、250 MB 存储、每站每天 5,000 次访问、站点数量不限、可回滚；单次部署限 30 MB / 800 个文件；只托管静态文件，无服务端代码、无数据库、无构建步骤。无账号也可先部署（npx flypod），无账号部署 14 天后过期；登录免费账号后，站点在最后一次部署后保留 6 个月（再部署则重新起算）。不是 root VPS。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官网写 The free plan never asks for a card：注册、触及限额或站点有流量时都不要求绑卡。Pro $5/月或 $50/年（自有域名、密码保护等）才走 Creem 收款。额度用尽只停止新部署，到 UTC 每月 1 日 00:00 重置，已上线站点不会因此删除。不得承诺厂商永不改规则。",
+        "region_limits": "免费档无自定义域名（Pro 才有，每站最多 5 个）。",
+        "idle_reclaim": "无账号部署 14 天过期；免费账号站点在最后一次部署后保留 6 个月。",
+        "deadline": "",
+        "deadline_note": "官网定位为长期免费档，不是试用。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://flypod.dev/pricing",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网定价页。静态托管，明确免卡；有 14 天/6 个月保留规则。只记录，不申请。"
+    },
+    {
+      "id": "sealos-7d-free-trial",
+      "provider": "Sealos",
+      "type": "paas",
+      "type_label": "非 root 的 PaaS",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://www.sealos.io/pricing（对照时间见 noted_at）：新用户 Free trial $0，7 天，4 vCPU / 4GB RAM / 5GB 存储 / 500MB 带宽 / 100 AI credits，并写 No credit card required。这是容器/应用托管 PaaS，不是带 root 的独立 VPS。试用后付费套餐从 Starter 新用户价 $7/月（常规 $34；2 vCPU / 2Gi RAM / 10Gi 盘 / 10GB 流量）起。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "国际定价页写明试用 No credit card required。试用结束后若要继续，需付费套餐。NodeLoc 等社区帖曾称中国区注册可能要 +86 手机/微信/实名，本轮打开的 sealos.io 国际定价页未写该要求；若走国内入口，以当时页面为准。不得承诺厂商永不改规则。",
+        "region_limits": "国际页未写国家限制。社区有中国区实名讨论，未在本轮国际官方页核实。",
+        "idle_reclaim": "试用期 7 天。官方未在本轮打开的页面写试用结束后是否自动转付费扣款；因试用免卡，到期更可能停服而非自动扣费，但仍以账户页为准。",
+        "deadline": "注册后 7 天试用",
+        "deadline_note": "限时 7 天新用户试用，不是长期免费档。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://www.sealos.io/pricing",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网定价页。PaaS 容器试用，官方写免卡 7 天 4C/4G/5G。不是 root VPS，到期需付费才能继续。只记录，不申请。"
+    },
+    {
+      "id": "deno-deploy-free",
+      "provider": "Deno Deploy",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://deno.com/deploy/pricing（对照时间见 noted_at）：Free $0/月。每月 100 万次请求、20 GiB 出站、5 个自定义域名、10 小时 Active CPU、150 GiB-小时内存时间（按 768 MB 计）、10 GiB 修订存储、最多 10 个活跃应用、每小时 15 次构建；KV 1 GiB 及相应读写额度。空闲约 20–30 秒后缩到零。这是 Deno 无服务器托管，不是带 root/SSH 的独立 VPS。超出免费额度后，免费档会暂停至下个账期；Pro 起才按超量计费。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": null,
+        "card_notes": "官方定价页将 Free 标为 $0/month、Start free，未在本轮打开的页面写明是否必须绑卡。第三方对照曾写“组织验证可能要信用卡才能拿到完整免费额度”，本轮未在官方页见到该原文，故绑卡条件标为不清。不得承诺厂商永不改规则。",
+        "region_limits": "本轮打开的定价页未写国家限制。",
+        "idle_reclaim": "空闲约 20–30 秒缩到零。请求/出站/CPU/内存额度用尽后应用会暂停，直到账期重置。",
+        "deadline": "",
+        "deadline_note": "官网将 Free 作为长期 $0 档，不是限时试用。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://deno.com/deploy/pricing",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网定价页。无服务器托管，不是 root VPS。额度明确；是否必须绑卡官方页本轮未写清，标 unclear。只记录，不申请。"
+    },
+    {
+      "id": "blinkenshell-free-shell",
+      "provider": "Blinkenshell",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://blinkenshell.org/（对照时间见 noted_at）：自 2006 年起的社区免费 Linux/UNIX shell。免费档：SSH/SFTP、磁盘配额 100 MB（约可按规则到 x4）、内存上限 128 MB、可用 screen/tmux 挂起会话、IPv4/IPv6 IRC、静态 HTTPS 站（https://用户名.u.blinkenshell.org）、@blinkenshell.org 邮箱。动态网站/PHP/CGI、MySQL、监听自定义 TCP/UDP 端口、IRC 机器人与 Bounce 属于付费 Supporter（从 3€/月起）。这是共享 shell 账号，不是独立 root VPS。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "免费档官方标 Free!，无开通费。Supporter 从 3€/月起才付费。本轮打开的首页未要求为免费档绑卡。不得承诺厂商永不改规则。",
+        "region_limits": "非商业、无 SLA 的爱好者项目。须参与社区并可能需要担保。",
+        "idle_reclaim": "官网强调要积极参与社区。具体闲置政策见 Rules，本轮未完整打开条款正文。",
+        "deadline": "",
+        "deadline_note": "免费档为长期社区账号，不是限时试用，但有社区与担保门槛。不得承诺厂商永不改规则。"
+      },
+      "official_url": "https://blinkenshell.org/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网首页。共享 shell 不是 root VPS；免卡但要社区参与/担保。只记录，不申请。"
+    },
+    {
+      "id": "karvl-welcome-credit-30d",
+      "provider": "Karvl",
+      "type": "trial",
+      "type_label": "试用额度",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "Karvl 是 Perfect International, Inc. 的云虚拟机（可作 root VPS），控制台 https://cloud.karvl.com/ ，介绍 https://www.karvl.com/ 。官方欢迎额度页 https://www.karvl.com/welcome-credit/（对照时间见 noted_at）写：新账号 Create a free account and earn $25 in Cloud Credit, valid for the first 30 days。官网首页同时仍写 Get started with $100 cloud credit，与欢迎页 $25 不一致，本目录以欢迎页专页为准，并注明首页口径冲突。机房与套餐详见定价页；本轮未把具体每小时单价当作免费规格写入。LowEndTalk 上 2025 年商家帖曾给出 1 vCPU/1GB/20GB SSD/5TB、30 天到期的免卡领取口径，属于旧促销，不能代替 2026-12 的官方欢迎页。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": true,
+        "card_notes": "官方欢迎页只写新账号 30 天 $25 额度，未写清是否必须绑卡。NodeSeek 社区长帖（非官网）称注册后常需验证支付方式（信用卡或 PayPal/加密货币充值），随后可能再要求证件或小额扣款，否则机器会被停。按扣费/核验风险标 card_risk，不以社区帖代替官方条款。额度用尽或 30 天结束后按常规小时计费。不得开通后继续使用到自动扣费。不得承诺厂商永不改规则。",
+        "region_limits": "仅限新账号；不可与其它优惠叠加（旧 LET 帖曾如此写）。机房常见于亚洲与美国，以控制台当时可选为准。",
+        "idle_reclaim": "额度 30 天有效。到期或用尽后若未销毁资源，可能按标准价格计费。",
+        "deadline": "额度自新账号起 30 天",
+        "deadline_note": "这是新账号试用金，不是长期免费机。首页 $100 与欢迎页 $25 冲突，以欢迎页为准。"
+      },
+      "official_url": "https://www.karvl.com/welcome-credit/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官方欢迎页。可开虚拟机，但是 30 天试用金；官方金额首页与专页不一致（专页 $25）。存在绑卡/KYC 与到期转付费风险，标 card_risk。只记录，不申请。"
+    },
+    {
+      "id": "sevalla-free-static-and-trial",
+      "provider": "Sevalla",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://sevalla.com/pricing/（对照时间见 noted_at，Kinsta 旗下）：静态站点托管 Free——git push 自动部署、每站 1 GB、100 GB 免费流量、600 免费构建分钟、每账号 100 个站点，须遵守公平使用政策。应用托管与数据库从 $5/月起，新用户另有 $20 额度、有效期 1 个月。不是 root VPS。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": true,
+        "card_notes": "官方 FAQ 明确：Is a credit card required? Yes, we require a card on file to verify your identity and prevent platform abuse. Rest assured, you will not be charged at this time。新用户 $20 试用金会先被扣，用尽后才可能在账期结束收费。存在绑卡与试用后转付费风险，标 card_risk。不得承诺厂商永不改规则。",
+        "region_limits": "静态站 260+ 边缘节点；应用/数据库宣传 25 个数据中心。",
+        "idle_reclaim": "静态托管本身标 Free，但须绑卡。$20 试用金 1 个月有效。公平使用政策适用。",
+        "deadline": "应用/数据库试用金 1 个月",
+        "deadline_note": "静态托管官方标长期 Free，但全程要卡。应用试用金仅 1 个月。"
+      },
+      "official_url": "https://sevalla.com/pricing/",
+      "posts": [],
+      "notes": "2026-12-01 深搜对照官网定价与 FAQ。静态站可免费用但必须绑卡；另有 $20/1 个月试用金。不是 root VPS，标 card_risk。只记录，不申请。"
+    },
+    {
+      "id": "aws-amplify-basic-free",
+      "provider": "AWS Amplify",
+      "type": "paas",
+      "type_label": "非 root 的 PaaS",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官方定价页 https://aws.amazon.com/amplify/pricing/（对照时间见 noted_at）：Basic $0/月。最多 25 个应用、每个 2 个环境；最多 2 个后端、共 10 个分支；托管 5 vCPU-小时计算 + 400 GB-小时内存；每个后端 100 BCU-小时；每个后端 1 GB 数据库存储；100 GB 传输、100 万次请求；含 AWS WAF 与 Shield Standard。这是前端托管 + PostgreSQL + 认证 + Data API 的 PaaS，不是 root VPS。官方写额度用尽后该资源暂停到下个月，Basic 不会产生费用。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "2026-11-30 官方 What's new（https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/）写：可在 Basic 免费开始，并用社交账号注册，no credit card required。定价页写 Start on the Basic plan for $0 a month ... When you use up an allowance, that resource pauses until next month, so Basic never costs you anything。但 AWS 通用注册页 https://aws.amazon.com/start-here/ 写：大多数新客户开始时不必提供支付方式；部分情况会做额外核验，可能要求支付方式，并预授权冻结 USD $1（或等值）3–5 天，只要留在 Free plan 就不应扣款；已有或曾经拥有 AWS 账号则可能不符合 Free plan / Free Tier，须提供支付信息并进入 Paid plan。因此仍存在被要求绑卡或 $1 预授权的风险。不得承诺厂商永不改规则。",
+        "region_limits": "Amplify 官方 What's new 写当前可用 9 个区域：us-east-1、us-east-2、us-west-2、eu-west-1、eu-west-2、eu-north-1、ap-south-1、ap-southeast-2、ap-northeast-1。新客户 Free plan 与额度仅限新 AWS 客户。",
+        "idle_reclaim": "Basic 额度用尽后该资源暂停到下个月。教程页另有一般性提示：应用在存续期间可能产生费用，用完应删除应用。应保持在 Basic，不要打开超限付费或升级到 Pro。",
+        "deadline": "",
+        "deadline_note": "Basic 官方标 $0/月、无试用倒计时。AWS Free Tier 赠金（最多 $200、最长 6 个月）是另一套项目，与 Amplify Basic 允许额度不是同一回事。"
+      },
+      "official_url": "https://aws.amazon.com/amplify/pricing/",
+      "posts": [
+        {
+          "url": "https://x.com/jackluos3lpo/status/2127648583503757505",
+          "time_beijing": "2026-12-01 14:18:46",
+          "author": "@jackluos3lpo",
+          "role": "primary_mention"
+        }
+      ],
+      "notes": "据 X 上的报道 @jackluos3lpo 2026-12-01 14:18 北京时间介绍 Amplify 免费档。已对照 2026-11-30 官方 What's new 与定价页、AWS 新注册说明。PaaS 不是 root VPS。官方称多数新客户免卡且 Basic 用尽只暂停；但部分注册可能要求支付方式与 $1 预授权，已有 AWS 账号可能直接进付费计划。自动申请时若出现绑卡或预授权应立即停止。"
+    },
+    {
+      "id": "lunafy-free-bot-hosting",
+      "provider": "Lunafy",
+      "type": "other",
+      "type_label": "其他",
+      "specs": [
+        {
+          "label": "as_claimed",
+          "value": "官网 https://lunafy.run/en 与 FAQ https://lunafy.run/en/faq（对照时间见 noted_at）：免费档第一台服务器 256 MB RAM、0.5 vCPU、512 MB 磁盘，可跑 Node.js（20–24）与 Python（3.11–3.14），面向 Discord/Telegram 机器人及小型 Node/Python 应用。机房在欧盟西部，官方写由 Hetzner 在德国托管。不是独立 root VPS。不准开游戏服、对外暴露的数据库、爬虫、挖矿、代理或 VPN。网站/API 须用面板领取的 lunafy.dev 子域名或付费开通端口。"
+        }
+      ],
+      "free_conditions": {
+        "card_required": false,
+        "card_notes": "官方 Discord 托管页 https://lunafy.run/en/discord-bot-hosting 写：Your first server is free, needs no credit card and no identity verification。付费档从约 €1/月起（Starter 去掉每周续期）。每个开放端口无论免费或付费服务器均为 €0.50/月，申请时不得开通付费端口。不得承诺厂商永不改规则。",
+        "region_limits": "服务器在欧盟西部（德国 Hetzner）。须有 Discord 账号并加入其官方服务器。",
+        "idle_reclaim": "免费服务器每 7 天需在控制台一键续期；到期前会提醒。也可用 top.gg 投票，每次加 72 小时，每 12 小时可投一次。未续期会被删除，文件备份会发到 Discord 或邮箱并保留 3 天。",
+        "deadline": "",
+        "deadline_note": "官方定位为可长期免费使用的第一台服务器，但必须每 7 天续期，不是限时试用倒计时。"
+      },
+      "official_url": "https://lunafy.run/en",
+      "posts": [
+        {
+          "url": "https://x.com/lunafyhq/status/2127579865931010273",
+          "time_beijing": "2026-12-01 09:45:43",
+          "author": "@lunafyhq",
+          "role": "official_account"
+        }
+      ],
+      "notes": "据 X 上的报道 @lunafyhq 2026-12-01 09:45 北京时间（官方账号）。已对照官网与 FAQ。免卡，但必须 Discord 登录并加入其服务器，且要每 7 天续期；开通端口会收费。不是 root VPS。自动申请若卡在 Discord 授权或要求加入服务器的交互，应停止并报告。"
     }
   ],
   "stock": {
@@ -2440,18 +2909,18 @@
       {
         "id": "dmit",
         "name": "DMIT",
-        "checked_at_beijing": "2026-11-30 23:46:34",
+        "checked_at_beijing": "2026-12-01 15:52:47",
         "official_url": "https://www.dmit.io/",
         "sources": [
           {
             "name": "vpsrestock.com",
             "url": "https://vpsrestock.com/dmit/",
-            "checked_at_beijing": "2026-11-30 23:46"
+            "checked_at_beijing": "2026-12-01 15:52"
           },
           {
             "name": "t.me/dmitnews",
             "url": "https://t.me/s/dmitnews",
-            "checked_at_beijing": "2026-11-30 23:46:34"
+            "checked_at_beijing": "2026-12-01 15:52:47"
           }
         ],
         "plans": [
@@ -2529,7 +2998,7 @@
             "price": "$11.90 USD / 月",
             "stock": "out_of_stock",
             "limited": false,
-            "last_restock": "上次补货 67 天前",
+            "last_restock": "上次补货 68 天前",
             "order_urls": [
               {
                 "label": "官网下单",
@@ -2570,7 +3039,7 @@
             "price": "$36.90 USD / 年",
             "stock": "out_of_stock",
             "limited": false,
-            "last_restock": "上次补货 67 天前",
+            "last_restock": "上次补货 68 天前",
             "order_urls": [
               {
                 "label": "官网下单",
@@ -2583,13 +3052,13 @@
       {
         "id": "bandwagonhost",
         "name": "搬瓦工",
-        "checked_at_beijing": "2026-11-30 23:46:34",
+        "checked_at_beijing": "2026-12-01 15:52:47",
         "official_url": "",
         "sources": [
           {
             "name": "vpsrestock.com",
             "url": "https://vpsrestock.com/bandwagonhost/",
-            "checked_at_beijing": "2026-11-30 23:46"
+            "checked_at_beijing": "2026-12-01 15:52"
           },
           {
             "name": "stock.bwg.la",
@@ -3845,7 +4314,7 @@
     ]
   },
   "black_friday": {
-    "date_note": "今年黑五为 2026-11-27。今天是 2026-11-30。RackNerd 官方商店黑五分类 https://my.racknerd.com/index.php?rp=/store/black-friday-2026 本轮本机 curl HTTP 200，同一 15 款及价格，与 2026-11-20 01:59:55 首次确认时相同。www.racknerd.com/blackfriday 本轮本机 curl HTTP 200，打开营销页。",
+    "date_note": "今年黑五为 2026-11-27。今天是 2026-12-01。RackNerd 官方商店黑五分类 https://my.racknerd.com/index.php?rp=/store/black-friday-2026 本轮本机 curl HTTP 200，同一 15 款及价格，与 2026-11-20 01:59:55 首次确认时相同。www.racknerd.com/blackfriday 本轮本机 curl HTTP 200，打开营销页。",
     "official": [
       {
         "provider": "GreenCloud",
