@@ -61,7 +61,7 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 
 ## 数据源
 
-详情文件是源数据。扫描按栏目写入 `data/<topic>/items/<id>.json`，不要再写一份总的 `items.json`。构建根据这些详情生成索引。页面第一次只请求栏目的 `directory.json`（平台名、slug、条数、领取状态），不下载整份 `list.json`。
+详情文件是源数据。扫描按栏目写入 `data/<topic>/items/<id>.json`，不要再写一份总的 `items.json`。构建根据这些详情生成索引。模型、Agent 和算力在构建时把平台目录和第一批活动写进 HTML。浏览器直接显示首屏，随后接管筛选和分页。
 
 | 路径 | 内容 |
 | --- | --- |
@@ -73,7 +73,8 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 | `data/<topic>/directory.json` | 首屏目录：平台名、slug、条数、领取状态 |
 | `data/<topic>/pages/<n>.json` | 「全部活动」的一页，30 条。点「加载更多活动」再请求下一页 |
 | `data/<topic>/platforms/<slug>.json` | 一个平台的进行中条目。点平台标签时才请求 |
-| `data/<topic>/search.json` | 紧凑搜索索引。焦点进搜索框或开始输入时才请求 |
+| `data/<topic>/search-offers.json` | 按截止时间排列的搜索记录，含平台 slug 和活动摘要，聚焦搜索框或输入时加载 |
+| `data/<topic>/search.json` | 兼容已打开旧页面的搜索索引 |
 | `data/<topic>/expired.json` | 已过期或已被取代的短索引。模型、Agent、算力有这份；页面默认不请求 |
 | `data/vps/meta.json` | VPS 的更新时间、分组顺序和栏目说明。`list.json` 由它和详情拼出来 |
 | `data/vps/list.json` | 由详情拼出的完整对象，给校验用。浏览器首屏不请求它 |
@@ -81,7 +82,7 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 | `data/vps/sections/` | `free.json`、`stock.json`、`bf.json`。看全部平台时按栏目加载 |
 | `data/vps/platforms/<slug>.json` | 一个厂商在免费方案、补货和黑五里的记录 |
 
-`/provider/` 先请求 `data/provider/directory.json`。默认时间线再请求 `pages/0.json`，打开「查看领取步骤」才请求 `data/provider/items/<id>.json`。Agent 和算力同样。`/vps/` 先请求 `data/vps/directory.json`，再按当前 hash 请求栏目或厂商文件。数据地址带构建版本号，同一次发布里可以缓存，下次发布会换地址。旧的 `catalog/`、`items.json`、`provider/index.json`、`agent/index.json`、`vps.json` 和 `vps-data.js` 不再作为数据源，构建也不会把栏目索引里多出来的条目并进列表。
+`/provider/`、`/agent/` 和 `/compute/` 预渲染平台目录及前 8 条活动。接管后直接用 HTML 内的数据补齐 30 条。切换平台、加载下一页和查看领取步骤各自按需请求。搜索只读当前栏目的搜索记录，结果为空时再查其他栏目。`/vps/` 先请求 `data/vps/directory.json`，再按当前 hash 请求栏目或厂商文件。数据地址带构建版本号，Netlify 上带内容哈希的脚本和样式使用长期缓存。
 
 ## VPS 数据
 
@@ -134,7 +135,8 @@ python3 scripts/build_vps.py --in /path/to/vps-watch --out data/vps
 
 前端使用 React、TypeScript、Vite 和 Radix UI。 Vite 的页面入口在 `web/`。
 
-- `web/src/catalog/` 包含模型和 Agent 的分类、搜索、排序与界面。
+- `web/src/catalog/` 包含三个目录页的导航、数据读取、搜索和组件。
+- `scripts/prerender-catalog.tsx` 用目录页组件生成首屏和接管数据。
 - `web/src/vps/` 包含 VPS 数据类型、页面和样式。
 - `web/src/shared/` 提供通用布局和文本处理。
 - `scripts/build_vps.py` 接收监控目录，`scripts/vps/` 负责整理公开数据。

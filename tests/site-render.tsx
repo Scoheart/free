@@ -4,12 +4,14 @@ import { fileURLToPath } from "node:url";
 import { Tabs } from "radix-ui";
 import { renderToStaticMarkup } from "react-dom/server";
 import {
-  buildGroups, claimStatusOf, filterGroups, groupsInKind, offerSearchText, offersByDeadline, offersPerBatch,
-  planSearch, plannedHits, type PlatformGroup, type SearchHit,
+  buildGroups, filterGroups, groupsInKind, offersByDeadline, offersPerBatch, type PlatformGroup,
 } from "../web/src/catalog/model";
 import { isExpired, isSuperseded, summaryStatus, type Offer } from "../web/src/catalog/offers";
 import { categoryOf, platformOf } from "../web/src/catalog/platforms";
-import { CatalogPage, PlatformTabs } from "../web/src/catalog/page";
+import { CatalogPage } from "../web/src/catalog/page";
+import { PlatformTabs } from "../web/src/catalog/platform-tabs";
+import { indexSearch, searchCatalog, type SearchRow } from "../web/src/catalog/search";
+import { normalize } from "../web/src/shared/text";
 import { CatalogDetail } from "../web/src/catalog/cards";
 import { decideRoute, parseRouteHash, resolvePageForSlug, routeOnPage, sectionUrl } from "../web/src/routes";
 import { updatedLine, type VpsData } from "../web/src/vps/model";
@@ -23,7 +25,9 @@ function renderDetail(group: PlatformGroup, now: number): string {
 
 function renderTabs(groups: PlatformGroup[], slug: string): string {
   return renderToStaticMarkup(
-    <Tabs.Root value={slug}><PlatformTabs groups={groups} slug={slug} label="平台" /></Tabs.Root>,
+    <PlatformTabs groups={groups.map(({ name, slug, offers }) => ({
+      name, slug, count: offers.length, status: summaryStatus(offers),
+    }))} slug={slug} label="平台" onSelect={() => {}} />,
   );
 }
 
@@ -345,9 +349,7 @@ check(Boolean(modalDetail && modalDetail.claim_guide), "modal detail keeps the c
 check(categoryOf({ title: "Modal Starter", platform: "Modal", category: "compute" }) === "compute", "explicit compute stays compute");
 const emptyDirectory = { count: 0, pages: 0, platforms: [] };
 const emptyHtml = renderToStaticMarkup(
-  <CatalogPage page="compute" directory={emptyDirectory} now={now}
-    loadPage={async () => []} loadPlatform={async () => []} loadSearch={async () => []}
-    loadDirectory={async () => emptyDirectory} />,
+  <CatalogPage page="compute" directory={emptyDirectory} firstPage={[]} now={now} />,
 );
 check(emptyHtml.indexOf("暂时没有进行中的免费活动") !== -1, "empty compute page is quiet");
 check(emptyHtml.indexOf("算力") !== -1, "empty compute page keeps the nav");
@@ -551,15 +553,18 @@ function checkShards(topic: string, list: Offer[]) {
     pageIds.push(...rows.map((offer) => offer.id || ""));
   }
   check(pageIds.join(",") === ordered.map(({ offer }) => offer.id).join(","), topic + " pages follow the deadline order");
-  const search = JSON.parse(readFileSync(join(repoRoot, "data", topic, "search.json"), "utf8")) as SearchHit[];
+  const rows = JSON.parse(readFileSync(join(repoRoot, "data", topic, "search-offers.json"), "utf8")) as SearchRow[];
   const byId = new Map(list.map((item) => [item.id, item]));
-  check(search.every((hit) => byId.has(hit.id) && offerSearchText(byId.get(hit.id)!) === hit.text
-    && claimStatusOf(byId.get(hit.id)!) === hit.status), topic + " search index matches list rows");
-  for (const query of ["groq", "试用", "openrouter", "modal", "免费", "no-such-offer"]) {
+  check(rows.every(({ offer }) => JSON.stringify(byId.get(offer.id)) === JSON.stringify(offer)),
+    topic + " search summaries match list rows");
+  const index = indexSearch(rows, Date.now());
+  for (const query of ["groq", "试用", "openrouter", "modal", "免费", "no-such-offer", " GroQ "]) {
     const filtered = offersByDeadline(filterGroups(groups, query)).map(({ offer }) => offer.id).join(",");
-    const plan = planSearch(directory.platforms, search, query);
-    const actual = plannedHits(plan.groups, search).map((hit) => hit.id).join(",");
-    check(plan.ready && filtered === actual, topic + " search plan matches " + query);
+    const result = searchCatalog(directory.platforms, index, normalize(query));
+    const actual = result.rows.map(({ offer }) => offer.id).join(",");
+    check(filtered === actual, topic + " search plan matches " + query);
+    check(result.groups.every(({ slug, count }) => result.byPlatform.get(slug)?.length === count),
+      topic + " search counts match " + query);
   }
   const bytes = readFileSync(join(repoRoot, "data", topic, "directory.json")).length;
   check(bytes < 50_000, topic + " directory is " + bytes + " bytes");

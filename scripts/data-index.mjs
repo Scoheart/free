@@ -1,6 +1,6 @@
 // Build the slim indexes in data/<topic>/ from the detail files.
 // Detail files are the source of truth. list.json and expired.json are the full
-// slim indexes. directory.json, pages/, platforms/, and search.json are what the
+// slim indexes. directory.json, pages/, platforms/, and search-offers.json are what the
 // browser fetches. provider/index.json and agent/index.json are not read.
 
 import { spawnSync } from "node:child_process";
@@ -303,9 +303,18 @@ function buildShards(root, now) {
 
 export function catalogVersion(root) {
   const hash = createHash("sha256");
-  hash.update("lazy-1\0");
-  for (const topic of TOPICS) hash.update(readFileSync(join(root, "data", topic, "list.json")));
-  hash.update(readFileSync(join(root, "data", "vps", "list.json")));
+  hash.update("catalog-2\0");
+  for (const topic of [...TOPICS, "vps"]) {
+    const directory = join(root, "data", topic);
+    hash.update(readFileSync(join(directory, "list.json")));
+    if (topic !== "vps") hash.update(readFileSync(join(directory, "search-offers.json")));
+    const items = join(directory, "items");
+    for (const name of readdirSync(items).sort()) {
+      if (!name.endsWith(".json")) continue;
+      hash.update(topic + "/" + name + "\0");
+      hash.update(readFileSync(join(items, name)));
+    }
+  }
   return hash.digest("hex").slice(0, 12);
 }
 

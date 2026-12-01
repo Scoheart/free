@@ -4,14 +4,22 @@ import { safeUrl } from "./text";
 
 const mobileWidth = "(max-width: 860px)";
 
+let media: MediaQueryList | undefined;
+const mobileQuery = () => media ??= window.matchMedia(mobileWidth);
+const mobileListeners = new Set<() => void>();
+const notifyMobile = () => mobileListeners.forEach((update) => update());
+
 function subscribeToWidth(update: () => void) {
-  const media = window.matchMedia(mobileWidth);
-  media.addEventListener("change", update);
-  return () => media.removeEventListener("change", update);
+  if (!mobileListeners.size) mobileQuery().addEventListener("change", notifyMobile);
+  mobileListeners.add(update);
+  return () => {
+    mobileListeners.delete(update);
+    if (!mobileListeners.size) mobileQuery().removeEventListener("change", notifyMobile);
+  };
 }
 
 export function useMobileLayout() {
-  return useSyncExternalStore(subscribeToWidth, () => window.matchMedia(mobileWidth).matches, () => false);
+  return useSyncExternalStore(subscribeToWidth, () => mobileQuery().matches, () => false);
 }
 
 export function ExternalLink({ url, className, children }: { url: unknown; className?: string; children: ReactNode }) {

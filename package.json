@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "npm run typecheck && node scripts/build-site.mjs",
+    "build": "npm run typecheck && tsx scripts/build-site.mjs",
     "preview": "vite preview",
     "test": "tsx tests/site-render.tsx && tsx tests/lazy-load.tsx && python3 tests/test_build_vps.py && node scripts/verify-catalog.mjs"
   },

@@ -612,13 +612,6 @@ a.kind { color: var(--muted); text-decoration: none; }
   background: rgba(255, 252, 248, 0.6);
 }
 
-.fold-text[data-collapsed="true"] {
-  display: -webkit-box;
-  -webkit-line-clamp: 4;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
 .fold-toggle {
   margin: 0.1rem 0 0;
   padding: 0;
@@ -723,6 +716,13 @@ a.kind { color: var(--muted); text-decoration: none; }
 }
 
 @media (max-width: 860px) {
+  .fold-text[data-collapsed="true"] {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
   .app {
     display: flex;
     flex-direction: column;

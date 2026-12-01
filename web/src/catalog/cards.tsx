@@ -1,8 +1,9 @@
 import { Collapsible } from "radix-ui";
-import { Fragment, useLayoutEffect, useRef, useState } from "react";
+import { Fragment, memo, useEffect, useRef, useState } from "react";
 import type { PlatformGroup } from "./model";
+import { observeFoldOverflow } from "./fold-overflow";
 import {
-  autoClaimView, claimGuideOf, deadlineOf, fmtDeadlineBJ, itemUrl,
+  autoClaimView, claimGuideOf, deadlineMs, deadlineOf, fmtDeadlineBJ, itemUrl,
   statusLabels, summaryStatus, titleOf, type ClaimStatus, type GuideStep, type Offer,
 } from "./offers";
 import { categoryOf, goUrl } from "./platforms";
@@ -47,21 +48,16 @@ function OfferIntro({ summary, terms }: { summary: string; terms: string }) {
   const [expanded, setExpanded] = useState(false);
   const [overflow, setOverflow] = useState(false);
 
-  useLayoutEffect(() => {
+  useEffect(() => {
     const text = textRef.current;
     if (!text || !mobile || expanded) return;
-
-    const measure = () => setOverflow(text.scrollHeight > text.clientHeight + 2);
-    measure();
-    const resize = new ResizeObserver(measure);
-    resize.observe(text);
-    return () => resize.disconnect();
+    return observeFoldOverflow(text, setOverflow);
   }, [mobile, expanded, summary, terms]);
 
   return (
     <section className="block">
       <h4>详情介绍</h4>
-      <div className="fold-text" ref={textRef} data-collapsed={mobile && !expanded ? "true" : undefined}>
+      <div className="fold-text" ref={textRef} data-collapsed={!expanded ? "true" : undefined}>
         {summary && <Paragraphs text={summary} className="body" />}
         {terms && <Paragraphs text={terms} className="body" />}
       </div>
@@ -105,58 +101,35 @@ function ClaimSteps({ steps }: { steps: GuideStep[] }) {
   );
 }
 
-function GuidePanel({ offer, loadDetail }: {
+const OfferCard = memo(function OfferCard({ offer, urgent, platform, loadDetail }: {
   offer: Offer;
-  loadDetail?: (id: string) => Promise<Offer>;
-}) {
-  const inline = claimGuideOf(offer);
-  const [loaded, setLoaded] = useState<GuideStep[] | null>(null);
-  const [state, setState] = useState<"idle" | "loading" | "error">("idle");
-  const steps = inline.length ? inline : loaded;
-  if (steps && steps.length) return <ClaimSteps steps={steps} />;
-  if (!offer.has_guide) return null;
-
-  const label = state === "loading" ? "正在加载领取步骤…"
-    : state === "error" ? "领取步骤加载失败，点此重试"
-    : loaded && !loaded.length ? "没有领取步骤"
-    : "查看领取步骤";
-  return (
-    <section className="block steps-block">
-      <button className="guide-load" type="button" disabled={state === "loading" || Boolean(loaded && !loaded.length)}
-        onClick={() => {
-          if (!loadDetail || !offer.id || state === "loading") return;
-          setState("loading");
-          loadDetail(offer.id).then((detail) => {
-            const next = claimGuideOf(detail);
-            setLoaded(next);
-            setState("idle");
-          }).catch(() => setState("error"));
-        }}>
-        {label}
-      </button>
-    </section>
-  );
-}
-
-function OfferCard({ offer, now, platform, loadDetail }: {
-  offer: Offer;
-  now: number;
+  urgent: boolean;
   platform?: string;
   loadDetail?: (id: string) => Promise<Offer>;
 }) {
   const [loaded, setLoaded] = useState<Offer | null>(null);
+  const [guideState, setGuideState] = useState<"idle" | "loading" | "error">("idle");
   const shown = loaded ?? offer;
-  const openDetail = loadDetail ? async (id: string) => {
-    const next = await loadDetail(id);
-    setLoaded(next);
-    return next;
-  } : undefined;
   const summary = redactSecrets(shown.summary).trim();
   const rawTerms = redactSecrets(shown.free_terms).trim();
   const terms = normalize(rawTerms) === normalize(summary) ? "" : rawTerms;
-  const deadline = deadlineOf(shown);
-  const beijing = fmtDeadlineBJ(deadline);
-  const urgent = Math.ceil((Date.parse(deadline) - now) / 86_400_000) <= 2;
+  const beijing = fmtDeadlineBJ(deadlineOf(shown));
+  const dueSoon = loaded ? urgentDeadline(loaded, Date.now()) : urgent;
+
+  function openDetail() {
+    if (!loadDetail || !offer.id || guideState === "loading") return;
+    setGuideState("loading");
+    void loadDetail(offer.id).then((detail) => {
+      setLoaded(detail);
+      setGuideState("idle");
+    }, () => setGuideState("error"));
+  }
+
+  const steps = claimGuideOf(shown);
+  const guideLabel = guideState === "loading" ? "正在加载领取步骤…"
+    : guideState === "error" ? "领取步骤加载失败，点此重试"
+    : loaded ? "没有领取步骤"
+    : "查看领取步骤";
   const href = safeUrl(goUrl(shown));
   const source = safeUrl(itemUrl(shown));
 
@@ -166,7 +139,7 @@ function OfferCard({ offer, now, platform, loadDetail }: {
         <div className="offer-heading">
           {platform && <p className="offer-platform">{redactSecrets(platform)}</p>}
           <h3 className="offer-title">{redactSecrets(titleOf(shown))}</h3>
-          {beijing ? <p className={urgent ? "deadline soon" : "deadline"}>截止 {beijing}</p>
+          {beijing ? <p className={dueSoon ? "deadline soon" : "deadline"}>截止 {beijing}</p>
             : <p className="deadline quiet">未标明截止时间</p>}
         </div>
         <div className="offer-actions">
@@ -176,12 +149,20 @@ function OfferCard({ offer, now, platform, loadDetail }: {
       </div>
       <ClaimBadge offer={shown} />
       {(summary || terms) && <OfferIntro summary={summary} terms={terms} />}
-      <GuidePanel offer={shown} loadDetail={openDetail} />
+      {steps.length > 0 ? <ClaimSteps steps={steps} /> : offer.has_guide && (
+        <section className="block steps-block">
+          <button className="guide-load" type="button" disabled={guideState === "loading" || Boolean(loaded)} onClick={openDetail}>
+            {guideLabel}
+          </button>
+        </section>
+      )}
     </article>
   );
-}
+});
 
-export function CatalogDetail({ group, now, loadDetail }: {
+const urgentDeadline = (offer: Offer, now: number) => deadlineMs(offer) - now <= 2 * 86_400_000;
+
+export const CatalogDetail = memo(function CatalogDetail({ group, now, loadDetail }: {
   group: PlatformGroup;
   now: number;
   loadDetail?: (id: string) => Promise<Offer>;
@@ -199,17 +180,18 @@ export function CatalogDetail({ group, now, loadDetail }: {
         </p>
       </header>
       {group.offers.map((offer, index) => (
-        <OfferCard key={offer.id ? offer.id + "-" + index : index} offer={offer} now={now} loadDetail={loadDetail} />
+        <OfferCard key={offer.id ?? index} offer={offer} urgent={urgentDeadline(offer, now)} loadDetail={loadDetail} />
       ))}
     </div>
   );
-}
+});
 
-export function CatalogTimeline({ entries, now, hasMore, loadingMore, onMore, loadDetail }: {
+export const CatalogTimeline = memo(function CatalogTimeline({ entries, now, hasMore, loadingMore, errorMore, onMore, loadDetail }: {
   entries: readonly { offer: Offer; platform: string }[];
   now: number;
   hasMore: boolean;
   loadingMore?: boolean;
+  errorMore?: boolean;
   onMore: () => void;
   loadDetail?: (id: string) => Promise<Offer>;
 }) {
@@ -220,13 +202,13 @@ export function CatalogTimeline({ entries, now, hasMore, loadingMore, onMore, lo
         <p className="platform-meta">按截止时间排序</p>
       </header>
       {entries.map(({ offer, platform }, index) => (
-        <OfferCard key={offer.id ? offer.id + "-" + index : index} offer={offer} now={now} platform={platform} loadDetail={loadDetail} />
+        <OfferCard key={offer.id ?? index} offer={offer} urgent={urgentDeadline(offer, now)} platform={platform} loadDetail={loadDetail} />
       ))}
       {hasMore && (
         <button type="button" className="jump-kind timeline-more" onClick={onMore} disabled={loadingMore}>
-          {loadingMore ? "正在加载…" : "加载更多活动"}
+          {loadingMore ? "正在加载…" : errorMore ? "加载失败，点此重试" : "加载更多活动"}
         </button>
       )}
     </div>
   );
-}
+});

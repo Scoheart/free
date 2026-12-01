@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./site-BiYU0aux.js";var{page:n,slug:r}=t(window.location.hash);window.location.replace(e(n||`provider`,r,`home`));

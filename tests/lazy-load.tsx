@@ -1,17 +1,10 @@
-import { readFileSync } from "node:fs";
-import { registerHooks } from "node:module";
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
-import type { Root } from "react-dom/client";
-
-registerHooks({
-  load(url, context, nextLoad) {
-    if (url.endsWith(".css")) {
-      return { format: "module", source: "export default {}", shortCircuit: true };
-    }
-    return nextLoad(url, context);
-  },
-});
+import { prerenderCatalog } from "../scripts/prerender-catalog";
+import { catalogPages } from "../web/src/routes";
+import * as feeds from "../web/src/feeds";
 
 const failures: string[] = [];
 function check(cond: unknown, message: string) {
@@ -19,7 +12,7 @@ function check(cond: unknown, message: string) {
 }
 
 const repoRoot = fileURLToPath(new URL("..", import.meta.url));
-for (const file of ["web/src/feeds.ts", "web/src/main.tsx", "web/src/catalog/page.tsx", "web/src/vps/page.tsx"]) {
+for (const file of ["web/src/feeds.ts", "web/src/catalog-entry.tsx", "web/src/catalog/page.tsx", "web/src/vps-entry.tsx"]) {
   const source = readFileSync(join(repoRoot, file), "utf8");
   check(!source.includes("list.json"), file + " does not name list.json");
 }
@@ -35,9 +28,9 @@ const files: Record<string, unknown> = {
     { id: "a", section: "provider", title: "A", platform: "Groq" },
     { id: "b", section: "provider", title: "B", platform: "Groq" },
   ],
-  "/data/provider/search.json": [
-    { id: "a", slug: "groq", rank: 0, status: "success", text: "groq a" },
-    { id: "b", slug: "groq", rank: 1, status: "", text: "groq b" },
+  "/data/provider/search-offers.json": [
+    { slug: "groq", offer: { id: "a", title: "A" } },
+    { slug: "groq", offer: { id: "b", title: "B" } },
   ],
   "/data/provider/items/a.json": { id: "a", title: "A", claim_guide: [{ step: "注册", detail: "打开控制台", url: "", note: "" }] },
   "/data/vps/directory.json": {
@@ -83,34 +76,51 @@ globalThis.window = {
   removeEventListener() {},
 } as unknown as Window & typeof globalThis;
 
-function fakeRoot() {
-  const rendered: unknown[] = [];
-  return {
-    rendered,
-    root: { render(node: unknown) { rendered.push(node); } } as Root,
-  };
+const directory = await feeds.loadDirectory("provider");
+check(directory.platforms[0]?.slug === "groq", "development can load a standalone directory");
+check(urls.length === 1 && urls[0]?.includes("/data/provider/directory.json?v="), "directory does not fetch other feeds");
+
+const scratch = mkdtempSync(join(tmpdir(), "catalog-html-"));
+try {
+  for (const page of catalogPages) {
+    const data = join(scratch, "data", page);
+    mkdirSync(join(scratch, page));
+    mkdirSync(join(data, "pages"), { recursive: true });
+    writeFileSync(join(scratch, page, "index.html"), '<html><body><div id="root"></div></body></html>');
+    writeFileSync(join(data, "directory.json"), JSON.stringify(page === "provider" ? directory : { count: 0, pages: 0, platforms: [] }));
+    if (page === "provider") {
+      writeFileSync(join(data, "pages", "0.json"), JSON.stringify([{ title: "免费 < API", id: "a", platform: "Groq" }]));
+    }
+  }
+  urls.length = 0;
+  await prerenderCatalog(scratch, scratch, 0);
+  const html = readFileSync(join(scratch, "provider", "index.html"), "utf8");
+  check(html.includes("免费 &lt; API") && html.includes('data-slug="groq"'), "built HTML includes the first offer and platform tabs");
+  check(html.includes("加载更多活动"), "built HTML includes pagination");
+  const json = html.match(/<script id="catalog-snapshot" type="application\/json">(.*?)<\/script>/)?.[1];
+  check(json && !json.includes("<") && JSON.parse(json).firstPage[0].title === "免费 < API", "bootstrap data is safe in HTML");
+  check(!readFileSync(join(scratch, "compute", "index.html"), "utf8").includes('class="offer"'), "empty catalog renders without page zero");
+  check(urls.length === 0, "prerender does not fetch live feeds");
+} finally {
+  rmSync(scratch, { recursive: true, force: true });
 }
 
-const { start } = await import("../web/src/main");
-const feeds = await import("../web/src/feeds");
-
-const provider = fakeRoot();
-await start(provider.root, "provider");
-check(provider.rendered.length >= 2, "provider boot paints a shell before the offer list");
-check(urls.some((url) => url.includes("/data/provider/directory.json?v=")), "provider first paint requests the directory " + urls.join(" "));
-check(urls.every((url) => !url.includes("/list.json")), "provider first paint does not fetch list.json");
-check(!urls.some((url) => url.includes("/pages/") || url.includes("/platforms/") || url.includes("/search.json")),
-  "provider first paint does not fetch pages, platforms, or search");
-
-urls.length = 0;
 const first = await feeds.loadOfferPage("provider", 0);
 const second = await feeds.loadOfferPage("provider", 1);
 check(first[0]?.id === "a" && second[0]?.id === "b", "timeline pages load in order");
 check(urls[0]?.includes("/pages/0.json") && urls[1]?.includes("/pages/1.json"), "load more asks for the next page");
+const retryFile = "/data/provider/pages/2.json";
+files[retryFile] = [null];
+await feeds.loadOfferPage("provider", 2).then(
+  () => check(false, "malformed offer pages are rejected"),
+  () => {},
+);
+files[retryFile] = [{ id: "c" }];
+check((await feeds.loadOfferPage("provider", 2))[0]?.id === "c", "a malformed feed does not poison the request cache");
 await feeds.loadPlatformOffers("provider", "groq");
 check(urls.some((url) => url.includes("/platforms/groq.json")), "a platform click loads that platform file");
 await feeds.loadSearchIndex("provider");
-check(urls.some((url) => url.includes("/search.json")), "search loads the compact index");
+check(urls.some((url) => url.includes("/search-offers.json")), "search loads the compact index");
 const detail = await feeds.loadDetail("provider", "a");
 check(detail.id === "a" && Array.isArray(detail.claim_guide), "the guide still comes from the detail file");
 check(urls.every((url) => !url.includes("/list.json")), "later catalog fetches still skip list.json");
@@ -119,11 +129,9 @@ urls.length = 0;
 location.href = "https://example.test/vps/";
 location.pathname = "/vps/";
 location.hash = "#dmit";
-const vps = fakeRoot();
-await start(vps.root, "vps");
-check(urls.some((url) => url.includes("/data/vps/directory.json?v=")), "vps first paint requests the directory");
-check(urls.every((url) => !url.includes("/list.json") && !url.includes("/sections/") && !url.includes("/platforms/")),
-  "vps first paint does not fetch list.json or a section " + urls.join(" "));
+const vps = await feeds.loadVpsDirectory();
+check(vps.platforms[0]?.slug === "dmit", "VPS reads its own directory");
+check(urls.length === 1 && urls[0]?.includes("/data/vps/directory.json?v="), "VPS directory does not fetch sections");
 
 urls.length = 0;
 await feeds.loadVpsSections();

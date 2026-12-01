@@ -5,9 +5,10 @@ import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "nod
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import {
-  buildGroups, claimStatusOf, offerSearchText, offersByDeadline, offersPerBatch,
+  buildGroups, offerSearchText, offersByDeadline, offersPerBatch,
 } from "../web/src/catalog/model";
-import { summaryStatus, type Offer } from "../web/src/catalog/offers";
+import { autoClaimView, summaryStatus, type Offer } from "../web/src/catalog/offers";
+import type { SearchRow } from "../web/src/catalog/search";
 import type { VpsData } from "../web/src/vps/model";
 import { listVpsPlatforms, viewVps } from "../web/src/vps/platforms";
 
@@ -63,19 +64,20 @@ export function buildCatalogShards(root: string, now: number) {
       writeJson(join(platformsDir, safeSlug(group.slug, topic) + ".json"), group.offers);
     }
 
-    const hits = ordered.map((entry, rank) => {
-      const slug = slugByName.get(entry.platform);
-      const id = entry.offer.id;
-      if (!id || !slug) throw new Error("Cannot index " + topic + " offer " + (id || entry.platform));
-      return {
-        id,
-        slug,
-        rank,
-        status: claimStatusOf(entry.offer),
-        text: offerSearchText(entry.offer),
-      };
+    const search: SearchRow[] = ordered.map(({ offer, platform }) => {
+      const slug = slugByName.get(platform);
+      if (!offer.id || !slug) throw new Error("Cannot index " + topic + " offer " + (offer.id || platform));
+      return { slug, offer };
     });
-    writeJson(join(topicDir, "search.json"), hits);
+    writeJson(join(topicDir, "search-offers.json"), search);
+    // Keep the original format available to tabs opened before a deployment.
+    writeJson(join(topicDir, "search.json"), search.map(({ slug, offer }, rank) => ({
+      id: offer.id,
+      slug,
+      rank,
+      status: autoClaimView(offer)?.kind ?? "",
+      text: offerSearchText(offer),
+    })));
   }
 }
 

@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import { build } from "vite";
 import { indexData } from "./data-index.mjs";
 import { verifyData } from "./verify-catalog.mjs";
+import { prerenderCatalog } from "./prerender-catalog.tsx";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const dist = join(root, "dist");
@@ -87,14 +88,20 @@ function installOutput(output, previous) {
   }
 }
 
-indexData(root);
+const now = Date.now();
+const { version } = indexData(root, now);
 const scratch = await mkdtemp(join(root, ".build-site-"));
 const output = join(scratch, "output");
 const previous = join(scratch, "previous-dist");
 let installed = false;
 
 try {
-  await build({ configFile: join(root, "vite.config.ts"), build: { outDir: output } });
+  await build({
+    configFile: join(root, "vite.config.ts"),
+    define: { "globalThis.__DATA_VERSION__": JSON.stringify(version) },
+    build: { outDir: output },
+  });
+  await prerenderCatalog(root, output, now);
   await cp(join(root, "data"), join(output, "data"), { recursive: true });
   const reports = verifyData(output);
   for (const topic of ["provider", "agent", "compute"]) {
@@ -108,13 +115,13 @@ try {
   await copyFile(join(root, ".nojekyll"), join(output, ".nojekyll"));
   await readFile(join(output, "_redirects"));
 
+  checkBuiltJavaScript(output);
   if (process.argv.includes("--pages")) {
     await mirrorPages(output);
     console.log("GitHub Pages 发布文件已更新。");
   }
   installOutput(output, previous);
   installed = true;
-  checkBuiltJavaScript(dist);
   console.log("部署目录 dist/");
 } finally {
   if (installed || !existsSync(previous)) await rm(scratch, { recursive: true, force: true });

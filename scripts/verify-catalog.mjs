@@ -81,7 +81,7 @@ export function verifyTopic(directory, topic) {
 
 function verifyShards(directory, topic, list) {
   const dirFile = join(directory, "directory.json");
-  const searchFile = join(directory, "search.json");
+  const searchFile = join(directory, "search-offers.json");
   if (!existsSync(dirFile)) fail("Missing " + dirFile);
   if (!existsSync(searchFile)) fail("Missing " + searchFile);
   const directoryBytes = statSync(dirFile).size;
@@ -117,6 +117,7 @@ function verifyShards(directory, topic, list) {
   }
 
   const platformIds = [];
+  const slugs = new Map();
   for (const platform of dir.platforms) {
     if (!platform.slug || platform.slug.includes("/") || platform.slug.includes("..")) {
       fail(topic + " platform slug is unsafe: " + platform.slug);
@@ -127,7 +128,10 @@ function verifyShards(directory, topic, list) {
     if (!Array.isArray(rows) || rows.length !== platform.count) {
       fail(topic + " platform " + platform.slug + " does not match its directory count");
     }
-    for (const row of rows) platformIds.push(row.id);
+    for (const row of rows) {
+      platformIds.push(row.id);
+      slugs.set(row.id, platform.slug);
+    }
   }
   if (platformIds.length !== list.length || platformIds.some((id) => !listIds.has(id)) || new Set(platformIds).size !== list.length) {
     fail(topic + " platform files do not partition the list");
@@ -135,9 +139,19 @@ function verifyShards(directory, topic, list) {
 
   const search = JSON.parse(readFileSync(searchFile, "utf8"));
   if (!Array.isArray(search) || search.length !== list.length) fail(topic + " search index does not cover the list");
-  const ranks = search.map((hit) => hit.rank).sort((left, right) => left - right);
-  for (let index = 0; index < ranks.length; index += 1) {
-    if (ranks[index] !== index || !listIds.has(search[index].id)) fail(topic + " search index is not a full ranking");
+  const byId = new Map(list.map((offer) => [offer.id, offer]));
+  for (const [rank, row] of search.entries()) {
+    const id = seen[rank];
+    if (row?.offer?.id !== id || row.slug !== slugs.get(id) ||
+      JSON.stringify(row.offer) !== JSON.stringify(byId.get(id))) {
+      fail(topic + " search index does not match its timeline or platform");
+    }
+  }
+  const legacy = JSON.parse(readFileSync(join(directory, "search.json"), "utf8"));
+  if (!Array.isArray(legacy) || legacy.length !== seen.length || legacy.some(
+    (row, rank) => row?.id !== seen[rank] || row.slug !== slugs.get(row.id) || row.rank !== rank || typeof row.text !== "string",
+  )) {
+    fail(topic + " legacy search index does not match its timeline or platform");
   }
   return { directoryBytes, firstPageBytes, searchBytes: statSync(searchFile).size };
 }

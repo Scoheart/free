@@ -1,4 +1,5 @@
-import type { CatalogDirectory, SearchHit } from "./catalog/model";
+import type { CatalogDirectory } from "./catalog/model";
+import type { SearchRow } from "./catalog/search";
 import type { Offer } from "./catalog/offers";
 import type { CatalogPage } from "./routes";
 import type { VpsData } from "./vps/model";
@@ -21,7 +22,6 @@ export interface VpsDirectory {
 export type VpsBody = Pick<VpsData, "free_vps" | "stock" | "black_friday">;
 
 const jsonCache = new Map<string, Promise<unknown>>();
-const details = new Map<string, Promise<Offer>>();
 
 function pageUrl(file: string): string {
   const base = typeof window !== "undefined" && window.location?.href
@@ -32,25 +32,30 @@ function pageUrl(file: string): string {
   return url.href;
 }
 
-function readJson(file: string): Promise<unknown> {
+function cachedJson<T>(file: string, decode: (value: unknown) => T): Promise<T> {
   const url = pageUrl(file);
-  let pending = jsonCache.get(url);
-  if (!pending) {
-    pending = fetch(url).then((response) => {
-      if (!response.ok) throw new Error("Could not load site data");
-      return response.json() as Promise<unknown>;
-    }).catch((error: unknown) => {
-      jsonCache.delete(url);
-      throw error;
-    });
-    jsonCache.set(url, pending);
-  }
+  const cached = jsonCache.get(url);
+  if (cached) return cached as Promise<T>;
+  const pending = fetch(url).then((response) => {
+    if (!response.ok) throw new Error("Could not load site data");
+    return response.json() as Promise<unknown>;
+  }).then(decode).catch((error: unknown) => {
+    jsonCache.delete(url);
+    throw error;
+  });
+  jsonCache.set(url, pending);
   return pending;
 }
 
+const readJson = (file: string) => cachedJson(file, (value) => value);
+
+function isOffer(value: unknown): value is Offer & { id: string } {
+  return value !== null && typeof value === "object" && "id" in value && typeof value.id === "string";
+}
+
 function asOffers(value: unknown): Offer[] {
-  if (!Array.isArray(value)) throw new Error("Expected a catalog list");
-  return value as Offer[];
+  if (!Array.isArray(value) || !value.every(isOffer)) throw new Error("Expected a catalog list");
+  return value;
 }
 
 function topicFile(section: CatalogPage, file: string): string {
@@ -58,7 +63,7 @@ function topicFile(section: CatalogPage, file: string): string {
 }
 
 export function loadDirectory(section: CatalogPage): Promise<CatalogDirectory> {
-  return readJson(topicFile(section, "directory.json")).then((value) => {
+  return cachedJson(topicFile(section, "directory.json"), (value) => {
     if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Expected a directory");
     const directory = value as CatalogDirectory;
     if (!Array.isArray(directory.platforms)) throw new Error("Expected a directory");
@@ -67,33 +72,27 @@ export function loadDirectory(section: CatalogPage): Promise<CatalogDirectory> {
 }
 
 export function loadOfferPage(section: CatalogPage, index: number): Promise<Offer[]> {
-  return readJson(topicFile(section, "pages/" + index + ".json")).then(asOffers);
+  return cachedJson(topicFile(section, "pages/" + index + ".json"), asOffers);
 }
 
 export function loadPlatformOffers(section: CatalogPage, slug: string): Promise<Offer[]> {
-  return readJson(topicFile(section, "platforms/" + slug + ".json")).then(asOffers);
+  return cachedJson(topicFile(section, "platforms/" + encodeURIComponent(slug) + ".json"), asOffers);
 }
 
-export function loadSearchIndex(section: CatalogPage): Promise<SearchHit[]> {
-  return readJson(topicFile(section, "search.json")).then((value) => {
-    if (!Array.isArray(value)) throw new Error("Expected a search index");
-    return value as SearchHit[];
+export function loadSearchIndex(section: CatalogPage): Promise<SearchRow[]> {
+  return cachedJson(topicFile(section, "search-offers.json"), (value) => {
+    if (!Array.isArray(value) || !value.every((row) => typeof row?.slug === "string" && isOffer(row.offer))) {
+      throw new Error("Expected a search index");
+    }
+    return value as SearchRow[];
   });
 }
 
 export function loadDetail(section: CatalogPage, id: string): Promise<Offer> {
-  const key = section + "\0" + id;
-  const existing = details.get(key);
-  if (existing) return existing;
-  const pending = readJson("../data/" + section + "/items/" + encodeURIComponent(id) + ".json").then((value) => {
-    if (!value || typeof value !== "object" || Array.isArray(value)) throw new Error("Expected an offer");
-    return value as Offer;
-  }).catch((error: unknown) => {
-    details.delete(key);
-    throw error;
+  return cachedJson(topicFile(section, "items/" + encodeURIComponent(id) + ".json"), (value) => {
+    if (!isOffer(value) || value.id !== id) throw new Error("Expected an offer");
+    return value;
   });
-  details.set(key, pending);
-  return pending;
 }
 
 export function loadVpsDirectory(): Promise<VpsDirectory> {

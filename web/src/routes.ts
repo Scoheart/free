@@ -1,9 +1,15 @@
-import type { CatalogGroups, PlatformGroup } from "./catalog/model";
 import type { CatalogKind } from "./catalog/platforms";
 
 export type CatalogPage = "provider" | "agent" | "compute";
 export type Section = CatalogPage | "vps";
 export type Page = Section | "home";
+
+type Platform = { slug: string };
+interface CatalogGroups {
+  providers: readonly Platform[];
+  agents: readonly Platform[];
+  compute?: readonly Platform[];
+}
 
 export const catalogPages: readonly CatalogPage[] = ["provider", "agent", "compute"];
 
@@ -42,13 +48,13 @@ export function sectionUrl(page: Section, slug: string, from: Page): string {
   return prefix + page + "/" + (slug ? "#" + encodeURIComponent(slug) : "");
 }
 
-function groupsOf(catalog: CatalogGroups, page: CatalogPage): PlatformGroup[] {
+function groupsOf(catalog: CatalogGroups, page: CatalogPage): readonly Platform[] {
   if (page === "agent") return catalog.agents;
   if (page === "compute") return catalog.compute ?? [];
   return catalog.providers;
 }
 
-function hasPlatform(groups: PlatformGroup[], slug: string): boolean {
+function hasPlatform(groups: readonly Platform[], slug: string): boolean {
   return groups.some((group) => group.slug === slug);
 }
 
