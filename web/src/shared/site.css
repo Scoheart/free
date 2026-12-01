@@ -30,6 +30,8 @@ html, body {
   overflow: hidden;
 }
 
+#root { height: 100%; }
+
 body {
   margin: 0;
   font-family: var(--sans);
@@ -1008,7 +1010,3 @@ body[data-page="home"] {
   text-decoration: none;
 }
 
-body[data-page="vps"] .app { grid-template-columns: minmax(0, 1fr); }
-body[data-page="vps"] .sidebar { display: none; }
-body[data-page="vps"] .detail { grid-column: 1; }
-body[data-page="vps"] .detail-inner { max-width: 920px; }

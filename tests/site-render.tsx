@@ -11,6 +11,8 @@ import { CatalogDetail } from "../web/src/catalog/cards";
 import { decideRoute, parseRouteHash, resolvePageForSlug, routeOnPage, sectionUrl } from "../web/src/routes";
 import { updatedLine, type VpsData } from "../web/src/vps/model";
 import { VpsContent } from "../web/src/vps/content";
+import { VpsPlatformTabs } from "../web/src/vps/filter";
+import { interpretVpsHash, listVpsPlatforms, viewVps } from "../web/src/vps/platforms";
 
 function renderDetail(group: PlatformGroup, now: number): string {
   return renderToStaticMarkup(<CatalogDetail group={group} now={now} />);
@@ -22,8 +24,12 @@ function renderTabs(groups: PlatformGroup[], slug: string): string {
   );
 }
 
-function renderVps(data: VpsData): string {
-  return renderToStaticMarkup(<VpsContent data={data} />);
+function renderVps(data: VpsData, slug = ""): string {
+  return renderToStaticMarkup(<VpsContent data={data} slug={slug} onClear={() => undefined} />);
+}
+
+function hasHeading(html: string, title: string): boolean {
+  return html.includes("<h3>" + title + "</h3>") || html.includes('<h3 class="offer-title">' + title + "</h3>");
 }
 
 const now = Date.parse("2026-11-10T12:00:00+08:00");
@@ -314,6 +320,31 @@ check(routeOnPage(parseRouteHash("groq"), "agent", routeKinds).redirect === "pro
 check(sectionUrl("provider", "groq", "home") === "provider/#groq", "home provider url");
 check(sectionUrl("agent", "opencode", "provider") === "../agent/#opencode", "provider to agent url");
 check(sectionUrl("vps", "", "agent") === "../vps/", "agent to vps url");
+check(parseRouteHash("vps/dmit").page === "vps" && parseRouteHash("vps/dmit").slug === "dmit", "vps platform hash");
+check(parseRouteHash("vps").page === "vps" && parseRouteHash("vps").slug === "", "vps hash without a platform");
+const vpsDecided = decideRoute(parseRouteHash("vps/dmit"), routeKinds);
+check(vpsDecided.page === "vps" && vpsDecided.slug === "dmit", "decide keeps the vps slug");
+const vpsAway = routeOnPage(parseRouteHash("vps/dmit"), "provider", routeKinds);
+check(vpsAway.redirect === "vps" && vpsAway.slug === "dmit", "provider page sends a vps hash away with its slug");
+check(routeOnPage(parseRouteHash("providers/groq"), "provider", routeKinds).redirect === "" && routeOnPage(parseRouteHash("providers/groq"), "provider", routeKinds).slug === "groq", "legacy provider hash still selects groq");
+check(routeOnPage(parseRouteHash("agents/opencode"), "agent", routeKinds).slug === "opencode", "legacy agent hash still selects opencode");
+check(sectionUrl("vps", "dmit", "home") === "vps/#dmit", "home vps platform url");
+check(sectionUrl("vps", "搬瓦工", "provider") === "../vps/#" + encodeURIComponent("搬瓦工"), "provider to 搬瓦工 url");
+const hashDmit = interpretVpsHash("#dmit");
+const hashLegacy = interpretVpsHash("#vps/dmit");
+const hashFree = interpretVpsHash("#free");
+const hashProvider = interpretVpsHash("#providers/groq");
+const hashAgent = interpretVpsHash("agents/opencode");
+const hashChinese = interpretVpsHash("#" + encodeURIComponent("搬瓦工"));
+const hashEmpty = interpretVpsHash("");
+check(hashDmit.type === "platform" && hashDmit.slug === "dmit", "#dmit is a vps platform");
+check(hashLegacy.type === "platform" && hashLegacy.slug === "dmit", "#vps/dmit is a vps platform");
+check(hashFree.type === "section" && hashFree.id === "free", "#free stays a section jump");
+check(interpretVpsHash("#stock").type === "section" && interpretVpsHash("#bf").type === "section", "stock and bf stay section jumps");
+check(hashProvider.type === "redirect" && hashProvider.page === "provider" && hashProvider.slug === "groq", "vps page still redirects provider hashes");
+check(hashAgent.type === "redirect" && hashAgent.page === "agent" && hashAgent.slug === "opencode", "vps page still redirects agent hashes");
+check(hashChinese.type === "platform" && hashChinese.slug === "搬瓦工", "chinese platform hash decodes");
+check(hashEmpty.type === "platform" && hashEmpty.slug === "", "empty hash clears the vps platform");
 
 const deployedVps: VpsData = JSON.parse(readFileSync(new URL("../vps/index.json", import.meta.url), "utf8"));
 check(renderVps(deployedVps).includes("补货监控"), "repository VPS feed renders");
@@ -376,6 +407,57 @@ check(evil.indexOf("示例数据，等待首次同步") === -1, "non-sample has 
 check(evil.indexOf("<b>") === -1 && evil.indexOf("&lt;b&gt;") !== -1, "vps escapes html");
 check(evil.indexOf("evil@example.com") === -1 && evil.indexOf("sk-abcdefghijklmnopqrstuvwxyz") === -1, "vps scrubs email and key");
 check(evil.indexOf("javascript:") === -1, "vps drops javascript url");
+
+const fixturePlatforms = listVpsPlatforms(vps);
+check(fixturePlatforms.some((platform) => platform.slug === "dmit" && platform.name === "DMIT" && platform.count === 1), "fixture dmit platform");
+check(fixturePlatforms.some((platform) => platform.slug === "搬瓦工" && platform.count === 1), "fixture 搬瓦工 platform");
+const collided = listVpsPlatforms({ free_vps: [{ provider: "A B" }, { provider: "a-b" }, { provider: "Free" }] });
+const collidedSlugs = collided.map((platform) => platform.slug).sort();
+check(collidedSlugs.join(",") === "a-b,a-b-2,free-2", "reserved and duplicate slugs " + collidedSlugs.join(","));
+const fixtureDmit = viewVps(vps, "dmit");
+check(fixtureDmit.filtering && fixtureDmit.vendors.length === 1 && fixtureDmit.vendors[0]?.name === "DMIT", "view keeps DMIT");
+check(fixtureDmit.free.length === 0 && fixtureDmit.official.length === 0 && fixtureDmit.leads.length === 0, "view drops other vps sections");
+const fixtureAll = viewVps(vps, "");
+check(!fixtureAll.filtering && fixtureAll.free.length === 4 && fixtureAll.vendors.length === 2 && fixtureAll.official.length === 3, "empty slug keeps every section");
+const fixtureMissing = viewVps(vps, "nope");
+check(fixtureMissing.filtering && !fixtureMissing.hasMatch && !fixtureMissing.platform, "unknown slug matches nothing");
+const dmitHtml = renderVps(vps, "DMIT");
+check(dmitHtml.indexOf('class="stock-pill out"') !== -1 && dmitHtml.indexOf('class="stock-pill in"') === -1, "dmit filter keeps DMIT stock only");
+check(dmitHtml.indexOf("搬瓦工") === -1 && dmitHtml.indexOf("Always") === -1, "dmit filter hides other vendors");
+check(dmitHtml.indexOf("免费方案") === -1 && dmitHtml.indexOf("黑五优惠") === -1 && dmitHtml.indexOf("补货监控") !== -1, "empty vps sections are hidden");
+check(dmitHtml.indexOf("示例数据，等待首次同步") !== -1, "filtered sample data stays labeled");
+const clearedHtml = renderVps(vps, "");
+check(clearedHtml.indexOf("免费方案") !== -1 && clearedHtml.indexOf("有货") !== -1 && clearedHtml.indexOf("现在能下单") !== -1, "clearing the filter restores every section");
+const missingHtml = renderVps(vps, "nope");
+check(missingHtml.indexOf("没有这个平台") !== -1 && missingHtml.indexOf("查看全部平台") !== -1, "unknown platform empty state");
+check(missingHtml.indexOf("补货监控") === -1 && missingHtml.indexOf("免费 VPS") === -1, "unknown platform hides the sections");
+const chips = renderToStaticMarkup(
+  <Tabs.Root value="dmit"><VpsPlatformTabs platforms={fixturePlatforms} slug="dmit" /></Tabs.Root>,
+);
+check(chips.indexOf("全部平台") !== -1 && chips.indexOf("全部平台") < chips.indexOf("DMIT"), "vps all-platform chip is first");
+check(chips.indexOf('data-slug="dmit"') !== -1 && chips.indexOf("搬瓦工") !== -1 && chips.indexOf('aria-label="VPS 平台"') !== -1, "vps chips list vendors");
+
+const livePlatforms = listVpsPlatforms(deployedVps);
+const liveDmit = livePlatforms.find((platform) => platform.slug === "dmit");
+const liveWagon = livePlatforms.find((platform) => platform.slug === "搬瓦工");
+const liveHost = livePlatforms.find((platform) => platform.slug === "bandwagonhost");
+check(livePlatforms.some((platform) => platform.slug === "oracle-cloud" && platform.name === "Oracle Cloud"), "oracle cloud slug");
+check(livePlatforms.some((platform) => platform.slug === "vultr" && platform.name === "Vultr"), "vultr slug");
+check(Boolean(liveDmit && liveDmit.name === "DMIT" && liveDmit.count === 3), "live dmit count " + liveDmit?.count);
+check(Boolean(liveWagon && liveWagon.count === 3), "live 搬瓦工 count " + liveWagon?.count);
+check(Boolean(liveHost && liveHost.name === "BandwagonHost" && liveHost.count === 1), "bandwagonhost stays separate " + liveHost?.count);
+check(renderVps(deployedVps).indexOf("示例数据") === -1, "repository VPS feed is not sample data");
+const liveDmitHtml = renderVps(deployedVps, "dmit");
+check(liveDmitHtml.indexOf("示例数据") === -1, "filtered live feed is not sample data");
+check(hasHeading(liveDmitHtml, "DMIT") && !hasHeading(liveDmitHtml, "搬瓦工"), "live dmit filter hides 搬瓦工");
+check(!hasHeading(liveDmitHtml, "Oracle Cloud") && !hasHeading(liveDmitHtml, "Vultr") && !hasHeading(liveDmitHtml, "BandwagonHost"), "live dmit filter hides other vendors");
+check(liveDmitHtml.indexOf("没有官方黑五页") !== -1 && liveDmitHtml.indexOf("旧码 expired") === -1, "dmit keeps only the lead that names it");
+const liveOracleHtml = renderVps(deployedVps, "oracle-cloud");
+check(hasHeading(liveOracleHtml, "Oracle Cloud") && !hasHeading(liveOracleHtml, "DMIT") && liveOracleHtml.indexOf("补货监控") === -1, "oracle filter keeps the free offer only");
+const liveVultrHtml = renderVps(deployedVps, "vultr");
+check(hasHeading(liveVultrHtml, "Vultr") && !hasHeading(liveVultrHtml, "Oracle Cloud") && liveVultrHtml.indexOf("示例数据") === -1, "vultr filter");
+const liveCleared = renderVps(deployedVps, "");
+check(hasHeading(liveCleared, "Oracle Cloud") && hasHeading(liveCleared, "搬瓦工") && hasHeading(liveCleared, "DMIT"), "clearing the live filter shows every vendor");
 
 if (failures.length) {
   console.error("SAMPLE RENDER FAILED");

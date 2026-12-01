@@ -35,7 +35,7 @@ async function start(root: Root, page: Page) {
   if (page === "home") {
     root.render(<Landing />);
     const destination = parsed.page || "provider";
-    window.location.replace(sectionUrl(destination, destination === "vps" ? "" : parsed.slug, page));
+    window.location.replace(sectionUrl(destination, parsed.slug, page));
     return;
   }
 
