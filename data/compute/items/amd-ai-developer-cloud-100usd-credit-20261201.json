@@ -1,0 +1,60 @@
+{
+  "id": "amd-ai-developer-cloud-100usd-credit-20261201",
+  "title": "AMD Developer Cloud：官方 FAQ 写首次额度约 25 小时或 50 美元（10 天、须绑卡）；产品页仍写 100 美元/30 天",
+  "deadline": null,
+  "url": "https://www.amd.com/en/developer/resources/cloud-access.html",
+  "summary": "2026-12-01 同时核验两份官方页，条款存在冲突，本条以 cloud-access.html 的 FAQ「What is Complimentary AMD Credit?」为现行主要依据，不以产品页的 100 美元/30 天为已确认额度。FAQ：首次申请获批后，AMD 可酌情发放初始 25 小时或约 50 美元（approximately $50 US） complimentary cloud credit，仅可用于 AMD Developer Cloud 上的 Instinct MI300X；额度自存入开发者云账号起十 (10) 天过期。须通过 Developer Cloud 的 Request Credit 表申请；开户时必须提供有效信用卡，且使用该免费时长时同样必须持有有效信用卡。关机的 GPU 实例仍会计费或消耗额度，直到销毁实例才会停止。额度用尽、信用卡过期或失效时，将失去虚拟机及其数据。该免费额度不覆盖挂载卷、对象存储或备份。审批由 AMD 自行决定，获批后通常约 3 个工作日内到账。同一站点的产品页 https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html 目前仍写初始 100 美元 complimentary credit、自存入起三十 (30) 天过期，并写若已添加支付方式，额度用尽将自动从该支付方式扣费。不要把 100 美元/30 天当作当前已确认的额度。FAQ 已要求绑卡才能开户并使用免费时长，存在自动扣费与用尽丢数据风险：不要为领取而添加信用卡或开通按量付费；本条仅供查阅，不可自动代领。",
+  "claim_steps": [
+    "先阅读 cloud-access.html 的 FAQ 与产品页，确认 25 小时或约 50 美元/10 天与产品页仍写的 100 美元/30 天存在冲突，并以 FAQ 为主要依据",
+    "不要为领取而添加信用卡或开通 Pay-As-You-Go；FAQ 要求开户与使用免费时长均须有效信用卡，是否申请请本人自行决定",
+    "若仍决定申请，在 Developer Cloud 填写 Request Credit 表并等待审批（官方称通常约 3 个工作日）",
+    "若获批，仅在额度与 10 天有效期内使用 MI300X；不要只关机，必须销毁实例才会停止计费或扣额度"
+  ],
+  "claim_guide": [
+    {
+      "step": "先读 FAQ 现行条款",
+      "detail": "cloud-access.html 的 FAQ「What is Complimentary AMD Credit?」写明：首次申请可能获得初始 25 小时或约 50 美元额度，自存入起 10 天过期；开户与使用免费时长均须有效信用卡；关机仍计费/扣额度，须销毁实例；额度仅覆盖 MI300X，不含卷、对象存储或备份；用尽或卡失效会失去虚拟机和数据。",
+      "url": "https://www.amd.com/en/developer/resources/cloud-access.html"
+    },
+    {
+      "step": "对照产品页，不要把 100 美元/30 天当已确认额度",
+      "detail": "专用产品页目前仍写初始 100 美元、30 天过期，以及添加支付方式后额度用尽将自动扣费。两页冲突，本条不以产品页数字为准。",
+      "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html"
+    },
+    {
+      "step": "决定是否申请（须绑卡，不代领）",
+      "detail": "不要为领取而添加信用卡或开通按量付费。若仍要申请，在 Developer Cloud 使用 Request Credit 表。审批由 AMD 酌情决定，获批后通常约 3 个工作日到账。",
+      "note": "FAQ 要求有效信用卡才能开户并使用免费时长，存在自动扣费与用尽丢数据风险。本条仅供查阅，不自动代领。"
+    },
+    {
+      "step": "若获批，按 FAQ 安全使用",
+      "detail": "仅将额度用于 MI300X，注意 10 天过期。不要只关机，必须销毁实例。用尽、过期或信用卡失效会导致虚拟机和数据不可用。"
+    }
+  ],
+  "platform": "AMD",
+  "product": "AMD Developer Cloud complimentary credit",
+  "type": "开发者计划额度",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "2026-12-01 核验：主要依据 https://www.amd.com/en/developer/resources/cloud-access.html FAQ「What is Complimentary AMD Credit?」（约 25 小时或 50 美元、10 天、须绑卡）；同日产品页 https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html 仍写 100 美元/30 天及用尽自动扣费，两页冲突已写入摘要。",
+  "category": "compute",
+  "section": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 FAQ 要求开户与使用免费时长均须有效信用卡；关机实例仍计费/扣额度，用尽或卡失效会失去虚拟机和数据。不要为领取而添加信用卡或开通按量付费。本条仅供查阅，不自动代领。",
+    "at": "2026-12-01T23:43:52+08:00"
+  },
+  "barriers": [
+    "need_card"
+  ],
+  "providers": [
+    {
+      "name": "AMD Cloud Access FAQ（现行主要依据）",
+      "action_url": "https://www.amd.com/en/developer/resources/cloud-access.html"
+    },
+    {
+      "name": "AMD Developer Cloud 产品页（仍写 100 美元/30 天）",
+      "action_url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html"
+    }
+  ]
+}

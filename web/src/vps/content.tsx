@@ -2,7 +2,7 @@ import { Fragment, type ReactNode } from "react";
 import { ExternalLink } from "../shared/ui";
 import { asList, beijingTime, hostnameOf, linkLabel, normalize, safeUrl, textOf } from "../shared/text";
 import type { Conditions, FreeOffer, Lead, OfficialSale, StockPlan, Vendor, VpsData } from "./model";
-import { viewVps } from "./platforms";
+import { viewVps, viewVpsPlatform, type VpsPlatform } from "./platforms";
 
 type Definition = [label: string, value: string];
 
@@ -198,8 +198,13 @@ function SectionLink({ id, children }: { id: string; children: string }) {
   }}>{children}</a>;
 }
 
-export function VpsContent({ data, slug = "", onClear }: { data: VpsData; slug?: string; onClear?: () => void }) {
-  const view = viewVps(data, slug);
+export function VpsContent({ data, slug = "", platform, onClear }: {
+  data: VpsData;
+  slug?: string;
+  platform?: VpsPlatform;
+  onClear?: () => void;
+}) {
+  const view = platform ? viewVpsPlatform(data, platform) : viewVps(data, slug);
   const sample = String(data.sample).toLowerCase() === "true";
   const { filtering, free, vendors, notes, official, leads, dateNote } = view;
   const showFree = !filtering || free.length > 0;

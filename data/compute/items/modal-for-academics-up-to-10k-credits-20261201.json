@@ -1,0 +1,41 @@
+{
+  "id": "modal-for-academics-up-to-10k-credits-20261201",
+  "title": "Modal for Academics：研究生、实验室和研究者可申请最高 1 万美元算力 credits",
+  "deadline": null,
+  "url": "https://modal.com/pricing",
+  "summary": "官方定价页写明：研究生、实验室和研究者可以获得最高 1 万美元的免费 compute credits。academics 页强调可在无需单独申配额的情况下使用 B200、H100 等 GPU，按实际使用付费，并提供研究支持。与 Modal for Builders（个人 AI 项目）和 Modal for Startups（初创公司）不同。具体批准金额以申请结果为准，不一定是 1 万美元整额。Starter 工作区本身已含每月 30 美元算力（已另条收录）。学术 credits 的支付方式要求未在 academics 页写死，但同一平台的 Startups FAQ 会要求支付方式以免任务中断，申请时应避免绑卡，或绑卡前设置花费上限。扣费风险：credits 用尽后若已绑卡并继续跑任务会按秒计费；Model APIs 的 token 费用不在普通 compute credits 内。本轮不代为申请。无公开日历截止。",
+  "claim_steps": [
+    "用学术身份打开 modal.com/academics 与定价页确认仍写最高 1 万美元",
+    "按官网申请学术 credits，说明研究用途",
+    "获批后在 Billing 核对金额与到期，不要为申请而绑卡",
+    "用尽前停止任务；不要把额度拿去跑 Model APIs token"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方表述",
+      "detail": "定价页写明 academics 最高 1 万美元 compute credits。",
+      "url": "https://modal.com/pricing"
+    },
+    {
+      "step": "打开学术计划页",
+      "detail": "了解申请与 GPU 使用说明。",
+      "url": "https://modal.com/academics"
+    },
+    {
+      "step": "提交申请",
+      "detail": "按页面或引导申请，等待批准。"
+    },
+    {
+      "step": "控制花费",
+      "detail": "获批后查看额度。尽量不绑卡；若已绑卡须设 budget。"
+    }
+  ],
+  "platform": "Modal",
+  "product": "Modal for Academics",
+  "type": "学术计划额度",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "Modal 官方定价页 Programs and purchasing options（明确写 up to $10k）及 academics 页 modal.com/academics（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

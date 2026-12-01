@@ -392,6 +392,11 @@ a.kind { color: var(--muted); text-decoration: none; }
   margin: 0.75rem auto 0;
 }
 
+.jump-kind.timeline-more:disabled {
+  opacity: 0.72;
+  cursor: progress;
+}
+
 .offer-title {
   margin: 0;
   font-family: var(--serif);

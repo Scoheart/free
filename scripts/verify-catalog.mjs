@@ -8,6 +8,8 @@ import { pathToFileURL } from "node:url";
 import { assembleVps, repoRoot, TOPICS, writeTopic } from "./data-index.mjs";
 
 const LIST_BUDGET = 1_000_000;
+const FIRST_LOAD_BUDGET = 50_000;
+const PAGE_SIZE = 30;
 
 function fail(message) {
   throw new Error(message);
@@ -77,6 +79,69 @@ export function verifyTopic(directory, topic) {
   return { listBytes, active: list.length, archived: expired.length, details: files.size };
 }
 
+function verifyShards(directory, topic, list) {
+  const dirFile = join(directory, "directory.json");
+  const searchFile = join(directory, "search.json");
+  if (!existsSync(dirFile)) fail("Missing " + dirFile);
+  if (!existsSync(searchFile)) fail("Missing " + searchFile);
+  const directoryBytes = statSync(dirFile).size;
+  if (directoryBytes >= FIRST_LOAD_BUDGET) {
+    fail(topic + " directory.json is " + directoryBytes + " bytes; first load must stay under 50KB");
+  }
+  const dir = JSON.parse(readFileSync(dirFile, "utf8"));
+  if (!dir || !Array.isArray(dir.platforms) || dir.count !== list.length) {
+    fail(topic + " directory does not match list.json");
+  }
+  const counted = dir.platforms.reduce((sum, platform) => sum + platform.count, 0);
+  if (counted !== list.length || dir.pages !== Math.ceil(list.length / PAGE_SIZE)) {
+    fail(topic + " directory pages or platform counts do not match the list");
+  }
+
+  const seen = [];
+  let firstPageBytes = 0;
+  for (let index = 0; index < dir.pages; index += 1) {
+    const file = join(directory, "pages", String(index) + ".json");
+    if (!existsSync(file)) fail("Missing " + file);
+    if (index === 0) firstPageBytes = statSync(file).size;
+    const page = JSON.parse(readFileSync(file, "utf8"));
+    if (!Array.isArray(page) || page.length > PAGE_SIZE) fail(topic + " page " + index + " is the wrong size");
+    if (index < dir.pages - 1 && page.length !== PAGE_SIZE) fail(topic + " page " + index + " is short");
+    for (const row of page) {
+      if (!row || typeof row.id !== "string") fail(topic + " page row is missing an id");
+      seen.push(row.id);
+    }
+  }
+  const listIds = new Set(list.map((row) => row.id));
+  if (seen.length !== list.length || new Set(seen).size !== list.length || seen.some((id) => !listIds.has(id))) {
+    fail(topic + " pages do not cover list.json");
+  }
+
+  const platformIds = [];
+  for (const platform of dir.platforms) {
+    if (!platform.slug || platform.slug.includes("/") || platform.slug.includes("..")) {
+      fail(topic + " platform slug is unsafe: " + platform.slug);
+    }
+    const file = join(directory, "platforms", platform.slug + ".json");
+    if (!existsSync(file)) fail("Missing " + file);
+    const rows = JSON.parse(readFileSync(file, "utf8"));
+    if (!Array.isArray(rows) || rows.length !== platform.count) {
+      fail(topic + " platform " + platform.slug + " does not match its directory count");
+    }
+    for (const row of rows) platformIds.push(row.id);
+  }
+  if (platformIds.length !== list.length || platformIds.some((id) => !listIds.has(id)) || new Set(platformIds).size !== list.length) {
+    fail(topic + " platform files do not partition the list");
+  }
+
+  const search = JSON.parse(readFileSync(searchFile, "utf8"));
+  if (!Array.isArray(search) || search.length !== list.length) fail(topic + " search index does not cover the list");
+  const ranks = search.map((hit) => hit.rank).sort((left, right) => left - right);
+  for (let index = 0; index < ranks.length; index += 1) {
+    if (ranks[index] !== index || !listIds.has(search[index].id)) fail(topic + " search index is not a full ranking");
+  }
+  return { directoryBytes, firstPageBytes, searchBytes: statSync(searchFile).size };
+}
+
 export function verifyVps(directory) {
   const listFile = join(directory, "list.json");
   if (!existsSync(listFile)) fail("Missing " + listFile);
@@ -93,10 +158,55 @@ export function verifyVps(directory) {
   return { free: list.free_vps.length, stock: list.stock.providers.length, official: list.black_friday.official.length };
 }
 
+function verifyVpsShards(directory) {
+  const dirFile = join(directory, "directory.json");
+  if (!existsSync(dirFile)) fail("Missing " + dirFile);
+  const directoryBytes = statSync(dirFile).size;
+  if (directoryBytes >= FIRST_LOAD_BUDGET) {
+    fail("VPS directory.json is " + directoryBytes + " bytes; first load must stay under 50KB");
+  }
+  const dir = JSON.parse(readFileSync(dirFile, "utf8"));
+  const list = JSON.parse(readFileSync(join(directory, "list.json"), "utf8"));
+  const free = JSON.parse(readFileSync(join(directory, "sections", "free.json"), "utf8"));
+  const stock = JSON.parse(readFileSync(join(directory, "sections", "stock.json"), "utf8"));
+  const sale = JSON.parse(readFileSync(join(directory, "sections", "bf.json"), "utf8"));
+  const assembled = {
+    schema_version: list.schema_version,
+    sample: list.sample,
+    updated_at_beijing: list.updated_at_beijing,
+    scanned_at_beijing: list.scanned_at_beijing,
+    free_vps: free,
+    stock,
+    black_friday: sale,
+  };
+  if (JSON.stringify(assembled) !== JSON.stringify(list)) fail("VPS section files do not rebuild list.json");
+  if (!Array.isArray(dir.platforms)) fail("VPS directory is missing platforms");
+  if (dir.sections?.free !== list.free_vps.length || dir.sections?.stock !== list.stock.providers.length) {
+    fail("VPS directory section counts do not match list.json");
+  }
+  for (const platform of dir.platforms) {
+    if (!platform.slug || platform.slug.includes("/") || platform.slug.includes("..")) {
+      fail("Unsafe VPS platform slug " + platform.slug);
+    }
+    const file = join(directory, "platforms", platform.slug + ".json");
+    if (!existsSync(file)) fail("Missing " + file);
+    const shard = JSON.parse(readFileSync(file, "utf8"));
+    if (!shard || !Array.isArray(shard.free_vps) || !shard.stock || !shard.black_friday) {
+      fail("VPS platform " + platform.slug + " is incomplete");
+    }
+  }
+  return { directoryBytes };
+}
+
 export function verifyData(root) {
   const reports = {};
-  for (const topic of TOPICS) reports[topic] = verifyTopic(join(root, "data", topic), topic);
-  reports.vps = verifyVps(join(root, "data", "vps"));
+  for (const topic of TOPICS) {
+    const directory = join(root, "data", topic);
+    const list = JSON.parse(readFileSync(join(directory, "list.json"), "utf8"));
+    reports[topic] = { ...verifyTopic(directory, topic), ...verifyShards(directory, topic, list) };
+  }
+  const vpsDir = join(root, "data", "vps");
+  reports.vps = { ...verifyVps(vpsDir), ...verifyVpsShards(vpsDir) };
   return reports;
 }
 
@@ -143,9 +253,13 @@ if (invoked) {
   for (const topic of TOPICS) {
     const report = reports[topic];
     console.log(
-      topic + " ok list " + report.listBytes + " bytes, active " + report.active +
+      topic + " ok list " + report.listBytes + " bytes, directory " + report.directoryBytes +
+      " bytes, first page " + report.firstPageBytes + " bytes, active " + report.active +
       ", archived " + report.archived + ", details " + report.details,
     );
   }
-  console.log("vps ok free " + reports.vps.free + ", stock " + reports.vps.stock + ", official " + reports.vps.official);
+  console.log(
+    "vps ok free " + reports.vps.free + ", stock " + reports.vps.stock +
+    ", official " + reports.vps.official + ", directory " + reports.vps.directoryBytes + " bytes",
+  );
 }

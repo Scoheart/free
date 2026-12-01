@@ -1,0 +1,40 @@
+{
+  "id": "github-pack-camber-student-compute-20261201",
+  "title": "GitHub Student Pack · Camber Student：在读期间免费档，每月 40 计算小时 + 50GB 存储（官方未写 GPU）",
+  "deadline": null,
+  "url": "https://education.github.com/pack",
+  "summary": "官方 Pack 页：Camber 是面向数据和科学工作的编码 Agent，可连接 Postgres、Trino 或 S3，在云端写、调试和运行分析，也可用 Cursor/Claude Code 的 MCP 或浏览器驱动；关闭笔记本后长任务仍可在云上继续。Offer：只要还在就读即可使用 Free Camber Student plan，包含每月 40 compute hours、50 GB 存储和 50 条 agent messages。本轮官方 Pack 文案只写 compute hours，没有写明 GPU 或具体加速器，因此按云端托管计算/沙箱收录，不能写成免费 GPU。门槛：须先通过 GitHub Student Developer Pack 学生认证（年满 13 岁、在学位或文凭项目就读并提供在读证明等，以 GitHub Education 条款为准）。扣费风险：官方该条未写超出后自动扣信用卡；仍不要在 Camber 里开通付费或添加支付方式。无 Pack 本身的单一截止日，以学生身份有效期为准。",
+  "claim_steps": [
+    "先申请并获得 GitHub Student Developer Pack 认证",
+    "在 Pack 页打开 Camber Student 优惠并按指引开通",
+    "在控制台确认每月 40 compute hours 等到账",
+    "不要升级付费或添加支付方式"
+  ],
+  "claim_guide": [
+    {
+      "step": "申请学生包",
+      "detail": "按 GitHub Education 要求提交在读证明。",
+      "url": "https://education.github.com/pack"
+    },
+    {
+      "step": "领取 Camber Student",
+      "detail": "在 Pack 优惠列表打开 Camber，按官方 Offer 开通学生档。"
+    },
+    {
+      "step": "确认额度",
+      "detail": "核对每月 40 compute hours、50GB 和 50 条 agent messages。"
+    },
+    {
+      "step": "注意范围",
+      "detail": "官方未承诺 GPU。不要开通付费计划。"
+    }
+  ],
+  "platform": "Camber（经 GitHub Student Developer Pack）",
+  "product": "Camber Student plan",
+  "type": "学生计划",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "GitHub Education 官方 Student Developer Pack 页 education.github.com/pack（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

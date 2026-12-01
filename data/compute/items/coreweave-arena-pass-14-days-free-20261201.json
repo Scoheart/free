@@ -1,0 +1,56 @@
+{
+  "model": null,
+  "deadline": null,
+  "expired": false,
+  "collected_at": "2026-12-01T23:40:27+08:00",
+  "providers": [
+    {
+      "name": "CoreWeave ARENA",
+      "action_url": "https://www.coreweave.com/coreweave-arena"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_review"
+  ],
+  "category": "compute",
+  "section": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须申请审核，非自助开通；14 天后条款未完全展开。本环境不代为申请，不要绑卡。",
+    "at": "2026-12-01T23:40:27+08:00"
+  },
+  "id": "coreweave-arena-pass-14-days-free-20261201",
+  "title": "CoreWeave ARENA Pass：合格团队可申请 14 天免费托管评估（含新一代 GPU，非自助开通）",
+  "platform": "CoreWeave",
+  "product": "CoreWeave ARENA Pass",
+  "type": "免费试用",
+  "url": "https://www.coreweave.com/coreweave-arena",
+  "source": "CoreWeave 官方 ARENA 页（2026-12-01 抓取）",
+  "summary": "官方 ARENA 页（2026-12-01 抓取）写明 ARENA Pass 含 14 days free、Full access for 14 days，用于在 CoreWeave 基础设施与 Forge 上评估申请方自己的工作负载（训练、智能体、强化学习等），并提供对最新一代 GPU 的优先访问。页面同时写 Expanded inference credits（相对标准试用更多推理额度）——推理额度不是本条的收录对象，但同一 Pass 明确包含基础设施与 GPU 访问。官方强调仅能通过申请获得，不是自助试用。页内结构化数据将 ARENA Pass 标为 14 days of access for qualified teams, by application only，价格 0 USD。未公布固定 GPU 小时数。获批后由 CoreWeave 专家界定评估范围再开始。合格团队后续可能看到 90 天 Forge Enterprise trial，该延期条款与是否计费在本轮抓取的可见正文里没有完整展开，不要把 90 天视为已核实的免费算力，也不要为此绑定支付方式。14 天结束后如何计费未在可见正文写清，到期即应停止。不要自动申请。",
+  "claim_steps": [
+    "阅读官方 ARENA 页，确认 14 天免费、须申请审核、不是自助开通",
+    "仅在接受“小时数未公布、结束后条款未完全展开”的前提下，按页面申请 ARENA Pass",
+    "若获批，在专家界定的 14 天窗口内评估自有工作负载",
+    "14 天到期即停止；不要把未写清条款的 90 天 Forge trial 当成已核实免费额度，不要加卡"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方 ARENA 说明",
+      "detail": "确认 14 days free、申请制、含最新 GPU 基础设施访问。小时数未公布。",
+      "url": "https://www.coreweave.com/coreweave-arena"
+    },
+    {
+      "step": "提交 ARENA Pass 申请",
+      "detail": "按页面申请并等待资格审核与专家匹配。不是自助试用，不保证获批。"
+    },
+    {
+      "step": "按 14 天窗口使用并停止",
+      "detail": "到期停止。90 天 Forge Enterprise trial 的计费边界本轮未写清，不要为此绑卡或自动延续。"
+    }
+  ]
+}

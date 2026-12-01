@@ -1,0 +1,36 @@
+{
+  "id": "nairr-pilot-researcher-allocation-20261201",
+  "title": "NAIRR Pilot：美国研究者可申请国家级 AI 研究算力（含 GPU 等），按项目审核发放",
+  "deadline": null,
+  "url": "https://nairrpilot.org/getting-started",
+  "summary": "美国国家 AI 研究资源试点（NAIRR Pilot）由 NSF 等联邦机构推动，向研究者、学生、教育者和开发者提供可申请的科学计算资源（官方称包括高性能计算系统、专用硬件、数据集和软件）。官方 Getting Started 提供 For Researchers 申请通道，需按页面提交资源请求；具体 GPU 型号与小时数因资源目录和提案而异，本轮不以第三方转述写成固定额度。另有面向课堂的 For Educators 和为期三个月的 Start-Up Projects（另条）。需符合计划资格（通常为美国合格机构的研究/教育用途），人工审核。这是申请制托管算力，不是注册即得的消费级免费云。扣费风险：按官方作为研究分配使用，不以商业付费云的自动扣款为默认路径；仍应只通过官方门户申请，不要把工作负载转到需绑卡的付费云账户。无单一全球截止日，以各轮次说明为准。",
+  "claim_steps": [
+    "阅读 nairrpilot.org/getting-started 并浏览资源目录",
+    "若符合资格，走 For Researchers 通道提交项目说明和资源需求",
+    "等待审核与发放邮件，再按知识库完成接入",
+    "不要把分配转到个人付费云账号随意扩容"
+  ],
+  "claim_guide": [
+    {
+      "step": "了解计划与资源目录",
+      "detail": "先看 Getting Started 和可申请资源目录。",
+      "url": "https://nairrpilot.org/getting-started"
+    },
+    {
+      "step": "按研究者通道申请",
+      "detail": "从 For Researchers 入口提交请求，按说明准备项目描述。"
+    },
+    {
+      "step": "获批后按指南接入",
+      "detail": "使用官方知识库和培训材料，不要改走需绑卡的商业云。"
+    }
+  ],
+  "platform": "NAIRR Pilot（NSF 等）",
+  "product": "NAIRR Pilot For Researchers",
+  "type": "研究计划",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "NAIRR Pilot 官方 Getting Started 页 nairrpilot.org/getting-started（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

@@ -100,7 +100,8 @@ try {
   for (const topic of ["provider", "agent", "compute"]) {
     const report = reports[topic];
     console.log(
-      topic + " list " + report.listBytes + " 字节，进行中 " + report.active +
+      topic + " list " + report.listBytes + " 字节，目录 " + report.directoryBytes +
+      " 字节，首页 " + report.firstPageBytes + " 字节，进行中 " + report.active +
       "，归档 " + report.archived + "，详情 " + report.details,
     );
   }

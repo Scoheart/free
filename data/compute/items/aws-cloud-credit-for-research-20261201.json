@@ -1,0 +1,36 @@
+{
+  "id": "aws-cloud-credit-for-research-20261201",
+  "title": "AWS Cloud Credit for Research：学生最多 5,000 美元宣传额度，教职与科研人员无上限（需机构邮箱与 AWS 账户）",
+  "deadline": null,
+  "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
+  "summary": "官方项目页与 FAQ（2026-12-01 抓取）：支持有限期限项目，类型限于概念验证/基准测试、可复用共享工具或面向社区的研讨培训；不支持行政运维、已开展的持续性研究或实验室日常经费。资格为认证研究机构的全职教职、全职科研人员，或在读研究生/博士后/博士生。学生奖励上限 5,000.00 美元；教职与科研人员官方写明无上限，实际发放随提案与用量需求变化。须使用机构邮箱（.edu、.org 或同等），非机构域名申请不被接受。申请前须已有 AWS 账户。额度形式为 AWS Promotional Credit，可用于适用服务；由该额度支付的 Amazon EC2 仅限按需与竞价实例。滚动评审，典型周期 90–120 天，无法加急。大中华区申请目前无法处理。主页对额度有效期的英文表述不完整（“good for the entirety of the one or until the credit has been fully utilized”），本条不臆造固定年数，请以获批邮件和 AWS Promotional Credit 条款为准。开户与宣传额度使用常涉及支付方式与用尽后扣费风险，不要自动申请。",
+  "claim_steps": [
+    "用机构邮箱确认资格，并阅读官方项目页与 FAQ（大中华区目前无法申请）",
+    "如仍要申请，先自行准备符合条款的 AWS 账户，不要在未搞清扣费边界时绑卡或关预算",
+    "按官方入口提交有限期限项目提案，等待 90–120 天评审",
+    "若获批，仅在宣传额度与条款允许的服务内使用；用尽或到期即停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方项目说明与 FAQ",
+      "detail": "核对三类支持项目、学生 5,000 美元上限、机构邮箱、大中华区暂不开放，以及宣传额度条款。",
+      "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/"
+    },
+    {
+      "step": "准备账户并提交申请",
+      "detail": "官方要求申请前已有 AWS 账户。存在绑卡与用尽后扣费风险，不要自动申请。FAQ：https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/"
+    },
+    {
+      "step": "获批后按条款使用",
+      "detail": "EC2 仅限按需与竞价。有效期以获批邮件和 Promotional Credit 条款为准，不要臆造。"
+    }
+  ],
+  "platform": "AWS",
+  "product": "AWS Cloud Credit for Research",
+  "type": "研究计划",
+  "collected_at": "2026-12-01T23:20:35+08:00",
+  "expired": false,
+  "source": "AWS Cloud Credit for Research 官方页与 FAQ（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

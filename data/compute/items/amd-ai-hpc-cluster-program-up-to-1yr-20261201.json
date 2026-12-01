@@ -1,0 +1,56 @@
+{
+  "model": null,
+  "deadline": null,
+  "expired": false,
+  "collected_at": "2026-12-01T23:40:27+08:00",
+  "providers": [
+    {
+      "name": "AMD AI & HPC Cloud Access",
+      "action_url": "https://www.amd.com/en/developer/resources/cloud-access.html"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_review"
+  ],
+  "category": "compute",
+  "section": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须学术/非营利资格与季度评审，本环境不代为申请。",
+    "at": "2026-12-01T23:40:27+08:00"
+  },
+  "id": "amd-ai-hpc-cluster-program-up-to-1yr-20261201",
+  "title": "AMD AI & HPC Cluster：学术/非营利机构可申请最长一年免费云端 GPU/CPU（须季度评审）",
+  "platform": "AMD",
+  "product": "AMD AI & HPC Cluster",
+  "type": "研究计划",
+  "url": "https://www.amd.com/en/developer/resources/cloud-access.html",
+  "source": "AMD 官方 AI & HPC Cloud Access 页（2026-12-01 抓取）",
+  "summary": "官方 Cloud Access 对照表与 FAQ（2026-12-01 抓取）：AI & HPC Cluster 面向学术机构与非营利科研组织，用于 AI 或 HPC 研究/教学工作负载；成本一栏为 Free (with approval)；时长最长 1 年（按提案，默认为一年除非另有约定）。硬件列有 AMD Instinct MI325、MI300X、MI250、MI210 以及 EPYC 9005/9004/7003。申请须同意 Cluster Terms of Use，隶属非营利科研或学术机构，并提交需要高性能计算、写明使用时长的明确项目。AMD 内部跨部门团队每季度末评审，再由 Advanced Research 领导层遴选；须通报相关发表并完成年度调查。具体 GPU 小时数未在官方页公布，本条不编造。获批后通过 AMD 大学计划门户查看状态。这是须审核的科研云端资源，不是开放注册的消费级 GPU 云，也不等同已写入账本的 AMD Developer Cloud 新用户额度。不要自动申请。",
+  "claim_steps": [
+    "确认本人属于非营利科研或学术机构，并阅读官方 Cluster 资格与季度评审说明",
+    "按官方入口提交写明资源需求与使用时长的项目提案，并同意 Cluster Terms of Use",
+    "在大学计划门户查看季度评审结果；若获批，按通知接入，默认最长一年",
+    "到期停止；不要把未公布小时数理解成无限算力"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方对照表与 Cluster FAQ",
+      "detail": "确认 Free (with approval)、最长 1 年、学术/非营利资格，以及季度评审流程。小时数官方未公布。",
+      "url": "https://www.amd.com/en/developer/resources/cloud-access.html"
+    },
+    {
+      "step": "提交提案",
+      "detail": "按页面申请并同意使用条款。状态可在 AMD University Program 会员门户的 History and Status 查看，也可联系 aup@amd.com。"
+    },
+    {
+      "step": "获批后按通知使用",
+      "detail": "默认一年除非另有约定。须通报发表并完成年度调查。到期停止。"
+    }
+  ]
+}

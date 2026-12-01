@@ -61,7 +61,7 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 
 ## 数据源
 
-详情文件是源数据。扫描按栏目写入 `data/<topic>/items/<id>.json`，不要再写一份总的 `items.json`。构建根据这些详情生成 `list.json` 和 `expired.json`，页面第一次只请求对应栏目的列表。
+详情文件是源数据。扫描按栏目写入 `data/<topic>/items/<id>.json`，不要再写一份总的 `items.json`。构建根据这些详情生成索引。页面第一次只请求栏目的 `directory.json`（平台名、slug、条数、领取状态），不下载整份 `list.json`。
 
 | 路径 | 内容 |
 | --- | --- |
@@ -69,12 +69,19 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 | `data/agent/items/<id>.json` | Agent 条目全文。新的 Agent 扫描写到这里 |
 | `data/compute/items/<id>.json` | 算力条目全文。`category` 用 `compute` |
 | `data/vps/items/<id>.json` | 一条免费方案、一家补货厂商、一条黑五官方或线索 |
-| `data/<topic>/list.json` | 进行中的短索引。不含 `claim_guide` / `claim_steps` |
+| `data/<topic>/list.json` | 进行中的短索引，给校验和工具用。不含 `claim_guide` / `claim_steps`。浏览器首屏不请求它 |
+| `data/<topic>/directory.json` | 首屏目录：平台名、slug、条数、领取状态 |
+| `data/<topic>/pages/<n>.json` | 「全部活动」的一页，30 条。点「加载更多活动」再请求下一页 |
+| `data/<topic>/platforms/<slug>.json` | 一个平台的进行中条目。点平台标签时才请求 |
+| `data/<topic>/search.json` | 紧凑搜索索引。焦点进搜索框或开始输入时才请求 |
 | `data/<topic>/expired.json` | 已过期或已被取代的短索引。模型、Agent、算力有这份；页面默认不请求 |
 | `data/vps/meta.json` | VPS 的更新时间、分组顺序和栏目说明。`list.json` 由它和详情拼出来 |
-| `data/vps/list.json` | 页面实际加载的免费方案、补货和黑五对象 |
+| `data/vps/list.json` | 由详情拼出的完整对象，给校验用。浏览器首屏不请求它 |
+| `data/vps/directory.json` | VPS 首屏：平台名、slug、条数，以及更新时间 |
+| `data/vps/sections/` | `free.json`、`stock.json`、`bf.json`。看全部平台时按栏目加载 |
+| `data/vps/platforms/<slug>.json` | 一个厂商在免费方案、补货和黑五里的记录 |
 
-`/provider/` 请求 `data/provider/list.json`，打开「查看领取步骤」再请求 `data/provider/items/<id>.json`。Agent 和算力同样。`/vps/` 请求 `data/vps/list.json`。旧的 `catalog/`、`items.json`、`provider/index.json`、`agent/index.json`、`vps.json` 和 `vps-data.js` 不再作为数据源，构建也不会把栏目索引里多出来的条目并进列表。
+`/provider/` 先请求 `data/provider/directory.json`。默认时间线再请求 `pages/0.json`，打开「查看领取步骤」才请求 `data/provider/items/<id>.json`。Agent 和算力同样。`/vps/` 先请求 `data/vps/directory.json`，再按当前 hash 请求栏目或厂商文件。数据地址带构建版本号，同一次发布里可以缓存，下次发布会换地址。旧的 `catalog/`、`items.json`、`provider/index.json`、`agent/index.json`、`vps.json` 和 `vps-data.js` 不再作为数据源，构建也不会把栏目索引里多出来的条目并进列表。
 
 ## VPS 数据
 

@@ -1,1 +1,1 @@
-export function indexData(root?: string, now?: number): void;
+export function indexData(root?: string, now?: number): { version: string };

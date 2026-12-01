@@ -1,0 +1,40 @@
+{
+  "id": "aws-activate-credits-founders-portfolio-20261201",
+  "title": "AWS Activate：自筹创始人最高 5,000 美元、Portfolio 最高 20 万美元促销积分（须已是 Paid Tier 账号）",
+  "deadline": null,
+  "url": "https://aws.amazon.com/startups/credits/",
+  "summary": "官方：符合条件的初创公司可申请 AWS Activate Credits，并写明最高 20 万美元，AI 创业公司还有额外邀请制额度。Founders（自筹/bootstrapped）直接申请，先从 1,000 美元起，部分参与者可再到最高 5,000 美元。Portfolio（Pre-Series B）需 Activate Provider（加速器、天使或 VC）的 Org ID，最高 20 万美元。AI Startups 为邀请制，在 Portfolio 之后，官方写 200,000+ 美元，视工作负载而定。资格：Pre-series B、近 10 年内成立、AWS 账号须处于 Paid Tier Plan，且是首次领取或申请比以往更多的积分。审核约 5–10 个工作日。积分须遵守 AWS Promotional Credit 条款。扣费风险高：申请前提就是付费档账号，不是 AWS 免费计划；积分用尽或未覆盖的服务会按正式账单扣款。不要为这张积分而把免费计划升级成无预算上限的付费账户。本轮不代为申请。",
+  "claim_steps": [
+    "确认公司阶段符合 Pre-series B 等条件，并理解必须使用 Paid Tier 账号",
+    "用工作邮箱创建 AWS Builder ID，选择 Founders 或持 Org ID 的 Portfolio",
+    "关联 AWS 账号提交申请，等待 5–10 个工作日",
+    "获批后设置预算和告警，积分用尽即停资源，避免账单扣款"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方层级与资格",
+      "detail": "重点看 Paid Tier 要求和各档金额。",
+      "url": "https://aws.amazon.com/startups/credits/"
+    },
+    {
+      "step": "准备 Builder ID",
+      "detail": "用公司邮箱创建或登录 AWS Builder ID 并填写资料。"
+    },
+    {
+      "step": "提交对应档位",
+      "detail": "自筹走 Founders；有 Provider Org ID 走 Portfolio。"
+    },
+    {
+      "step": "获批后控费",
+      "detail": "促销积分不是无限免单。设置 AWS Budget，用尽即停。"
+    }
+  ],
+  "platform": "AWS",
+  "product": "AWS Activate Credits",
+  "type": "创业计划额度",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "AWS 官方 Activate Credits 页 aws.amazon.com/startups/credits/（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

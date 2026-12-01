@@ -1,0 +1,36 @@
+{
+  "id": "runpod-startup-program-starter-venture-credits-20261201",
+  "title": "RunPod Startup Program：Starter 1,000 美元 / Venture 5,000 美元云额度（一年有效，需申请）",
+  "deadline": null,
+  "url": "https://www.runpod.io/startup-program",
+  "summary": "官方 Startup Program 页（2026-12-01 抓取）：免费档仅 Starter 与 Venture。Starter 1,000 美元，面向融资额低于 100 万美元的初创公司；Venture 5,000 美元，面向获官方列出的核实 VC（含 a16z、Neo、South Park Commons）支持且融资额低于 500 万美元的公司。额度自发放之日起 1 年内有效，可用于 Pods、Serverless、Clusters 和 Storage。每家公司仅限一项免费优惠；现有付费客户不符合免费 Starter/Venture。同页 Growth Track 需付费承诺，本条不收录、请勿当作免费额度。官方页未写明兑换 Starter 必须绑卡；额度用尽后若绑定支付方式会转为按量计费，不要为继续使用而加卡。Starter 兑换码由邮件发放，审核为选择性批准。不要自动申请。以官方当页与获批邮件为准。",
+  "claim_steps": [
+    "打开 RunPod 官方 Startup Program 页，对照 Starter 或 Venture 的融资与投资方条件",
+    "仅在符合免费档时按页面提交申请，不要选择需付费承诺的 Growth Track",
+    "若获批，按邮件中的兑换码在账户中核销；不要绑定支付方式",
+    "在一年有效期内用完或停止使用，用尽后不要加卡转按量"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对免费档条件",
+      "detail": "Starter 面向融资低于 100 万美元；Venture 需核实 VC 且融资低于 500 万美元。现有客户与每公司已用过一项免费优惠者不符合。",
+      "url": "https://www.runpod.io/startup-program"
+    },
+    {
+      "step": "提交申请",
+      "detail": "按官方页表格申请。不要申请 Growth Track。审核为选择性批准，Starter 兑换码走邮件。"
+    },
+    {
+      "step": "核销与停用",
+      "detail": "获批后按邮件说明核销，一年内使用。不要添加支付方式；额度到期或用尽即停止。"
+    }
+  ],
+  "platform": "RunPod",
+  "product": "RunPod Startup Program（Starter / Venture）",
+  "type": "创业计划额度",
+  "collected_at": "2026-12-01T23:20:35+08:00",
+  "expired": false,
+  "source": "RunPod 官方 Startup Program 页 https://www.runpod.io/startup-program（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "aliyun-pai-dsw-750-cu-free-trial-20261201",
+  "title": "阿里云 PAI-DSW 新用户免费试用：3 个月共 750 计算时（A10 约 107 小时），用尽未停机会转按量付费",
+  "deadline": null,
+  "url": "https://help.aliyun.com/zh/pai/product-overview/free-trial-guide",
+  "summary": "官方免费试用指南：面向从未创建过 DSW/DLC/EAS 实例的新用户，同一实名认证仅可领取一次；必须先领取再使用，用过产品后不能再领。DSW/EAS/DLC 额度相互独立。DSW：总计 750 计算时（CU-Hour），有效期 3 个月，每月发放 250 计算时（首末不足月合并，其余整月未用完月末作废）。同时只能跑一个试用实例，默认 3 小时低利用率可能闲置关机（不保证触发）。支持规格包括 CPU ecs.g6.xlarge（0.573 CU/小时）、1×A10 的 ecs.gn7i-c8g1.2xlarge（6.991 CU/小时，750 计算时约 107 小时，每月 250 约 35.8 小时）、1×V100 的 ecs.gn6v-c8g1.2xlarge（14.553 CU/小时，每月约 17.2 小时）。含 100GB 系统盘，扩盘部分即使停机也按量计费，须删除实例才能停掉存储费。扣费风险高：额度用尽或到期后实例不会自动停止，会转为按量付费并从账户余额扣款；不运行代码但实例在运行中也计费；在 DSW 内调用百炼或 EAS 模型另计费。不使用时必须手动停止或删除实例。本轮不代为领取。",
+  "claim_steps": [
+    "确认账号从未创建过 DSW/DLC/EAS，并已完成实名",
+    "先到阿里云试用中心领取 DSW 试用，不要先创建实例",
+    "创建 DSW 时选公共资源和免费试用规格，不要扩系统盘",
+    "用完或不用时立即停止并删除实例，避免转按量付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方风险说明",
+      "detail": "重点看用尽/到期转按量、停机仍可能收扩盘费。",
+      "url": "https://help.aliyun.com/zh/pai/product-overview/free-trial-guide"
+    },
+    {
+      "step": "先领取再使用",
+      "detail": "在试用中心领取 DSW，不要先建实例。",
+      "url": "https://free.aliyun.com/product/pai-dsw-free-trial"
+    },
+    {
+      "step": "按试用规格创建",
+      "detail": "资源类型选公共资源，打开免费试用页签，选择 gn7i（A10）或文档列出的试用规格，保持 100GB 盘。"
+    },
+    {
+      "step": "及时释放",
+      "detail": "在费用中心「我的试用」盯额度。不用就停止并删除实例。"
+    }
+  ],
+  "platform": "阿里云 PAI",
+  "product": "PAI-DSW 免费试用",
+  "type": "新用户免费试用",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "阿里云官方帮助中心 help.aliyun.com/zh/pai/product-overview/free-trial-guide（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

@@ -6,19 +6,39 @@ import { indexData } from "./scripts/data-index.mjs";
 
 const project = fileURLToPath(new URL("./", import.meta.url));
 const web = fileURLToPath(new URL("./web/", import.meta.url));
-const dataFile = /^data\/(?:provider|agent|compute|vps)\/(?:list|expired|meta)\.json$|^data\/(?:provider|agent|compute|vps)\/items\/[A-Za-z0-9][A-Za-z0-9._-]{0,180}\.json$/;
+const indexed = indexData(project);
 
-indexData(project);
+function isDataFile(path: string): boolean {
+  if (/^data\/(?:provider|agent|compute|vps)\/(?:list|expired|meta|directory|search)\.json$/.test(path)) return true;
+  if (/^data\/(?:provider|agent|compute)\/pages\/\d+\.json$/.test(path)) return true;
+  if (/^data\/vps\/sections\/(?:free|stock|bf)\.json$/.test(path)) return true;
+  if (/^data\/(?:provider|agent|compute|vps)\/platforms\/[^/]+\.json$/.test(path)) return !path.includes("..");
+  return /^data\/(?:provider|agent|compute|vps)\/items\/[A-Za-z0-9][A-Za-z0-9._-]{0,180}\.json$/.test(path);
+}
 
 export default defineConfig({
   root: web,
   base: "./",
+  define: {
+    "globalThis.__DATA_VERSION__": JSON.stringify(indexed.version),
+  },
   plugins: [react(), {
     name: "free-data-feeds",
     configureServer(server) {
       server.middlewares.use((request, _response, next) => {
-        const path = request.url?.slice(1).split("?", 1)[0];
-        if (path && dataFile.test(path)) {
+        const raw = request.url?.slice(1).split("?", 1)[0];
+        if (!raw || raw.includes("..")) {
+          next();
+          return;
+        }
+        let path = raw;
+        try {
+          path = decodeURIComponent(raw);
+        } catch {
+          next();
+          return;
+        }
+        if (isDataFile(path)) {
           request.url = posix.join("/@fs", normalizePath(resolve(project, path)));
         }
         next();

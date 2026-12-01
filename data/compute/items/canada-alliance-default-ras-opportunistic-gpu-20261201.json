@@ -1,0 +1,36 @@
+{
+  "id": "canada-alliance-default-ras-opportunistic-gpu-20261201",
+  "title": "加拿大 Digital Research Alliance：默认/RAS 账户可机会式使用 CPU 与 GPU（不保证、无固定上限）",
+  "deadline": null,
+  "url": "https://www.alliancecan.ca/en/our-services/advanced-research-computing/accessing-advanced-research-computing-resources",
+  "summary": "官方 Accessing ARC Resources 页（2026-12-01 抓取）：在获得联盟账户后，Default 即可机会式使用 CPU 与 GPU，官方写明不保证、也没有封顶。RAS（Rapid Access Service）会增加存储和基础云资源，但官方明确“CPU and GPU access is the same as Default”，即算力优先级并不高于 Default。若需要有保障的计算优先级，须走 RAC；RAC 2027 已于 2026-11-03 截止，本条不把 RAC 写成当前可申请。这是面向加拿大科研体系的托管 HPC/GPU 访问，须先按官方流程申请账户（通常为加拿大研究机构用户），不是开放注册的消费级 GPU 云。机会式队列可能排队或分不到资源。不要把作业迁到无预算的商业云扣费账户。",
+  "claim_steps": [
+    "按联盟官方说明申请账户（通常需加拿大研究机构身份）",
+    "账户开通后使用 Default 的机会式 CPU/GPU；如需额外存储或基础云可再申请 RAS",
+    "不要把本条当作当前开放的 RAC 有保障配额",
+    "仅在官方系统内使用，不要转到需绑卡的付费云"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方访问说明",
+      "detail": "Default 为机会式 CPU/GPU，不保证、无上限；RAS 的 CPU/GPU 权限与 Default 相同。RAC 2027 已截止。",
+      "url": "https://www.alliancecan.ca/en/our-services/advanced-research-computing/accessing-advanced-research-computing-resources"
+    },
+    {
+      "step": "申请联盟账户",
+      "detail": "按官方账户流程申请。面向加拿大科研用户，不是任何人开放注册。"
+    },
+    {
+      "step": "机会式使用",
+      "detail": "在获批系统上提交作业。排队或分不到资源是官方所述的机会式访问的一部分。"
+    }
+  ],
+  "platform": "Digital Research Alliance of Canada",
+  "product": "Default access / Rapid Access Service (RAS)",
+  "type": "研究计划",
+  "collected_at": "2026-12-01T23:20:35+08:00",
+  "expired": false,
+  "source": "Alliance 官方 Accessing ARC Resources 页（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}

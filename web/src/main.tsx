@@ -1,6 +1,9 @@
 import { createRoot, type Root } from "react-dom/client";
-import { loadDetail, loadItems, loadVps } from "./feeds";
-import { parseRouteHash, sectionUrl, type CatalogPage as CatalogSection, type Page } from "./routes";
+import {
+  loadDetail, loadDirectory, loadOfferPage, loadPlatformOffers, loadSearchIndex,
+  loadVpsDirectory, loadVpsPlatform, loadVpsSections,
+} from "./feeds";
+import { parseRouteHash, sectionUrl, type Page } from "./routes";
 import { PageFooter, PageHeader } from "./shared/ui";
 import "./shared/site.css";
 
@@ -30,7 +33,7 @@ function LoadingPage({ page, failed }: { page: Exclude<Page, "home">; failed?: b
   );
 }
 
-async function start(root: Root, page: Page) {
+export async function start(root: Root, page: Page) {
   const parsed = parseRouteHash(window.location.hash);
   if (page === "home") {
     root.render(<Landing />);
@@ -47,37 +50,22 @@ async function start(root: Root, page: Page) {
   root.render(<LoadingPage page={page} />);
   try {
     if (page === "vps") {
-      const [data, { VpsPage }] = await Promise.all([loadVps(), import("./vps/page")]);
-      root.render(<VpsPage data={data} />);
+      const [directory, { VpsPage }] = await Promise.all([loadVpsDirectory(), import("./vps/page")]);
+      root.render(<VpsPage directory={directory} loadSections={loadVpsSections} loadPlatform={loadVpsPlatform} />);
     } else {
       const now = Date.now();
-      async function loadGroups(section: CatalogSection) {
-        const [items, { buildGroups }] = await Promise.all([loadItems(section), import("./catalog/model")]);
-        return buildGroups(items, now);
-      }
-      const [groups, { CatalogPage }] = await Promise.all([loadGroups(page), import("./catalog/page")]);
-      const cache = new Map<CatalogSection, ReturnType<typeof loadGroups>>();
-      function loadSection(section: CatalogSection) {
-        if (section === page) return Promise.resolve(groups);
-        let pending = cache.get(section);
-        if (!pending) {
-          pending = loadGroups(section).catch((error) => {
-            cache.delete(section);
-            throw error;
-          });
-          cache.set(section, pending);
-        }
-        return pending;
-      }
-      root.render(<CatalogPage page={page} groups={groups} loadSection={loadSection} now={now}
-        loadDetail={(id) => loadDetail(page, id)} />);
+      const [directory, { CatalogPage }] = await Promise.all([loadDirectory(page), import("./catalog/page")]);
+      root.render(<CatalogPage page={page} directory={directory} now={now}
+        loadDetail={(id) => loadDetail(page, id)}
+        loadPage={loadOfferPage} loadPlatform={loadPlatformOffers}
+        loadSearch={loadSearchIndex} loadDirectory={loadDirectory} />);
     }
   } catch {
     root.render(<LoadingPage page={page} failed />);
   }
 }
 
-const node = document.getElementById("root");
+const node = typeof document === "undefined" ? null : document.getElementById("root");
 if (node) {
   const page = document.body.dataset.page;
   const known = page === "provider" || page === "agent" || page === "compute" || page === "vps";

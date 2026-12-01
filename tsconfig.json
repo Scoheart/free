@@ -12,5 +12,5 @@
     "types": ["node", "vite/client"],
     "skipLibCheck": true
   },
-  "include": ["web/src", "tests/site-render.tsx", "vite.config.ts", "scripts/annotate-catalog.ts"]
+  "include": ["web/src", "tests/site-render.tsx", "tests/lazy-load.tsx", "vite.config.ts", "scripts/annotate-catalog.ts", "scripts/build-shards.ts"]
 }

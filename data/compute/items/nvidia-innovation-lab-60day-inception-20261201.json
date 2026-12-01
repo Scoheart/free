@@ -1,0 +1,61 @@
+{
+  "model": null,
+  "deadline": null,
+  "expired": false,
+  "collected_at": "2026-12-01T23:40:27+08:00",
+  "providers": [
+    {
+      "name": "NVIDIA Innovation Lab",
+      "action_url": "https://www.nvidia.com/en-us/data-center/innovation-lab/"
+    },
+    {
+      "name": "NVIDIA Inception",
+      "action_url": "https://www.nvidia.com/en-us/startups/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_review"
+  ],
+  "category": "compute",
+  "section": "compute",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须先加入 Inception 再申请 60 天实验室，审核不保证通过。本环境不代为申请。",
+    "at": "2026-12-01T23:40:27+08:00"
+  },
+  "id": "nvidia-innovation-lab-60day-inception-20261201",
+  "title": "NVIDIA Innovation Lab：Inception 会员可申请 60 天托管 GPU 实例（须审核，小时数未公布）",
+  "platform": "NVIDIA",
+  "product": "NVIDIA Innovation Lab",
+  "type": "创业计划额度",
+  "url": "https://www.nvidia.com/en-us/data-center/innovation-lab/",
+  "source": "NVIDIA Innovation Lab 官方页与 FAQ（2026-12-01 抓取）",
+  "summary": "官方页（2026-12-01 抓取）将 Innovation Lab 定义为面向 NVIDIA Inception 生态公司的 60 天加速计划：获选参与者通过开发者自助平台获得对 NVIDIA GPU 的动手访问，由计划提供云实例（FAQ 写明不能自带算力）。须先成为 Inception 会员，再在会员门户申请该权益；会员不会自动获得，申请滚动审核，批准视供应与匹配度而定。官方 FAQ 以 “this credit” 称呼该权益，但未公布固定美元或 GPU 小时数，本条不编造额度。Inception 本身官方写明免费、无申请费/会费/股权要求；本页未写 Innovation Lab 须另付费或绑卡，也未写用尽后如何转按量——获批后以门户与发放说明为准，不要自行加卡或假设可无限用 GPU。可在上次提交至少 3 个月后对未获批申请再次提交。不要自动申请。",
+  "claim_steps": [
+    "若尚未加入，先按官方条件申请免费的 NVIDIA Inception（不把 Inception 本身当成已获 GPU）",
+    "成为会员后，在 Inception 门户完善至少一项产品资料，于 Benefits 中找到 Innovation Lab 并 Request Benefit",
+    "等待滚动审核；若获批，仅在 60 天窗口内使用计划提供的云实例",
+    "到期停止；不要假设存在未公布的固定小时数或自动续期"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读 Innovation Lab 官方说明",
+      "detail": "确认 60 天、须为 Inception 会员并另行申请、以 credit 称呼但未公布小时/金额。",
+      "url": "https://www.nvidia.com/en-us/data-center/innovation-lab/"
+    },
+    {
+      "step": "加入 Inception（如尚不是会员）",
+      "detail": "Inception 官方写明免费。资格包括已注册公司、运营满十年以内、有在运营网站与 NVIDIA 用例等；咨询/加密/CSP/经销商/上市公司不符合。",
+      "url": "https://www.nvidia.com/en-us/startups/"
+    },
+    {
+      "step": "在门户申请 Innovation Lab",
+      "detail": "按官方步骤：Profile 中添加产品 → Benefits 中选择 Innovation Lab → Request Benefit → 填写申请。获批后只在 60 天内使用计划提供的云实例。"
+    }
+  ]
+}

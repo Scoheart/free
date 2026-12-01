@@ -1,0 +1,41 @@
+{
+  "id": "google-colab-free-gpu-tpu-tier-20261201",
+  "title": "Google Colab 免费档：托管笔记本可免费用 GPU/TPU（额度不公布、不保证）",
+  "deadline": null,
+  "url": "https://research.google.com/colaboratory/faq.html",
+  "summary": "官方 FAQ：Colab 是免安装的托管 Jupyter 服务，免费提供计算资源，包括 GPU 和 TPU；“Colab is free of charge to use”。免费档访问昂贵资源如 GPU 受到严格限制；GPU/TPU 型号随时间变化，官方不公布具体卡型和小时额度，使用上限、空闲超时和虚拟机最长寿命都会波动。免费笔记本最长可运行 12 小时，取决于可用性和使用模式；空闲会超时，虚拟机会被删除。入口只需 Google 账号，官方未要求为免费档绑卡。禁止用多账号规避限制；免费档不允许 SSH/远程桌面、绕过笔记本界面的 Web UI 等，可能被随时中止。扣费风险：不要开通 Pro/Pro+/按量或让 compute unit 余额产生自动扣费；付费档用尽会回到免费政策。无公开日历截止，属长期免费政策。",
+  "claim_steps": [
+    "打开 Colab 官方 FAQ 确认仍写免费提供 GPU/TPU",
+    "用 Google 账号打开 colab.research.google.com，新建或打开笔记本",
+    "在运行时类型中选择 GPU 或 TPU（型号不保证）",
+    "不要开通付费计划，不要用多账号规避限制"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方限制",
+      "detail": "确认免费、资源不保证、12 小时上限和禁止事项。",
+      "url": "https://research.google.com/colaboratory/faq.html"
+    },
+    {
+      "step": "打开 Colab",
+      "detail": "使用已有 Google 账号进入。",
+      "url": "https://colab.research.google.com/"
+    },
+    {
+      "step": "选择加速器",
+      "detail": "Runtime > Change runtime type，选择 GPU 或 TPU。官方不保证具体型号和每日时长。"
+    },
+    {
+      "step": "注意事项",
+      "detail": "不要购买 compute units 或开通 Pro。不要用多个账号绕过限制。空闲会被回收。"
+    }
+  ],
+  "platform": "Google Colab",
+  "product": "Colab 免费档",
+  "type": "免费档",
+  "collected_at": "2026-12-01T23:11:31+08:00",
+  "expired": false,
+  "source": "Google Colab 官方 FAQ research.google.com/colaboratory/faq.html（2026-12-01 抓取）",
+  "category": "compute",
+  "section": "compute"
+}
