@@ -1,0 +1,32 @@
+{
+  "id": "cloud-ru-evolution-foundation-models",
+  "name": "Cloud.ru Evolution Foundation Models",
+  "official_url": "https://cloud.ru/products/evolution-foundation-models",
+  "api_base": "https://foundation-models.api.cloud.ru/v1/",
+  "pricing_summary": "官方是托管 Foundation Models API：产品页写模型已就绪，无需自行部署推理，通过 API，совместимый с OpenAI 调用。API 参考写明发送请求到 эндпоинт https://foundation-models.api.cloud.ru/v1/；快速入门示例 base_url 为 https://foundation-models.api.cloud.ru/v1。产品页按「Входные / Генерируемые токены, 1 млн」标价（与官方关税 PDF 含 22% НДС 列一致），示例：GigaChat3.5-432B-A28B-Reasoning 96.22 ₽ / 288.6 ₽；Kimi-K2.6 175.68 ₽ / 725.9 ₽；GLM-5.1 198.86 ₽ / 829.6 ₽；DeepSeek-V4-Pro 183 ₽ / 732 ₽。官方计费为「Платите за использованные токены… по тарифу модели」以及「ИИ-модели по подписке Выбирайте тариф для регулярной работы с моделями」。关税目录另提供 Evolution Foundation Models 按量价目，以及 Подписка 档 Start / Pro / Max（含 НДС：2 400.0 / 12 000.0 / 24 000.0 ₽/月，версия 261127）。FAQ：Режим работы моделей для каждого сервисного API-ключа ограничен — 20 запросов в секунду。产品页「Ночь больших ИИ-нагрузок С 22:00 до 07:00 МСК… по сниженным тарифам」是夜间降价促销，关税 PDF 亦列出部分模型的「ночной тариф」，不是 Free 计划。产品页「бесплатн-」原句见于俄罗斯免费电话、免费咨询与 Бесплатная техподдержка 24/7；目录中另有个别条目的 token 行标「Бесплатно」（例如 GigaChat-4-708B-A41 双侧，以及部分 embedding 输出 / ASR 输入），摘录未见免绑卡常设 Free 模型计划原句，不写成免费档，也不按模型拆条。Kimi / GLM / DeepSeek 等只作 Cloud.ru 主机价目示例，不拆已有 Moonshot、智谱、DeepSeek 伞型。Evolution ML Inference 是自管/GPU 部署选项，不写入本条，也不写入冻结的 compute 目录。本轮抓取未见官方 402/429，不编造。",
+  "official_quote": "Модели уже готовы к использованию — не нужно развертывать инференс и писать код, достаточно подключиться через API, совместимый с OpenAI. GigaChat3.5-432B-A28B-Reasoning … Входные токены, 1 млн 96.22 ₽ Генерируемые токены, 1 млн 288.6 ₽. Kimi-K2.6 … Входные токены, 1 млн 175.68 ₽ Генерируемые токены, 1 млн 725.9 ₽. GLM-5.1 … Входные токены, 1 млн 198.86 ₽ Генерируемые токены, 1 млн 829.6 ₽. DeepSeek-V4-Pro … Входные токены, 1 млн 183 ₽ Генерируемые токены, 1 млн 732 ₽. Платите за использованные токены Оплачивайте входные и генерируемые токены по тарифу модели. Подходит для пилотов и переменной нагрузки. ИИ-модели по подписке Выбирайте тариф для регулярной работы с моделями. Подходит для команд с постоянной нагрузкой. Ночь больших ИИ-нагрузок С 22:00 до 07:00 МСК запускайте ИИ-задачи на отдельных моделях по сниженным тарифам. Какие лимиты и ограничения есть при работе с Evolution Foundation Models? Режим работы моделей для каждого сервисного API-ключа ограничен — 20 запросов в секунду. Чтобы начать работу с API, пройдите аутентификацию и отправьте запрос на эндпоинт https://foundation-models.api.cloud.ru/v1/ . url = \"https://foundation-models.api.cloud.ru/v1\" client = OpenAI ( api_key = api_key , base_url = url ). Проведем бесплатную консультацию по вашему проекту… Бесплатная техподдержка 24/7… 8 800 444-24-99 (звонок из России бесплатный). Тарифы: Evolution Foundation Models; Evolution Foundation Models. Подписка — Тариф Start 2 400.0 руб./месяц с НДС*; Тариф Pro 12 000.0; Тариф Max 24 000.0 (версия 261127). БЯМ DeepSeek-V4-Pro входные токены … 183,00; генерируемые токены … 732,00. БЯМ Kimi-K2.6 входные токены … 175,68; генерируемые токены … 725,90. БЯМ GLM-5.1 входные токены … 198,86; генерируемые токены … 829,60. БЯМ DeepSeek-V4-Pro входные токены (ночной тариф) … 122,00.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T11:13:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://cloud.ru/products/evolution-foundation-models",
+      "https://cloud.ru/docs/foundation-models/ug/topics/api-ref",
+      "https://cloud.ru/docs/foundation-models/ug/topics/quickstart",
+      "https://cloud.ru/documents/tariffs/index",
+      "https://cdn.cloud.ru/docs/legal/tariffs/evolution/future-version/foundation-models.pdf",
+      "https://cdn.cloud.ru/docs/legal/tariffs/evolution/future-version/foundation-models-subscription.pdf",
+      "https://cloud.ru/products/evolution-ai-factory/catalog-foundation-models"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w81-verify-fetch/evo.html",
+      "/workspace/free-models/_research/w81-verify-fetch/api_ref.html",
+      "/workspace/free-models/_research/w81-verify-fetch/quickstart.html",
+      "/workspace/free-models/_research/w81-verify-fetch/tariffs.html",
+      "/workspace/free-models/_research/w81-verify-fetch/foundation-models.txt",
+      "/workspace/free-models/_research/w81-verify-fetch/foundation-models-subscription.txt",
+      "/workspace/free-models/_research/w81-verify-fetch/catalog.html"
+    ],
+    "research_wave": 81,
+    "authorization": "t124u"
+  }
+}

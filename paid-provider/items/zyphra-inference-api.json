@@ -1,0 +1,24 @@
+{
+  "id": "zyphra-inference-api",
+  "name": "Zyphra Inference API",
+  "official_url": "https://www.zyphra.com/open-intelligence",
+  "api_base": "https://api.zyphracloud.com/api/v1",
+  "pricing_summary": "官方 Open Intelligence 页将 Zyphra Inference 定位为 OpenAI-compatible API，可在云端调用 Zyphra 与第三方开源模型。模型页官方示例 base_url 为 https://api.zyphracloud.com/api/v1（curl https://api.zyphracloud.com/api/v1/chat/completions），需 ZYPHRA_API_KEY。公开价目「Language models Price per 1M tokens, in USD」示例：GLM-5.3-Flash (FP4) 输入 $0.11、缓存 $0.02、输出 $0.19（专题卡写 Pricing as of November 13, 2026）；GLM-5.3-Flash $0.15 / $0.03 / $0.25（as of November 4, 2026）。Audio and thought models「Price per unit, in USD」：ZONOS3-Mini 1M UTF-8 bytes $10.00；ZONOS2 1M UTF-8 bytes $20.00。同表与模型库写 ZUNA1.1「Price Free」、计价单位「Per request Free」（EEG reconstruction）；ZAYA1-8B 价目为 $0.00 / $0.00 / $0.00，模型页原文「Input price $0.00 / 1M tokens Cached input price $0.00 / 1M tokens Output price $0.00 / 1M tokens」。这两条 $0 / Price Free 只在本付费条目如实记录，不写成常设 Free，不写入 maybe_later：页上无官方免绑卡原句；「Get API key」「Sign in for API endpoints」不是免绑卡证据；ZAYA 的 $0.00 也不是明确 Free 标记。官方另提供 managed inference 与 License ZOE（Contact sales / Discuss your inference workload），不按模型拆条，GLM 等只作价目示例，不拆已发布 umbrella。未见官方 402/429，不编造。Zyphra Cloud 产能/加速器 IaaS 不写入本条，也不写入冻结的 compute 目录。",
+  "official_quote": "Zyphra Inference API Use an API key to call supported models from your application, through an OpenAI-compatible interface. Sign in for API endpoints. Language models Price per 1M tokens, in USD. GLM-5.3-Flash (FP4) ZAI $0.11 $0.02 $0.19. GLM-5.3-Flash ZAI $0.15 $0.03 $0.25. ZAYA1-8B Zyphra $0.00 $0.00 $0.00. Pricing as of November 13, 2026. Pricing as of November 4, 2026. Audio and thought models Price per unit, in USD. ZONOS3-Mini Zyphra 1M UTF-8 bytes $10.00. ZUNA1.1 Zyphra Per request Free. ZONOS2 Zyphra 1M UTF-8 bytes $20.00. Price $10.00 / 1M UTF-8 bytes. Price Free. Price $20.00 / 1M UTF-8 bytes. Price $0.00 in · $0.00 out. Input price $0.00 / 1M tokens Cached input price $0.00 / 1M tokens Output price $0.00 / 1M tokens. base_url = \"https://api.zyphracloud.com/api/v1\". model = \"zyphra/ZUNA1.1\". model = \"zyphra/ZAYA1-8B\". curl https://api.zyphracloud.com/api/v1/chat/completions. Get API key.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T12:11:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.zyphra.com/open-intelligence",
+      "https://www.zyphra.com/models/zuna1.1",
+      "https://www.zyphra.com/models/zaya1-8b"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w91-verify-fetch/zyphra-oi.html",
+      "/workspace/free-models/_research/w91-verify-fetch/zyphra-zuna.html",
+      "/workspace/free-models/_research/w91-verify-fetch/zyphra-zaya.html"
+    ],
+    "research_wave": 91,
+    "authorization": "t124u"
+  }
+}

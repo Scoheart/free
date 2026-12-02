@@ -1,0 +1,19 @@
+{
+  "id": "bhashini-apis",
+  "name": "Bhashini.ai APIs",
+  "official_url": "https://www.bhashini.ai/pricing",
+  "pricing_summary": "官方是预付积分计费的托管语音/翻译/OCR/配音 API：One prepaid credit balance for speech, translation, OCR and self-service dubbing。Choose Individual for personal use, or a commercial plan with API access。商业套餐自 Starter ₹1,000/月起（另加 GST；每月档含 1,000 credits），Creator 至 Enterprise 均标 Commercial use Included 与 API key access Included。用量从同一预付余额扣减。Starter 官方积分价：Speech recognition 0.55/min、Voice generation 0.95/1K characters、Translation 0.55/1K characters、Video dubbing / target language 33.33/min、Cloud OCR 1/page or image、REST API concurrency 1。Top up ₹100 + GST = 100 credits，须在有效付费套餐上购买；Trial-only accounts must first buy a paid plan。官方 Individual 为个人非商用应用使用，Use our apps; API keys are not included。官方一次性欢迎试用：250 free credits，No payment card required，Valid for 30 days from activation, at Individual usage rates，One grant per eligible account, shared across apps; no API key。FAQ 再次写明试用不含 API-key access，也不自动续订或转为付费订阅。该 30 天免绑卡试用仅限 Individual 应用、明确无 API key，不是开发者 Free，也不加入 maybe_later，仅在本付费条注明。摘录未给出单一公共 api_base，不编造。未见官方 402/429，不编造。",
+  "official_quote": "One prepaid credit balance for speech, translation, OCR and self-service dubbing. Choose Individual for personal use, or a commercial plan with API access. One-time welcome trial 250 free credits Eligible first-time users can activate a trial after signing in No payment card required Valid for 30 days from activation, at Individual usage rates One grant per eligible account, shared across apps; no API key. Individual ₹250 / month + GST … Use our apps; API keys are not included. The trial does not renew automatically. Buy a paid plan to continue after its credits or 30-day validity run out. Plan Starter … Monthly subscription ₹1,000 … Credits per Monthly term 1,000 … Commercial use Included … API key access Included. Speech recognition 0.55/min. Voice generation 0.95/1K characters. Translation 0.55/1K characters. Video dubbing / target language 33.33/min. Cloud OCR 1/page or image. REST API concurrency 1. Top up ₹100 + GST = 100 credits Buy in ₹100 increments with an active paid plan. Trial-only accounts must first buy a paid plan. How do Individual and Starter differ? Individual is for personal, non-commercial use through our mobile and web apps and does not permit API keys. Starter and higher plans support commercial use and API-key access for your applications. How do I activate the free trial? … You receive 250 credits for 30 days at Individual rates, without a card. The trial does not include API-key access, renew automatically or convert into a paid subscription. Which plans include API-key access? Starter, Creator, Professional, Scale and Enterprise plans include API-key access while the subscription is active. Individual plans and the welcome trial … do not include API keys.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T11:23:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.bhashini.ai/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w83-verify-fetch/bhashini.html"
+    ],
+    "research_wave": 83,
+    "authorization": "t124u"
+  }
+}

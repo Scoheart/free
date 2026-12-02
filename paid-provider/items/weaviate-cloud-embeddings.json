@@ -1,0 +1,21 @@
+{
+  "id": "weaviate-cloud-embeddings",
+  "name": "Weaviate Cloud Embeddings",
+  "official_url": "https://weaviate.io/product/embeddings",
+  "pricing_summary": "官方 Weaviate Embeddings 是 Weaviate Cloud 内的托管嵌入服务，按 token 按量计费。产品页：「Simple, pay-as-you-go pricing Pay only for the tokens you embed。」公开单价：Snowflake Arctic Embed 1.5 Text embedding $0.025 per 1M tokens；Snowflake Arctic Embed 2.0 Text embedding $0.040 per 1M tokens；ModernVBERT / ColModernVBERT Multimodal embedding $0.065 per 1M tokens。定价页模型代号一致：SNOWFLAKE ARCTIC-EMBED-M-V1.5 $0.025 / 1M tokens，SNOWFLAKE ARCTIC-EMBED-M-V2.0 $0.040 / 1M tokens，MODERNVBERT COLMODERNVBERT $0.065 / 1M tokens。本条只记该托管嵌入 API 本身，不把 Cloud 数据库套餐或 Query Agent 另开账本行。官方 Cloud「Free Forever $0 /mo No credit card required」是托管向量库集群（Always free — 1 cluster per user；100,000 objects · 1 GB memory · 10 GB disk；并写「Embeddings (2,000 req/day) + Query Agent (1,000 req/mo)」），属于集群附带额度，不是常设免绑卡托管模型 API，只在本条注明，不写成常设 Free，不写入 maybe_later。自管 Weaviate 不在本账本。抓取的产品/定价页未写出字面通用 api_base，不编造。页脚官方链接 https://weaviate.io/llms.txt 只记录、未抓取、未跟随。未见官方 402/429，不编造。",
+  "official_quote": "Weaviate Embeddings is a service in Weaviate Cloud that simplifies the creation and management of vector embeddings. Pricing Simple, pay-as-you-go pricing Pay only for the tokens you embed. Snowflake Arctic Embed 1.5 Text embedding $0.025 per 1M tokens Snowflake Arctic Embed 2.0 Text embedding $0.040 per 1M tokens ModernVBERT ColModernVBERT Multimodal embedding $0.065 per 1M tokens. Weaviate Embeddings Access embedding models hosted in Weaviate Cloud. Simple, pay-as-you-go, GPU-powered. SNOWFLAKE ARCTIC-EMBED-M-V1.5 $0.025 / 1M tokens SNOWFLAKE ARCTIC-EMBED-M-V2.0 $0.040 / 1M tokens MODERNVBERT COLMODERNVBERT $0.065 / 1M tokens. Always free Free Forever $0 /mo No credit card required A fully managed AI Database to explore Weaviate features. Easiest way to get started, always free. Always free — 1 cluster per user, upgrade to paid anytime. 100,000 objects · 1 GB memory · 10 GB disk. 1 collection, up to 3 tenants. Embeddings (2,000 req/day) + Query Agent (1,000 req/mo).",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T12:46:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://weaviate.io/product/embeddings",
+      "https://weaviate.io/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w96-verify-fetch/weaviate-embeddings.html",
+      "/workspace/free-models/_research/w96-verify-fetch/weaviate-pricing.html"
+    ],
+    "research_wave": 96,
+    "authorization": "t124u"
+  }
+}

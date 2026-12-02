@@ -1,0 +1,21 @@
+{
+  "id": "segmind",
+  "name": "Segmind",
+  "official_url": "https://www.segmind.com/pricing",
+  "api_base": "https://api.segmind.com/v1",
+  "pricing_summary": "官方没有 Free 档。最便宜的公开档是 Flexible Pay as you go，写 Get started with $10；另有按月订阅档 Pro $39/mo、Business $99/mo、Scale $599/mo，以及 Enterprise。Serverless 定价写购买 credits、按实际使用付费；所有公开档都含模型 API 访问。本条不把各模型或 Pixi 拆开。",
+  "official_quote": "Flexible Pay as you go Great for getting started and exploring Segmind platform, without any commitments. All Model APIs 1 GB Storage 5 Pixelflows 60 RPM Community Support Get started with $10. Serverless Pricing Pay-as-you-go Models & APIs Buy credits to use any model on Segmind, and only pay for what you use. All plans include access to all the models on Segmind, API access and community support via Discord.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.segmind.com/pricing",
+      "https://www.segmind.com/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w57-catalogs/_extracts/segmind_pricing.txt",
+      "/workspace/free-models/_research/w57-catalogs/_extracts/segmind_docs.txt"
+    ],
+    "research_wave": 57
+  }
+}

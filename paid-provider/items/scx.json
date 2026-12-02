@@ -1,0 +1,21 @@
+{
+  "id": "scx",
+  "name": "SCX.ai",
+  "official_url": "https://scx.ai/pricing",
+  "api_base": "https://api.scx.ai/v1",
+  "pricing_summary": "官方是 OpenAI/Anthropic 兼容的托管推理 API，首页示例基址 https://api.scx.ai/v1。定价页标题 Pricing: Model Rates in USD and AUD。已列出的费率示例：GLM-5.4 Input US$1.40 / 1M、Cached input US$0.26 / 1M、Output US$4.40 / 1M；GLM-5.3 为 US$0.98 / US$0.18 / US$3.08。部分模型（如 MAGPiE、coder、gemma-4-31B-it）为 Contact us for pricing。这是按 token 标价的付费平台，不是免费档。本条不按模型拆条，也不把询价项编造成公开单价。",
+  "official_quote": "Pricing: Model Rates in USD and AUD. Open-weight and private models, deployed where you need them, at predictable cost per token. Drop-in replacement. OpenAI and Anthropic compatible in just two lines. base_url=\"https://api.scx.ai/v1\". GLM-5.4 ... Input US$1.40 / 1M Cached input US$0.26 / 1M Output US$4.40 / 1M. GLM-5.3 ... Input US$0.98 / 1M Cached input US$0.18 / 1M Output US$3.08 / 1M. MAGPiE ... Contact us for pricing. coder scx.ai ... Contact us for pricing.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:31:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://scx.ai/pricing",
+      "https://scx.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w72-catalogs/_extracts/scx_models.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/scx.txt"
+    ],
+    "research_wave": 72
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "timeweb-ai-gateway",
+  "name": "Timeweb Cloud AI Gateway",
+  "official_url": "https://timeweb.cloud/services/ai-gateway",
+  "pricing_summary": "官方是 OpenAI 兼容的托管 LLM API：API нейросетей с оплатой в рублях；Оплата рублями за токены，Пополняете баланс в рублях и расходуете его по мере работы моделей；Модель pay as you go — Вы платите только за реально использованные токены。产品页计算器列出示例 ChatGPT GPT-6.2 Sol 为 входящие токены 270 ₽/млн、исходящие токены 1 350 ₽/млн，并有 базовая стоимость 1 ₽/мес。同一页站内横幅「До 12.5 млн токенов на тест ИИ-агента Попробовать」是测试/试用宣传，不是已核实的常设免费模型档，也无官方免绑卡句。开始使用说明写创建 API 密钥后可在面板看到 Base URL，但本轮摘录未给出可写进账本的模型调用基址；页面配置里的 https://api.timeweb.cloud 是云控制面地址，不当作模型 api_base，不编造。",
+  "official_quote": "AI Gateway — API нейросетей с оплатой в рублях. AI Gateway: OpenAI-совместимый API. Единый API для работы с LLM: один ключ → все модели. Оплата рублями за токены. Пополняете баланс в рублях и расходуете его по мере работы моделей. Модель pay as you go. Вы платите только за реально использованные токены. Стоимость для каждой модели указана заранее — вы понимаете расходы еще до начала работы. Модель ChatGPT Версия GPT-6.2 Sol Входящие токены 270 ₽/млн Исходящие токены 1 350 ₽/млн Базовая стоимость 1 ₽/мес. Создайте API-ключ. Он используется во всех запросах к API. Сразу увидите Base URL, стоимость токенов и готовые примеры кода под выбранный стек.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:28:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://timeweb.cloud/services/ai-gateway",
+      "https://timeweb.cloud/",
+      "https://timeweb.cloud/prices"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w71-catalogs/_extracts/tw_gateway.txt",
+      "/workspace/free-models/_research/w71-catalogs/_extracts/timeweb.txt",
+      "/workspace/free-models/_research/w71-catalogs/_extracts/tw_prices.txt"
+    ],
+    "research_wave": 71
+  }
+}

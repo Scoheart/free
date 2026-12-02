@@ -1,0 +1,23 @@
+{
+  "id": "vivgrid",
+  "name": "Vivgrid Model API",
+  "official_url": "https://vivgrid.com/docs/models",
+  "api_base": "https://api.vivgrid.com/v1",
+  "pricing_summary": "官方 Model API 按各模型公布的每 1M tokens 费率计费：Model usage is billed per token at each model's listed rate。模型表为 USD per 1M tokens，例如 viv-fast input $0.13、cached $0.05、output $0.40。基址官方写 Every surface sits behind the same API key and the same https://api.vivgrid.com/v1 base URL。定价页 Free 档是 $0 to start + Pay-as-you-go model usage + Start for free，这是平台起步价，模型仍按价目计费，不是免费模型 API。Growth 为 $25/month 并含 $25 in token credits included every month，超出后仍按量。OSS 维护者 can request $200/month in free credits，属申请额度，不是常设免费档。Start for free 不是免绑卡表述。本条不按模型拆条，不编造 402/429。",
+  "official_quote": "Model usage is billed per token at each model's listed rate. Prices are in USD per 1M tokens, and models are listed alphabetically within each tier. viv-fast General-purpose 1M 256K $0.13 $0.05 $0.40 Responses, Chat Completions. Prices are USD per 1M tokens at the base rate. Every surface sits behind the same API key and the same https://api.vivgrid.com/v1 base URL. Free For individuals and side projects $0 to start Pay-as-you-go model usage. Start for free. Open-source maintainer? Request $200/mo in credits. Growth For teams shipping agents to production $25 /month $25 in token credits included every month Everything in Free Pay-as-you-go beyond your credits.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T10:28:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://vivgrid.com/docs/models",
+      "https://vivgrid.com/pricing",
+      "https://vivgrid.com/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w71-catalogs/_extracts/vivgrid_models.txt",
+      "/workspace/free-models/_research/w71-catalogs/_extracts/vivgrid_pricing.txt",
+      "/workspace/free-models/_research/w71-catalogs/_extracts/vivgrid.txt"
+    ],
+    "research_wave": 71
+  }
+}

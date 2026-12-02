@@ -1,0 +1,19 @@
+{
+  "id": "claid",
+  "name": "Claid API",
+  "official_url": "https://claid.ai/api-pricing",
+  "pricing_summary": "官方自助 API 是一次性购买 credits、随用随扣（credits one-time purchase / spend credits as you go）。各图像与视频操作按 credits 计价（例如 AI edit 2 credits/图、Text-to-image 1 credit/图）。页面有 Get started for free 站点 CTA，但没有写成 Free API 档或免绑卡条款。更高用量与托管工作流走 Enterprise / Contact sales。",
+  "official_quote": "Start with self-serve API credits for standard image operations. Integrate Claid's core operations yourself, and spend credits as you go: 20+ standard image and video operations Combine multiple edit operations in one request You build the integration, with docs and standard support — credits one-time purchase — Buy now.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://claid.ai/api-pricing",
+      "https://docs.claid.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w57-catalogs/_extracts/claid_api_pricing.txt"
+    ],
+    "research_wave": 57
+  }
+}

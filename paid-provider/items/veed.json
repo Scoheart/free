@@ -1,0 +1,19 @@
+{
+  "id": "veed",
+  "name": "VEED API",
+  "official_url": "https://www.veed.io/api",
+  "api_base": "https://api.veed.io/v1",
+  "pricing_summary": "官方托管视频 API 按用量计价：按秒、按分钟或按帧，取决于具体接口；官方写 No subscriptions, no minimums。例如 Fabric 1.0 Image to video Regular 480p 为 $0.08 / second、Regular 720p 为 $0.15 / second。消费端编辑器可试用，不等于 API 有 Free 档。官方示例是 POST https://api.veed.io/v1/fabric-1.0，请求头 Authorization: Bearer。",
+  "official_quote": "Affordable, usage-based pricing Pay per second, minute or per frame depending on the API. No subscriptions, no minimums. Transparent pricing that scales with your volume. Image to video Fabric 1.0 Regular 480p $0.08 / second Regular 720p $0.15 / second Fast 480p $0.10 / second Fast 720p $0.20 / second. Usage-based pricing with no minimums. curl -X POST \"https://api.veed.io/v1/fabric-1.0\"",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.veed.io/api"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w58-catalogs/_extracts/veed_api.txt"
+    ],
+    "research_wave": 58
+  }
+}

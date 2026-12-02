@@ -1,0 +1,22 @@
+{
+  "id": "topaz-labs-api",
+  "name": "Topaz Labs API",
+  "official_url": "https://www.topazlabs.com/api",
+  "pricing_summary": "官方是图像/视频增强托管 API（image upscaling, image denoise, image sharpen, video upscaling, and video frame interpolation）。开发者档 Developer $50/mo，含 500 credits/mo，$0.10 / credit，Credits carry over。Scale 为 $240/mo、3000 credits/mo、$0.08 / credit。Enterprise 为 Contact Sales。官方 FAQ：We currently support monthly credit card payment processing through Stripe。用尽额度会按当前单价自动补 25% 套餐量（例如 3k 档补 750 credits 并收取 $49.75）。这是按月刷卡的付费 API，不是免费档。不要与消费端 Topaz Photo 等桌面/订阅套餐混淆。本轮摘录未给出可写入账本的调用基址（开发者门户链到 developer.topazlabs.com，但不是已核实的 api_base），不编造。",
+  "official_quote": "Developer Professional grade capabilities for projects or businesses. $50/mo 500 credits/mo $0.10 / credit Credits carry over Support available. Scale Studio grade media enhancements at scale for power users. $240/mo 3000 credits/mo $0.08 / credit. With the Topaz Labs API, you get access to image upscaling, image denoise, image sharpen, video upscaling, and video frame interpolation. How do credits work? Each credit processes a single request at up to 24 megapixel output size (e.g. 6000px by 4000px) with the Enhance endpoint. Do unused credits roll over? You can maintain a maximum balance of 5x your monthly credit volume. All unused credits roll over each month and never expire. If you run out of tokens, to avoid service interruption we will automatically reload credits equal to 25% of your plan at the current per-credit price. For example, a subscriber on the 3k plan will be auto-reloaded 750 credits and charged $49.75 after running out of credits. What are your payment methods? We currently support monthly credit card payment processing through Stripe. Please contact us if you would like other payment options.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T10:33:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.topazlabs.com/api",
+      "https://www.topazlabs.com/pricing",
+      "https://docs.topazlabs.com/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w73-catalogs/_extracts/topaz_api.txt",
+      "/workspace/free-models/_research/w73-catalogs/_extracts/topaz_docs.txt",
+      "/workspace/free-models/_research/w73-catalogs/_extracts/topaz_pricing.txt"
+    ],
+    "research_wave": 73
+  }
+}

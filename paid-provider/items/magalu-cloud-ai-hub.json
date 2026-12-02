@@ -1,0 +1,25 @@
+{
+  "id": "magalu-cloud-ai-hub",
+  "name": "Magalu Cloud AI Hub",
+  "official_url": "https://docs.magalu.cloud/docs/ai-hub/prices",
+  "pricing_summary": "官方是托管模型 API（产品页：Crie uma chave de API global direto no console；Use a API compatível com OpenAI）。定价页写明 O AI Hub cobra pelo consumo dos modelos：模型语种/embeddings/rerankers 按 milhão de tokens 计费，Whisper Large V3 按 segundo de áudio；A tarifa exibida no console é a referência para o cálculo。价目以雷亚尔（R$）标出，适用于地区 NE1。内部模型表示例：Qwen3 8B 入口 R$ 0,51 / 出口 R$ 0,62；Llama 3.1 8B Instruct R$ 0,36 / R$ 0,62。Alibaba 目录示例：DeepSeek-V4.1-Flash 非高峰（Fora de pico）R$ 1,19 / R$ 4,77 / 缓存 R$ 0,12，高峰（Pico）R$ 2,39 / R$ 9,56 / R$ 0,24。Whisper Large V3：单位 Segundo，入口 R$ 0,00、出口 R$ 0,00001298。官方时段原文：Horário fora de pico : 11:00 às 21:00 (do mesmo dia)；Horário de pico : 21:00 às 11:00 (do dia seguinte)——文档页未写时区，不编造。FAQ 明确 A cobrança é por hora? Não. A cobrança é por consumo。总览页还写 Acesso sob solicitação，须在 AI Hub 页申请并等待账号开通。产品页与定价页未见 Free/grátis 或免绑卡表述。控制台指南写明使用控制台展示的 Base URL 与 API Key，Python 示例为 base_url = \"SUA_BASE_URL/v1\"；同页关闭 thinking 的 HTTP 示例出现 https://api.inferencia.llm.mglu.io/v1/chat/completions，但官方主说明以控制台展示的 URL 为准，不把占位符或单条示例主机编造成通用 api_base。未见官方 402/429，不编造。Qwen / Llama / DeepSeek / GLM / Kimi 等只作价目示例，不拆已发布 umbrella。GPU 基础设施不写入本条，也不写入冻结的 compute 目录。",
+  "official_quote": "O AI Hub cobra pelo consumo dos modelos. A unidade de cobrança depende do tipo de modelo: modelos de linguagem, embeddings e rerankers são cobrados por milhão de tokens processados, e o Whisper Large V3, por segundo de áudio. A tarifa exibida no console é a referência para o cálculo. Os valores abaixo estão em reais (R$) para a região NE1. Qwen3 8B R$ 0,51 R$ 0,62. Llama 3.1 8B Instruct R$ 0,36 R$ 0,62. Whisper Large V3 Segundo R$ 0,00 R$ 0,00001298. DeepSeek-V4.1-Flash Fora de pico R$ 1,19 R$ 4,77 R$ 0,12. DeepSeek-V4.1-Flash Pico R$ 2,39 R$ 9,56 R$ 0,24. Horário fora de pico : 11:00 às 21:00 (do mesmo dia) Horário de pico : 21:00 às 11:00 (do dia seguinte). A cobrança é por hora? Não. A cobrança é por consumo: por milhão de tokens processados na maioria dos modelos ou por segundo de áudio no Whisper Large V3, conforme a tarifa do modelo. Gere sua chave: Crie uma chave de API global direto no console para usar em qualquer modelo. Comece a integrar: Use a API compatível com OpenAI ou copie nossos exemplos prontos. Previsibilidade financeira Cobrança em reais por milhão de tokens, com transparência e controle. A API do AI Hub é compatível com o padrão OpenAI. Use a Base URL e a API Key exibidas no console. from openai import OpenAI client = OpenAI ( api_key = \"SUA_API_KEY\" , base_url = \"SUA_BASE_URL/v1\" , ). curl https://api.inferencia.llm.mglu.io/v1/chat/completions. Acesso sob solicitação Para usar o serviço, solicite acesso pela página do AI Hub e aguarde a liberação para a sua conta.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T11:29:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.magalu.cloud/docs/ai-hub/prices",
+      "https://magalu.cloud/ai-hub/",
+      "https://docs.magalu.cloud/docs/ai-hub/using-the-console",
+      "https://docs.magalu.cloud/docs/ai-hub/overview"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w84-verify-fetch/prices.html",
+      "/workspace/free-models/_research/w84-verify-fetch/aihub.html",
+      "/workspace/free-models/_research/w84-verify-fetch/console.html",
+      "/workspace/free-models/_research/w84-verify-fetch/overview.html"
+    ],
+    "research_wave": 84,
+    "authorization": "t124u"
+  }
+}

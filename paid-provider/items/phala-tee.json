@@ -1,0 +1,22 @@
+{
+  "id": "phala-tee",
+  "name": "Phala TEE model endpoints",
+  "official_url": "https://phala.com/models",
+  "api_base": "https://inference.phala.com/v1",
+  "pricing_summary": "官方 Confidential AI / TEE 模型目录按 token（或分钟/按张）标价，目录页写 Showing 36 of 36 TEE models，并列出 inference.phala.com/v1/models。文档 API 为 POST https://inference.phala.com/v1/chat/completions。示例 DeepSeek V4.1 Flash 1017 Uncensored Beta 为 $0.30/M input、$1.20/M output、$0.006/M cache read。其中 Jared Palmer: Kev 4B Beta 为 $0.042/M input Free/M output——这是付费 input 模型上的 $0 output 费率，不是常设免费档，本条把 Phala 记为付费平台，不把该模型或其他模型写成免费档，也不按模型拆条。文档另有 Web2 pricing model, billed by the minute，针对 Phala Cloud/CVM 部署，不是本条模型端点的 token 价目。未找到官方免绑卡句。",
+  "official_quote": "Showing 36 of 36 TEE models inference.phala.com/v1/models. Phala: DeepSeek V4.1 Flash 1017 Uncensored Beta 1.0M context $0.30/M input $1.20/M output $0.006/M cache read. Jared Palmer: Kev 4B Beta 8K context $0.042/M input Free/M output. Chat Completions POST https://inference.phala.com/v1/chat/completions. Cost Effective: Web2 pricing model, billed by the minute.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:31:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://phala.com/models",
+      "https://docs.phala.com/",
+      "https://phala.com/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w72-catalogs/_extracts/phala_models.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/phala_docs.txt"
+    ],
+    "research_wave": 72
+  }
+}

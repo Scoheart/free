@@ -1,0 +1,23 @@
+{
+  "id": "greenpt",
+  "name": "GreenPT API",
+  "official_url": "https://www.greenpt.com/eu-inference-api",
+  "api_base": "https://api.greenpt.ai/v1",
+  "pricing_summary": "官方 EU inference API 是 OpenAI 兼容的托管开放权重模型接口。官方写 paid per token in euros，Pricing Per million tokens in EUR, from prepaid credits that do not expire；No subscription and no minimum spend: a free API-only account, prepaid credits that never expire。默认基址 https://api.greenpt.ai/v1，美国可选 https://api.us.greenpt.ai/v1。用量计划页另写 API requests are billed per token from your API credits and never count towards a plan。这是预付积分按 token 计费，不是常设免费推理额度。同一站点的 Chat/Starter/Pro 等用量套餐另有 14-day free trial，且官方写 Your paid plan starts after the trial unless you cancel；那是消费端套餐条款，不要与开发者 API 的预付积分计费混为一谈。本轮摘录未列出具体每百万 token 单价，不编造。",
+  "official_quote": "GreenPT is a Dutch inference provider. Point your OpenAI SDK at api.greenpt.ai and run GLM-5.3, Kimi K3.1 Pro, DeepSeek V4.1 Flash and more in European data centres, paid per token in euros. No subscription and no minimum spend: a free API-only account, prepaid credits that never expire. EU base URL https://api.greenpt.ai/v1 (default) US base URL https://api.us.greenpt.ai/v1 (opt-in, a subset of models). Pricing Per million tokens in EUR, from prepaid credits that do not expire. Account Free API-only plan, no subscription needed. Set the base URL to https://api.greenpt.ai/v1 and use your GreenPT key with any OpenAI SDK or tool. API requests are billed per token from your API credits and never count towards a plan.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:25:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.greenpt.com/eu-inference-api",
+      "https://www.greenpt.com/pricing/usage-plans",
+      "https://www.greenpt.com/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w70-catalogs/_extracts/greenpt_api.txt",
+      "/workspace/free-models/_research/w70-catalogs/_extracts/greenpt_pricing.txt",
+      "/workspace/free-models/_research/w70-catalogs/_extracts/greenpt.txt"
+    ],
+    "research_wave": 70
+  }
+}

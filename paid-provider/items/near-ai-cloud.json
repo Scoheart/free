@@ -1,0 +1,22 @@
+{
+  "id": "near-ai-cloud",
+  "name": "NEAR AI Cloud",
+  "official_url": "https://near.ai/pricing",
+  "api_base": "https://cloud-api.near.ai/v1",
+  "pricing_summary": "官方定价页：「NEAR AI Cloud charges per token, with no minimums and no subscriptions。」「Input and output tokens are priced separately per 1M tokens。」「There is no platform fee on top of the model rate。」「Last updated 2026-12-02。」FAQ：「Pay-as-you-go has no minimums and no subscriptions. You are billed for the tokens you actually use。」模型在硬件安全 enclave（Private TEE / Private 3P TEE）中运行，attestation 包含在单价内。官方公开价目按原文记录（USD / 1M tokens）：Qwen 3.8 27B（Qwen/Qwen3.8-27B）$0.04 / $1.35；GLM 5.3 Flash（z-ai/glm-5.3-flash）$0.08 / $0.5；DeepSeek V4.1 Flash 1017（deepseek-ai/DeepSeek-V4.1-Flash-1017）$0.3 / $1.2。同表还有其他 Qwen / Kimi / GLM 行，只作价目示例，不拆已发布 umbrella。官网示例 OpenAI 兼容：base_url=\"https://cloud-api.near.ai/v1\"，api_key 为 NEAR_AI_KEY，模型如 Qwen/Qwen3.8-27B。无官方常设 Free 计划或免绑卡表述；首页「end-to-end attestation for free」指证明包含在推理价内，不是模型 API 免费档。未见官方 402/429，不编造。本轮未抓取 docs.near.ai（定价与首页示例已足够）。",
+  "official_quote": "NEAR AI Cloud charges per token, with no minimums and no subscriptions. Input and output tokens are priced separately per 1M tokens, and the rate depends on which model you call. Rates are read from the public NEAR AI Cloud catalog API. Last updated 2026-12-02. You pay per token. There is no platform fee on top of the model rate. No minimums, no subscriptions, and no seat licences on pay-as-you-go. Published pay-as-you-go rates in US dollars per 1M tokens. Qwen 3.8 27B Private TEE Qwen/Qwen3.8-27B $0.04 $1.35. GLM 5.3 Flash Private TEE z-ai/glm-5.3-flash $0.08 $0.5. DeepSeek V4.1 Flash 1017 Private TEE deepseek-ai/DeepSeek-V4.1-Flash-1017 $0.3 $1.2. Is there a minimum spend or subscription? No. Pay-as-you-go has no minimums and no subscriptions. You are billed for the tokens you actually use. Private AI inference, pay-as-you-go. base_url=\"https://cloud-api.near.ai/v1\". api_key=os.environ[\"NEAR_AI_KEY\"]. model=\"Qwen/Qwen3.8-27B\".",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T12:17:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://near.ai/pricing",
+      "https://near.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w92-verify-fetch/near-pricing.html",
+      "/workspace/free-models/_research/w92-verify-fetch/near-home.html"
+    ],
+    "research_wave": 92,
+    "authorization": "t124u"
+  }
+}

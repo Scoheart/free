@@ -1,0 +1,26 @@
+{
+  "id": "fotor-ai-apis",
+  "name": "Fotor AI APIs",
+  "official_url": "https://developers.fotor.com/",
+  "api_base": "https://api-b.fotor.com",
+  "pricing_summary": "官方 Fotor OpenAPI（developers.fotor.com / docs.fotor.com）是付费令牌包计费的影像/视频托管 API，文档写明 API Endpoint 为 https://api-b.fotor.com，认证为 Authorization: Bearer <your_api_key>。开发者站公开套餐：Developer Basic Plan 2,000 Tokens（API Tokens top-ups 八折）、Developer Advanced Plan 10,000 Tokens（六折）、Custom「Let's talk / Contact Us」。页面写「transparent pricing and no integration fees」，未见公开 USD 单价，不编造美元价。官方 Token Consumption 表按功能扣令牌，例如 Text to Image / Background Remover / AI Upscaler 等 1 token/image，AI Baby Generator 2 token/image；失败请求不扣令牌。FAQ：「Does the API offer a free trial? Yes, sure. New users click the button and fill out the form to register as our developer and receive 50 tokens for free immediately。」另有「Free to Try out the Fotor's AI APIs / get your free trial」。该 50 tokens 是填表注册后的新开发者试用赠额，不是常设免绑卡 Free（无免绑卡原句；获取 key 须注册并填申请表后 Generate Key），只在本条注明，不写成常设 Free，不写入 maybe_later。官方错误码含「429 Too Many Requests : Excessive request rate」，原文记录，不是账户额度耗尽码；未见官方 402，不编造。文档页 LLMs.txt 链接只记录、未抓取、未跟随。消费端 www.fotor.com 编辑器套餐不是本条开发者 API 证据。能力目录不按接口拆条。",
+  "official_quote": "Choose Your Package Flexible AI features tailored to your needs with transparent pricing and no integration fees. Developer Basic Plan Start your AI project easily - Try Now 2,000 Tokens 20% discount on API Tokens top-ups Developer Advanced Plan Unlock more AI Potential to your business - Popular Try Now 10,000 Tokens 40% discount on API Tokens top-ups Custom Develop scaleable workflows custom to your business Let's talk Contact Us. Does the API offer a free trial? Yes, sure. New users click the button and fill out the form to register as our developer and receive 50 tokens for free immediately. Free to Try out the Fotor's AI APIs Discover Fotor's AI API service and get your free trial. What's the Rate limit on API requests? We do not have call rate limits on API requests, as all features are AI-based. The cost is determined by the consumption of tokens for each AI feature. As long as you have tokens, you can make unlimited API calls. API Endpoint # https://api-b.fotor.com Authentication # Fotor OpenAPI uses Bearer Token authentication. Authorization: Bearer <your_api_key> Other common HTTP status codes include: 400 Bad Request : The request parameters are incomplete or incorrectly formatted. 429 Too Many Requests : Excessive request rate. 500 Internal Server Error : A server-side error occurred. Tokens are deducted based on the feature used and the parameters selected. Text to Image 1 token/image Background Remover 1 token/image AI Upscaler 1 token/image AI Baby Generator 2 token/image Notes: Tokens are deducted immediately upon successful execution of the request. Failed requests do not incur any token deduction.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T12:42:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://developers.fotor.com/",
+      "https://docs.fotor.com/",
+      "https://docs.fotor.com/getting-started/auth",
+      "https://docs.fotor.com/getting-started/token-consumption"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w95-verify-fetch/fotor-dev.html",
+      "/workspace/free-models/_research/w95-verify-fetch/fotor-docs.html",
+      "/workspace/free-models/_research/w95-verify-fetch/fotor-auth.html",
+      "/workspace/free-models/_research/w95-verify-fetch/fotor-tokens.html"
+    ],
+    "research_wave": 95,
+    "authorization": "t124u"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "writer",
+  "name": "Writer",
+  "official_url": "https://writer.com/plans/",
+  "pricing_summary": "官方 Starter 档是 14-day free trial，并写 No credit card required。功能对照表写 Starter 含 API access（Enterprise 为 Expanded rate limits）。试用结束后没有常设 Free 档；付费档官方写支持主流信用卡和借记卡，不支持 ACH 与线下 invoicing。本条按试用后付费的托管模型 API 记录，不把 Palmyra 各模型拆条。",
+  "official_quote": "Starter For fast-moving teams kickstarting AI exploration Try for free 14-day free trial. No credit card required. API access Yes. WRITER supports all major credit cards and debit cards. Unfortunately, we do not support ACH, offline invoicing, or PayPal at this time.",
+  "pricing_model": "trial_then_paid",
+  "card_required": "no_for_14_day_trial",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://writer.com/plans/",
+      "https://dev.writer.com/home/introduction"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w57-catalogs/_extracts/writer_pricing.txt",
+      "/workspace/free-models/_research/w57-catalogs/_extracts/writer_docs.txt"
+    ],
+    "research_wave": 57
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "sand-ai",
+  "name": "Sand AI Platform (MAGI-2)",
+  "official_url": "https://platform.sand.ai/docs/model-pricing/",
+  "api_base": "https://api.sand.ai",
+  "pricing_summary": "官方是可调用的托管视频模型 API，模型 id 为 magi-2。生产基址 Native API https://api.sand.ai，Ark SDK base_url 为 https://api.sand.ai/compatible/ark/api/v3。官方 Model & Pricing 写 Model magi-2 Resolution 1080p Pricing 0.08 USD/s。账单文档写明按余额充值：Check your balance, top up, and review payments and spending；全球站 Online top-ups use ... Stripe-hosted checkout，中国站用 Alipay，也可对公转账。同一份定价页当前同时写 Top-up is not supported for the time being. Please follow our X account SandAI_HQ for updates on the top-up launch date。这是已标价的付费接口，充值功能官方暂停，不是免费档，也未找到官方免绑卡表述。不编造 402/429，不按分辨率或模型拆条。",
+  "official_quote": "Interface Production base URL Native API https://api.sand.ai Ark SDK ( base_url ) https://api.sand.ai/compatible/ark/api/v3. Use a model enabled for your organization, such as magi-2. curl -sS \"https://api.sand.ai/v2/generations\" ... \"model\": \"magi-2\". Model & Pricing Available models, resolutions, and pricing. Top-up is not supported for the time being. Please follow our X account SandAI_HQ for updates on the top-up launch date. Model magi-2 Resolution 1080p Pricing 0.08 USD/s. Balance and billing Check your balance, top up, and review payments and spending. Top up Open Top up and choose a preset or custom amount. Follow the online payment flow. Online top-ups use Alipay on the China site and Stripe-hosted checkout on the global site.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:33:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://platform.sand.ai/docs/model-pricing/",
+      "https://platform.sand.ai/docs/credits/",
+      "https://platform.sand.ai/docs/get-started/",
+      "https://sand.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w73-catalogs/_extracts/sand_model_pricing.txt",
+      "/workspace/free-models/_research/w73-catalogs/_extracts/sand_credits.txt",
+      "/workspace/free-models/_research/w73-catalogs/_extracts/sand_start.txt"
+    ],
+    "research_wave": 73
+  }
+}

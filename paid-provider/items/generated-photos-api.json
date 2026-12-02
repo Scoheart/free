@@ -1,0 +1,21 @@
+{
+  "id": "generated-photos-api",
+  "name": "Generated Photos API",
+  "official_url": "https://generated.photos/api",
+  "pricing_summary": "官方 Generated Photos API（https://generated.photos/api）通过 API 提供合成人脸与 Anonymizer。公开月度 API 价：1,000 photos $250 /month, billed monthly；10,000 photos $300 /month, billed monthly；均为 1024×1024 JPG，含 2.6M generated photos、Anonymizer 与 commercial use，按钮为 Contact us。页面另有 Yearly 17% off，本条记录可见的月价，不编造年价金额。官方使用限制：API is for online applications and services only，不得 caching/stockpiling as stand-alone files、复制分发、机器学习用途或汇编数据集（更多须联系官方）。定价页上的 Faces + Face Generator / Humans + Human Generator「Subscribe $199/year」「15 downloads / 15 ready-made humans per month」以及按张批量购买是消费端/图库订阅，不是开发者 Free API。抓取的 API 与定价页未写出字面通用 API 基址，「See documentation」按钮无字面 href，不编造 api_base。页脚写「Trained on studio photos by Icons8」，与 Icons8 影像工具 API 是不同产品/域名，不合并、不拆消费端子产品。未见官方 402/429，不编造。",
+  "official_quote": "Integrate with Generated Photos and Anonymizer Enhance your product with synthetic faces All our synthetic faces and Anonymizer are available through a simple API. API pricing Monthly Yearly 17% off 1,000 photos $250 /month, billed monthly 1024×1024 JPG Access to 2.6M generated photos Access to Anonymizer Commercial use Contact us 10,000 photos $300 /month, billed monthly 1024×1024 JPG Access to 2.6M generated photos Access to Anonymizer Commercial use Contact us The API is for online applications and services only. You may not use it for: Caching, stockpiling, or downloading photos as stand-alone files Replicating or distributing Generated Photos Machine learning purposes Compiling datasets For more information, please contact us.",
+  "pricing_model": "subscription",
+  "collected_at": "2026-12-02T12:42:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://generated.photos/api",
+      "https://generated.photos/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w95-verify-fetch/gp-api.html",
+      "/workspace/free-models/_research/w95-verify-fetch/gp-pricing.html"
+    ],
+    "research_wave": 95,
+    "authorization": "t124u"
+  }
+}

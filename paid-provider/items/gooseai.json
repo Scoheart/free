@@ -1,0 +1,22 @@
+{
+  "id": "gooseai",
+  "name": "GooseAI",
+  "official_url": "https://goose.ai/pricing",
+  "api_base": "https://api.goose.ai/v1",
+  "pricing_summary": "官方为托管 NLP API，预付积分：「GooseAI runs on a credit system: you pre-purchase credits through our self-serve platform to pay for the tokens generated in each API call。」计价为「The base price includes your first 25 tokens generated, and you can scale beyond that on a per-token basis」，只对 generated tokens 收费（最多 2,048 tokens）。官方示例：6B GPT-J, Fairseq Base Price (up to 25 tokens) $0.000450 /per request，Additional Token Fee $0.000012 /per token；另有 1.3B GPT-Neo/Fairseq $0.000110 /request + $0.000003 /token、13B $0.001250 + $0.000036、20B GPT-NeoX $0.002650 + $0.000063。官网切换示例 openai.api_base = \"https://api.goose.ai/v1\"。页脚官方「A Joint Venture by CoreWeave and Anlatan」——只作归属记录，不重开 Wave 51 CoreWeave Forge，也不写入 compute。定价页与首页未见官方常设 Free 或免绑卡表述（FAQ 有「Can I try GooseAI?」标题，抓取页无展开答案，不编造试用条款）。未见官方 402/429，不编造。目录不按模型拆条。",
+  "official_quote": "6B GPT-J, Fairseq Base Price (up to 25 tokens) $0.000450 /per request Additional Token Fee $0.000012 /per token. 1.3B GPT-Neo, Fairseq $0.000110 /per request $0.000003 /per token. 13B Fairseq $0.001250 /per request $0.000036 /per token. 20B GPT-NeoX $0.002650 /per request $0.000063 /per token. How does your pricing work? We price based on the number of tokens generated per API call. The base price includes your first 25 tokens generated, and you can scale beyond that on a per-token basis. How do I pay to use your API? GooseAI runs on a credit system: you pre-purchase credits through our self-serve platform to pay for the tokens generated in each API call. We price solely based on tokens generated. openai.api_base = \"https://api.goose.ai/v1\". A Joint Venture by CoreWeave and Anlatan.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T12:17:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://goose.ai/pricing",
+      "https://goose.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w92-verify-fetch/gooseai-pricing.html",
+      "/workspace/free-models/_research/w92-verify-fetch/gooseai-home.html"
+    ],
+    "research_wave": 92,
+    "authorization": "t124u"
+  }
+}
