@@ -165,12 +165,12 @@
   {
     "id": "ccode-free-plan-25-credits-monthly-20261024",
     "section": "agent",
-    "title": "CCode 终端编程 Agent：GitHub 注册免费档每月送 $10 额度（官方已从 $25 下调）",
-    "model": "GLM-5.3 Flash、DeepSeek-V4.1-Flash（CCode Pro 还接 Claude/GPT）",
+    "title": "CCode 终端编程 Agent：连 GitHub 每月 $10，免费档含 GLM 5.4 等 7 款模型",
+    "model": "GLM 5.4 / GLM 5.3 / Kimi K3.1 Pro / Qwen 4 Max / Qwen 3.8 Max / DeepSeek V4.1 Flash / GLM 5.3 Flash",
     "product": "CCode",
     "platform": "CCode",
     "category": "agents",
-    "summary": "据 CCode 官方文档 Free plan：用 GitHub 注册或把已有邮箱账号连上 GitHub，即可开通免费档，无需绑卡。免费档现在每月提供 $10 credits（本轮核验时官方页已不再写 $25），按各模型官方 API 标价扣减，只包含 6 个开源模型；Claude / GPT 等不在免费档。额度按 5 小时、每周和每月三档节奏恢复，以便把 $10 摊到整月。每个 GitHub 账号只能绑定一个 CCode 免费档。这是对已有条目的条款更新，不是新活动。",
+    "summary": "CCode 免费档免绑卡，需要连接 GitHub，一个 GitHub 账号对应一个 CCode 账号。7 款模型共用每月 $10，另受每 5 小时 $2、每周 $5 的额度窗口限制，三档额度不相加；最多并行 4 个请求。按模型价格扣减，不能换算为固定请求数或固定 Token 额度。官方 API 文档明确：免费档限 CCode 客户端，接其他工具需要付费档。地区限制未见公开说明。",
     "url": "https://ccode.si/docs/plans/free-plan",
     "type": "额度",
     "has_guide": true
@@ -821,12 +821,12 @@
   {
     "id": "scoutcode-desktop-free-models-20261112",
     "section": "agent",
-    "title": "ScoutCode（Scout）：桌面编程 Agent 提供 4 个免费模型，无账号也能用",
-    "model": "Qwen 3.8 27B / Nemotron 3 Ultra / MiniMax M3.1 Flash / Agnes 3.0 Flash",
+    "title": "ScoutCode（Scout）：桌面编程 Agent 提供 5 个免费模型，无账号也能用",
+    "model": "Qwen 3.8 27B / Nemotron 3 Ultra / Nemotron 3.5 Super VL / MiniMax M3.1 Flash / Agnes 3.0 Flash",
     "product": "Scout 桌面客户端",
     "platform": "ScoutCode",
     "category": "agents",
-    "summary": "Scout 是 Windows 和 Linux 上的开源桌面编程 Agent（当前 0.1.24，尚无 Mac 版）。据官网，它会把 ScoutCode 自家以及 Kilo Code、OpenCode、OVH Cloud 的免费档聚合在一起，某个模型触达限流时自动换下一个。模型页标明免费的 4 个模型是 Qwen 3.8 27B、Nemotron 3 Ultra、MiniMax M3.1 Flash、Agnes 3.0 Flash，按次 $0，免绑卡，也不是试用。不登录时每分钟 10 次、每天 200 次；免费账号提到每分钟 15 次、每天 400 次。用浏览器登录后，每周另有 $5 额度，任意 5 小时内最多用掉其中 $1。同一页上 GPT 6 Luna 和 DeepSeek v4.1 Flash 标了价格，要用这笔额度或自备 Key。也可接入 Claude Code、Codex、GitHub Copilot 等订阅，或自己的 OpenRouter Key。无截止日期。消息最早见于 Hacker News。",
+    "summary": "Scout 是 支持 Windows、Linux 和 macOS（Apple silicon / Intel，macOS 11 起）的开源桌面编程 Agent。据官网，它会把 ScoutCode 自家以及 Kilo Code、OpenCode、OVH Cloud 的免费档聚合在一起，某个模型触达限流时自动换下一个。模型页标明免费的 5 个模型是 Qwen 3.8 27B、Nemotron 3 Ultra、Nemotron 3.5 Super VL、MiniMax M3.1 Flash、Agnes 3.0 Flash，按次 $0，免绑卡，也不是试用。不登录时每分钟 10 次、每天 200 次；免费账号提到每分钟 15 次、每天 400 次。用浏览器登录后，每周另有 $5 额度，任意 5 小时内最多用掉其中 $1。同一页上 GPT 6 Luna 和 DeepSeek v4.1 Flash 标了价格，要用这笔额度或自备 Key。也可接入 Claude Code、Codex、GitHub Copilot 等订阅，或自己的 OpenRouter Key。未公布截止日期。消息最早见于 Hacker News。",
     "url": "https://scoutcode.dev",
     "type": "免费档",
     "auto_claim": {
