@@ -511,6 +511,20 @@
     "category": "providers"
   },
   {
+    "id": "freebuff-gemini-4-argon-free-1h-20261014",
+    "section": "provider",
+    "title": "Freebuff：Gemini 4 Argon 免费体验（模型已下架）",
+    "model": "Gemini 4 Argon",
+    "product": "Freebuff Gemini 4 Argon",
+    "platform": "Freebuff",
+    "summary": "Freebuff 官方模型目录已将 Gemini 4 Argon 标为下架。此前 Tier 1 地区每天 1 小时的广告资助体验不再列为可用；官方未给出具体下架日期。这不代表 Freebuff 的其他免费模型也已下架。",
+    "url": "https://github.com/CodebuffAI/freebuff#models",
+    "type": "限时",
+    "has_guide": true,
+    "expired": true,
+    "category": "agents"
+  },
+  {
     "id": "google-cloud-300-trial-gemini-platform-cutoff-nov16-20261111",
     "section": "provider",
     "title": "Google Cloud $300 试用额度：11/16 起新开通的试用不能再抵 Gemini 平台（Vertex AI），想用要在 11/15 前开通",
@@ -695,6 +709,20 @@
     "platform": "Kiro",
     "category": "agents",
     "go": "https://app.kiro.dev/"
+  },
+  {
+    "id": "kiroween-4000-credits-20261107",
+    "section": "provider",
+    "title": "Kiroween 2026：报名黑客松可申请 4,000 免费 Kiro Credits",
+    "model": "Kiro 内置模型额度",
+    "platform": "AWS Kiro",
+    "summary": "AWS Kiro 万圣节黑客松 Kiroween 2026（Devpost）参赛者可一次性申请 4,000 免费 Kiro Credits（约合官方加购价 $160）。兑换码须在 12/4 前兑换，兑换后额度至 12/31 23:59 PT 失效；仅参赛者一次，审核可能拒可疑申请；需年满当地法定成年，部分国家/地区排除。截止：申请截止美西 12/1 12:00（北京 12/2 04:00），北京时间 2026-12-02 04:00。",
+    "deadline": "2026-12-02T04:00:00+08:00",
+    "url": "https://x.com/SteveAIStudio/status/2119026767952547945",
+    "type": "额度",
+    "has_guide": true,
+    "category": "agents",
+    "go": "https://kiroween.devpost.com/"
   },
   {
     "id": "ling-3.1-flash-free-multichannel-20261010",
@@ -1435,6 +1463,20 @@
     "expired": true,
     "category": "agents",
     "go": "https://qoder.com/download"
+  },
+  {
+    "id": "qoder-qwen38-flash-free-extended-20261010",
+    "section": "provider",
+    "title": "Qoder：Qwen3.8-Flash 旧 0× 活动不再确认，现行参考倍率 0.1×",
+    "model": "Qwen3.8-Flash",
+    "product": "Qoder Qwen3.8-Flash",
+    "platform": "Qoder",
+    "summary": "旧限时活动描述的是面向个人用户的 0× Credits 优惠。旧活动页现在无法核验；Qoder 国际版与国内版现行模型选择器均列 Qwen3.8-Flash 参考倍率为 0.1×。不再列作默认免费或零余额可用，也不推断准确结束日期。可用性、活动标识及实际参考倍率以当前账号的模型选择器为准。",
+    "url": "https://docs.qoder.com/qoder/model-selector",
+    "type": "限时",
+    "has_guide": true,
+    "expired": true,
+    "category": "agents"
   },
   {
     "id": "qwen-gmi-free-week-20261009",

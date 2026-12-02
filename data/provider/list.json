@@ -2065,20 +2065,6 @@
     "go": "https://freebuff.com/"
   },
   {
-    "id": "freebuff-gemini-4-argon-free-1h-20261014",
-    "section": "provider",
-    "title": "Freebuff：Gemini 4 Argon 免费用（Tier 1 国家每天 1 小时，广告资助）",
-    "model": "Gemini 4 Argon",
-    "product": "Freebuff Gemini 4 Argon",
-    "platform": "Freebuff",
-    "summary": "Freebuff 创始人 James Grugett 宣布：Gemini 4 Argon 已在 Freebuff 编码 Agent 内免费开放，Tier 1 国家用户每天可用 1 小时。注意：第三方广告资助通道，非 Google 官方免费 API；官方 Gemini 免费档与免费 API Key 目前都没有 Argon，这是少见的免费试用入口；地区范围与时长可能调整；敏感代码慎用；条件：使用 Freebuff 客户端（桌面 / Web / CLI）。",
-    "url": "https://x.com/jahooma/status/2110171193848537399",
-    "type": "限时",
-    "has_guide": true,
-    "category": "agents",
-    "go": "https://freebuff.com/"
-  },
-  {
     "id": "freeinference-harvard-madsys-free-api-20261108",
     "section": "provider",
     "title": "FreeInference（哈佛 MadSys）：免费 LLM API，OpenAI/Anthropic 兼容，可接 Claude Code",
@@ -2960,20 +2946,6 @@
     "has_guide": true,
     "category": "agents",
     "go": "https://kiro.dev/students/"
-  },
-  {
-    "id": "kiroween-4000-credits-20261107",
-    "section": "provider",
-    "title": "Kiroween 2026：报名黑客松可申请 4,000 免费 Kiro Credits",
-    "model": "Kiro 内置模型额度",
-    "platform": "AWS Kiro",
-    "summary": "AWS Kiro 万圣节黑客松 Kiroween 2026（Devpost）参赛者可一次性申请 4,000 免费 Kiro Credits（约合官方加购价 $160）。兑换码须在 12/4 前兑换，兑换后额度至 12/31 23:59 PT 失效；仅参赛者一次，审核可能拒可疑申请；需年满当地法定成年，部分国家/地区排除。截止：申请截止美西 12/1 12:00（北京 12/2 04:00），北京时间 2026-12-02 04:00。",
-    "deadline": "2026-12-02T04:00:00+08:00",
-    "url": "https://x.com/SteveAIStudio/status/2119026767952547945",
-    "type": "额度",
-    "has_guide": true,
-    "category": "agents",
-    "go": "https://kiroween.devpost.com/"
   },
   {
     "id": "krafton-raon-1-mini-api-free-limited-20261022",
@@ -4675,7 +4647,7 @@
   {
     "id": "qiniu-conatus-free-1e8-tokens-daily-20261024",
     "section": "provider",
-    "title": "七牛云 Conatus Free：实名每天 1 亿 Token（充值≥¥100 可到每天 10 亿，至 12/31）",
+    "title": "七牛云 Conatus Free：实名每天 1 亿 Token（单笔到账充值 >¥100 可到每天 10 亿，至 12/31）",
     "model": "qiniu/conatus-free",
     "product": "七牛云 AI / Conatus Free",
     "platform": "七牛云",
@@ -4741,20 +4713,6 @@
     "has_guide": true,
     "category": "agents",
     "go": "https://qoder.com/download"
-  },
-  {
-    "id": "qoder-qwen38-flash-free-extended-20261010",
-    "section": "provider",
-    "title": "Qoder：Qwen3.8-Flash 个人用户限时免 Credits（已延期，结束日待公告）",
-    "model": "Qwen3.8-Flash",
-    "product": "Qoder Qwen3.8-Flash",
-    "platform": "Qoder",
-    "summary": "阿里 Qoder（国际版/CN）官方活动页确认。多模态+工具调用，适合编码/长文档/看图。个人用户限时 0.0× Credits；免费/零余额账号可用，团队/企业订阅除外；阿里 Qoder（国际版/CN）官方活动页确认：个人用户调用 Qwen3.8-Flash 计费系数 0.0×、不消耗 Credits；原定 2026-09-30 结束已延期，10/1 起继续免费，结束日将提前在活动页公告；适用 Qoder IDE/CLI/插件/Cloud Agents/网页/移动端等；无需领取，模型选择器选 Qwen3.8-Flash 即可；活动页： 与。截止：原 9/30 截止已延期，结束日待公告。",
-    "url": "https://x.com/Forhanvv/status/2108971809324625951",
-    "type": "限时",
-    "has_guide": true,
-    "category": "agents",
-    "go": "https://docs.qoder.com/events/flashoffer"
   },
   {
     "id": "qwen4-max-1m-free-tokens-qianwen-platform-20261117",
