@@ -1,6 +1,6 @@
 {
   "id": "swarms-cloud-swarmsflash-15usd-black-friday-20261201",
-  "title": "Swarms Cloud：兑换码 SWARMSFLASH 送 $15 免费 credits（至 12/2 太平洋时间）",
+  "title": "已结束：Swarms Cloud：兑换码 SWARMSFLASH 送 $15 免费 credits（至 12/2 太平洋时间）",
   "platform": "Swarms",
   "product": "Swarms Cloud",
   "model": "Swarms Cloud 目录内模型（兑换码本身不限定单一模型）",
@@ -63,6 +63,9 @@
     "note": "你已有 Swarms Cloud 账号。兑换需在已登录控制台的 Settings → Credits 里输入 SWARMSFLASH；若登录要本人确认 Google 授权，则不能代填。不要开订阅或自动充值。",
     "at": "2026-12-01T15:17:38+08:00"
   },
-  "expired": false,
-  "collected_at": "2026-12-01T15:17:38+08:00"
+  "expired": true,
+  "collected_at": "2026-12-01T15:17:38+08:00",
+  "update_note": "2026-12-03 21:00 档：官方博客仍写截止 2026-12-02 太平洋时间，未见延期；截止（合北京 15:59）已过，标为过期。",
+  "updated_at": "2026-12-03T21:16:53+08:00",
+  "section": "provider"
 }

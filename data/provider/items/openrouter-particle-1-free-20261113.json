@@ -1,14 +1,14 @@
 {
   "id": "openrouter-particle-1-free-20261113",
-  "title": "OpenRouter：Particle-1 免费上架（particle-ai/particle-1:free，1M 上下文编程模型）",
+  "title": "OpenRouter：Particle-1 免费线路（particle-ai/particle-1:free）重新上架",
   "platform": "OpenRouter",
   "product": "OpenRouter",
   "model": "particle-ai/particle-1:free",
   "type": "API",
   "deadline": null,
   "url": "https://openrouter.ai/particle-ai/particle-1:free",
-  "source": "OpenRouter 官方模型接口 /api/v1/models（2026-11-13 08:10 北京抓取，04:10 那轮还没有）",
-  "summary": "据 OpenRouter 官方模型接口，本轮新出现免费线路 Particle AI: Particle-1 (free)，输入、输出价格都是 0。Particle-1 是 Particle AI 在 DeepSeek V4.1 Flash 基础上后训练的省 Token 型编程 agent 模型，适合终端工作流、改代码库和数据处理，支持文本加图片输入、工具调用、结构化输出和可调推理强度，上下文 1,048,576 Token、最长输出 131,072 Token。付费版价格为每百万输入 0.05 美元、输出 0.5 美元。限额按 OpenRouter 免费模型通用规则：每分钟和每天的免费请求次数有限，累计充值过 10 美元的账号每日额度更高。门槛：只需 OpenRouter 账号，不用绑卡。官方没有公布免费截止时间，随时可能下架。",
+  "source": "OpenRouter 官方模型接口 /api/v1/models（2026-11-13 08:10 北京抓取，04:10 那轮还没有）；2026-12-02 状态更新：官方 /api/v1/models 已无 :free 变体（本轮 2026-12-02 09:10 核验）",
+  "summary": "据 OpenRouter 官方 GET https://openrouter.ai/api/v1/models 核验：2026-12-03 15:00 档起，先前下架的 particle-ai/particle-1:free 已重新出现在零价目录；21:00 档再次抓取仍在名单中，端点接口仍返回 1 条零价端点。输入输出均为 $0。门槛只需 OpenRouter 账号与 API Key，不用绑卡，受免费模型限速约束。官方未另发重新上架公告，也未公布新的免费截止时间。这是托管推理接口，不是开源权重。",
   "claim_steps": [
     "登录 OpenRouter，在 Keys 页面创建 API Key（建议设低额度上限）",
     "在模型页确认 particle-ai/particle-1:free 价格仍为 $0",
@@ -64,8 +64,12 @@
   "collected_at": "2026-11-13T08:20:00+08:00",
   "expired": false,
   "auto_claim": {
-    "status": "success",
-    "note": "你已有 OpenRouter 账号和 key，不用新领，现有 key 直接调用 particle-ai/particle-1:free 即可。",
-    "at": "2026-11-13T08:20:00+08:00"
-  }
+    "status": "needs_user",
+    "note": "官方目录已无 particle-ai/particle-1:free 可用端点，不能再按免费线路调用。未实际发推理请求。",
+    "at": "2026-12-02T09:10:00+08:00"
+  },
+  "update_note": "2026-12-03 15:00 档起官方零价目录重新出现 particle-ai/particle-1:free；21:00 档再次抓取仍在零价名单，endpoints 仍返回 1 条零价端点。取消过期标记。",
+  "updated_at": "2026-12-03T21:16:53+08:00",
+  "last_verified_at": "2026-12-03T21:16:53+08:00",
+  "section": "provider"
 }
