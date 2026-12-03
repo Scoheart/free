@@ -434,7 +434,7 @@
     "product": "Kiro bonus credits",
     "platform": "AWS Kiro",
     "category": "agents",
-    "summary": "据 X 上的报道，Kiro 官方账号宣布：个人付费订阅用户将于 12 月 2 日到账 10,000 奖励 Credits，可用于任意模型，有效期至 2027-01-31。官方帖未写必须在 12 月 1 日前开通，也未写新用户绑卡可免一个月 Pro。社区另有绑卡领一个月 Pro 的说法，未在官方帖中出现，不能当作已可领的免费用路径。这不是面向未付费用户的免费额度。不要为领取积分新开付费订阅或绑定支付方式。本轮未在官方博客找到对应文章，细则以官方帖和账户页为准。",
+    "summary": "据 X 上的报道，Kiro 官方账号宣布：个人付费订阅用户将于 12 月 2 日到账 10,000 奖励 Credits，可用于任意模型，有效期至 2027-01-31。官方帖未写必须在 12 月 1 日前开通，也未写新用户绑卡可免一个月 Pro。社区另有绑卡领一个月 Pro 的说法，未在官方帖中出现，不能当作已可领的免费用路径。这不是面向未付费用户的免费额度。不要为领取积分新开付费订阅或绑定支付方式。本轮未在官方博客找到对应文章，细则以官方帖和账户页为准。 据 X 上的报道，官方账号 @kirodotdev 于 2026-12-03T01:31:10Z（北京 09:31）发帖确认：10k bonus credits 已向全体个人付费订阅用户到账，可用至 2027-01-31。官方博客与 Changelog 截至 2026-12-03 21:00 仍无对应专文，以该官方帖为准。",
     "deadline": "2027-01-31T23:59:59+08:00",
     "url": "https://x.com/kirodotdev/status/2124961673228296222",
     "type": "付费订阅赠额",
@@ -651,24 +651,6 @@
     "has_guide": true
   },
   {
-    "id": "openkodo-dsv41-flash-eco-free-dec3-20261201",
-    "section": "agent",
-    "title": "OpenKodo：已有 Go/Pro 订阅可免费调用 DeepSeek V4.1 Flash Eco 至 12/3 23:59（曼谷）；官方 12/1 下午称暂时不可用",
-    "model": "DeepSeek V4.1 Flash Eco",
-    "product": "OpenKodo",
-    "platform": "OpenKodo",
-    "category": "agents",
-    "summary": "据 OpenKodo 官方活动页：已有 Go 或 Pro 订阅（月付或年付）的用户，可在 2026-11-26 至 2026-12-03 23:59（曼谷时间，UTC+7）免费调用 DeepSeek V4.1 Flash Eco，不从套餐额度扣费。公平使用为每 5 小时 500 次请求或 1000 万 tokens。这不是新用户免费用，也不是免订阅；不要为这次限免新开或升级付费订阅。据 X 上的报道，官方账号 @OpenKodo 于北京时间 2026-12-01 15:30 再次宣布 DeepSeek V4.1 Flash Eco temporarily unavailable，15:39 称不得不暂停；本轮将该账号看到当晚 20:42 的官方帖全部核对，没有发现宣布已经恢复的新正文。活动页截止日在本轮官方帖中未见改口。仅该模型在活动期内不扣积分，其他模型规则不变。本页未给出 API 中的准确模型 id、base_url 或建 key 路径。",
-    "deadline": "2026-12-03T23:59:00+07:00",
-    "url": "https://openkodo.dev/free",
-    "type": "限时免费",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-12-01T09:19:43+08:00"
-    },
-    "has_guide": true
-  },
-  {
     "id": "orkas-desktop-500-lifetime-credits-20261112",
     "section": "agent",
     "title": "Orkas：开源多 Agent 桌面应用，新用户在桌面端登录送 500 永久积分（可用 Claude Opus 5.5 / GPT-6.1 Sol / Kimi K3）",
@@ -769,24 +751,6 @@
     "has_guide": true
   },
   {
-    "id": "qwenwork-minimax-m31-flash-free-dec2-20261128",
-    "section": "agent",
-    "title": "千问办公：MiniMax M3.1 Flash 限时免积分至 2026-12-02 23:59 北京（个人版/企业标准版）",
-    "model": "MiniMax M3.1 Flash",
-    "product": "千问办公",
-    "platform": "千问办公",
-    "category": "agents",
-    "summary": "据千问办公官方活动页：北京时间 2026 年 11 月 26 日 11:00 至 2026 年 12 月 2 日 23:59，个人版和企业标准版用户在千问办公中选择 MiniMax M3.1 Flash 进行对话、创作及办公任务不消耗积分，无需报名或额外开通。国际版与企业旗舰版不在范围内。限免只覆盖官方渠道（网页版、桌面端、钉钉 PC 端内入口）对该模型的大语言模型文本推理调用；Agent 运行中的多模态理解与生成、用户请求总结、网页内容总结、联网搜索等仍可能扣积分。其他模型仍按原规则计费；设有每分钟请求量上限；到期后恢复正常计费，历史会话不受影响。欠费账号即使是限免模型也无法调用。活动页禁止用非官方客户端、脚本、多账号合并或绕过限速等方式调用。这不是开放 API 赠额，也不能在国际版使用。个人版是否必须先付费，该活动页未写死。",
-    "deadline": "2026-12-02T23:59:59+08:00",
-    "url": "https://docs.qwenwork.cn/activity/minimax-m3-1-flash-free",
-    "type": "限免",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-11-28T00:25:01+08:00"
-    },
-    "has_guide": true
-  },
-  {
     "id": "reela-free-plan-800-credits-20261126",
     "section": "agent",
     "title": "Reela 免费档：新注册一次性 800 credits（不重置；含水印、仅非商用；是否免卡未写死）",
@@ -848,6 +812,24 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-13T00:40:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "trae-cn-kuka-t-free-dec17-20261203",
+    "section": "agent",
+    "title": "TRAE 中国版：匿身模型 Kuka-T 个人版全体用户限免（每日限额内 0 积分）至 2026-12-17 12:00 北京",
+    "model": "Kuka-T",
+    "product": "Kuka-T",
+    "platform": "TRAE（中国版）",
+    "category": "agents",
+    "summary": "据 X 上的报道并经 TRAE 中国版官方文档核验：北京时间 2026-12-03 12:00 至 2026-12-17 12:00，个人版全体用户可在每日使用限额内免费使用匿身模型 Kuka-T，不区分新老用户、注册时间或是否付费；企业版不上线该模型，也不参与本次活动。活动期间，在每日限额内使用指定模型实际扣除 0 积分，不消耗套餐对应的计费额度。每日使用次数有限，所有用户均受限额约束；付费只影响排队优先级，不增加每日次数。同一账号在不同设备、不同会话中共用每日次数。次数于北京时间每日 0 点重置，当日未使用的次数不累计至次日。官方文档未公布每日次数的具体数字。这是 TRAE 中国版客户端内的托管调用，不是开源权重，也不是通用 API。社区对模型真实身份的猜测未被官方证实。",
+    "deadline": "2026-12-17T12:00:00+08:00",
+    "url": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-03T21:16:53+08:00"
     },
     "has_guide": true
   },

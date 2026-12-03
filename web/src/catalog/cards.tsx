@@ -26,22 +26,6 @@ function Paragraphs({ text, className }: { text: string; className: string }) {
   ));
 }
 
-function ClaimBadge({ offer }: { offer: Offer }) {
-  const view = autoClaimView(offer);
-  if (!view) return null;
-  return (
-    <div className="auto-claim-row">
-      <span className={"auto-claim " + view.kind}>{view.label}</span>
-      {(view.note || view.at) && (
-        <p className="auto-claim-note">
-          {view.note && <span className="auto-claim-text">{view.note}</span>}
-          {view.at && <span className="auto-claim-at">{view.at}</span>}
-        </p>
-      )}
-    </div>
-  );
-}
-
 function OfferIntro({ summary, terms }: { summary: string; terms: string }) {
   const mobile = useMobileLayout();
   const textRef = useRef<HTMLDivElement>(null);
@@ -55,8 +39,7 @@ function OfferIntro({ summary, terms }: { summary: string; terms: string }) {
   }, [mobile, expanded, summary, terms]);
 
   return (
-    <section className="block">
-      <h4>详情介绍</h4>
+    <section className="offer-intro" aria-label="详情介绍">
       <div className="fold-text" ref={textRef} data-collapsed={!expanded ? "true" : undefined}>
         {summary && <Paragraphs text={summary} className="body" />}
         {terms && <Paragraphs text={terms} className="body" />}
@@ -114,7 +97,8 @@ const OfferCard = memo(function OfferCard({ offer, urgent, platform, loadDetail 
   const rawTerms = redactSecrets(shown.free_terms).trim();
   const terms = normalize(rawTerms) === normalize(summary) ? "" : rawTerms;
   const beijing = fmtDeadlineBJ(deadlineOf(shown));
-  const dueSoon = loaded ? urgentDeadline(loaded, Date.now()) : urgent;
+  const dueSoon = beijing && (loaded ? urgentDeadline(loaded, Date.now()) : urgent);
+  const claim = autoClaimView(shown);
 
   function openDetail() {
     if (!loadDetail || !offer.id || guideState === "loading") return;
@@ -133,29 +117,37 @@ const OfferCard = memo(function OfferCard({ offer, urgent, platform, loadDetail 
   const href = safeUrl(goUrl(shown));
   const source = safeUrl(itemUrl(shown));
 
+  const canLoadGuide = steps.length === 0 && offer.has_guide;
   return (
-    <article className="offer" data-kind={categoryOf(shown)}>
-      <div className="offer-top">
-        <div className="offer-heading">
+    <article className="offer" data-kind={categoryOf(shown)} data-claim={claim?.kind} data-urgent={dueSoon ? "" : undefined}>
+      <div className="offer-meta">
+        <div className="offer-tags">
           {platform && <p className="offer-platform">{redactSecrets(platform)}</p>}
-          <h3 className="offer-title">{redactSecrets(titleOf(shown))}</h3>
-          {beijing ? <p className={dueSoon ? "deadline soon" : "deadline"}>截止 {beijing}</p>
-            : <p className="deadline quiet">未标明截止时间</p>}
+          {claim && <span className={"auto-claim " + claim.kind}>{claim.label}</span>}
         </div>
+        {beijing ? <p className={dueSoon ? "deadline soon" : "deadline"}>截止 {beijing}</p>
+          : <p className="deadline quiet">未标明截止时间</p>}
+      </div>
+      <h3 className="offer-title">{redactSecrets(titleOf(shown))}</h3>
+      {claim && (claim.note || claim.at) && (
+        <p className="auto-claim-note">
+          {claim.note && <span className="auto-claim-text">{claim.note}</span>}
+          {claim.at && <span className="auto-claim-at">{claim.at}</span>}
+        </p>
+      )}
+      {(summary || terms) && <OfferIntro summary={summary} terms={terms} />}
+      {(href || source || canLoadGuide) && (
         <div className="offer-actions">
           <ExternalLink url={href} className="go">去领取</ExternalLink>
+          {canLoadGuide && (
+            <button className="guide-load" type="button" disabled={guideState === "loading" || Boolean(loaded)} onClick={openDetail}>
+              {guideLabel}
+            </button>
+          )}
           {source !== href && <ExternalLink url={source} className="source">来源</ExternalLink>}
         </div>
-      </div>
-      <ClaimBadge offer={shown} />
-      {(summary || terms) && <OfferIntro summary={summary} terms={terms} />}
-      {steps.length > 0 ? <ClaimSteps steps={steps} /> : offer.has_guide && (
-        <section className="block steps-block">
-          <button className="guide-load" type="button" disabled={guideState === "loading" || Boolean(loaded)} onClick={openDetail}>
-            {guideLabel}
-          </button>
-        </section>
       )}
+      {steps.length > 0 && <ClaimSteps steps={steps} />}
     </article>
   );
 });

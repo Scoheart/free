@@ -2962,20 +2962,6 @@
     "go": "https://kiro.dev/students/"
   },
   {
-    "id": "kiroween-4000-credits-20261107",
-    "section": "provider",
-    "title": "Kiroween 2026：报名黑客松可申请 4,000 免费 Kiro Credits",
-    "model": "Kiro 内置模型额度",
-    "platform": "AWS Kiro",
-    "summary": "AWS Kiro 万圣节黑客松 Kiroween 2026（Devpost）参赛者可一次性申请 4,000 免费 Kiro Credits（约合官方加购价 $160）。兑换码须在 12/4 前兑换，兑换后额度至 12/31 23:59 PT 失效；仅参赛者一次，审核可能拒可疑申请；需年满当地法定成年，部分国家/地区排除。截止：申请截止美西 12/1 12:00（北京 12/2 04:00），北京时间 2026-12-02 04:00。",
-    "deadline": "2026-12-02T04:00:00+08:00",
-    "url": "https://x.com/SteveAIStudio/status/2119026767952547945",
-    "type": "额度",
-    "has_guide": true,
-    "category": "agents",
-    "go": "https://kiroween.devpost.com/"
-  },
-  {
     "id": "krafton-raon-1-mini-api-free-limited-20261022",
     "section": "provider",
     "title": "KRAFTON Raon-1 mini API 限时免费（填表领 Console 邀请，OpenAI/Anthropic 兼容）",
@@ -3171,23 +3157,6 @@
     "has_guide": true
   },
   {
-    "id": "maritaca-s5-free-api-limited-20261111",
-    "section": "provider",
-    "title": "Maritaca AI：Sabiá S5 推出免费 API 版 S5-free（限时，零 token 费，60 RPM，OpenAI 兼容）",
-    "model": "S5-free（Sabiá 5）",
-    "product": "Maritaca API",
-    "platform": "Maritaca AI",
-    "summary": "据 Maritaca 官方文档（docs.maritaca.ai）：巴西 Maritaca AI 的最新模型 Sabiá S5 在 API 上提供限时免费版 S5-free，不收 token 费，只支持文本（不含 Batch API、Flex 和内置工具、PDF/图片输入），属上线优惠，可能随时结束。API 兼容 OpenAI，base_url 为 https://chat.maritaca.ai/api。模型名 S5-free（小写 s5-free 也可）；仅文本；付费版 S5 为 R$0.50/R$2.50 每百万 token。限额：S5-free 固定限额 60 RPM、输入/输出各 256k TPM，各档位相同。截止：限时，无公布截止。",
-    "url": "https://docs.maritaca.ai/en/s5-quick-start",
-    "type": "限时",
-    "auto_claim": {
-      "status": "success",
-      "at": "2026-11-11T06:20:00+08:00"
-    },
-    "has_guide": true,
-    "category": "providers"
-  },
-  {
     "id": "maximo-atlas-1.5-api-5usd-free-credits-20261020",
     "section": "provider",
     "title": "Maximo Atlas 1.5 发布：注册 Maximo AI API 送 $5 免费额度（OpenAI 兼容）",
@@ -3200,24 +3169,6 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://maximoai.co/platform"
-  },
-  {
-    "id": "meganova-artemis-skyfall-preview-free-dec2-20261201",
-    "section": "provider",
-    "title": "MegaNova：Artemis 31B v1.2 / Skyfall 31B v4.2 限时免费预览至 2026-12-02（UTC）；仅 Tier 2+ 每日额度",
-    "model": "TheDrummer/Artemis-31B-v1.2 / TheDrummer/Skyfall-31B-v4.2",
-    "product": "MegaNova 免费预览",
-    "platform": "MegaNova AI",
-    "category": "providers",
-    "summary": "据 MegaNova 官方博客本轮核验：TheDrummer 的角色扮演微调模型 Artemis 31B v1.2 与 Skyfall 31B v4.2（均为 64K 上下文）正在免费预览，将于 2026-12-02（UTC）结束。官方两篇博文都只写 December 2, 2026 (UTC)，没有印 00:00 或 23:59 的精确时刻，本站按当天 UTC 结束理解。预览期内 Tier 2 每天 50 次免费请求，Tier 3 及以上每天 100 次；官方未写 Tier 1 可领该预览额度。档位页写 Tier 1 免费注册、免绑卡，但 Tier 2 须 $1 deposit 解锁，Tier 3/4 须已消费 $10/$100。不能写成免绑卡即可领这份预览。12/01 提醒文有一处把 Skyfall 写成 v1.2，11/26 博文与同页另一处均为 v4.2。首次宣布在 11/26，本轮 12/01 官方仍在提醒。结束后的单价本轮打开的档位页未单列。与已收录的 MegaNova Tier 1 通用免费档不是同一权益。",
-    "deadline": "2026-12-02T23:59:59Z",
-    "url": "https://blog.meganova.ai/free-quota-reminder-artemis-31b-v1-2-skyfall-31b-v4-2-preview/",
-    "type": "限时免费",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-12-01T21:12:20+08:00"
-    },
-    "has_guide": true
   },
   {
     "id": "meganova-tier1-free-models-20261111",
@@ -4046,12 +3997,12 @@
   {
     "id": "openference-glm53-flash-dsv41-flash-free-20261125",
     "section": "provider",
-    "title": "Openference：GLM-5.3-Flash / DeepSeek-V4.1-Flash-1017 / OFL-26B 限免；Free 档现需至少 $1 余额（免费调用不扣）",
-    "model": "GLM-5.3-Flash-Free / DeepSeek-V4.1-Flash-1017-Free / OFL-26B-Uncensored-Free",
+    "title": "Openference：GLM-5.3-Flash 与 DeepSeek-V4.1-Flash-1017 限免；Free 档现需至少 $1 余额（免费调用不扣）",
+    "model": "GLM-5.3-Flash-Free / DeepSeek-V4.1-Flash-1017-Free",
     "product": "Openference Free",
     "platform": "Openference",
     "category": "providers",
-    "summary": "据 Openference 官方免费 API 页与计费文档（2026-11-29 核验）：现有 3 个限时免费模型，调用不占用套餐额度、也不扣除 credit 余额。GLM-5.3-Flash-Free 免费至 2026-12-04 UTC（约北京时间 12/05 07:59），DeepSeek-V4.1-Flash-1017-Free 与 OFL-26B-Uncensored-Free 免费至 2026-12-31 UTC（约北京时间 2027-01-01 07:59），到期后下线。官方已更正领取门槛：未订阅的 Free 账号必须先有至少 $1 credit 余额，余额只是门槛、免费调用不会扣掉；余额不足时免费模型返回 HTTP 402（free_model_requires_credits）。已订阅 Minion / Boss / Teams 的账号调用免费模型不需要这笔余额。必须开启流式（stream=true），否则返回 400。另有独立公平使用限额，当日额度用尽时接口会提示重置时间。本项零费用路径仅适用于已经订阅或账户里已经有至少 $1 余额的用户；不要为了用免费模型去充值或订阅。",
+    "summary": "据 Openference 官方免费 API 页本轮核验：现有 2 个限时免费模型，调用不占用套餐额度、也不扣除 credit 余额。GLM-5.3-Flash-Free 免费至 2026-12-04 UTC（约北京时间 12/05 07:59），DeepSeek-V4.1-Flash-1017-Free 免费至 2026-12-31 UTC（约北京时间 2027-01-01 07:59），到期后下线。本轮官方表只列出这两款，并写 2 models are free to call right now；下午核验时第三席还是 Inkling-2-Mini-Uncensored-Free，现已不再列出。未订阅的 Free 账号必须先有至少 $1 credit 余额，余额只是门槛、免费调用不会扣掉；余额不足时免费模型返回 HTTP 402（free_model_requires_credits）。已订阅 Minion / Boss / Teams 的账号调用免费模型不需要这笔余额。必须开启流式（stream=true），否则返回 400。当日额度用尽时返回 429 并给出重置时间。本项零费用路径仅适用于已经订阅或账户里已经有至少 $1 余额的用户；不要为了用免费模型去充值或订阅。",
     "deadline": "2026-12-05T07:59:59+08:00",
     "url": "https://www.openference.com/free-ai-api",
     "type": "API 限时免费模型",
@@ -4236,17 +4187,17 @@
   {
     "id": "openrouter-particle-1-free-20261113",
     "section": "provider",
-    "title": "OpenRouter：Particle-1 免费上架（particle-ai/particle-1:free，1M 上下文编程模型）",
+    "title": "OpenRouter：Particle-1 免费线路（particle-ai/particle-1:free）重新上架",
     "model": "particle-ai/particle-1:free",
     "product": "OpenRouter",
     "platform": "OpenRouter",
     "category": "providers",
-    "summary": "据 OpenRouter 官方模型接口，本轮新出现免费线路 Particle AI: Particle-1 (free)，输入、输出价格都是 0。Particle-1 是 Particle AI 在 DeepSeek V4.1 Flash 基础上后训练的省 Token 型编程 agent 模型，适合终端工作流、改代码库和数据处理，支持文本加图片输入、工具调用、结构化输出和可调推理强度，上下文 1,048,576 Token、最长输出 131,072 Token。付费版价格为每百万输入 0.05 美元、输出 0.5 美元。限额按 OpenRouter 免费模型通用规则：每分钟和每天的免费请求次数有限，累计充值过 10 美元的账号每日额度更高。门槛：只需 OpenRouter 账号，不用绑卡。官方没有公布免费截止时间，随时可能下架。",
+    "summary": "据 OpenRouter 官方 GET https://openrouter.ai/api/v1/models 核验：2026-12-03 15:00 档起，先前下架的 particle-ai/particle-1:free 已重新出现在零价目录；21:00 档再次抓取仍在名单中，端点接口仍返回 1 条零价端点。输入输出均为 $0。门槛只需 OpenRouter 账号与 API Key，不用绑卡，受免费模型限速约束。官方未另发重新上架公告，也未公布新的免费截止时间。这是托管推理接口，不是开源权重。",
     "url": "https://openrouter.ai/particle-ai/particle-1:free",
     "type": "API",
     "auto_claim": {
-      "status": "success",
-      "at": "2026-11-13T08:20:00+08:00"
+      "status": "needs_user",
+      "at": "2026-12-02T09:10:00+08:00"
     },
     "has_guide": true
   },
@@ -4513,6 +4464,24 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-12 00:16 北京"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "perplexity-orchestrator-dsv41-flash-glm53-flash-zero-dec15-20261202",
+    "section": "provider",
+    "title": "Perplexity Orchestrator：DeepSeek V4.1 Flash 与 GLM 5.3 Flash 按 $0.00/百万 Token 计费至 2026-12-15（须另购 API credits 才能解锁）",
+    "model": "perplexity/deepseek-v4.1-flash / perplexity/glm-5.3-flash",
+    "product": "Perplexity Orchestrator API",
+    "platform": "Perplexity",
+    "category": "providers",
+    "summary": "据 Perplexity 官方 Changelog 与 Orchestrator 模型表核验：促销期内 Orchestrator API 对 perplexity/deepseek-v4.1-flash（262,144 上下文，最多 65,536 输出）和 perplexity/glm-5.3-flash（1,000,000 上下文，最多 131,072 输出）按每百万 input、cached input、output Token 均为 $0.00 计费，两款均为 Usage tier 0。官方写费率适用 through December 15, 2026，且 The $0.00 rates for both models end after December 15, 2026；未公布时区，本条截止暂记 2026-12-15T23:59:59Z。促销期内每个 API 组织、每个模型限额 1,000,000 TPM、5,000,000 TPH（cached input 计入；glm-5.3-flash 的该限额也适用于 Agent API 请求），超限返回 429 且官方写这些请求不计费。官方还写：注册赠金单独不能解锁 Agent API、Orchestrator API 或 batch creation，须向余额添加（购买）API credits 才能使用 Orchestrator；未写最低购买金额。Projects & Billing 要求准备信用卡做支付设置，并写添加支付方式当下不扣款；可开启 Auto reload，额度用尽后 key 会被挡住直到补余额。glm-5.3-flash 在该日期之后恢复 $0.15 / $0.50 / $0.03 每百万 input/output/cache-read；deepseek-v4.1-flash 促销后标价本轮模型表未列出。这与已有的新账号 $10 注册赠金不是同一项，且该赠金不能单独解锁 Orchestrator。不要为了这条去加卡、开启自动充值或购买额度。",
+    "deadline": "2026-12-15T23:59:59Z",
+    "url": "https://docs.perplexity.ai/docs/resources/changelog",
+    "type": "API 限时 $0 费率",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T21:15:46+08:00"
     },
     "has_guide": true
   },
@@ -5446,24 +5415,6 @@
     "go": "https://www.swarms.ai/pricing"
   },
   {
-    "id": "swarms-cloud-swarmsflash-15usd-black-friday-20261201",
-    "section": "provider",
-    "title": "Swarms Cloud：兑换码 SWARMSFLASH 送 $15 免费 credits（至 12/2 太平洋时间）",
-    "model": "Swarms Cloud 目录内模型（兑换码本身不限定单一模型）",
-    "product": "Swarms Cloud",
-    "platform": "Swarms",
-    "category": "providers",
-    "summary": "据 X 上的报道，Swarms 官方账号宣布黑色星期五／网购星期一活动，本轮已回官方活动页与博客核验。其中面向所有账号、每账号限兑一次的兑换码 SWARMSFLASH，兑后立即到账 15 美元免费 credits，可用至 2026-12-02 23:59 太平洋时间（约北京时间 12月3日 16:00）。官方还写新账号可叠加常设的 5 美元注册赠金，兑完后起步可达 20 美元；该注册赠金此前已有独立条目，你的账号在 2026-11-11 已注册并领过这 5 美元。同活动里「Pro / Premium 会员 token 全免」只适用于 11/27 与 11/30 两天，且须已有付费订阅，核验时这两天已过。月付前 3 个月五折会在折扣期后按原价自动续费，充值加送 20% 属于付费加购，都不是这张兑换码本身。不要为领兑换码去开订阅、绑卡、开通自动充值或付款。不能保证用尽后永不扣费，账户若已绑定支付方式，额度用完后的计费行为以控制台为准，应用尽即停。",
-    "deadline": "2026-12-02T23:59:59-08:00",
-    "url": "https://cloud.swarms.world/black-friday",
-    "type": "限时",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-12-01T15:17:38+08:00"
-    },
-    "has_guide": true
-  },
-  {
     "id": "synap-linkrra-qwen3-coder-30b-free-100k-daily-20261112",
     "section": "provider",
     "title": "Synap（Linkrra）：Google 登录即送免费 API，qwen3-coder-30b 每天 10 万 Tokens / 50 次请求（免绑卡，OpenAI 兼容）",
@@ -5947,6 +5898,23 @@
     },
     "has_guide": true,
     "category": "providers"
+  },
+  {
+    "id": "vercel-flint-v10-free-20261202",
+    "section": "provider",
+    "title": "Vercel AI Gateway：Recursive Flint v1.1 免费调用（recursive/flint-v1.1；已取代 flint-v1）",
+    "model": "recursive/flint-v1.1",
+    "product": "Vercel AI Gateway",
+    "platform": "Vercel AI Gateway",
+    "category": "providers",
+    "summary": "据 Vercel 官方 Changelog 核验：Recursive 的 Flint v1.1 已在 AI Gateway 上线并可免费调用，文案为 now available on AI Gateway for free, replacing recursive/flint-v1。模型名 recursive/flint-v1.1；原 recursive/flint-v1 或 flint-v1.0 模型页本轮仍为 404。官方介绍为面向编程代理的混合专家模型，约 398 亿总参数、每 Token 激活约 25 亿，上下文 262K，推理默认开启，支持工具调用和结构化输出。可通过 AI SDK、Chat Completions、Responses、Anthropic Messages 或编程代理调用。官方未公布免费截止日期。文档里「使用免费 AI Gateway Credits 需为团队添加有效支付方式」是另一套额度说明，不能直接等同于这款目录价为免费的模型的计费边界。不要为了这条去新加支付方式或打开自动充值。这与 OpenRouter 上的 recursive/flint-v1.1:free 不是同一条入口。开源权重不作为本条权益。",
+    "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+    "type": "免费调用",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-03T21:19:49+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "vercel-glyph-cluster-stealth-free-20261007",

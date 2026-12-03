@@ -36,8 +36,8 @@ interface PlatformTabsProps {
   preview?: boolean;
 }
 
-export const PlatformPicker = memo(function PlatformPicker(props: PlatformTabsProps) {
-  const { groups, slug, onSelect } = props;
+export const PlatformSelect = memo(function PlatformSelect({ groups, slug, onSelect }:
+  Pick<PlatformTabsProps, "groups" | "slug" | "onSelect">) {
   const options = useMemo(() => groups.map(({ slug, name, count, status }) => {
     const badge = status === "success" ? "● " : status === "needs-user" ? "◐ " : status === "failed" ? "○ " : "";
     return <option key={slug} value={slug}>{badge + redactSecrets(name) + "（" + count + "）"}</option>;
@@ -51,7 +51,6 @@ export const PlatformPicker = memo(function PlatformPicker(props: PlatformTabsPr
         <option value="">全部平台</option>
         {options}
       </select>
-      <PlatformTabs {...props} />
     </>
   );
 });

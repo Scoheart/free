@@ -697,6 +697,20 @@
     "go": "https://app.kiro.dev/"
   },
   {
+    "id": "kiroween-4000-credits-20261107",
+    "section": "provider",
+    "title": "Kiroween 2026：报名黑客松可申请 4,000 免费 Kiro Credits",
+    "model": "Kiro 内置模型额度",
+    "platform": "AWS Kiro",
+    "summary": "AWS Kiro 万圣节黑客松 Kiroween 2026（Devpost）参赛者可一次性申请 4,000 免费 Kiro Credits（约合官方加购价 $160）。兑换码须在 12/4 前兑换，兑换后额度至 12/31 23:59 PT 失效；仅参赛者一次，审核可能拒可疑申请；需年满当地法定成年，部分国家/地区排除。截止：申请截止美西 12/1 12:00（北京 12/2 04:00），北京时间 2026-12-02 04:00。",
+    "deadline": "2026-12-02T04:00:00+08:00",
+    "url": "https://x.com/SteveAIStudio/status/2119026767952547945",
+    "type": "额度",
+    "has_guide": true,
+    "category": "agents",
+    "go": "https://kiroween.devpost.com/"
+  },
+  {
     "id": "ling-3.1-flash-free-multichannel-20261010",
     "section": "provider",
     "title": "蚂蚁百灵 Ling 3.1 Flash：OpenRouter / Vercel / OpenCode Zen / 官方 API 限时免费",
@@ -745,6 +759,43 @@
     "has_guide": true,
     "expired": true,
     "category": "providers"
+  },
+  {
+    "id": "maritaca-s5-free-api-limited-20261111",
+    "section": "provider",
+    "title": "已结束：Maritaca AI：Sabiá S5 推出免费 API 版 S5-free（限时，零 token 费，60 RPM，OpenAI 兼容）",
+    "model": "S5-free（Sabiá 5）",
+    "product": "Maritaca API",
+    "platform": "Maritaca AI",
+    "category": "providers",
+    "summary": "据 Maritaca 官方文档（docs.maritaca.ai）：巴西 Maritaca AI 的最新模型 Sabiá S5 在 API 上提供限时免费版 S5-free，不收 token 费，只支持文本（不含 Batch API、Flex 和内置工具、PDF/图片输入），属上线优惠，可能随时结束。API 兼容 OpenAI，base_url 为 https://chat.maritaca.ai/api。模型名 S5-free（小写 s5-free 也可）；仅文本；付费版 S5 为 R$0.50/R$2.50 每百万 token。限额：S5-free 固定限额 60 RPM、输入/输出各 256k TPM，各档位相同。截止：限时，无公布截止。 2026-12-03 21:00 北京核验官方模型页：S5-free 已列入 Deprecated models，弃用日 2026-11-18（未写时刻或时区），建议替换为付费 S5。当前定价页与入门页不再列出该免费模型。",
+    "deadline": "2026-11-18",
+    "url": "https://docs.maritaca.ai/en/s5-quick-start",
+    "type": "限时",
+    "auto_claim": {
+      "status": "success",
+      "at": "2026-11-11T06:20:00+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
+    "id": "meganova-artemis-skyfall-preview-free-dec2-20261201",
+    "section": "provider",
+    "title": "MegaNova：Artemis 31B v1.2 / Skyfall 31B v4.2 限时免费预览至 2026-12-02（UTC）；仅 Tier 2+ 每日额度",
+    "model": "TheDrummer/Artemis-31B-v1.2 / TheDrummer/Skyfall-31B-v4.2",
+    "product": "MegaNova 免费预览",
+    "platform": "MegaNova AI",
+    "category": "providers",
+    "summary": "据 MegaNova 官方博客本轮核验：TheDrummer 的角色扮演微调模型 Artemis 31B v1.2 与 Skyfall 31B v4.2（均为 64K 上下文）正在免费预览，将于 2026-12-02（UTC）结束。官方两篇博文都只写 December 2, 2026 (UTC)，没有印 00:00 或 23:59 的精确时刻，本站按当天 UTC 结束理解。预览期内 Tier 2 每天 50 次免费请求，Tier 3 及以上每天 100 次；官方未写 Tier 1 可领该预览额度。档位页写 Tier 1 免费注册、免绑卡，但 Tier 2 须 $1 deposit 解锁，Tier 3/4 须已消费 $10/$100。不能写成免绑卡即可领这份预览。12/01 提醒文有一处把 Skyfall 写成 v1.2，11/26 博文与同页另一处均为 v4.2。首次宣布在 11/26，本轮 12/01 官方仍在提醒。结束后的单价本轮打开的档位页未单列。与已收录的 MegaNova Tier 1 通用免费档不是同一权益。",
+    "deadline": "2026-12-02T23:59:59Z",
+    "url": "https://blog.meganova.ai/free-quota-reminder-artemis-31b-v1-2-skyfall-31b-v4-2-preview/",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-01T21:12:20+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "meta-global-ai-hackathon-model-api-credits-20261018",
@@ -1600,6 +1651,25 @@
     "expired": true,
     "category": "providers",
     "go": "https://platform.stepfun.com/interface-key"
+  },
+  {
+    "id": "swarms-cloud-swarmsflash-15usd-black-friday-20261201",
+    "section": "provider",
+    "title": "已结束：Swarms Cloud：兑换码 SWARMSFLASH 送 $15 免费 credits（至 12/2 太平洋时间）",
+    "model": "Swarms Cloud 目录内模型（兑换码本身不限定单一模型）",
+    "product": "Swarms Cloud",
+    "platform": "Swarms",
+    "category": "providers",
+    "summary": "据 X 上的报道，Swarms 官方账号宣布黑色星期五／网购星期一活动，本轮已回官方活动页与博客核验。其中面向所有账号、每账号限兑一次的兑换码 SWARMSFLASH，兑后立即到账 15 美元免费 credits，可用至 2026-12-02 23:59 太平洋时间（约北京时间 12月3日 16:00）。官方还写新账号可叠加常设的 5 美元注册赠金，兑完后起步可达 20 美元；该注册赠金此前已有独立条目，你的账号在 2026-11-11 已注册并领过这 5 美元。同活动里「Pro / Premium 会员 token 全免」只适用于 11/27 与 11/30 两天，且须已有付费订阅，核验时这两天已过。月付前 3 个月五折会在折扣期后按原价自动续费，充值加送 20% 属于付费加购，都不是这张兑换码本身。不要为领兑换码去开订阅、绑卡、开通自动充值或付款。不能保证用尽后永不扣费，账户若已绑定支付方式，额度用完后的计费行为以控制台为准，应用尽即停。",
+    "deadline": "2026-12-02T23:59:59-08:00",
+    "url": "https://cloud.swarms.world/black-friday",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-01T15:17:38+08:00"
+    },
+    "has_guide": true,
+    "expired": true
   },
   {
     "id": "together-muse-spark-open-free-promo-20261016",

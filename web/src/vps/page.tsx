@@ -5,7 +5,7 @@ import { PageFooter, PageHeader, useMobileLayout } from "../shared/ui";
 import { SiteNavigationContext } from "../site/navigation";
 import { vpsDataFrom, type VpsBody, type VpsDirectory } from "../feeds";
 import { VpsContent } from "./content";
-import { VpsPlatformFilter } from "./filter";
+import { VpsPlatformSelect, VpsPlatformTabs } from "./filter";
 import { updatedLine, type VpsData } from "./model";
 import { findVpsPlatform, interpretVpsHash, type VpsPlatform } from "./platforms";
 import "./styles.css";
@@ -120,10 +120,12 @@ export function VpsPage({ directory, initial, loadSections, loadPlatform }: {
     <Tabs.Root className="app" value={selected} onValueChange={select}
       orientation={mobile ? "horizontal" : "vertical"}>
       <div className="chrome">
-        <PageHeader page="vps" stats={!ready && !error ? "正在加载活动…" : stats} />
-        <VpsPlatformFilter platforms={directory.platforms} slug={selected} onSelect={select} />
+        <PageHeader page="vps" stats={!ready && !error ? "正在加载活动…" : stats} controls={
+          <VpsPlatformSelect platforms={directory.platforms} slug={selected} onSelect={select} />
+        } />
       </div>
       <div className="layout">
+        <aside className="sidebar"><VpsPlatformTabs platforms={directory.platforms} slug={selected} /></aside>
         <Tabs.Content value={selected} asChild>
           <main className="detail" aria-label={active ? active.name : "全部 VPS"} aria-busy={!ready && !error || undefined}>
             {error && <div className="empty" role="alert">

@@ -59,7 +59,7 @@ export function VpsPlatformTabs({ platforms, slug }: { platforms: readonly VpsPl
   );
 }
 
-export function VpsPlatformFilter({ platforms, slug, onSelect }: {
+export function VpsPlatformSelect({ platforms, slug, onSelect }: {
   platforms: readonly VpsPlatform[];
   slug: string;
   onSelect: (slug: string) => void;
@@ -67,7 +67,7 @@ export function VpsPlatformFilter({ platforms, slug, onSelect }: {
   const active = findVpsPlatform(platforms, slug);
   const value = active?.slug ?? slug;
   return (
-    <aside className="sidebar">
+    <>
       <label className="sr" htmlFor="platform-select">选择平台</label>
       <select id="platform-select" className="platform-select" value={value}
         onChange={(event) => onSelect(event.currentTarget.value)}>
@@ -79,7 +79,6 @@ export function VpsPlatformFilter({ platforms, slug, onSelect }: {
           </option>
         ))}
       </select>
-      <VpsPlatformTabs platforms={platforms} slug={value} />
-    </aside>
+    </>
   );
 }

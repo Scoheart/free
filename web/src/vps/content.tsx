@@ -13,9 +13,20 @@ function Definitions({ rows, className }: { rows: readonly Definition[]; classNa
   </dl>;
 }
 
+const specLabels: Record<string, string> = {
+  as_claimed: "来源所述配置",
+  as_claimed_from_docs_post: "文档帖所述配置",
+  as_claimed_from_official: "官方所述配置",
+  as_claimed_from_official_blog: "官方博客所述配置",
+  as_claimed_from_test_post: "测试帖所述配置",
+  as_claimed_updated: "帖子提到的更新",
+  conflicting_claim_still_circulating: "仍在流传的另一种说法",
+};
+
 function Specs({ specs }: { specs: FreeOffer["specs"] }) {
   const rows = asList(specs).flatMap<Definition>((spec) => {
-    const label = textOf(spec?.label);
+    const rawLabel = textOf(spec?.label);
+    const label = Object.hasOwn(specLabels, rawLabel) ? specLabels[rawLabel] : rawLabel;
     const value = textOf(spec?.value);
     return label || value ? [[label || "说明", value]] : [];
   });
@@ -182,11 +193,11 @@ function LeadCard({ lead }: { lead: Lead }) {
   );
 }
 
-function VpsSection({ id, label, title, description, children }: {
-  id: string; label: string; title: string; description: string; children: ReactNode;
+function VpsSection({ id, title, description, children }: {
+  id: string; title: string; description: string; children: ReactNode;
 }) {
   return <section className="vps-section" id={id}>
-    <header className="section-head"><p className="kicker">{label}</p><h2>{title}</h2><p>{description}</p></header>
+    <header className="section-head"><h2>{title}</h2><p>{description}</p></header>
     {children}
   </section>;
 }
@@ -227,17 +238,17 @@ export function VpsContent({ data, slug = "", platform, onClear }: {
         {jumps.length > 1 && <nav className="vps-jump" aria-label="本页">
           {jumps.map(([id, label]) => <SectionLink id={id} key={id}>{label}</SectionLink>)}
         </nav>}
-        {showFree && <VpsSection id="free" label="免费方案" title="免费 VPS" description="一直免费、试用额度、学生额度，以及没有完整 root 的 PaaS。">
+        {showFree && <VpsSection id="free" title="免费 VPS" description="一直免费、试用额度、学生额度，以及没有完整 root 的 PaaS。">
           {free.length ? free.map((offer, index) => <FreeCard key={offer?.id ?? index} offer={offer ?? {}} />)
             : <p className="quiet-line">暂时没有免费 VPS 情报。</p>}
         </VpsSection>}
-        {showStock && <VpsSection id="stock" label="库存" title="补货监控"
+        {showStock && <VpsSection id="stock" title="补货监控"
           description={filtering ? "有货是绿色，缺货是灰色。" : "DMIT 和搬瓦工。有货是绿色，缺货是灰色。"}>
           {notes.map((note, index) => <p className="source-note" key={index}>{note}</p>)}
           {vendors.length ? vendors.map((vendor, index) => <VendorCard vendor={vendor ?? {}} key={vendor?.id ?? index} />)
             : <p className="quiet-line">暂时没有补货记录。</p>}
         </VpsSection>}
-        {showSale && <VpsSection id="bf" label="优惠" title="黑五优惠" description="现在能下单、预告未开卖，或今年不办。可下单的套餐跟在官方来源后面。">
+        {showSale && <VpsSection id="bf" title="黑五优惠" description="现在能下单、预告未开卖，或今年不办。可下单的套餐跟在官方来源后面。">
           {dateNote && <p className="date-note">{dateNote}</p>}
           {official.length ? official.map((entry, index) => <SaleCard sale={entry ?? {}} key={index} />)
             : !filtering && <p className="quiet-line">暂时没有官方黑五状态。</p>}

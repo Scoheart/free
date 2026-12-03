@@ -1,10 +1,10 @@
 .sample-banner {
   margin: 0 0 1rem;
   padding: 0.75rem 0.9rem;
-  border: 1px solid #ead7b0;
-  border-radius: 12px;
+  border: 1px solid var(--amber);
+  border-radius: var(--control-radius);
   background: var(--amber-bg);
-  color: #6d4308;
+  color: var(--amber);
   font-weight: 650;
 }
 
@@ -27,8 +27,8 @@
 
 .section-head h2 {
   margin: 0.1rem 0 0.2rem;
-  font-family: var(--serif);
-  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  font-family: var(--sans);
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
   font-weight: 600;
   letter-spacing: -0.03em;
   line-height: 1.2;
@@ -54,7 +54,7 @@
   display: inline-flex;
   align-items: center;
   padding: 0.08rem 0.48rem;
-  border-radius: 999px;
+  border-radius: var(--badge-radius);
   font-size: 0.75rem;
   font-weight: 650;
   line-height: 1.5;
@@ -65,16 +65,21 @@
 .stock-pill.in,
 .status-pill.now { color: var(--ok); background: var(--ok-bg); }
 .stock-pill.out,
-.status-pill.off { color: #6f675d; background: #eeeae4; }
+.status-pill.off { color: var(--neutral); background: var(--neutral-bg); }
 .status-pill.soon,
 .limited-pill { color: var(--amber); background: var(--amber-bg); }
 
 .spec-grid,
 .cond-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
-  gap: 0.55rem 0.9rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 0.65rem 1rem;
   margin: 0.85rem 0 0;
+}
+
+.spec-grid + .cond-grid {
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
 }
 
 .spec-grid div,
@@ -84,15 +89,14 @@
 .cond-grid dt {
   margin: 0;
   color: var(--faint);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 650;
-  letter-spacing: 0.06em;
 }
 
 .spec-grid dd,
 .cond-grid dd {
   margin: 0.08rem 0 0;
-  font-size: 0.92rem;
+  font-size: 0.875rem;
   overflow-wrap: anywhere;
 }
 
@@ -108,8 +112,8 @@
 
 .vendor-head h3 {
   margin: 0;
-  font-family: var(--serif);
-  font-size: 1.35rem;
+  font-family: var(--sans);
+  font-size: 1.0625rem;
   font-weight: 600;
 }
 
@@ -132,10 +136,10 @@ ul.bf-list {
 .offer-heading .status-pill { margin-bottom: 0.35rem; }
 
 .plan {
-  padding: 0.9rem 1rem;
-  background: #fffdfb;
+  padding: 0.75rem 0.875rem;
+  background: var(--inset);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: var(--control-radius);
 }
 
 .plan-top,
@@ -167,25 +171,25 @@ ul.bf-list {
   margin: 0.45rem 0 0;
 }
 
-.post-list { flex-direction: column; align-items: flex-start; gap: 0.2rem; }
+.post-list { flex-direction: column; align-items: flex-start; gap: 0.2rem; font-size: 0.875rem; }
 
 .leads {
   margin-top: 0.4rem;
   padding: 1rem 1.05rem 1.05rem;
   border: 1px dashed var(--line-strong);
-  border-radius: 16px;
-  background: rgba(255, 252, 248, 0.7);
+  border-radius: var(--panel-radius);
+  background: var(--inset);
 }
 
 .leads h3 {
   margin: 0;
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 1.25rem;
 }
 
 .disclaimer {
   margin: 0.35rem 0 0.75rem;
-  color: #6d4308;
+  color: var(--amber);
   font-size: 0.875rem;
   font-weight: 650;
 }
@@ -198,4 +202,12 @@ ul.bf-list {
   margin: 0.55rem 0 0;
   color: var(--amber);
   font-size: 0.8125rem;
+}
+@media (max-width: 860px) {
+  .vps-jump { margin-bottom: 0.7rem; }
+  .vps-jump a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
 }

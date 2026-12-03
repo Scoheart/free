@@ -38,40 +38,39 @@ const leads: Record<Section, string> = {
   vps: "免费机器、两家补货监控，以及黑五优惠。价格和库存以下单页为准。",
 };
 
-export function PageHeader({ page, stats, counts }: {
+export function PageHeader({ page, stats, counts, controls }: {
   page: Section;
   stats?: string;
+  controls?: ReactNode;
   counts?: Partial<Record<"provider" | "agent" | "compute", number>>;
 }) {
   const navigation = useContext(SiteNavigationContext);
   return (
     <header className="top">
       <div className="brand">
-        <p className="eyebrow">Free</p>
         <h1>免费</h1>
-        <p className="lead">{leads[page]}</p>
-      </div>
-      <div className="top-side">
-        <nav className="kind-switch" aria-label="栏目">
-          {sections.map((section) => (
-            <a className="kind" key={section} href={sectionUrl(section, "", page)}
-              aria-current={section === page ? "page" : undefined}
-              aria-busy={navigation?.pending === section || undefined}
-              onClick={(event) => followSection(event, navigation)}>
-              {sectionTitles[section]}
-              {section !== "vps" && counts?.[section] !== undefined && <span className="kind-count">{counts[section]}</span>}
-            </a>
-          ))}
-        </nav>
+        <p className="sr">{leads[page]}</p>
         <p className="stats" id="stats" aria-live="polite">
           {navigation?.pending ? "正在切换到 " + sectionTitles[navigation.pending] + "…" : stats}
         </p>
-        {navigation?.retry && (
-          <div className="navigation-error" role="alert">
-            栏目加载失败 <button type="button" onClick={navigation.retry}>重试</button>
-          </div>
-        )}
       </div>
+      <nav className="kind-switch" aria-label="栏目">
+        {sections.map((section) => (
+          <a className="kind" key={section} href={sectionUrl(section, "", page)}
+            aria-current={section === page ? "page" : undefined}
+            aria-busy={navigation?.pending === section || undefined}
+            onClick={(event) => followSection(event, navigation)}>
+            {sectionTitles[section]}
+            {section !== "vps" && counts?.[section] !== undefined && <span className="kind-count">{counts[section]}</span>}
+          </a>
+        ))}
+      </nav>
+      {controls && <div className="top-controls">{controls}</div>}
+      {navigation?.retry && (
+        <div className="navigation-error" role="alert">
+          栏目加载失败 <button type="button" onClick={navigation.retry}>重试</button>
+        </div>
+      )}
     </header>
   );
 }

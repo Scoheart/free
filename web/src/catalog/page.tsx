@@ -8,9 +8,10 @@ import { CatalogDetail, CatalogTimeline } from "./cards";
 import { activeOffers, offersPerBatch, type CatalogDirectory } from "./model";
 import { useCatalogRoute } from "./navigation";
 import type { Offer } from "./offers";
-import { catalogPanelId, platformTabId, PlatformPicker } from "./platform-tabs";
+import { catalogPanelId, platformTabId, PlatformSelect, PlatformTabs } from "./platform-tabs";
 import { useCatalogResource, useRelatedCatalogs, useTimeline } from "./resources";
 import { indexSearch, searchCatalog } from "./search";
+import { SearchControl } from "./search-control";
 
 const prerenderedOffers = 8;
 
@@ -181,23 +182,20 @@ export function CatalogPage({ page, directory, now, firstPage, initialPlatform, 
   return (
     <div className="app catalog-app">
       <div className="chrome">
-        <PageHeader page={page} stats={status === "loading" && visible ? "正在加载活动…" : stats} counts={counts} />
-        <aside className="sidebar">
-          <div className="search-wrap" role="search">
-            <label className="sr" htmlFor="q">搜索平台或活动</label>
-            <input id="q" type="search" placeholder="搜索平台、模型或条款" autoComplete="off"
-              spellCheck={false} value={query} onFocus={() => setSearchFocused(true)}
-              onChange={(event) => {
-                setQuery(event.currentTarget.value);
-                setShown(offersPerBatch);
-              }} />
-          </div>
-          <p className="legend" aria-hidden="true"><span className="dot success" />已领取
-            <span className="dot needs-user" />待操作<span className="dot failed" />失败</p>
-          <PlatformPicker groups={options} slug={slug} label={sectionTitles[page] + " 平台"} onSelect={choosePlatform} preview={showingPreview} />
-        </aside>
+        <PageHeader page={page} stats={status === "loading" && visible ? "正在加载活动…" : stats} counts={counts} controls={<>
+          <PlatformSelect groups={options} slug={slug} onSelect={choosePlatform} />
+          <SearchControl query={query} onFocus={() => setSearchFocused(true)} onQuery={(value) => {
+            setQuery(value);
+            setShown(offersPerBatch);
+          }} />
+        </>} />
       </div>
       <div className="layout">
+        <aside className="sidebar">
+          <p className="legend" aria-hidden="true"><span className="dot success" />已领取
+            <span className="dot needs-user" />待操作<span className="dot failed" />失败</p>
+          <PlatformTabs groups={options} slug={slug} label={sectionTitles[page] + " 平台"} onSelect={choosePlatform} preview={showingPreview} />
+        </aside>
         <main ref={panel} className="detail" role="tabpanel" id={catalogPanelId} tabIndex={0}
           aria-labelledby={platformTabId(visible?.slug ?? slug)} aria-busy={status === "loading" || undefined}>
           {status === "loading" && !visible && <div className="empty" role="status"><p>正在加载数据…</p></div>}
