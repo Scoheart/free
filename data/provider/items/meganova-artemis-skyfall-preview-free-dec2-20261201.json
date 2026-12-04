@@ -1,6 +1,6 @@
 {
   "id": "meganova-artemis-skyfall-preview-free-dec2-20261201",
-  "title": "MegaNova：Artemis 31B v1.2 / Skyfall 31B v4.2 限时免费预览至 2026-12-02（UTC）；仅 Tier 2+ 每日额度",
+  "title": "已结束：MegaNova：Artemis 31B v1.2 / Skyfall 31B v4.2 限时免费预览至 2026-12-02（UTC）；仅 Tier 2+ 每日额度",
   "platform": "MegaNova AI",
   "product": "MegaNova 免费预览",
   "model": "TheDrummer/Artemis-31B-v1.2 / TheDrummer/Skyfall-31B-v4.2",
@@ -61,6 +61,10 @@
     "note": "该预览只给 Tier 2 及以上，官方写 Tier 2 须 $1 押金。按零费用门槛不能代为付押金或升级档位。你已有 MegaNova 账号的话，可先在控制台确认当前档位；若仍是 Tier 1，请本人决定是否付押金。",
     "at": "2026-12-01T21:12:20+08:00"
   },
-  "expired": false,
-  "collected_at": "2026-12-01T21:12:20+08:00"
+  "expired": true,
+  "collected_at": "2026-12-01T21:12:20+08:00",
+  "updated_at": "2026-12-03T09:25:00+08:00",
+  "last_verified_at": "2026-12-03T09:25:00+08:00",
+  "update_note": "2026-12-03 约 09:15 北京核验官方提醒文，仍写 ends on December 2, 2026 (UTC)，未见延期；现已过点，标为过期。",
+  "update_source": "https://blog.meganova.ai/free-quota-reminder-artemis-31b-v1-2-skyfall-31b-v4-2-preview/"
 }

@@ -1,14 +1,14 @@
 {
   "id": "kiroween-4000-credits-20261107",
-  "title": "Kiroween 2026：报名黑客松可申请 4,000 免费 Kiro Credits",
+  "title": "已结束申请：Kiroween 2026：4,000 Kiro Credits 申请窗已于北京 12/2 04:00 截止（已提交仍可能获审，兑码至 12/4）",
   "model": "Kiro 内置模型额度",
   "type": "额度",
   "deadline": "2026-12-02T04:00:00+08:00",
   "url": "https://x.com/SteveAIStudio/status/2119026767952547945",
-  "summary": "AWS Kiro 万圣节黑客松 Kiroween 2026（Devpost）参赛者可一次性申请 4,000 免费 Kiro Credits（约合官方加购价 $160）。兑换码须在 12/4 前兑换，兑换后额度至 12/31 23:59 PT 失效；仅参赛者一次，审核可能拒可疑申请；需年满当地法定成年，部分国家/地区排除。截止：申请截止美西 12/1 12:00（北京 12/2 04:00），北京时间 2026-12-02 04:00。",
+  "summary": "AWS Kiro 万圣节黑客松 Kiroween 2026（Devpost）参赛者可一次性申请 4,000 免费 Kiro Credits（约合官方加购价 $160）。官方 Credits 页本轮（2026-12-02 15:40 北京）仍写 Last day to request credits 为 2026-12-01 12:00 PT（即账本截止 2026-12-02 04:00 北京），现已过点，新的申请表不应再提交。官方同时保留：截止前提交的请求仍可能被审核；兑换码须在 2026-12-04 前赎回（过期不补发）；已赎回积分用到 2026-12-31 23:59 PT。仅参赛者一次，审核可能拒可疑申请；需年满当地法定成年，部分国家/地区排除。",
   "source": "X @SteveAIStudio；官方 Devpost kiroween.devpost.com 与 Rules",
   "collected_at": "2026-11-07T19:45:00+08:00",
-  "expired": false,
+  "expired": true,
   "source_post_id": "2119026767952547945",
   "providers": [
     {
@@ -73,5 +73,9 @@
     "2) 准备好 Kiro 账号",
     "3) 在 Devpost Resources 页填 Credit Request Form（填 Kiro user ID 或 AWS 账户 ID）",
     "4) 美西 12/1 12:00 前申请，约 48 工作小时内发码，12/4 前兑换"
-  ]
+  ],
+  "updated_at": "2026-12-02T15:40:00+08:00",
+  "update_note": "2026-12-02 15:40 北京核验官方 Credits 页：新申请窗口已过，标记 expired；兑码至 12/4、已兑换额度至 12/31 23:59 PT 的说明仍有效。",
+  "last_verified_at": "2026-12-02T15:40:00+08:00",
+  "update_source": "https://kiroween.devpost.com/details/credit-info"
 }

@@ -1,6 +1,6 @@
 {
   "id": "qwenwork-minimax-m31-flash-free-dec2-20261128",
-  "title": "千问办公：MiniMax M3.1 Flash 限时免积分至 2026-12-02 23:59 北京（个人版/企业标准版）",
+  "title": "已结束：千问办公：MiniMax M3.1 Flash 限时免积分至 2026-12-02 23:59 北京（个人版/企业标准版）",
   "platform": "千问办公",
   "product": "千问办公",
   "model": "MiniMax M3.1 Flash",
@@ -67,6 +67,10 @@
     "at": "2026-11-28T00:25:01+08:00",
     "note": "只需在已有千问办公个人版或企业标准版里选用该模型，无法代开客户端；国际版和旗舰版不参与。本轮未登录代用。"
   },
-  "expired": false,
-  "collected_at": "2026-11-28T00:25:01+08:00"
+  "expired": true,
+  "collected_at": "2026-11-28T00:25:01+08:00",
+  "updated_at": "2026-12-03T09:25:00+08:00",
+  "last_verified_at": "2026-12-03T09:25:00+08:00",
+  "update_note": "2026-12-03 约 09:15 北京核验官方活动页，仍写截止 2026-12-02 23:59 北京，未见延期；现已过点，标为过期。",
+  "update_source": "https://docs.qwenwork.cn/activity/minimax-m3-1-flash-free"
 }

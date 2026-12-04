@@ -1,6 +1,6 @@
 {
   "id": "openkodo-dsv41-flash-eco-free-dec3-20261201",
-  "title": "OpenKodo：已有 Go/Pro 订阅可免费调用 DeepSeek V4.1 Flash Eco 至 12/3 23:59（曼谷）；官方 12/1 下午称暂时不可用",
+  "title": "已结束：OpenKodo：已有 Go/Pro 订阅可免费调用 DeepSeek V4.1 Flash Eco 至 12/3 23:59（曼谷）；官方 12/1 下午称暂时不可用",
   "platform": "OpenKodo",
   "product": "OpenKodo",
   "model": "DeepSeek V4.1 Flash Eco",
@@ -51,6 +51,6 @@
     "note": "只面向已有 Go/Pro 订阅，不能为此新开付费套餐。本轮未代登录，也未在注册表里看到 OpenKodo 账号。",
     "at": "2026-12-01T09:19:43+08:00"
   },
-  "expired": false,
+  "expired": true,
   "collected_at": "2026-12-01T09:19:43+08:00"
 }

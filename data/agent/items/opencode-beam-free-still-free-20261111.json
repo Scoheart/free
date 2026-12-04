@@ -1,14 +1,14 @@
 {
   "id": "opencode-beam-free-still-free-20261111",
-  "title": "OpenCode：Reflection Beam Free（beam-free，1M 上下文）仍在限时免费档（Ollama 免费已结束）",
+  "title": "已结束：OpenCode：官方文档已不再列出 Reflection Beam Free（beam-free）",
   "platform": "OpenCode",
   "product": "OpenCode Zen",
   "model": "beam-free",
   "type": "Agent",
   "deadline": null,
   "url": "https://opencode.ai/docs/zen/#free-models",
-  "source": "OpenCode Console 官方文档 Pricing / Free models 段落与 /zen/v1/models 实时列表（2026-11-11 17:05 北京抓取）",
-  "summary": "Reflection 开源的 Beam 1.0（约 501B 总参、23B 激活的 MoE 推理模型）此前在 Ollama 上的免费托管已于 11 月 9 日结束，但 OpenCode 官方文档目前仍把 Beam Free（beam-free）列在免费模型里：输入、输出、缓存读取都是免费，官方写明「限时免费」。实时模型列表显示它有 1,048,576 Token 上下文、最长输出 131,072 Token，只支持文本，支持工具调用、结构化输出和 low 到 max 多档推理强度。数据政策：提供方不拿数据训练，但会出于安全原因保留 30 天。门槛：需要 OpenCode 账号和 Console key；官方写明不对中国大陆（含港澳）、俄罗斯、伊朗等多个国家和地区开放。没有公布截止日期和具体用量上限，随时可能下架。",
+  "source": "OpenCode Console 官方文档 Pricing / Free models 段落与 /zen/v1/models 实时列表（2026-11-11 17:05 北京抓取）；2026-12-02 状态更新：官方文档已撤下 beam-free（本轮 2026-12-02 09:10 核验）",
+  "summary": "本轮核验 OpenCode 官方 zen.md / console 模型文档：Beam Free（beam-free）已从免费模型名单中撤下，文档未另写 Ended。这与 provider 条目 opencode-zen-beam-free-20261202 是同一 OpenCode 入口，不要和 Vercel AI Gateway 的 reflection/beam-free 混淆。原条款回顾：输入输出和缓存读取曾为免费，限时免费，约 1M 上下文，须 OpenCode 账号，不对中国大陆（含港澳）等多个地区开放。",
   "claim_steps": [
     "安装 OpenCode 并登录 OpenCode Console 获取 API Key",
     "在 OpenCode 里运行 /connect 粘贴 Key",
@@ -61,10 +61,10 @@
   ],
   "category": "agents",
   "collected_at": "2026-11-11T17:12:00+08:00",
-  "expired": false,
+  "expired": true,
   "auto_claim": {
-    "status": "failed",
-    "note": "OpenCode Console 登录页之前几轮都打不开，本轮未重试；客户端里可直接选用 beam-free",
-    "at": "2026-11-11 17:15 北京"
+    "status": "needs_user",
+    "note": "官方文档已不再列出 beam-free，不能再按该免费模型领取。",
+    "at": "2026-12-02T09:10:00+08:00"
   }
 }

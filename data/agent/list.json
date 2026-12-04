@@ -566,23 +566,6 @@
     "has_guide": true
   },
   {
-    "id": "opencode-beam-free-still-free-20261111",
-    "section": "agent",
-    "title": "OpenCode：Reflection Beam Free（beam-free，1M 上下文）仍在限时免费档（Ollama 免费已结束）",
-    "model": "beam-free",
-    "product": "OpenCode Zen",
-    "platform": "OpenCode",
-    "category": "agents",
-    "summary": "Reflection 开源的 Beam 1.0（约 501B 总参、23B 激活的 MoE 推理模型）此前在 Ollama 上的免费托管已于 11 月 9 日结束，但 OpenCode 官方文档目前仍把 Beam Free（beam-free）列在免费模型里：输入、输出、缓存读取都是免费，官方写明「限时免费」。实时模型列表显示它有 1,048,576 Token 上下文、最长输出 131,072 Token，只支持文本，支持工具调用、结构化输出和 low 到 max 多档推理强度。数据政策：提供方不拿数据训练，但会出于安全原因保留 30 天。门槛：需要 OpenCode 账号和 Console key；官方写明不对中国大陆（含港澳）、俄罗斯、伊朗等多个国家和地区开放。没有公布截止日期和具体用量上限，随时可能下架。",
-    "url": "https://opencode.ai/docs/zen/#free-models",
-    "type": "Agent",
-    "auto_claim": {
-      "status": "failed",
-      "at": "2026-11-11 17:15 北京"
-    },
-    "has_guide": true
-  },
-  {
     "id": "opencode-go-hungerg-free-paid-sub-20261125",
     "section": "agent",
     "title": "OpenCode Go：HungerG Free 对已有付费订阅限时免费（不要新开订阅）",
@@ -717,6 +700,42 @@
     "has_guide": true
   },
   {
+    "id": "qoder-flova-200-credits-video-challenge-20261202",
+    "section": "agent",
+    "title": "Qoder × Flova：符合条件的账号可领 200 创作积分（150 Wan 3.0 + 50 通用，至 2026-12-22）",
+    "model": "Wan 3.0 等（通用积分覆盖模型以领取页为准）",
+    "product": "Flova",
+    "platform": "Qoder",
+    "category": "agents",
+    "summary": "据 Qoder 官方「无限创造计划」活动页核验：2026-12-02 至 12-22，每个符合条件的 Flova 账号可领取 200 创作积分（150 Wan 3.0 定向积分 + 50 通用积分），积分有效期至 2026-12-22 23:59 北京时间。每个 Flova 账号限领一次，关联多个 Qoder 账号不重复发放。对象覆盖 Qoder 新老用户、国内版与国际版、个人版和企业版。领取与挑战赛投稿相互独立，不参赛也可领。这是 Flova 视频创作积分，不是 Qoder LLM Credits。官方未在活动页写明是否必须绑卡，通用积分覆盖的具体模型以领取页为准。挑战赛另有现金奖金池，与领积分独立，不是本条权益。不要为领取去绑卡或付费。",
+    "deadline": "2026-12-22T23:59:59+08:00",
+    "url": "https://docs.qoder.cn/events/flova-video-challenge",
+    "type": "限时积分",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T15:40:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "qoder-qbot-1000-credits-dec17-20261202",
+    "section": "agent",
+    "title": "Qoder / Qoder CN：订阅用户限时领 1000 QBot 专属 Credits（至 2026-12-17 23:59 北京）",
+    "model": "QBot 专属 Credits",
+    "product": "QBot",
+    "platform": "Qoder",
+    "category": "agents",
+    "summary": "据 X 上的报道并经 Qoder / Qoder CN 官方活动页核验：2026-12-02 10:00 至 2026-12-17 23:59（国内站写北京时间，国际中文站写新加坡时间，均为 UTC+8；领取与使用同一截止），向个人订阅、Teams 及 Enterprise 订阅用户发放 1000 QBot 专属 Credits，使用 QBot 时优先消耗。QBot 是常驻云端、7×24 自主推进任务的 AI 团队。专属积分不能用于把任务委派到 Qoder 客户端或 Qoder Cloud Agents；用完后改走账号内普通 Credits。企业订阅默认关闭 QBot，需管理员在后台开启后才会下发。活动期内新订阅或升级也可以领，但这不是未付费账号的公开免费档。官方写有较高的每日合理使用上限。不要为领取去新开或升级付费订阅。",
+    "deadline": "2026-12-17T23:59:59+08:00",
+    "url": "https://docs.qoder.cn/events/qbot",
+    "type": "限时领取",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T15:40:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "qoder-research-program-round1-20000-credits-20261220",
     "section": "agent",
     "title": "Qoder 科研支持计划第一期：科研人员用学校/机构邮箱申请 20,000 国际版积分（申请至 12/20）",
@@ -747,6 +766,24 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-23T00:25:01+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "qwenwork-ecommerce-cert-1month-standard-2000credits-20261202",
+    "section": "agent",
+    "title": "千问办公：电商从业者完成店铺认证，可领 1 个月个人标准版（含 2000 积分）至 2026-12-31",
+    "model": "千问办公通用积分 / 个人标准版会员",
+    "product": "千问办公个人版（国内）",
+    "platform": "千问办公",
+    "category": "agents",
+    "summary": "据 X 上的报道并经千问办公官方活动页核验：面向千问办公个人版（国内）电商从业者，完成店铺身份认证后按账号状态发放权益，活动有效期至 2026-12-31。新用户或免费老用户获 1 个月个人标准版会员（官方写常规月付 98 元），含 2000 通用积分，积分自到账起有效 1 个月、逾期失效。已订标准版则会员顺延 1 个月，并在顺延开始时发放 2000 积分；已订基础版或高级版只额外赠 2000 积分，原档位不变。同一手机号仅可领取一次。可与桌面端首次激活、邀请好友奖励并行。这是产品内会员和积分，不是对外开放的推理 API。认证需提交店铺后台截图。不要提交虚假材料，也不要为领取去付费开通会员。",
+    "deadline": "2026-12-31T23:59:59+08:00",
+    "url": "https://docs.qwenwork.cn/activity/ecommerce-certification-benefit",
+    "type": "限时认证赠会员",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T15:40:00+08:00"
     },
     "has_guide": true
   },

@@ -1,5 +1,56 @@
 [
   {
+    "id": "1nce-ai-5usd-signup-credits-20261202",
+    "section": "provider",
+    "title": "1NCE AI：新账号送 $5 额度，官方写起步免绑卡",
+    "model": "以官方定价表为准（本轮 PDF 含 amazon.nova-2-lite-v1:0、openai.gpt-oss-20b-1:0、anthropic.claude-haiku-4-5-20251001-v1:0 等）",
+    "product": "1NCE AI Platform API",
+    "platform": "1NCE AI",
+    "category": "providers",
+    "summary": "1NCE AI 提供官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行准备 AWS 账号或部署模型。官方产品页写明：Every new account gets $5 in free credits at sign-up，以及 No credit card required to start；并写 credits 无时间限制、无订阅、无月度最低消费。这是按量扣费注册额度（官方按 AWS Bedrock 同级 token 价从额度扣费），不是把模型单价标成免费。官方基址为 https://api.1nce.ai/v1 。注册用工作邮箱，控制台入口为 https://portal.1nce.ai/auth/sign-in 。官方定价 PDF 列出可调用模型 id，例如 amazon.nova-2-lite-v1:0、openai.gpt-oss-20b-1:0、anthropic.claude-haiku-4-5-20251001-v1:0、qwen.qwen3-coder-30b-a3b-v1:0 等（德国 eu-central-1 托管表；部分 OpenAI Frontier 标为美国区域）。本轮官方开发者文档站 docs.1nce.com 返回 inactive/401，且本环境请求 https://api.1nce.ai/v1/models 未能完成 TLS，因此未钉公开模型目录接口与额度用尽的 HTTP 状态码；请以产品页、定价 PDF 和实际响应为准。不要为续用去充值，除非你自己决定付费。",
+    "url": "https://www.1nce.com/en-us/1nce-connect/features/1nce-ai",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:21:20+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "60db-free-plan-3000-credits-monthly-20261202",
+    "section": "provider",
+    "title": "60db：Free 档每月 3,000 credits，官方写免绑卡",
+    "model": "vyas（Chat 默认）；TTS 示例 60db-fast-v01 / 60db-quality-v01；STT 示例 60db-stt-v01（以官方目录为准）",
+    "product": "60db API",
+    "platform": "60db",
+    "category": "providers",
+    "summary": "60db 是官方托管的语音与语言模型 API，可直接调用文本转语音、语音转写与 Chat Completions，不是要自行部署的开源权重。官方定价 FAQ 与 llms-full.txt 写明：Free 档为 $0 forever，每月 3,000 credits，覆盖全部 60db 模型与 API，且「no credit card required」。1 credit 等于 1 个 TTS 字符；官方用量说明里，Chat（Vyas）为每 100 万 token 计 25,000 credits，STT（Garuda）为每分钟音频 25 credits。计划 credits 按月发放，未用完默认不结转。额度用尽后调用停止，账单接口返回 402（PLAN_CREDITS_EXHAUSTED / INSUFFICIENT_CREDITS）；Free 与 Starter 不能自行充值，对充值接口会返回 403 TOPUP_NOT_AVAILABLE_ON_PLAN。官方基址为 https://api.60db.ai ，请求头 Authorization: Bearer。Chat 走 POST /v1/chat/completions，文档默认模型为 vyas；TTS 为 POST /tts-synthesize，目录示例 id 包括 60db-fast-v01、60db-quality-v01；STT 为 POST /stt，示例 id 为 60db-stt-v01。认证文档列出 Free 档每分钟 10 次、每天 1,000 次。这是开发者 API 的 Free 档，不要和一次性购买的 60db Flow（官方写不含 API credits）、按席位计费的 60db Coding（文档示例模型 60db-glm-5.3-flash，需付费 seats）、需要 Starter 及以上才能发送的 WhatsApp，或另计预付余额的 Dialer 电话业务混为一谈。官方 Judge 文档里的 systemone 评估入口也不是 System One Models 那条已有记录。",
+    "url": "https://60db.ai/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:20:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "abliteratedllm-050-usd-trial-credit-20261202",
+    "section": "provider",
+    "title": "AbliteratedLLM：新账号可领 $0.50 试用额度，官方写无需邮箱与 KYC",
+    "model": "以官方目录为准（文档示例 glm-5.3-flash-abliterated；定价页本轮另有 glm-5.3-cyber-abliterated、kimi-k3.1-pro-abliterated 及 14 个 stock 模型，均为按量标价）",
+    "product": "AbliteratedLLM API",
+    "platform": "AbliteratedLLM",
+    "category": "providers",
+    "summary": "AbliteratedLLM 提供官方托管的 OpenAI 兼容（基址 https://api.abliteratedllm.dev/v1 ）与 Anthropic 兼容（基址 https://api.abliteratedllm.dev ）API，可直接调用，不必自行部署。官方定价页写明：Credit never expires, and every new account can try it with $0.50 of free credit；页头入口为 Get $0.50 free。官方注册页：No email and no KYC. You get a random 16-digit account number… Once the account exists, eligible networks can claim $0.50 of free credit in a second step。官方 Quickstart：新账号先是零余额，注册后可在 /start 或 Dashboard 领取 $0.50 of free trial credit，须在首次充值入账前领取。这 $0.50 是按量扣费试用额度，不是把模型单价标成免费；本轮官方定价页上的模型均为按量标价（文档示例模型 glm-5.3-flash-abliterated）。领取要在浏览器再做一次更重的 proof-of-work；官方限速页写明：机房、VPN、Tor 地址不能领，每个 IPv4 /24 或 IPv6 /48 每 30 天只能领一次，并且有全球每天 $10 的发放上限；没有试用额度时仍可自行充值。试用账号限额为每 Key 每分钟 10 次、每账号每分钟 20 次、每账号 1 路并发、单次输出最多 4,096 tokens；额度不足以覆盖预估输入加至少 256 tokens 的输出预算时，官方返回 402 insufficient_balance。充值走加密货币，最低 $5，官方写 Credit never expires。不要把 $5 起的充值，或首次充值 $20 及以上的 10% 奖励写成新条，也不要为提高试用限速去充值，除非你自己决定付费。注册：https://abliteratedllm.dev/start 。本轮定价/文档页仍显示上游故障提示（估到 2026-11-30 23:59 UTC），该日期已过，不以这条横幅当作试用活动结束。活动本身官方未写总截止日。",
+    "url": "https://abliteratedllm.dev/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:04:30+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "ace-music-free-acestep-v15-20261125",
     "section": "provider",
     "title": "ACE Music 免费档：$0/月每天 4 首歌；ACE-Step v1.5 无限生成与 MP3 下载（注册是否免卡未写死）",
@@ -29,6 +80,40 @@
     "has_guide": true,
     "category": "agents",
     "go": "https://adcode.bluethenics.com/versions"
+  },
+  {
+    "id": "addis-ai-500-etb-signup-credits-20261202",
+    "section": "provider",
+    "title": "Addis AI：官方新账号送 500 ETB 起步额度，免绑卡",
+    "model": "Addis-፩-አሌፍ / Addis Voices 2 / Addis Scribe",
+    "product": "Addis AI API",
+    "platform": "Addis AI",
+    "category": "providers",
+    "summary": "Addis AI 是官方托管的非洲语言模型 API，可直接调用文本、语音合成与转写，不是要自行部署的开源权重。官方 FAQ 本轮核验：每个新账号获得 500 ETB 起步赠额；用尽后需自行升级到按量付费。官方定价页同时写注册即送额度、可用于全部模型试运行，并且不需要信用卡；页面上的美元/欧元数字只是 ETB 的汇率换算，会随汇率变动，以 500 ETB 为准。调用 https://api.addisassistant.com ，请求头使用 x-api-key。文本与多模态走 POST /api/v1/chat_generate ，由官方旗舰模型 Addis-፩-አሌፍ 驱动（营销页也写作 Addis-Aleph-1）；语音合成走 POST /api/v1/voice/generations（Addis Voices 2）；转写走 POST /api/v2/stt（Addis Scribe）；翻译走 POST /api/v1/translate 。官方按 ETB 钱包扣费，余额不足返回 402。不要为领取这 500 ETB 去充值或绑卡。官方未为该注册赠额公布领取截止日。",
+    "url": "https://addisassistant.com/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:37:20+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "adobe-acrobat-services-free-tier-500-transactions-monthly-no-card-20261202",
+    "section": "provider",
+    "title": "Adobe Acrobat Services：官方 Free Tier 每月 500 Document Transactions，免绑卡（按量额度，不是单价免费）",
+    "model": "Adobe PDF Services / PDF Extract (Sensei AI) APIs",
+    "product": "Adobe PDF Services API (Free Tier)",
+    "platform": "Adobe Acrobat Services",
+    "category": "providers",
+    "summary": "Adobe 官方定价页本轮核验：Adobe Acrobat Services API Free Tier 写 “500 free Document Transactions per month”、“Access to all 15+ PDF Services including PDF Extract, PDF Accessibility Auto-Tag API, and Document Generation”，以及 “No credit card or commitment required”。官方用量限制文档写 “The PDF Services API has a Free Tier so that you can take a deep dive into its cool features at zero cost. Free Tier users get free credentials that enable the processing of 500 Document Transactions per month.” 并以每月 1 日配额重置为例。这是按 Document Transaction 扣减的月度额度，不是按次单价免费；不同操作消耗不同：例如 Extract / PDF To Markdown 每 5 页计 1 笔，Accessibility Auto-Tag 每页计 10 笔，多数其他操作为每 50 页计 1 笔。PDF Extract 官方写使用 Adobe Sensei AI，从原生或扫描 PDF 抽取结构化内容。生产基址默认 https://pdf-services.adobe.io （另有 pdf-services-ue1.adobe.io 与欧洲 pdf-services-ew1.adobe.io）。先用 client_id / client_secret 调用 POST https://pdf-services.adobe.io/token 取 access token，再以 Authorization: Bearer 与 X-API-Key（client_id）调用业务接口，例如 POST /assets。在官方凭证页创建 credentials。同一 Free Tier 的 500 笔月额度覆盖官方 PDF Services（含 Extract、Auto-Tag、OCR 等），不要按接口或操作拆成多条。不要把需付费协议的 Paid Plans / ETLA 写成新条。也不要把免费的 PDF Embed 前端嵌入 API 写成另一条模型接口。官方 Free Tier 限速为 25 RPM。官方用量限制写超出限制会失败并返回错误信息，但未公布额度用尽时的 HTTP 状态，不要臆造 402/429。概述页仍有一句把 PDF Extract 与 Auto-Tag 写成 “bundled into Adobe PDF Services API as part of a paid offering”；现行定价页与用量文档已把它们算进 Free Tier，本条以定价页和 limits 为准。定价页 meta 仍写 “a free tier of 500 Document Transactions for 6 months”；可见正文与用量文档写的是每月 500 Document Transactions，并在每月 1 日重置，不要把 6 个月写成现行期限。本轮未代注册。",
+    "url": "https://developer.adobe.com/document-services/pricing/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:00:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "aevris-free-tier-100-scans-monthly-20261122",
@@ -132,6 +217,23 @@
     "category": "providers"
   },
   {
+    "id": "airparser-free-plan-20-credits-monthly-no-card-20261202",
+    "section": "provider",
+    "title": "Airparser：官方 Free 档每月 20 credits，免绑卡（按件额度，不是单价免费）",
+    "model": "Airparser document extraction APIs",
+    "product": "Airparser Document Parser API (Free plan)",
+    "platform": "Airparser",
+    "category": "providers",
+    "summary": "Airparser 官方定价页 FAQ 本轮核验：在 “Do you offer a free trial?” 下写 “Yes! The free plan includes 20 credits per month — no credit card required. You can test all features, including data export and third-party integrations.” 同一价格表另有一行标 “Trial 20 credits / month All features included 30 days documents retention”。这里的 30 days 是文档留存期，不是试用天数；Starter 付费档同样写 30 days documents retention。FAQ 把该档称为 free plan，并写每月 20 credits、免绑卡；注册页也写 “You'll start on the Free Plan — 20 pages/month, no credit card required.” 按常设月度额度理解。价格表用了 Trial 字样，不要把它写成限期试用结束后没有常设免费档。站点 llms.txt 仍写 “Free trial with 30 credits, no credit card required”；本条以定价页 FAQ 与注册页为准，不要把 30 credits 写成现行额度。官方写 “1 credit = 1 PDF page / 1 email / 1 image / 1 HTML document, etc.” 这是按件额度，不是单价免费。这是官方托管文档抽取 API：基址 https://api.airparser.com ，请求头 X-API-Key；官方示例包括 POST /inboxes/<inbox_id>/upload-sync 与异步 POST /inboxes/<inbox_id>/upload 。未通过鉴权时官方写返回 HTTP 401 Unauthorized。官方未公布额度用尽时的 HTTP 状态，不要臆造 402/429。同一 Free 额度覆盖官方文档解析 API，不要按发票、简历、邮件等类型拆成多条，也不要把 MCP 或 Starter（官方写 $33/month 起）等付费档写成新条。本轮未代注册。",
+    "url": "https://airparser.com/pricing/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:00:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "akashml-new-signup-free-credits-25-20261019",
     "section": "provider",
     "title": "AkashML：新用户注册送免费 API 额度（帖称 $25），可试 Qwen3.8/GLM 5.3/Kimi K3 等",
@@ -205,6 +307,23 @@
     "has_guide": true
   },
   {
+    "id": "allsmartllm-10m-free-tokens-no-card-20261202",
+    "section": "provider",
+    "title": "ALLSmartLLM：新账号 1,000 万免费 token，官方免绑卡免订阅（按量扣费额度，不是单价免费）",
+    "model": "以官方别名为准（文档示例 mid；另有 top、worker、coder、vision、fast、swift、judge、embed 等）",
+    "product": "ALLSmartLLM API",
+    "platform": "ALLSmartLLM",
+    "category": "providers",
+    "summary": "ALLSmartLLM（ALL Smart GmbH，奥地利 Wels）提供官方托管的 OpenAI 兼容推理 API，模型跑在其自有硬件上，可直接调用，不必自行部署。官方文档写：After you confirm your e-mail we activate the account and let you know. Every new account starts with 10 million free tokens。同一页：The 10 million free tokens of every new account are used up first。英文首页写 10M tokens free to test and set up. No card, no subscription，并标 free tokens 10,000,000。说明页写 10M tokens free on signup. No base fee, no subscription, usage only，以及 10 million tokens free. No card, no subscription。注册页写 10,000,000 tokens free · no card, no subscription, usage only。这是按量扣费额度，不是单价免费；用尽后按模型类别的欧元单价计费。资格须如实写：注册页写 For companies and organisations. Individuals, schools and universities, please ask first via the contact form。企业/组织可用工作邮箱自助注册，个人、学校和大学须先经 https://allsmartllm.com/en/support/ 联系。基址官方文档与 curl 示例均为 https://allsmartllm.com/v1 ，Key 以 sk-allsmartllm- 开头，只显示一次。示例模型别名 mid（也可用 top 等；clef / clef-flash 不是聊天接口）。官方错误表：配额或限速用尽、队列满时返回 429，Retry-After 标明何时重试；未单独钉 402。免费 token 的过期日官方未写。不要把用尽后的按量欧计价写成免费。官方未公布这条注册赠额的结束日期。",
+    "url": "https://allsmartllm.com/en/docs/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:28:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "altare-always-free-cloud-server-20261122",
     "section": "provider",
     "title": "Altare Always Free：6GB 内存云服务器（最多 4 台），免信用卡，需关联 Discord",
@@ -217,6 +336,23 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-22T15:05:30+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "alvoff-inference-500-inr-signup-credits-20261202",
+    "section": "provider",
+    "title": "Alvoff Inference：新账号送 ₹500（约 $5.41）起步额度，官方写免绑卡",
+    "model": "qwen2.5-coder:1.5b / qwen/qwen3-embedding-0.6b / openai/whisper-large-v3-turbo / hexgrad/kokoro-82m（以 GET /v1/models 为准）",
+    "product": "Alvoff Inference API",
+    "platform": "Alvoff Inference",
+    "category": "providers",
+    "summary": "Alvoff Inference 提供官方托管的 OpenAI 兼容 API，覆盖语音转写、语音合成、嵌入与代码聊天，可直接调用，不必自行部署。官方首页写明 No credit card；官方定价接口本轮返回新账号赠额为 ₹500.00，按当时汇率约 $5.41（signup_credit_inr / signup_credit_usd）。这是按量扣费起步额度，不是把模型单价标成免费。官方文档写用量按次从余额扣除，余额为 0 时请求返回 402，直到自行充值。调用基址为 https://inference.alvoff.ai/v1 ，Authorization: Bearer，Key 以 sk-alv- 开头。本轮官方 GET /v1/models 列出的 id 为 qwen2.5-coder:1.5b、qwen/qwen3-embedding-0.6b、openai/whisper-large-v3-turbo、hexgrad/kokoro-82m；部分示例会用较短名称（如 whisper-large-v3-turbo、kokoro），调用前以目录为准。注册入口为 https://inference.alvoff.ai/signup ，官方写可用 Google 注册，赠额立即到账。",
+    "url": "https://inference.alvoff.ai/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:28:30+08:00"
     },
     "has_guide": true
   },
@@ -262,6 +398,23 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-16T00:15:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "anonrouter-free-models-zero-balance-20261202",
+    "section": "provider",
+    "title": "AnonRouter：官方 :free 模型与 anonrouter/free 路由单价 $0，已验证邮箱即可零余额调用",
+    "model": "以官方免费目录为准（本轮 https://anonrouter.ai/collections/free 可见 anonrouter/free，以及 google/gemma-4-26b-a4b-it:free、meta/llama-3.1-8b-instruct:free、mistralai/mistral-small-3.1-24b-instruct:free、openai/gpt-oss-120b:free、openai/gpt-oss-20b:free、qwen/qwen3-30b-a3b:free、reflection/beam:free、z-ai/glm-4.5-flash:free）",
+    "product": "AnonRouter API",
+    "platform": "AnonRouter",
+    "category": "providers",
+    "summary": "AnonRouter 提供官方托管的 OpenAI 兼容 API，可直接调用，不必自行部署。官方免费模型文档写明：Free models cost $0, including inference fees；可用 anonrouter/free 让网关选择可用的免费模型，或从模型目录复制精确的 <creator>/<model>:free id；An eligible account can use them with an empty credit balance。官方定价页 Free 档为 $0/month，列出 Free models in Chat and the API，并写 Free models need a verified email or a credited purchase。官方免费模型文档把资格表述为：Eligibility normally requires a verified, non-disposable email on the eligible account for that inbox, or a credited purchase；未使用「no credit card required」原句，但资格路径是已验证、非一次性邮箱，充值购买只是备选，不要为取得资格去充值。免费模型使用 Anonymous 路由，上游可以看到并可能保留提示与回复，且不提供 Private / TEE / E2EE 保证；账号需在控制台先开启免费模型（Anonymous 同意），否则返回 403 free_models_not_enabled。调用示例为 POST https://api.anonrouter.ai/v1/chat/completions ，Authorization: Bearer，Key 以 ar_ 开头，须开启 compatibility 模式（官方写新 Key 默认开启）。本轮官方免费目录页列出 9 个免费入口（1 个路由 + 8 个 :free id），标价均为 $0.00/M input 与 $0.00/M output。标准账号额度是 20 requests per minute、100,000 reserved tokens per minute、2 concurrent free requests，跨 Key 与免费模型共享；容量用尽返回 429（free_capacity_exhausted / free_account_capacity_exhausted / free_daily_capacity_exhausted），没有付费回退。FAQ 写 we do not grant free spendable credits at signup，说的是付费推理没有注册赠金，与这条单价 $0 的 :free 目录不是同一回事。不要把 Chat $8 / Plus $20 / Max $100 或预付积分写成新条。本条为一条伞型，不按 :free 模型拆条。注册：https://anonrouter.ai/sign-up （邮箱+密码，注册页未要求绑卡）；创建 Key：https://anonrouter.ai/home/api-keys 。官方未公布这条免费目录的结束日期，共享容量与上游促销可能变化。",
+    "url": "https://docs.anonrouter.ai/free-models",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:51:30+08:00"
     },
     "has_guide": true
   },
@@ -423,6 +576,40 @@
     "go": "https://anyrouter.dev"
   },
   {
+    "id": "api-route-020-usd-signup-trial-credit-20261202",
+    "section": "provider",
+    "title": "API-Route：新账号送 $0.20 试用额度，官方写免绑卡",
+    "model": "以 GET /v1/models 为准（官方覆盖 GPT、Claude、Gemini、DeepSeek 等，按当前费率扣费）",
+    "product": "API-Route API",
+    "platform": "API-Route",
+    "category": "providers",
+    "summary": "API-Route 是官方托管的 OpenAI 兼容多模型 API 网关，可直接调用，不必自行部署。官方定价页写明：Registration Trial: Automatically receive $0.20 in test credit upon signup (no credit card required)。官方 llms.txt 与 Quickstart 同样写新账号自动获得 $0.20 免费测试额度，可用于 AI Chat 或 API 调用，并按当前模型费率从余额扣减。这是按量扣费注册额度，不是把模型单价标成免费。官方基址为 https://global.api-route.com/v1 ，Authorization: Bearer；Anthropic 兼容客户端用 https://global.api-route.com（不带 /v1）走 /v1/messages。登录后在 API Access 复制 Key。模型 id 以经鉴权的 GET /v1/models 为准。本轮官方文档未写明余额耗尽时的具体 HTTP 状态码，不要自行假定为 402。充值优惠（24 小时内 $5 入账 $6 等）不是免费档，不要为续用去充值，除非你自己决定付费。",
+    "url": "https://www.api-route.com/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:52:20+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "apigator-free-models-jev-credit-20261202",
+    "section": "provider",
+    "title": "Apigator：官方免绑卡可调用 free/ 模型，新账号另送约 1M Jev tokens",
+    "model": "free/nemotron-nano-30b / free/gemma-4-31b 等官方 free/ 模型（以目录为准）；typesafe/jev-latest（注册赠额）",
+    "product": "Apigator API",
+    "platform": "Apigator",
+    "category": "providers",
+    "summary": "Apigator 是 MixerBox 提供的托管聚合网关，OpenAI 兼容，可直接调用，不必自行部署。官方首页与文档本轮核验：用 MixerBox ID 登录即可免费创建 API Key，官方写不需要信用卡；新 Key 可立刻调用官方 free/ 模型，这些模型按官方说明计价为 $0，不必先充值。官方文档示例模型包括 free/nemotron-nano-30b、free/gemma-4-31b 与 free/nemotron-super-120b；本轮官方目录 API 确认前两个仍在目录中，第三个本轮未出现在 /v1/models 响应里，调用前请从官方目录复制当前 id。base URL 为 https://api.apigator.ai/v1 ，聊天走 /v1/chat/completions 。每个新账号另有 $0.042 赠额，约合 Jev 决策模型 100 万 tokens，模型名 typesafe/jev-latest，走 /v1/decisions 。450+ 付费模型要先在 Stripe 充值才能用，不要把它们当成免费。官方提供可选的余额自动充值，不要为使用 free/ 模型或领取 Jev 赠额去绑卡或打开自动充值。官方未为该免费档公布结束日期。",
+    "url": "https://apigator.ai/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:30:12+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "apinex-free-models-3m-daily-20261024",
     "section": "provider",
     "title": "APInex：免费档模型每天 3M tokens（免绑卡）",
@@ -449,6 +636,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://apinex.bond/"
+  },
+  {
+    "id": "apisfreellm-free-ai-no-key-20261202",
+    "section": "provider",
+    "title": "APIsFreeLLM：托管 free-ai 免费 API，无需 Key、注册或付费",
+    "model": "free-ai",
+    "product": "APIsFreeLLM hosted free-ai",
+    "platform": "APIsFreeLLM",
+    "category": "providers",
+    "summary": "APIsFreeLLM 在自有 GPU 服务器上托管名为 free-ai 的开源权重聊天模型（官方写约 35B 参数、uncensored fine-tune），提供可直接调用的 OpenAI 兼容 Chat Completions 接口，不必自行部署。官方写：The base URL is https://api.apisfreellm.com/v1 。There is no key, no signup and no payment。FAQ：Is the hosted API really free, with no key? Yes. There is no key, no account, no payment and no trial period that ends. If a library insists on a key, any string such as free works。官方明确这是免费托管 API，不是按量扣费额度，也没有会结束的试用期。限额按 IP：每天 10,000 次请求或 10,000,000 token（先到为准），在 00:00 UTC 重置；另有每秒 1 次、2 路并发、32,000 token 上下文、回答最多 16,000 token。超限返回 HTTP 429 并带 Retry-After；模型繁忙返回 503。官方写两条硬规则始终有效：no sexual content involving minors and no operational instructions for weapons capable of mass casualties；你须对合法使用负责。服务会记录时间、IP、User-Agent、国家、端点、状态和体积，IP 用于计数；官方提醒把它当作公开服务，不要发送密码、密钥或机密材料。页面标注 Updated 2026-11-11。官方未公布这条免费接口的结束日期。",
+    "url": "https://apisfreellm.com/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:28:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "arena-kibitz-kalmia-kimi-k31-qwen4-mystery-free-20261022",
@@ -534,6 +738,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://api.atria-asi.ai/"
+  },
+  {
+    "id": "audo-free-api-daily-allowance-no-signup-20261202",
+    "section": "provider",
+    "title": "Audo：官方 Free API 每日免费额度（无需注册或 Key；各工具有时长与次数上限）",
+    "model": "以官方 Free API 目录为准（本轮官方路径为 POST https://audo.ai/api/try/<tool>，文档示例为 remove-noise；同一套每日免费额度覆盖官方列出的全部工具，不按工具、音色或接口拆条）。不要与 Audo Studio（app.audostudio.com）混用。",
+    "product": "Audo Free API",
+    "platform": "Audo",
+    "category": "providers",
+    "summary": "Audo 提供官方托管的音频/视频处理与生成接口，可直接调用，不必自行部署。官方定价页标题写：Free to try. Pay by the minute.；免费档标题为 Free，标价 $0；Every tool, on the first part of a file: 1 to 3 minutes on most audio and video tools, plus daily generative tries.；1 to 10 times a day for each tool；No sign-up；Also in your assistant and the API。各工具免费额度以定价表为准，例如 Audio enhancer / Remove noise 为 First minute, 3 a day free，Text to speech 为 Up to 200 characters, once a day free，部分工具（如 Key and BPM、Media info）为 Whole file, 5 a day。官方文档写：Agents use the MCP server … or call the API with curl (POST /api/v1/tools/find , /api/try/<tool> , and /api/v1). Every way in shares the same tools, free tier, and pay-as-you-go prices；其中 Free API 一栏为 Any agent or script, with one curl request，Account 为 None for the first part of each file, a few times a day. Add an API key for whole files。官方 API 页写：Free API No key and no account. Send a file to POST https://audo.ai/api/try/<tool> and get the result back. Each tool processes the first part of the file for free, a few times a day. 官方示例：curl -F file=@interview.wav https://audo.ai/api/try/remove-noise。官方写 RateLimit-Policy 与 RateLimit 显示剩余免费次数；When the free uses run out, the API returns 429 with JSON that says which limit and when it resets（官方同时写用尽后请求仍可能带上从 $5 起付款的 finishUrl，那是付费整文件通道，不是本条免费额度）。不要把从 $5 起的积分包或自动充值写成新条，也不要与 Audo Studio 混用。本轮未代为调用或付款。",
+    "url": "https://audo.ai/api",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T07:05:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "aws-bedrock-agentcore-web-search-free-5000-20261122",
@@ -628,11 +849,12 @@
   {
     "id": "bailian-decision-model-preview-free-20261012",
     "section": "provider",
-    "title": "阿里云百炼：decision-model-preview 决策模型限时免费（北京/新加坡）",
+    "title": "阿里云百炼 / QwenCloud：decision-model-preview 限时免费，官方已定 2026-12-14 下线",
     "model": "decision-model-preview（TypeSafe System One）",
     "product": "阿里云百炼 decision-model-preview",
     "platform": "阿里云百炼",
-    "summary": "百炼上线结构化决策模型 decision-model-preview：一次请求对业务状态并行做 choice（多选一）、noul（是非）与 score（量表），返回概率与置信度，不生成长文。官方模型页与 Token Plan 文档均标北京、新加坡限时免费，调用可不消耗 Token Plan Credits。走 POST /compatible-mode/v1/systemone（需 WorkspaceId），需百炼 API Key；不能当普通 Chat Completions 用。截止日未公布，以控制台为准。注意：协议兼容 TypeSafe System One，文档未声明底层即 Jev。华北2（北京）与新加坡标限时免费。官方未公布截止日，以控制台为准，无公开硬截止日。",
+    "summary": "百炼 / QwenCloud 上线结构化决策模型 decision-model-preview：一次请求对业务状态并行做 choice（多选一）、noul（是非）与 score（量表），返回概率与置信度，不生成长文。据 QwenCloud 官方下线通知（公告日 2026-11-28，本轮 2026-12-02 15:40 北京核验）：该模型将于 2026-12-14 End of Service，到期后调用不再返回结果，不会静默改道；自公告日起 QPM/TPM 限速已在下调，此前批准的提额回到默认。官方未写 12/14 的具体时区时刻。模型页在 Singapore 与 China North 2 (Beijing) 价目目前仍写 Limited-time free，并声明只展示原价、促销以控制台为准。走 POST /compatible-mode/v1/systemone（需 WorkspaceId），需百炼 API Key；不能当普通 Chat Completions 用。",
+    "deadline": "2026-12-14T23:59:59Z",
     "url": "https://x.com/ListenJet/status/2109472007960072503",
     "type": "限时",
     "has_guide": true,
@@ -743,6 +965,23 @@
     "has_guide": true
   },
   {
+    "id": "boundless-api-5usd-signup-credits-20261202",
+    "section": "provider",
+    "title": "Boundless API：官方 Free 档新账号送 $5 welcome credits，免绑卡",
+    "model": "欢迎额度限官方 Starter 模型池（文档示例含 claude-sonnet-4-6、claude-haiku-4-5-20251001、gpt-6-luna 等；以 Dashboard / GET /v1/models 为准）。官方另有标注 :free 的模型，本轮目录页未列出具体 :free id",
+    "product": "Boundless API",
+    "platform": "Boundless API",
+    "category": "providers",
+    "summary": "Boundless API 提供官方托管的 OpenAI 兼容路由 API，可直接调用，不必自行部署。官方定价页 Free Tier 表写明：Welcome credits 为 $5 on signup (no card required)；Starter models 为 Limited model pool, 10 RPM。官方 Quickstart：点击 Start free 注册后 We add $5.00 to your account balance — no credit card required。官方 FAQ：Receive $5 signup bonus — no card required；Do I need a credit card to start? No。这 $5 是按量扣费注册额度，不是把模型单价标成免费。官方调用：POST https://api.boundlessapi.com/v1/chat/completions，Authorization: Bearer；FAQ / 错误码示例 Key 为 sk-...，营销示例也曾写 bai-xxxxxxxx。注册：https://boundlessapi.com ，控制台 https://oneapi.boundlessapi.com 。官方欢迎档限 Starter 模型池，10 RPM / 40,000 TPM。官方定价还写部分模型可标 :free、单价 $0，无购买时每天 10 次（购买后可更高）——本轮模型目录页未列出具体 :free id，请以官方标注为准，不要为提高 :free 每日上限去充值。官方错误：余额为 0 返回 402 Payment Required / insufficient_quota；超限 429 rate_limit_exceeded。官方账单政策补充：欢迎额度不可退、不可转让，且 May expire after 30 days if unused (if expiration is enabled)；政策也写 New accounts may receive $5 signup bonus (amount subject to change)，请以当时定价页与到账余额为准。官方 Full access 需首次购买 $10+，不要为此去充值，除非你自己决定付费。本条为一条伞型，不按 :free 模型拆条。不要把 Vercel AI Gateway 上已过期的 Laya 条目当成 Boundless 本家账号。",
+    "url": "https://www.boundlessapi.com/en/pricing.html",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:39:20+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "braintrust-starter-free-10usd-model-credits-20261122",
     "section": "provider",
     "title": "Braintrust Starter（$0）：每月 $10 模型额度，免信用卡",
@@ -788,6 +1027,23 @@
     "auto_claim": {
       "status": "success",
       "at": "2026-11-24T00:19:26+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "byteplus-modelark-newuser-free-quota-20261202",
+    "section": "provider",
+    "title": "BytePlus ModelArk：新用户免费推理额度（LLM 多为每模型 50 万 Token，官方写不过期但可变更）",
+    "model": "DeepSeek-V3.1、GPT-OSS-120B、Kimi-K2、Seed 系列等（以活动页实时名单为准）",
+    "product": "BytePlus ModelArk",
+    "platform": "BytePlus",
+    "category": "providers",
+    "summary": "据 BytePlus 官方新用户活动页与 ModelArk 免费推理额度文档本轮核验：新用户可获模型推理试用额度，活动页写 500K free tokens per model，合计超过 10M tokens；另有 Seedream 图像各 200 张、Seedance 视频 2M tokens 等视觉额度，以活动页实时展示为准。活动页写额度 does not expire, but is subject to change，且 There is no charge to use these products up to their specified free quota。文档写只需注册并完成认证（Register and authenticate），免费额度按模型分别计算、在主账号下共享，只能抵扣按 token 计费的在线推理，不能抵插件、知识库、Batch 推理或上下文缓存存储费。免费额度用尽后调用会失败；若再手动开通对应模型推理服务，可能按量收费。官方提供 Free Tokens Only Mode，在该模式下只消耗赠送的免费额度，接近用尽时会暂停服务以避免额外费用。活动页与额度文档未写免绑卡。本轮未代为注册，也未核到必须先绑卡才能领额度的原文，不能写成已确认免绑卡。不要为试用去开通付费或关闭仅免费模式。同页还有创业云券等其他优惠，不计入本条。",
+    "url": "https://www.byteplus.com/en/activity/free",
+    "type": "新用户免费额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:10:00+08:00"
     },
     "has_guide": true
   },
@@ -1336,6 +1592,23 @@
     "go": "https://www.coralbricks.ai/register"
   },
   {
+    "id": "core-today-50-free-credits-daily-no-card-20261202",
+    "section": "provider",
+    "title": "Core.Today：官方免绑卡每日 50 免费积分（按量扣费额度，不是单价免费）",
+    "model": "以控制台可用模型为准（官方示例 black-forest-labs/flux-schnell；LLM 走 OpenAI 兼容基址，首页示例模型名为 gpt-5）",
+    "product": "Core.Today AI API",
+    "platform": "Core.Today",
+    "category": "providers",
+    "summary": "Core.Today 提供官方托管的图像/视频预测接口与 OpenAI / Anthropic 兼容 LLM API，可直接调用，不必自行部署。官方英文定价页标题旁写 50 free credits daily, no card，并列出 50 free credits / day、₩0 monthly fee；定价 FAQ 写：Can I start for free? Yes. Without a card, you get 50 free credits on your first use each day. Free credits expire at the end of the following month. 另一条 FAQ：Purchased credits do not expire. Only the free daily credits expire at the end of the following month. 官方英文首页写 Free credits every day · No credit card required，FAQ 写 Yes. Free credits top up daily after sign-up. Test every model without registering a credit card. Quickstart 写 You need a Core.Today account (free signup)，以及 50 credits are automatically granted on signup。这是按量扣费额度，不是单价免费：官方写 Every model call deducts credits，各模型积分价公开。官方换算 ₩1 ≈ 1 credit。图像/视频基址为 https://api.core.today/v1（POST /predictions，示例模型 black-forest-labs/flux-schnell；首页/注册页写 FLUX.1 Schnell 为 7 credits），LLM OpenAI 兼容基址为 https://api.core.today/llm/openai/v1，Anthropic 兼容基址为 https://api.core.today/llm/anthropic/v1。Key 以 cdt_ 开头，官方推荐 X-API-Key，也可用 Authorization: Bearer。注册：https://console.core.today/en/sign-up 。官方 Errors & FAQ：团队积分不足返回 402 insufficient_credits（The team is out of credits. Top up.），LLM 网关余额拒绝也可能是 402 payment_required，应同样视为积分不足；限流返回 429，以 Retry-After 与 error.code 为准，数字限额未写死。冲突须如实记录：同站 https://console.core.today/en/docs/getting-started 当前正文为韩文认证说明，写「매일 1 크레딧 자동 충전 (UTC 자정)」；Best Practices 也仍写「매일 무료 1 크레딧 활용」，并把 FLUX Schnell 标成 1 credit，与当前定价/首页的 7 credits 不一致，这些文档段落可能过时。请以控制台实际到账和定价页为准，若账号里只显示每日 1 积分，不要按 50 来规划。不要把 $6.99 起的积分包、存储包或企业套餐写成新条。官方未公布这条每日免费积分的结束日期。",
+    "url": "https://console.core.today/en/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:22:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "coursera-google-career-cert-google-ai-pro-3months-20261018",
     "section": "provider",
     "title": "Coursera：报名任意 Google 职业证书课程，送 3 个月 Google AI Pro（2027/1/1 前兑换）",
@@ -1414,6 +1687,24 @@
     "category": "providers"
   },
   {
+    "id": "dahono-bansos-1b-token-grant-dec2026-20261202",
+    "section": "provider",
+    "title": "Dahono Router Bansos：2026 年 12 月免费 token 活动（免绑卡免充值，按量扣费额度，不是单价免费）",
+    "model": "以官方模型目录为准（Bansos 可用于目录中几乎所有付费模型；官方排除 :netra 与 :unfiltered。当前官方博客示例 dahono/kimi-k2.7-code；活动页 curl 仍写 dahono/claude-opus-5-5，但官方博客写截至 2026-11-30 该模型已不在目录中）",
+    "product": "Bansos AI Token Grant (Dec 2026)",
+    "platform": "Dahono Router",
+    "category": "providers",
+    "summary": "Dahono Router 提供官方托管的 OpenAI 兼容网关，基址 https://gateway.dahono.com/v1 ，Key 以 dahono- 开头。官方 Bansos 活动页写：Sepanjang Desember 2026, Dahono Router membagikan 1.000.000.000 token gratis。Klaim sekali, reroll hingga 4 kali, lalu panggil model flagship berbayar tanpa memotong saldo Credit。结束时间为 31 Desember 2026 pukul 23:59 WIB，pool 用尽也会提前关闭。每个已验证账号可索赔一次、最多 4 次 reroll；开始通过 API 使用或手动锁定后奖励锁定。奖励按官方概率表随机发放（30 万 token 占 60%，最高 jackpot 5,000 万 token 占 0.1%），并写明所需 Credit 余额为 Rp 0。官方博客 FAQ：Apakah Bansos benar-benar gratis? Ya. Klaim tidak memerlukan top up atau kartu kredit。Token Bansos hanya berlaku sampai akhir periode program, dan sisa yang belum terpakai hangus otomatis。同一篇写 Safe Lock 默认开启：Bansos 用尽后付费模型请求会被拦住，不会悄悄扣除 rupiah 余额。官方文档：所有 402 的 error.type 为 insufficient_quota；Bansos 用尽且 Safe Lock 开启时 error.code 为 bansos_exhausted。官方博客（2026-11-14 发布，正文写截至 2026-11-30）称 Claude Opus 5.5 已不在模型目录，因此当前不能用 Bansos 调用；活动页 curl 仍把 dahono/claude-opus-5-5 当作示例，调用前以当时目录为准，本条改用官方博客当前示例 dahono/kimi-k2.7-code。这是按量扣费额度，不是单价免费；具体到账量要等索赔/抽奖后看控制台。:netra 与 :unfiltered 不在 Bansos 覆盖内，此时可能返回 bansos_excluded。不要为这笔活动去充值，也不要为继续调用去关闭 Safe Lock 或发送 allow-paid 回退头，除非你自己决定付费。本轮未代为登录或点击索赔。",
+    "deadline": "2026-12-31T23:59:00+07:00",
+    "url": "https://router.dahono.com/bansos",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:28:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "databricks-genie-one-free-usage-until-20270131",
     "section": "provider",
     "title": "Databricks Genie One / Genie Agents：用户用量免费至 2027-01-31（含 MCP 接入 Claude/ChatGPT）",
@@ -1441,6 +1732,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://app.deapi.ai/dashboard/api-keys"
+  },
+  {
+    "id": "debian-inference-portal-inferact-sponsor-20261201",
+    "section": "provider",
+    "title": "Debian Inference Portal：Inferact 成为第二赞助方，DD/DM 可免配额调用三款模型",
+    "model": "inferact/Kimi-K3.1、inferact/MiniMax-M3.1-Flash、inferact/deepseek-v4.1-flash-1017",
+    "product": "Debian Inference Portal",
+    "platform": "Debian Inference Portal",
+    "category": "providers",
+    "summary": "据 Debian 官方开发者公告并经门户与文档核验：Debian Inference Portal 新增第二赞助方 Inferact，向 Debian Developers 和 Debian Maintainers 提供 Kimi K3.1、MiniMax M3.1 Flash、DeepSeek V4.1 Flash 的托管推理。官方写这些 Inferact 模型没有月度配额、只有限速，且不消耗门户的每周预算；用途限于有益于 Debian 项目的工作。Inferact 为美国公司，官方称 API 提供零数据保留（不保留输入输出，只留查询统计）。仅上述两类 Debian 身份可用，须用 Salsa 账号登录。未公布这三款模型的截止日期，名单可能调整。门户里另有 Scaleway 赞助模型，走每周预算，不是本条重点。",
+    "url": "https://inference.debian.net",
+    "type": "赞助托管推理",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T15:40:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "decuff-abliterated-api-free-1m-tokens-20261027",
@@ -1569,6 +1877,23 @@
     "has_guide": true
   },
   {
+    "id": "diffbot-free-plan-10000-credits-no-card-20261202",
+    "section": "provider",
+    "title": "Diffbot：官方 Free 档每月 10,000 credits，免绑卡（按量额度，不是单价免费）",
+    "model": "Diffbot Natural Language / Extract APIs",
+    "product": "Diffbot Free plan (Extract / NLP / Knowledge Graph / Web Search)",
+    "platform": "Diffbot",
+    "category": "providers",
+    "summary": "Diffbot 官方定价页本轮核验：Free 档 $0 / mo，对照表写 “Kick the tires on every API. 10,000 credits / month All four APIs included No credit card required”。FAQ 写 “Do I need a credit card to sign up for the free plan? No. Signing up for the Free plan doesn’t require a credit card; you only add payment details when you upgrade.” 官方注册页同样写 “Your free plan includes 10,000 credits per month” 与 “No credit card required.”，表单为邮箱与密码（另有姓名、角色与用途），未见信用卡字段。注册页后续步骤另有 “Unfortunately, you've reached the limits of our trial.” 文案，但官方定价页仍把 Free 写成常设 $0 / mo 方案。定价页计算器可显示 9,500 credits 的示例工作负载，官方额度仍是每月 10,000 credits。官方额度文档写 “Credit allotment for non-enterprise plans are refreshed monthly and do not rollover.” 这是按官方额度表从每月 10,000 credits 里扣减的按量额度，不是单价免费。官方 FAQ 写 Free 档在用尽 10,000 credits 或触发限速时返回 429 Quota Exceeded，额度在每个 billing period 初重置。官方限速表对 Free 另写 All APIs 每分钟 5 次、Extract 每月 10,000 次、Natural Language 每月 500 次、DQL 与 Enhance 每月各 400 entities；Crawl / Bulk Extract 在 Free 为 n/a。官方鉴权文档写 “Supply your Diffbot API token to the token parameter of any request.” 调用须带 token 查询参数；官方示例包括 GET https://api.diffbot.com/v3/analyze?token=… 、POST https://kg.diffbot.com/kg/v3/enhance?token=… 、POST https://nl.diffbot.com/v1/?token=… 。这是官方同一套 Free 托管 API 额度，不要按 Extract / NLP / Knowledge Graph / Web Search 拆成多条。不要把 Startup $299 / Plus $899 / Enterprise，或 “Diffbot for Students” 学术档写成新条。官方额度文档另有付费档超额按单价出账的一般性表述，与 Free 档 FAQ 的 429 不同，本条只采用官方对 Free 档的说明。本轮未代注册。",
+    "url": "https://www.diffbot.com/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T08:28:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "dify-education-free-yearly-pro-20261018",
     "section": "provider",
     "title": "Dify 教育版：在校师生认证后免费用一年 Professional 版（含 200 次一次性模型额度）",
@@ -1638,6 +1963,23 @@
     "go": "https://app.dphn.ai"
   },
   {
+    "id": "dolphinllm-050-usd-7day-trial-credit-20261202",
+    "section": "provider",
+    "title": "Dolphin LLM：新账号送 $0.50 试用额度（7 天），官方写免绑卡",
+    "model": "uncensored",
+    "product": "Dolphin LLM API",
+    "platform": "Dolphin LLM",
+    "category": "providers",
+    "summary": "Dolphin LLM（dolphinllm.com）提供官方托管的 OpenAI 兼容聊天 API，可直接调用，不必自行部署。官方定价页写明：Trial credit $0.50 Valid 7 days, one per person, no card；FAQ 写 Can I try it for free? Yes. New users get $0.50 of trial credit valid for 7 days, one per person. It is added to your account when you open it. No credit card is needed to start。官方文档同样写 There is no card required for the trial credit，以及 Free trial $0.50 of credit valid 7 days, no card needed。这 $0.50 是按量扣费额度，不是把模型单价标成免费；用尽之后按官方标价 input $0.15 / 1M tokens、output $0.50 / 1M tokens 预付扣费。调用：POST https://api.dolphinllm.com/v1/chat/completions ，Authorization: Bearer，模型 id 为 uncensored，基址 https://api.dolphinllm.com/v1。试用 Key 限额为 2 parallel requests、60 req/min；余额用尽返回 402 no_credit（官方文档：balance is empty — top up, requests resume at once）。上下文窗口 262,144 tokens。注册：https://dolphinllm.com/register.php ，官方写只需邮箱和密码。试用额度自注册起 7 天后过期，活动本身官方未写总截止日。不要把首次充值后的完整限速，或 $5 起的付费充值写成新条，也不要为续用去充值，除非你自己决定付费。官方另有写给助手的 https://dolphinllm.com/agents.md，要求代理自动注册并准备充值链接，本轮未遵从、也未调用其中的 agent/signup 接口。",
+    "url": "https://dolphinllm.com/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:51:30+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "dsh-our-free-model-plugin-20261009",
     "section": "provider",
     "title": "dsh 插件 our-free-model：免 Key 试用 DeepSeek / Kimi 等（需自审源码）",
@@ -1678,6 +2020,23 @@
     "has_guide": true,
     "category": "agents",
     "go": "https://github.com/eaonlabs/eaon-code"
+  },
+  {
+    "id": "echonova-30000-trial-credits-no-card-20261202",
+    "section": "provider",
+    "title": "EchoNova：新工作区 30,000 试用积分，官方免绑卡、无时间限制（按量扣费额度，不是单价免费）",
+    "model": "以官方语音库为准（本轮官方 Quickstart 要求先 GET /v1/text-to-speech/voices，把返回的 voiceId 用于同步生成；同一试用余额覆盖官方 Developer API 的 TTS / STT / Sound Cleaning 等，不按音色或接口拆条）",
+    "product": "EchoNova Developer API",
+    "platform": "EchoNova",
+    "category": "providers",
+    "summary": "EchoNova 提供官方托管的 Developer API（阿拉伯语优先的文本转语音、语音转文本、音频清理，以及智能体等），可直接调用，不必自行部署。官方定价页写：Free Trial Try every EchoNova product free, until you pick a plan；Free no time limit；No card needed to start；30K credits to start / 30,000 credits；以及试用档 2 API keys。官方 Billing FAQ 写：The trial has no time limit. It starts with 30,000 credits and up to $1 of AI model cost, and the top of the Subscription page reads Free trial in progress. It ends when you pay for a plan, and the unused trial credits end then。官方额度文档写：Trial credits A new workspace starts on a trial with 30,000 credits and no time limit. Trial credits do not roll over, and they end when you pay for a plan. AI model usage in the trial is limited to $1 of model cost。官方注册文档写：创建账号即创建工作区，并带 a trial subscription with the trial plan's credits and no time limit；The trial's credits are ready to spend。这是按量扣费额度，不是单价免费：官方定价为 TTS 每字符 1 积分（含空格）、文件 STT 每分钟 100 积分、实时 STT 每分钟 200 积分、Sound Cleaning 每分钟 1,000 积分等，从同一笔工作区试用余额扣除；试用期内 AI 模型费用上限为 $1。注册入口是 https://echonova.ai/auth/sign-up ，官方写可用邮箱密码、Google 或 Microsoft；官方注册文档同时写：While the portal is in private beta, the page reads Request Access instead, and the form ends with Request access ; your account is then approved before you can sign in。本轮登录/注册页为前端应用，未能在无脚本情况下核对当前表单是否仍要先申请开通，因此若页面显示 Request Access，请停止并等待官方批准，不要当成已即时开通。在门户 Developers › API Keys 创建 Key（官方写 Key 以 ek_ 开头），基址为 https://api.echonova.ai ，路径以 /v1 开头。官方 TTS Quickstart：先 GET https://api.echonova.ai/v1/text-to-speech/voices 取得 voiceId，再 POST https://api.echonova.ai/v1/text-to-speech/sync 。同一试用余额也覆盖官方 STT / Sound Cleaning 等 Developer API，本条为一条伞型，不按音色或接口拆条。不要把首页无账号的 “Try it for free, no account needed” 网页试用当成开发者 API 证据。余额不足官方返回 402，errorMessage 为 Insufficient subscription balance；超限返回 429 ThrottlerException: Too Many Requests（官方为每个 Key、每个接口每 60 秒 100 次）。官方写自动充值只在已付费绑卡套餐上出现，trial shows no row。不要为领取这 30,000 试用积分或提高限额去绑卡、购买 $19 起套餐、购买额外积分或打开自动充值。官方未公布这条试用本身的活动截止日；试用官方写无时间限制，付费后未用完的试用积分结束，以控制台余额为准。",
+    "url": "https://echonova.ai/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T06:15:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "ecloud-moma-newuser-25m-tokens-30days-dec31-20261116",
@@ -1918,6 +2277,23 @@
     "has_guide": true
   },
   {
+    "id": "felo-api-platform-free-models-zero-balance-20261202",
+    "section": "provider",
+    "title": "Felo API Platform：官方 $0 Free 模型目录可在零余额调用，创建 Key 不必绑卡",
+    "model": "以官方免费目录为准（本轮 https://openapi.felo.ai/free-llm-api 与定价页共 18 个 :free id：lingdt-decision-fast-1.0:free、pplx-decider-flash-v1.3:free、pplx-decider-v1.3:free、decisions-fast:free、dots-3-note-preview:free、ernie-5.5-flash-preview:free、s2.1-pro-free:free、flint-v1.0:free、gemma-4-26b-a4b-it:free、heygen-voice-1-turbo:free、lfm-3-1.7b:free、ling-3.2-flash:free、nemotron-3-ultra-550b-a55b:free、nemotron-3.5-lightning:free、nemotron-3.5-super-vl:free、recraft-v4.1-flash-v2:free、inkling-2-small:free、xing4.0-29b-a4b:free）",
+    "product": "Felo Model API Free models",
+    "platform": "Felo API Platform",
+    "category": "providers",
+    "summary": "Felo API Platform（openapi.felo.ai）提供官方托管的 OpenAI / Anthropic 兼容 Model API，可直接调用，不必自行部署。官方免费模型页写明：18 models at $0；Free LLM API: models that cost $0 to call；目录按实时目录刷新，本轮 Rates checked 为 2026-12-01 21:08 UTC，18 个条目均标注 Free Rate is $0 in the live catalog。定价页对应 :free id（如 lingdt-decision-fast-1.0:free）的 Input/Output 均为 $0。官方对「free」的定义是：单价为 $0 的模型（badge Free），以及限时试用（badge Free trial）；试用价可能随时变化，以发请求时模型页公布费率为准。官方 FAQ 写：Creating a key is free and requires no credit card。A zero balance does not block free model requests; a negative balance does。A positive balance is not required for free model requests: zero is allowed, but a negative balance blocks them。这是官方单价 $0 的 Free 目录，不是按量扣费额度。官方同时写 Free credits are limited in time and amount，但本轮未钉住这笔「free credits」的具体金额或有效期，因此不把未定量的注册赠额写成另一条；也不要把从 $1 起的服务积分充值、Felo Pro 或 felo.ai 应用里的 Free 200 积分活动写成新条。Getting Started 的通用起步路径写 You need both a Felo key and service credits，这是付费按量路径的表述；同一平台的免费模型页明确零余额可以调用 $0 模型，本条以免费模型页为准。OpenAI 兼容基址为 https://openapi.felo.ai/api/v1（POST /chat/completions），Anthropic 兼容基址为 https://openapi.felo.ai/api。在 https://openapi.felo.ai/console/api-keys 用 Felo 账号登录并创建 Key，完整 Key 只显示一次。错误码文档：余额不足返回 402 INSUFFICIENT_CREDITS（官方说明针对服务积分不足，需在控制台充值后再试）；限流返回 429 RATE_LIMITED。官方写 /v2/chat 是目前唯一写明强制限速的 Felo 端点，不要写死数字限额，以响应头为准；Model API 仍可能被上游限流并以 429 出现。本轮目录里不只有聊天模型，也包含 Decision、音频、图像和视频路由，调用前要看该模型页的模态与端点。本条为一条伞型，不按 18 个 :free id 拆条。官方未公布这条 $0 目录的结束日期，实时目录可能增减或改价。",
+    "url": "https://openapi.felo.ai/free-llm-api",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:13:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "fikra-api-free-deepseek-v4-flash-20261018",
     "section": "provider",
     "title": "Fikra API 上线 fikra-free-deepseek：DeepSeek V4 Flash 1M 上下文 $0 调用",
@@ -1946,18 +2322,53 @@
     "go": "https://www.firecrawl.dev/student-program"
   },
   {
+    "id": "fireworks-muse-glimmer-30b-free-sft-nov30-20261022",
+    "section": "provider",
+    "title": "Fireworks Meta Muse Glimmer 30B：微调文档现写免费 SFT 至 12/7 PT，定价页仍写 11/30",
+    "model": "Meta Muse Glimmer 30B",
+    "product": "Fireworks AI",
+    "platform": "Fireworks",
+    "summary": "本轮对照 2026-12-01 21:00 快照，Fireworks 官方微调文档 https://docs.fireworks.ai/fine-tuning/models.md 已将 Muse Glimmer 30B SFT “free to train until November 30, 2026” 改为 “until December 7, 2026。”cookbook 同步改为免费可通过 UI 和 Serverless Training API 用到 12/7，并写优惠覆盖在 2026-12-08T00:00:00-08:00 之前启动的 LoRA SFT 任务，超时除非传入 --allow-paid；仍写 No credit card required。免费范围仍仅限该模型的 LoRA SFT；RL、DPO、全参训练、部署及训练之外的推理不在范围内。但 https://fireworks.ai/pricing 仍写 free through November 30，与文档冲突。上一轮曾按当时 cookbook 把 11/30 PT 截止视为已结束；现文档出现延期，定价页未跟进。应以控制台或 API 能否在不传 --allow-paid 的情况下启动 LoRA SFT 为准。本轮未登录控制台，也未提交训练任务。",
+    "deadline": "2026-12-08T00:00:00-08:00",
+    "url": "https://docs.fireworks.ai/fine-tuning/models.md",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:10:00+08:00"
+    },
+    "has_guide": true,
+    "category": "providers"
+  },
+  {
     "id": "fish-audio-s21-pro-free-20261009",
     "section": "provider",
     "title": "Fish Audio：s2.1-pro-free 免费 TTS API（公平使用，官方定价仍为 $0）",
     "model": "s2.1-pro-free",
     "platform": "Fish Audio",
-    "summary": "Fish Audio 官方定价仍将 s2.1-pro-free 标为 $0/百万 UTF-8 字节，需账号和 API Key，无需绑卡或预存额度；没有硬字符总量上限，但受公平使用政策约束。2026-11-24 官方渠道复核：官网上写到的 2026-11-30 截止是 drama-3 上市促销价的结束时间（至 12/1 00:00 PT），不是 s2.1-pro-free 这条免费模型的下线日，因此不能把 11/30 当作本模型到期。公开定价文档的 Starter 档为 5 个并发请求。无 SLA、TTFA 或 DPA 保证，请求可能用于改善模型；年经常性收入超过 100 万美元的产品应先联系 Fish Audio 确认免费商用资格。地区资格以官方为准。",
+    "summary": "Fish Audio 官方此前将 s2.1-pro-free 标为 $0/百万 UTF-8 字节的免费 TTS 模型，需账号和 API Key，公开定价文档的按量付费（$0 月费）档并发上限为 5，受公平使用政策约束，无 SLA、TTFA 或 DPA 保证。2026-12-03 核验官方 Changelog（2026-12-02）：s3-pro-free 已取代 s2.1-pro-free；旧模型 ID 的请求仍会路由到新免费档并保持免费。建议改用新模型 ID，详见同期新条目。年经常性收入超过 100 万美元的产品应先联系 Fish Audio 确认免费商用资格。地区资格以官方为准。",
     "url": "https://x.com/Tao_Builds/status/2108369592829739167",
     "official_url": "https://fish.audio/blog/s2-1-pro-free-api/",
     "type": "限时",
     "has_guide": true,
     "category": "providers",
     "go": "https://fish.audio/"
+  },
+  {
+    "id": "fish-audio-s3-pro-free-20261202",
+    "section": "provider",
+    "title": "Fish Audio：s3-pro-free 免费 TTS API（与付费 S3 Pro 同模型，$0/百万 UTF-8 字节，公平使用；官方称其取代 s2.1-pro-free）",
+    "model": "s3-pro-free",
+    "product": "Fish Audio TTS API",
+    "platform": "Fish Audio",
+    "category": "providers",
+    "summary": "据 Fish Audio 官方模型卡、Changelog（2026-12-02）与定价页核验：s3-pro-free 与付费档 s3-pro 是同一 TTS 模型，定价为 $0.00/百万 UTF-8 字节，用于测试、原型和开发，受公平使用限制；没有企业协议下的 TTFA、DPA、ZDR 保证，也不可用 latency: \"low\"。官方写明它取代 s2.1-pro-free；旧模型 ID 的请求仍会路由到新免费档并保持免费。按量付费（$0 月费）档并发上限为 5。官方未公布该免费档下线日。社区所说「每月 8000 credits、单次 500 字符」未出现在官方定价或模型卡，不能当作已核清的限额。另有官方 X 提到发布后 48 小时内注册可获一个月 S3 Pro，产品页未写清额度，不能把它当成这条免费模型的截止或已可领取的独立赠额。年经常性收入等商用资格以官方为准。",
+    "url": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-03T09:25:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "flock-this-that-model-free-20261013",
@@ -2167,6 +2578,23 @@
     "has_guide": true
   },
   {
+    "id": "geb-ai-free-plan-500-api-calls-no-card-20261202",
+    "section": "provider",
+    "title": "Geb AI：官方 Free 档每月 500 次 API 调用（免绑卡，无按 token 收费）",
+    "model": "geb",
+    "product": "Geb API",
+    "platform": "Geb AI",
+    "category": "providers",
+    "summary": "Geb AI（Green Union Capital Inc.）提供官方托管的 OpenAI 兼容 Chat Completions API，可直接调用，不必自行部署。官方首页写：Free to start. No card needed. 官方定价页 Free 档为 $0 / month，并写 API calls (500 / mo), keys in Profile → API keys; developer guide at gebai.ca/developers。官方开发者指南写：Base URL https://api.gebai.ca/v2；Sign in required. Free accounts get 500 calls a month. No per-token charges.；Every plan can use the API, Free included: a Free account can create keys and make 500 calls per billing period.；对照表 Free 500、Basic 1,500、Pro 10,000、Master 100,000、Developer Unlimited；The period is your subscription billing period, or the calendar month (UTC) if you have no subscription. Only successful calls count. 官方还写额度与速率按账户统计（覆盖全部密钥），每账户最多 10 个有效密钥；一次工具往返计 2 次调用；各档每分钟突发上限 120 次。定价页写 All prices in CAD. Billed monthly. 官方示例模型名为 geb，鉴权为 Authorization: Bearer geb_live_...，路径 /v2/chat/completions（/v1 为别名）。官方错误表写月度额度用尽返回 429 quota_exceeded，并写 Waiting for the reset is the only fix, or a plan change；同时有 429 rate_limit_exceeded 与 429 rate_limit_error / geb_concurrency_limit。不要为继续调用去升级付费档。官方个人资料文案写对话学习（Help improve Geb）This is on by default on every plan，可在个人资料关闭；关闭后只影响之后的对话。本轮未代注册或创建 Key。",
+    "url": "https://gebai.ca/developers",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T07:19:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "gemini-4-hydrogen-gemini-api-free-tier-20261113",
     "section": "provider",
     "title": "Gemini 4 Hydrogen 上线：Gemini API / AI Studio 免费档可直接调用（输入输出免费，1M 上下文）",
@@ -2180,6 +2608,91 @@
     "auto_claim": {
       "status": "success",
       "at": "2026-11-13T04:20:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-25-flash-lite-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-2.5-flash-lite 标准接口输入/输出官方标 Free of charge",
+    "model": "gemini-2.5-flash-lite",
+    "product": "Gemini API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "Google 官方 Gemini API 定价页本轮核验：gemini-2.5-flash-lite（官方写面向规模化使用的小模型）在标准接口的 Free Tier 下，输入（文本/图片/视频）与输出（含 thinking tokens）均标为 Free of charge。上下文缓存在免费档为 Not available。与较新的 Gemini 3 免费档不同，本模型的免费档将 Google Search Grounding 标为 Free of charge，最多 500 RPD（与 Flash 的 RPD 共享）；Maps Grounding 写 500 RPD。免费档数据会被用于改进 Google 产品。同一官方定价页已宣布 gemini-2.5-pro、gemini-2.5-flash 自 2026-12-01 起弃用并分别路由到 3.8-flash、3.5-flash-lite；本节未见对本模型的同等弃用声明。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-2.5-flash-lite",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:56:58+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-3-flash-preview-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-3-flash-preview 标准接口输入/输出官方标 Free of charge",
+    "model": "gemini-3-flash-preview",
+    "product": "Gemini API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "Google 官方 Gemini API 定价页本轮核验：gemini-3-flash-preview（官方称为 legacy Flash，提供基线速度与能力）在标准接口的 Free Tier 下，输入、输出（含 thinking tokens）和上下文缓存均标为 Free of charge。Search/Maps Grounding 在免费档为 Not available（脚注写可在 AI Studio 测试）。免费档数据会被用于改进 Google 产品。本轮官方定价页未给该模型写弃用或自动路由说明，但仍标明是 legacy 模型，后续下架以官方页为准。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3-flash-preview",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:56:58+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-31-flash-lite-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-3.1-flash-lite 标准接口输入/输出官方标 Free of charge",
+    "model": "gemini-3.1-flash-lite",
+    "product": "Gemini API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "Google 官方 Gemini API 定价页本轮核验：gemini-3.1-flash-lite（官方写面向高并发 agent、翻译和简单数据处理）在标准接口的 Free Tier 下，输入与输出（含 thinking tokens）均标为 Free of charge。上下文缓存、Search/Maps Grounding 在免费档为 Not available（Grounding 脚注写可在 AI Studio 测试）。免费档数据会被用于改进 Google 产品。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.1-flash-lite",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:56:58+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-35-flash-lite-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-3.5-flash-lite 标准接口输入/输出官方标 Free of charge",
+    "model": "gemini-3.5-flash-lite",
+    "product": "Gemini API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "Google 官方 Gemini API 定价页本轮核验：gemini-3.5-flash-lite（官方写面向高并发 agent、翻译和简单数据处理）在标准接口的 Free Tier 下，输入与输出（含 thinking tokens）均标为 Free of charge。上下文缓存、Search/Maps Grounding 在免费档为 Not available（Grounding 脚注写可在 AI Studio 测试）。免费档数据会被用于改进 Google 产品。官方同一页还注明：已弃用的 gemini-2.5-flash 自 2026-12-01 起会自动路由到本模型。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.5-flash-lite",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:56:58+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-36-flash-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-3.6-flash 标准接口输入/输出官方标 Free of charge",
+    "model": "gemini-3.6-flash",
+    "product": "Gemini API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "Google 官方 Gemini API 定价页本轮核验：gemini-3.6-flash（上一世代 Flash，官方写它平衡速度与多模态能力）在标准接口的 Free Tier 下，输入、输出（含 thinking tokens）和上下文缓存均标为 Free of charge。Google Search 与 Maps Grounding 在免费档为 Not available（官方脚注写可在 AI Studio 测试），Batch 等接口免费档为 Not available。免费档数据会被用于改进 Google 产品；付费档则不会。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准，按项目计算，太平洋时间零点重置。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡；若申请 Key 时被要求绑卡或自动扣费，请停止。",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.6-flash",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:56:58+08:00"
     },
     "has_guide": true
   },
@@ -2199,6 +2712,91 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://aistudio.google.com/apikey"
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-4-live-and-live-translate-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-4-live 与 gemini-4-live-translate 输入输出官方标 Free of charge",
+    "model": "gemini-4-live / gemini-4-live-translate",
+    "product": "Gemini Live API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "据 Google 官方博客（2026-12-02）与 Gemini Developer API 定价页、限速页核验：gemini-4-live（实时语音对话，输入 131,072 / 输出 65,536，支持文本、图像、音频、视频输入及文本和音频输出）与 gemini-4-live-translate（70 多种语言实时语音翻译，输入 16,384 / 输出 32,768）已在 Google AI Studio 和 Gemini Live API 上线。两款在 Free Tier 的输入、输出均标 Free of charge；官方未公布该免费档结束日。免费档内容会用于改进 Google 产品，付费档不会。免费档限速：gemini-4-live 为 65,000 TPM，gemini-4-live-translate 为 20,000 TPM，RPM 与 RPD 均为 Not set；按项目计，RPD 在太平洋时间午夜重置。官方写实际容量可能变化。定价页写 Start building free of charge；从免费档升到付费档需绑定结算账号。不要为了这条去开通付费账单。",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "success",
+      "at": "2026-12-03T09:25:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-embedding-001-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-embedding-001 文本嵌入官方标 Free of charge",
+    "model": "gemini-embedding-001",
+    "product": "Gemini API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "Google 官方 Gemini API 定价页与模型页本轮核验：gemini-embedding-001 是官方托管的文本嵌入 API（模型页写输入为文本，输出为文本向量），官方模型代码必须用 gemini-embedding-001。标准接口 Free Tier 将 Input price 标为 Free of charge；付费档为每百万 tokens 0.15 美元。Batch 在免费档为 Not available。官方嵌入文档仍将其列为纯文本场景可用模型，并与较新的多模态 gemini-embedding-2 区分。免费档数据会被用于改进 Google 产品。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。",
+    "url": "https://aistudio.google.com/docs/pricing#gemini-embedding",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:04:01+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-embedding-2-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-embedding-2 多模态嵌入官方标 Free of charge",
+    "model": "gemini-embedding-2",
+    "product": "Gemini API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "Google 官方 Gemini API 定价页与模型页本轮核验：gemini-embedding-2 是官方托管的多模态嵌入 API（文本、图片、视频、音频、PDF 映入同一向量空间），不是要自行部署的权重。官方模型代码为 gemini-embedding-2，通过 embedContent 等方法调用。标准接口 Free Tier 将文本、图片、音频、视频输入价均标为 Free of charge；付费档才有每百万 tokens 及每图/每秒/每帧单价，那些不是免费档费用。Batch 在免费档为 Not available。免费档数据会被用于改进 Google 产品。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准，按项目计算，太平洋时间零点重置。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡；若申请 Key 时被要求绑卡或自动扣费，请停止。",
+    "url": "https://aistudio.google.com/docs/pricing#gemini-embedding-2",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:04:01+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-robotics-er-2-preview-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-robotics-er-2-preview 官方标输入/输出 Free of charge",
+    "model": "gemini-robotics-er-2-preview",
+    "product": "Gemini API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "Google 官方 Gemini API 定价页与模型页本轮核验：gemini-robotics-er-2-preview（Gemini Robotics Embodied Reasoning 2）是官方托管的视觉-语言模型接口，用于环境理解、机器人编排与空间推理，不是要自行部署的权重。标准接口 Free Tier 将输入与输出（含 thinking tokens）标为 Free of charge；上下文缓存和 Google Search Grounding 在免费档为 Not available。官方该模型标准表没有分钟费、每次呼叫费或其他非 token 费用行。免费档数据会被用于改进 Google 产品。在 Google AI Studio 创建 API Key，项目不开结算即为免费档，也可在 AI Studio 中试用该模型。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。不要和本波的 streaming 变体混为一条。",
+    "url": "https://aistudio.google.com/docs/pricing#gemini-robotics-er-2",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:04:01+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "gemini-api-free-tier-gemini-robotics-er-2-streaming-20261202",
+    "section": "provider",
+    "title": "Gemini API 免费档：gemini-robotics-er-2-streaming-preview 官方标输入/输出 Free of charge",
+    "model": "gemini-robotics-er-2-streaming-preview",
+    "product": "Gemini API",
+    "platform": "Google AI Studio",
+    "category": "providers",
+    "summary": "Google 官方 Gemini API 定价页与模型页本轮核验：gemini-robotics-er-2-streaming-preview 是官方托管的机器人视觉-语言模型流式接口，官方写它针对 Live API 实时文本流式输出，支持双向流式与函数调用。标准接口 Free Tier 将输入与输出标为 Free of charge；Google Search Grounding 在免费档为 Not available。本模型官方标准表只有输入价、输出价和 Grounding 三行，没有分钟费、会话费或每次呼叫费。免费档数据会被用于改进 Google 产品。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。不要和非流式的 gemini-robotics-er-2-preview 混为一条，也不要把 Live/TTS 其他模型的按秒价套过来。",
+    "url": "https://aistudio.google.com/docs/pricing#gemini-robotics-er-2-streaming",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:04:01+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "gemini-decision-1-ai-studio-free-tier-20261112",
@@ -2360,6 +2958,23 @@
     "go": "https://vids.new"
   },
   {
+    "id": "graphn-1usd-signup-inference-credit-20261202",
+    "section": "provider",
+    "title": "GraphN：新账号送 $1 推理额度，官方写免绑卡",
+    "model": "qwen3-80b（官方默认聊天模型；另有 deepseek-v4.1-flash 等，以定价页与控制台 Models 为准）",
+    "product": "GraphN Inference API",
+    "platform": "GraphN",
+    "category": "providers",
+    "summary": "GraphN 提供官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行部署。官方推理入门写明：新账号含 $1 inference credit，「No credit card required。」定价页同步写「$1 in free credits」，内置模型按 token 从额度扣费。这是按量扣费注册额度，不是把模型单价标成免费。官方基址为 https://model.graphn.ai/v1 ，POST /chat/completions，Authorization: Bearer，Key 以 gn_ 开头，在应用侧栏 API keys 创建。文档示例默认聊天模型为 qwen3-80b，并推荐 DeepSeek V4.1 Flash（deepseek-v4.1-flash）；定价页还列出 kimi-k2.5、mistral-large-3、qwen3-vl-235b、qwen3.8-27b、gpt-oss-120b、glm-5.3 等，以控制台 Models 与定价页为准。额度用尽时官方故障表写 402 The organization is out of credit。本条只收托管内置模型推理，不含自定义权重按 GPU 秒计费、也不含工作流平台。GraphN 页脚虽写 by Lightning AI，但域名、基址与赠额都不同于已上线的 Lightning AI Studio / https://lightning.ai/api/v1 条目，不要把两笔额度混为一谈，也不要改写那条已发布记录。",
+    "url": "https://graphn.ai/docs/inference-quickstart",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:04:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "groq-free-tier-gpt-oss-qwen-whisper-20261018",
     "section": "provider",
     "title": "Groq 免费层：gpt-oss-120b / Qwen3.8-27B / Whisper 免费调用，速度极快",
@@ -2421,6 +3036,23 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-30T15:15:09+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "hcompany-holo3-1-free-tier-20261202",
+    "section": "provider",
+    "title": "H Company Models API：Holo3.1 35B-A3B 官方 Free 档 $0，10 RPM，免绑卡",
+    "model": "holo3-1-35b-a3b",
+    "product": "H Company Models API",
+    "platform": "H Company",
+    "category": "providers",
+    "summary": "H Company Models API 提供官方托管的 OpenAI 兼容接口，可直接调用，不必自行部署。官方 Models API 页写明 Rate-limited free access to Holo3.1 35B-A3B. No credit card required，并把 Free tier 标为 $0、Free tier (10 RPM)。官方定价页同样写：Free tier with rate-limited access to Holo3.1 35B-A3B, no credit card；Holo3.1 35B-A3B 一行写 Free tier (10 RPM) and paid tier。官方文档把 holo3-1-35b-a3b 标为 Free or paid / Trying Holo at no cost，并写 Free tier: $0, 10 requests per minute。官方调用：POST https://api.hcompany.ai/v1/chat/completions，Authorization: Bearer；注册 https://platform.hcompany.ai/auth/signup 。官方错误：超出免费限速返回 429（含 retry-after）；调用不在当前档的模型返回 402。本条只收 Models API 对 holo3-1-35b-a3b 的官方免费档，不要把 Holo4（官方标 Paid）或开源权重/自托管当成这条免费档，也不要把 Agents API 的会话套餐写成这条。不要为提高限速去充值，除非你自己决定付费。",
+    "url": "https://hcompany.ai/models-api",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:31:20+08:00"
     },
     "has_guide": true
   },
@@ -2646,6 +3278,23 @@
     "go": "https://console.indicstack.ai/signup"
   },
   {
+    "id": "inferall-nim-free-models-no-card-20261202",
+    "section": "provider",
+    "title": "InferAll：官方 Free 档 $0，NVIDIA NIM 开源模型输入输出 $0，免绑卡每天 25 次",
+    "model": "以官方免费目录为准（本轮 https://inferall.ai/models 列出 14 个 NVIDIA NIM 开源模型，输入/输出均为 $0，例如 nvidia/nemotron-3-ultra-550b-a55b、z-ai/glm-5.3-flash）",
+    "product": "InferAll API",
+    "platform": "InferAll",
+    "category": "providers",
+    "summary": "InferAll 提供官方托管的 OpenAI 兼容与 Anthropic 兼容 API，可直接调用，不必自行部署。官方定价页写明：Start free. Pay only for what you use；10+ open-source models are $0 input/output, capped only by the free-plan daily request limit；Free 套餐为 $0/month。同一页写：Open models stay free at 25 calls a day with no card (reset 00:00 UTC)；the $5 activation raises that to 50 chat calls a day and becomes spendable balance。官方限速页把未付费账号写得更具体：New accounts start with 25 free open-model calls. After that trial, unpaid accounts get 25 successful free open-model calls per UTC day, shared across their keys and models；When today's free allowance is used, requests return HTTP 402。官方文档同样写 402 — billing required，以及试用 Key 前缀 ifu_，OpenAI 兼容基址 https://api.inferall.ai/v1 。官方模型目录本轮列出 14 个 Free open models，输入/输出均为 $0，并写 A new trial key can call these without a card。目录还提醒：若这里返回 402，可能是账号已经开始过结账，需要完成付款后免费调用才会恢复——不要为继续使用去走 $5 checkout，除非你自己决定付费。文档示例模型为 nvidia/nemotron-3-ultra-550b-a55b；超负荷时网关可能改走另一个 $0 模型，请核对响应里的 model 字段。$5 Activation、$9 Starter、$29 Pro 以及标价付费的 inferall-uncensored 都不是这条免费档，不要写成新条，也不要为把每日 25 次提到 50 次去充值。本条为一条伞型，不按这 14 个免费 id 拆条。官方未公布这条免费档的结束日期，目录以模型页为准。",
+    "url": "https://inferall.ai/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:58:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "inferbase-free-plan-5k-requests-monthly-20261111",
     "section": "provider",
     "title": "Inferbase 免费档：每月 5,000 次请求 + 每天 $0.50 托管推理（免绑卡）",
@@ -2804,6 +3453,23 @@
     "go": "https://platform.iteracompute.com/sign-up"
   },
   {
+    "id": "jevapi-pro-20-signup-credits-no-card-20261202",
+    "section": "provider",
+    "title": "Jev API Pro：新账号 20 决策积分，官方免绑卡试用（按量扣费额度，不是单价免费）",
+    "model": "Jev 决策模型（官方通过 OpenRouter 访问 TypeSafe 的 Jev；调用 POST /api/v1/decisions 时不必另填模型 id）",
+    "product": "Jev API Pro decision API",
+    "platform": "Jev API Pro",
+    "category": "providers",
+    "summary": "Jev API Pro（jevapi.pro）是独立开发者工作区，通过 OpenRouter 访问 TypeSafe 的 Jev 决策模型，提供可直接调用的托管 REST API，不必自行部署。官方反复写明：它不是 TypeSafe 官方网站或计费控制台，Not affiliated with TypeSafe。官方首页与多处页脚写 20 signup credits · No card for the trial，以及 One anonymous decision a day · 20 credits when you sign up · No card for the trial。官方登录页写 New accounts receive 20 credits。官方鉴权文档写 A successful first sign-in grants 20 decision credits, once per account。官方限额页写 New accounts receive 20 credits once. A signed-in daily check-in adds two credits once per UTC day。FAQ：What does a credit buy? One completed classification within the published input limits uses one credit. Signed-in accounts receive 20 signup credits and can claim two daily check-in credits。每日领取弹层写 Claim 2 free credits each UTC day — 14 across seven claims. No purchase needed. Credits do not expire。这是按量扣费额度，不是单价免费；一次成功决策扣 1 积分（单标签或最多四个 typed questions 同价），失败的账号请求会退还积分。入口：在 https://jevapi.pro/login 用 Google 或邮箱验证码登录，到工作区仪表盘创建 Key（以 jvp_ 开头，只显示一次，每天最多创建 5 个）。调用 POST https://jevapi.pro/api/v1/decisions ，Authorization: Bearer，并带 Idempotency-Key。官方错误页：402 means the account has no decision credits left；429 means a rate limit。限额页：HTTP 402 means the account needs credits or an active plan；已登录账号最多每分钟 60 次决策请求。不要为领取这 20 积分或每日签到去购买 $29 积分包或年付套餐；导航上的 2 months free 是年付套餐相对 12 期月付的折扣表述，不是免费 API 赠额。无需账号的浏览器试用是每源地址每个 UTC 日 1 次，属于网页试用，不是这条带 Key 的 API 赠额。本轮未代为登录或点击每日领取。官方未公布这条注册赠额活动本身的结束日期。",
+    "url": "https://jevapi.pro/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:44:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "jina-reader-free-api-key-10m-tokens-20261023",
     "section": "provider",
     "title": "Jina Reader API：免注册 20 RPM，免费 API Key 500 RPM 并送免费 token",
@@ -2816,6 +3482,40 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://jina.ai/reader/"
+  },
+  {
+    "id": "kadegate-5usd-signup-credits-and-free-models-20261202",
+    "section": "provider",
+    "title": "Kadegate：新账号送 $5 credits，官方写免绑卡；另有标注 :free 模型单价 $0",
+    "model": "标注免费目录以官方定价/文档为准（本轮可见 google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free）；$5 额度可用于定价表中的按量模型",
+    "product": "Kadegate API",
+    "platform": "Kadegate",
+    "category": "providers",
+    "summary": "Kadegate 提供官方托管的 OpenAI 兼容 API，可直接调用，不必自行部署。官方定价页写明：Every new account starts with $5 in free credits；Start free 卡片写 Free on signup — no card required。这 $5 是按量扣费注册额度，不是把付费模型单价标成免费。官方同时列出标注免费模型 google/gemma-4-26b-a4b-it:free 与 google/gemma-4-31b-it:free，输入/输出单价均为 $0。官方文档：注册后在控制台生成 Key，POST https://kadegate.com/api/v1/chat/completions，Authorization: Bearer（文档示例 Key 前缀为 uai_）。官方文档还写：余额用尽时返回 402 Payment Required，code 为 insufficient_credits；定价页 FAQ 写 When your balance runs out, requests are paused until you top up。官方写额度不会过期。注册：https://kadegate.com/register 。不要把文档示例里不带 :free 的付费 id（如 google/gemma-4-26b-a4b-it）当成单价免费。本条为一条伞型，不按 :free 模型拆条。不要为续用去充值，除非你自己决定付费。",
+    "url": "https://kadegate.com/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:31:20+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "kenari-free-models-zero-balance-20261202",
+    "section": "provider",
+    "title": "Kenari：:free 模型 Rp 0，新账号零余额即可调用，充值官方写免信用卡",
+    "model": "以 GET /v1/models 中 pricing.free 为准（也可走 kenari-free 路由；本轮公开目录含 beam-1-0:free、glm-4-7-flash:free 等）",
+    "product": "Kenari API",
+    "platform": "Kenari",
+    "category": "providers",
+    "summary": "Kenari 是官方托管的 AI 模型网关，提供 OpenAI 兼容 Chat Completions（基址 https://kenari.id/v1 ）及 Anthropic Messages（基址 https://kenari.id ），可直接调用，不必自行部署。官方免费模型文档写明：id 以 :free 结尾的模型费用为 Rp 0，新账号在零余额下即可调用，且「Free models work from the first request。」官方 Quickstart 同样写 :free 请求 costs nothing and works with a zero balance。官方首页写充值走 QRIS，「tanpa kartu kredit」（免信用卡）。本条收录的是官方 :free 免费档与 kenari-free 路由，不是付费 PAYG 模型，也不要把消费级 Studio「Mulai gratis」单独当成开发者 API。调用示例为 POST https://kenari.id/v1/chat/completions ，Authorization: Bearer，Key 以 kn- 开头，在控制台 API Keys 创建。文档示例曾用 hy4-flash:free，但本轮公开目录中 hy4-flash 为付费（pricing.free=false），且没有 hy4-flash:free 这条 id；请以 GET /v1/models 里 pricing.free 为真的 id 为准，或把 model 设为 kenari-free 让网关在免费模型中轮询。官方还写：目录里的 :free 模型即使列出标价也不扣费。免费模型超限返回 429；对付费模型余额不足才是 402 insufficient_balance。本轮公开定价接口 free_tier 快照为新账号 5 RPM / 每天 50 次成功请求，累计充值或套餐付款满 Rp 10.000 后提高到 10 RPM / 每天 1.000 次；官方写这些数字可能变化，以 GET https://kenari.id/api/public/pricing 的 free_tier 为准。不要为提高免费限速去充值，除非你自己决定付费。也不要把 Kenari 文档中的 System One 与已上线的 System One Models 条目混为一谈。",
+    "url": "https://kenari.id/docs/free-models",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:13:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "kenerate-ai-one-time-free-25-credits-20261112",
@@ -2962,6 +3662,23 @@
     "go": "https://kiro.dev/students/"
   },
   {
+    "id": "kittenml-30-free-minutes-no-card-20261202",
+    "section": "provider",
+    "title": "KittenML：官方免绑卡免费档，30 免费分钟覆盖托管 TTS / ASR API（按量扣费额度，不是单价免费）",
+    "model": "以官方目录为准（本轮官方 Quickstart 示例为 kitten-tts-2-latest / kitten-asr-pro-enhanced；官方模型页写 kittenasr-enhanced-preview 是同一托管模型的兼容别名，新接入应使用 kitten-asr-pro-enhanced；官方文档另写 KittenTTS 0.8 Mini / kitten-tts-mini-0.8 为 free 但仍需鉴权；同一免费档与 30 分钟额度覆盖官方托管 TTS / STT，不按音色、别名或接口拆条）",
+    "product": "KittenML public API",
+    "platform": "KittenML",
+    "category": "providers",
+    "summary": "KittenML（Stellon Labs）提供官方托管的语音 Developer API（文本转语音与语音转文本），可直接调用，不必自行部署。官方首页定价区写：Free Start building today. No card and no subscription；$0；30 FREE MINUTES, THEN PAY AS YOU GO；Included: 30 free minutes of speech and transcription；并写 Free minutes cover Kitten-TTS 2 and Kitten-ASR Pro alike, in the playground and through the API。这是按量扣费额度，不是单价免费：用完 30 免费分钟后官方进入 pay as you go（例如首页列出的 Kitten-TTS 2 每百万字符 $15、Kitten-ASR Pro 每音频小时 $1），不要把这些付费价或 Pro $14.99 套餐写成新条。官方文档另写 KittenTTS 0.8 Mini is free, but authentication is still required；模型页 id 为 kitten-tts-mini-0.8。注册入口是 https://platform.kittenml.com/register ，可用 Google、GitHub 或邮箱。在平台创建 API key（官方示例以 sk_kitten_live_ 开头）。基址为 https://api.kittenml.com 。官方 Quickstart：POST https://api.kittenml.com/v1/audio/transcriptions ，模型填 kitten-asr-pro-enhanced；POST https://api.kittenml.com/v1/audio/speech ，模型填 kitten-tts-2-latest，voice 示例 eleanor_en。官方模型页写 kittenasr-enhanced-preview remains accepted as a compatibility alias for the same hosted model，且 New integrations should use kitten-asr-pro-enhanced；首页一处 curl 仍写出预览别名，请以官方模型页和 Quickstart 为准，不要当成另一个模型或另开一条。同一免费档覆盖官方托管 TTS / STT，本条为一条伞型，不按音色或接口拆条。不要把开源权重或 on-device SDK 当成这条托管 API。余额或免费额度不足以支付请求时，官方 Usage and billing 写返回 402；官方 Errors 写 402 Insufficient credit or suspended billing state，以及 insufficient_credit / out_of_credits。超并发返回 429（官方为同一组织 ASR 同时 5 路、流式 TTS 同时 2 路）。若注册或创建 Key 时被要求绑卡、付款或打开自动续费，请停止。不要为领取这 30 免费分钟去购买 Pro 或充值。官方未公布这条免费档本身的活动截止日，余量以控制台为准。",
+    "url": "https://kittenml.com/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T06:30:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "krafton-raon-1-mini-api-free-limited-20261022",
     "section": "provider",
     "title": "KRAFTON Raon-1 mini API 限时免费（填表领 Console 邀请，OpenAI/Anthropic 兼容）",
@@ -2974,6 +3691,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://raon-mini.krafton.ai/en#apply"
+  },
+  {
+    "id": "kyma-api-0-50-usd-signup-credit-20261202",
+    "section": "provider",
+    "title": "Kyma API：邮箱验证后送 $0.50 起步额度，官方写免绑卡",
+    "model": "官方 Quickstart 示例 deepseek-v4-flash；免费档合格模型以定价页与 GET /v1/models 为准",
+    "product": "Kyma API",
+    "platform": "Kyma API",
+    "category": "providers",
+    "summary": "Kyma API 是官方托管的按量推理网关，OpenAI 兼容，可直接调用，不必自行部署。官方定价页写明：邮箱验证后发放 $0.50 free credit，仅用于合格的 free-tier 模型，并写「No card required」。这是按量扣费额度，不是把模型单价标成免费。官方文档：用邮箱注册的新账号余额先为 $0，需点开验证邮件后才会到账 $0.50；用 Google 注册可跳过该步。未验证时任何模型调用都返回 402。该赠额只花在 free tier：文档写在购买 credits 之前，适用于输出单价不高于 $3/M、输入不高于 $0.50/M 的文本模型，以及计费单元不高于 $0.01 的媒体模型（定价页声明需要先充值的除外）。Quickstart 示例用 deepseek-v4-flash；官方当时列出的免费档媒体 id 包括 gemini-3.5-transcribe、gpt-4o-mini-transcribe-2025-12-15、gpt-transcribe、minimax-image-01、whisper-v3-turbo。文档写该名单随标价变动，其他媒体/高级模型在未充值时会 402 model_requires_paid。余额不足同样 402。调用基址为 https://kymaapi.com/v1 ，例如 POST https://kymaapi.com/v1/chat/completions ，Authorization: Bearer。官方写 credits 永不过期；任何正式购买（含 $5 套餐）会永久打开完整目录。不要把未列入免费档的模型当成 $0.50 赠额可以调用的对象。",
+    "url": "https://kymaapi.com/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:20:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "kyrune-mini-free-tier-20261122",
@@ -2993,6 +3727,23 @@
     "has_guide": true
   },
   {
+    "id": "landing-ai-ade-explore-1000-free-credits-no-card-20261202",
+    "section": "provider",
+    "title": "LandingAI ADE：官方 Explore 档 1000 免费 credits，免绑卡（按量额度，不是单价免费；注册后 90 天到期）",
+    "model": "ADE DPT-3 Parse/Extract 等托管 API（同一 Explore 额度）",
+    "product": "LandingAI Agentic Document Extraction (Explore)",
+    "platform": "LandingAI",
+    "category": "providers",
+    "summary": "LandingAI 官方 Agentic Document Extraction（ADE）定价页本轮核验：页脚写 “Free tier available. No credit card required.” Explore 档写 “Pay-as-you-go $1 buys 100 credits. Start with 1000 free credits”。官方 Plans & Billing 文档写 “All users start on our pay-as-you-go Explore plan with free credits.” 计划表同一行写 “Start with 1000 free credits”。官方 FAQ 写 “Can I get a free trial? Yes. When you sign up, you’re automatically on the Explore plan, which includes 1000 free credits.” 以及 “Do I need to put down a credit card to get started? No, you do not need to put down a credit card to get started with ADE! When you sign up, you’re automatically on the Explore plan, which includes free credits and doesn’t require upfront payment.” 这是注册赠金，按官方 credit 单价从余额扣减，不是按页/按次单价免费，也不是每月自动重置；官方 Credit Expiration 表写 “Free credits included in the Explore plan Expire 90 days after you create your account”。用尽后官方写 Explore 档 “you can only use the credits you have purchased. If you run out of credits, you can purchase additional credits to continue using Agentic Document Extraction.” 不要为提额去购入 credits 或升级 Team（官方 Credit packs start at $250/mo）/ Enterprise，除非你自己决定付费。这是官方托管文档解析 / 抽取 API：Quickstart 示例为 POST https://api.ade.landing.ai/v2/parse/jobs ，请求头 Authorization: Bearer，成功创建任务返回 HTTP 202 与 job_id；默认基址 https://api.ade.landing.ai 。在 https://ade.landing.ai/ 登录后于 API 视图复制或创建 API key。官方排障文档写 HTTP 401 Unauthorized（Missing or invalid API key）、HTTP 402 Payment Required（Your account does not have enough credits to complete processing）。官方 Rate Limits 与排障文档写超限返回 HTTP 429 Too Many Requests，原因可以是限额暂时用尽，或文档对当前档过大。Explore 档在购入 credits 后为 Priority 100 pages per minute、Standard 6,000 pages per hour，并写 “During the free trial, a lower standard limit applies”，官方页未公布该更低限额的具体数字，不要臆造。EU 部署另有 https://ade.eu-west-1.landing.ai/ 与基址 https://api.ade.eu-west-1.landing.ai ，API key 不可跨区混用。同一 Explore 额度覆盖官方 Parse / Extract / Classify / Split 等 ADE 接口，不要按接口、模型版本（DPT-3 Pro / Verity）或文档类型拆成多条。不要把 Team、Enterprise、Auto Recharge、Snowflake 上的 ADE，或需自行部署的方案写成新条。本轮未代注册。",
+    "url": "https://landing.ai/pricing-agentic-apis",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:10:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "larprouter-daily-free-deepseek-glm-20261024",
     "section": "provider",
     "title": "LarpRouter：DeepSeek-V4.1 Flash / GLM-5.3 Flash 日免费用量（OpenAI 兼容）",
@@ -3005,6 +3756,57 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://larprouter.com"
+  },
+  {
+    "id": "lazybird-free-plan-3000-credits-20261202",
+    "section": "provider",
+    "title": "Lazybird Free：官方免绑卡永久免费档，起步 3,000 credits，含语音 API",
+    "model": "按 GET /v2/voices 返回的官方 voice id（文档示例 tgJ2Hes6DauwTg8kFrRPLN）",
+    "product": "Lazybird Speech API",
+    "platform": "Lazybird",
+    "category": "providers",
+    "summary": "Lazybird 官方提供可直接调用的托管文本转语音 API，不是要自行部署的权重。官方定价页本轮核验：Free 计划永久免费、不需要信用卡；起步赠送 3,000 credits，并写明免费档包含不限次数的 API 访问。这 3,000 credits 官方表述为 to start，与付费档的每月 credits 不同，定价页未写免费档会按月补额。调用 https://api.lazybird.app/v2/generate-speech ，在 X-API-Key 头传入控制台或官方文档所述流程创建的 Key，voiceId 必须从官方 GET /v2/voices 复制，例如文档示例 tgJ2Hes6DauwTg8kFrRPLN。也可列出、设计或克隆语音（免费档官方写最多克隆 3 个声音）。使用须遵守官方服务条款与可接受使用政策。官方未为该免费档公布结束日期。不要为使用这条免费档去开通付费计划或购买 credits。",
+    "url": "https://www.lazybird.app/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:30:12+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "lelapa-vulavula-free-100-calls-monthly-20261202",
+    "section": "provider",
+    "title": "Lelapa Vulavula Free：每月 100 次 API 调用，官方写免绑卡",
+    "model": "Vulavula Transcribe / Vulavula Translate",
+    "product": "Vulavula API",
+    "platform": "Lelapa AI",
+    "category": "providers",
+    "summary": "Lelapa AI 的 Vulavula 是官方托管的非洲语言语音转写与翻译 API，可直接调用，不是要自行部署的开源权重。官方计划页本轮核验：每个账号默认进入 Free 计划，每月 100 次 API 调用，不需要信用卡；包含 Vulavula Transcribe 与 Vulavula Translate，速率限制为每分钟 60 次（同一项目下所有 Key 共享每分钟限额与每月额度）。转写调用 POST https://api.lelapa.ai/v1/transcribe/sync ，用查询参数 lang_code 指定语言（官方文档列出 afr、zul、sot、eng、fra）。翻译调用 POST https://api.lelapa.ai/v1/translate/process ，用 source_lang / target_lang 如 zul_Latn、eng_Latn。注册入口为 https://vulavula.lelapa.ai/ ，请求头使用 X-CLIENT-TOKEN；官方写 API Key 每 90 天过期。每月额度用尽会 429，并在各公历月 1 日（UTC）重置，不会因此自动扣费。付费 Dev Pass 起价 $9.99/月，不要为领取这条免费档去升级或在 Stripe 绑卡。官方未为该免费档公布结束日期。",
+    "url": "https://docs.lelapa.ai/overview/plans",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:30:12+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "lexiafrik-free-plan-15-minutes-monthly-20261202",
+    "section": "provider",
+    "title": "LexiAfrik：Free 档 $0，每月 15 分钟转写，官方写免支付方式，含完整 REST API",
+    "model": "托管语音转写（语言以 GET /v1/languages 为准，默认 wo-SN）",
+    "product": "LexiAfrik API",
+    "platform": "LexiAfrik",
+    "category": "providers",
+    "summary": "LexiAfrik 提供官方托管的语音转写 REST API，面向沃洛夫等非洲语言，可直接调用，不必自行部署。官方定价页 Free 档为 Gratuit 0 $，每月 15 minutes，并勾选「API REST complète」；实时转写与高级导出（JSON/CSV）不在 Free 档。页脚 CTA 写明：「Créez votre compte gratuitement : 15 minutes offertes chaque mois, sans moyen de paiement。」「sans moyen de paiement」为官方等效的免绑卡/免支付方式表述。调用基址 https://api.lexiafrik.com ，例如 POST /v1/transcribe，请求头必须是 X-API-Key（Key 以 lx_ 开头）；官方写该域不接受 Authorization: Bearer，否则 401。语言列表以公开接口 GET /v1/languages 为准，默认 wo-SN。官方配额文档：按账户计费而非按 Key；每月分钟配额先扣，配额用尽后才扣预付 credit；配额与 credit 都没有时，新转写在处理前以 402 拒绝且不扣减。配额按月更新。不要把消费级 Playground/Dashboard 当成唯一入口，本条收录的是官方写明包含在 Free 档里的开发者 REST API。不要为续用去充值或改走付费档，除非你自己决定付费。",
+    "url": "https://lexiafrik.com/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:04:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "lg-k-exaone-2.5-free-api-20261109",
@@ -3052,6 +3854,40 @@
     "go": "https://console.liquid.ai/"
   },
   {
+    "id": "listnr-tts-api-100-requests-daily-20261202",
+    "section": "provider",
+    "title": "Listnr TTS API：每天 100 次免费请求，官方写免绑卡",
+    "model": "Listnr TTS（官方 1,000+ 音色，voice_id 以账号/目录为准；营销页示例为 voice_id=1）",
+    "product": "Listnr Text-to-Speech API",
+    "platform": "Listnr",
+    "category": "providers",
+    "summary": "Listnr 官方开发者 API 页两次写明：每天 100 次免费请求，且「No credit card required」。官方 llms.txt 同样写 free tier 为每天 100 次请求、免绑卡。官方定价 Markdown 的 Free 档也写「Get started for free. No credit card required」，并列出起步 1,000 credits 与 Studio 权限；那是账户/Studio 起步额度，不要自动等同于 API 的每天 100 次请求，两条官方数字请分别按对应页面理解。可直接调用的官方接口有两处表述，本条一并如实记录、以认证说明为准：官方 auth.md 写明文档化的 TTS API 基址为 https://bff.listnr.tech/api/tts/v1/ ，请求头为 x-listnr-token；官方 text-to-speech-api 页示例为 POST https://api.listnr.com/v1/tts ，请求头 Authorization: Bearer，JSON 含 text、voice_id、output_format（示例 mp3、voice_id 为 1）。开发者页指向官方仓库 https://github.com/team-listnr/text-to-speech-api 与认证说明。请先按 auth.md 与官方仓库核对请求头和基址，不要混用两套头。在 https://voices.listnr.ai/signup 注册并在 Studio 创建 Key。不要为继续调用去开通付费计划。官方未公布该免费档结束日期。",
+    "url": "https://listnr.ai/developer/ai-voice-api",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:10:20+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "literouter-basic-free-models-20261202",
+    "section": "provider",
+    "title": "LiteRouter Basic：官方免绑卡永久免费档，可调用 :free 模型",
+    "model": "deepseek-flash:free 等官方 :free 模型（以目录为准）",
+    "product": "LiteRouter API",
+    "platform": "LiteRouter",
+    "category": "providers",
+    "summary": "LiteRouter 是官方提供的托管聚合网关，可直接用 OpenAI 兼容接口调用，不必自行部署。官方首页本轮核验：Basic 计划 $0、永久免费、注册不需要信用卡。免费模型本身不收费；Basic 档对部分免费模型写每日请求不限，但同时有 1 路免费模型并发和 7 秒冷却。官方写免费模型输入上下文限制为 5,000 tokens，超长提示会被自动摘要。官方示例模型 id 为 deepseek-flash:free，endpoint 为 https://api.literouter.com/v1/chat/completions 。完整 :free 清单以 https://literouter.com/models 为准，不要自行给付费 id 加 :free。Basic 档另列 50 daily premium credits，只覆盖付费模型的少量额度，不是全部 premium 模型免费。官方未为 Basic 免费档公布结束日期。不要为使用 :free 模型去开通付费计划或绑卡。",
+    "url": "https://literouter.com/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:18:24+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "livekit-cloud-build-free-tier-20261124",
     "section": "provider",
     "title": "LiveKit Cloud Build：$0/月、免信用卡；每月 $2.50 推理额度与 1,000 agent 分钟（超额硬停）",
@@ -3064,6 +3900,23 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-24T00:19:26+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "llm-kita-5000-idr-signup-credits-20261202",
+    "section": "provider",
+    "title": "LLM KITA：注册送 Rp 5.000 起步额度，官方写免绑卡",
+    "model": "以 GET /api/v1/models 为准（文档示例含 glm-5.3、auto；媒体示例含 nano-banana-2、omni-flash 等）",
+    "product": "LLM KITA API",
+    "platform": "LLM KITA",
+    "category": "providers",
+    "summary": "LLM KITA 是官方托管的 OpenAI 兼容推理网关，可直接调用聊天、图像、视频、语音与演示文稿接口，不必自行部署。官方英文定价页写明：Rp 5.000 signup bonus，「Sign up free and get Rp 5.000 in credits. Start using chat, images, video, and voice right away, no top-up needed。」同一页 FAQ 写「No credit card is required to try it; top up whenever you are ready。」官方 llms.txt 写 1 credit = IDR 1，预付、无订阅、无自动扣款。这是按量扣费起步额度，不是把模型单价标成免费。不要把这笔注册赠额和同页付费套餐 Coding Kilat（也标 Rp 5.000、为 1 天 500 次聊天请求的付费包）搞混。官方文档基址为 https://api.llm-kita.com/api/v1 （部分营销页会写成 https://api.llm-kita.com/v1 ，调用请以文档与 llms.txt 的 /api/v1 为准），Authorization: Bearer，Key 以 sk-kita- 开头。文档要求先 GET /api/v1/models 再填写模型 id；示例包括聊天的 glm-5.3 与 auto，以及媒体侧的 nano-banana-2、omni-flash 等。余额或配额不足返回 402。注册入口为 https://www.llm-kita.com/signup ，Key 在 /dashboard/keys 创建。官方文档还提醒本网关实现的是 Chat Completions，没有 /api/v1/responses。",
+    "url": "https://www.llm-kita.com/en/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:28:30+08:00"
     },
     "has_guide": true
   },
@@ -3081,6 +3934,40 @@
     "go": "https://dash.llm7.io"
   },
   {
+    "id": "llmcloud-1usd-signup-credits-no-card-20261202",
+    "section": "provider",
+    "title": "LLMCloud：新账号 $1 免费额度，官方免绑卡（按量扣费额度，不是单价免费）",
+    "model": "以官方目录与路由策略为准（文档示例 auto:quality；托管目录另有 llmcloud/gemma-3-4b 等）",
+    "product": "LLMCloud API",
+    "platform": "LLMCloud",
+    "category": "providers",
+    "summary": "LLMCloud（llmcloud.ai，HyperSynapses Inc.）提供官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行部署。官方注册页写：$1 in free credits — no card required，以及 Free $1 in credits · no credit card。登录页 https://llmcloud.ai/signin 同样写 Free $1 in credits · no credit card（/login 本轮返回 404）。这是按量扣费额度，不是单价免费：请求按官方或上游目录的 token 单价从余额扣除。OpenAI 兼容基址为 https://api.llmcloud.ai/v1（POST /chat/completions），文档示例模型为 auto:quality，也可用官方托管 id（如 llmcloud/gemma-3-4b）。Key 以 lc_live_（生产）或 lc_test_（测试）开头。注册可用工作邮箱、GitHub、Google 或 SSO。必须如实记录冲突：官方定价页一面写 Developer $0 forever · tokens at cost，The whole catalog, no fee, no seat, no credit card，并在 FAQ 写 Why no prepaid credits? You pay in arrears for tokens you actually consumed；另一面注册/登录页明确赠 $1 免绑卡额度。官方写给助手的 https://llmcloud.ai/llms-full.txt 还写 $5 free credits on signup, no card required，与面向人类的注册页 $1 不一致。请以控制台实际到账为准，不要按 $5 规划。本轮未钉住这笔 $1 赠额的过期日；服务条款写 Prepaid credits are non-refundable except where required by law and expire 12 months after purchase，是否适用于注册赠额请以控制台为准。官方错误表：Key 达到其配置的月度上限返回 402 budget_exceeded；容量饱和返回 429 rate_limited 并带 Retry-After。本轮未单独钉住 $1 赠额用尽时是否也走 402，还是转为欠费按量账单，请以实际响应和控制台为准。不要为领取这 $1 去购买 $5 起 Unlimited 套餐或打开自动扣款。官方未公布这条注册赠额活动本身的结束日期。",
+    "url": "https://llmcloud.ai/signup",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:44:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "llminferenceapi-050usd-trial-credit-7days-no-card-20261202",
+    "section": "provider",
+    "title": "LLM Inference API：新账号 $0.50 试用额度，官方免绑卡，7 天有效（按量扣费额度，不是单价免费）",
+    "model": "uncensored",
+    "product": "LLM Inference API",
+    "platform": "LLM Inference API",
+    "category": "providers",
+    "summary": "LLM Inference API（llminferenceapi.com）提供官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行部署。官方获取 Key 页写：No card needed. After sign-up, claim $0.50 of free test credit with one click (once per person)；同一页写 Instant Access：No phone number or credit card is required to start with your trial credit；Billing and trial details：New users get $0.50 of trial credit valid for 7 days, one per person, requiring no credit card or phone number. Claim this credit with one click on your API key page。FAQ：Do I need a credit card to sign up? No, you do not need a credit card or phone number to create an account and receive your trial credit. You only need to provide an email address and create a password. A payment method is only required when you choose to top up your prepaid balance。官方定价页写：Trial credit $0.50 of credit valid 7 days, no card needed · Trial key: 2 parallel requests, 60 req/min; full limits (8 and 300) after first top-up。官方首页亦写 New accounts start with $0.50 in trial credit valid for 7 days, requiring no credit card，以及 You can start using the free $0.50 trial credit without adding a credit card，并再次要求在 API key 页一键领取。这是按量扣费额度，不是单价免费：官方定价为每百万输入 token $0.15、输出 $0.50，在试用余额上按量扣除。注册入口是 https://llminferenceapi.com/get-api-key ，可用 Google 或邮箱密码（至少 8 位），注册后立刻显示 Key；基址为 https://api.llminferenceapi.com/v1 ，模型 id 必须填 uncensored，走 OpenAI 兼容 /v1/chat/completions，支持 SSE 流式与 tool/function calling。官方文档写：A 402 error means your prepaid credits are exhausted；错误表 402 no_credit out of credit; add credit and retry；超限返回 429 rate_limited 或 concurrency。FAQ 写余额到零后 Key 仍有效，但会停止收到响应。试用 Key 官方限额为同时 2 路、每分钟 60 次；首次充值后才升到同时 8 路、每分钟 300 次——不要为提高限额去充值。用尽后的 $20 起加密货币充值（USDT TRC20 / USDC Base）及大额加成不要写成新条。官方未公布这条试用赠额活动本身的结束日期。官方获取 Key 页与定价页写试用额度 valid for 7 days，但同一获取 Key 页 FAQ 又写 Any remaining prepaid credits, whether from the trial or top-ups, never expire。请以控制台实际余额和过期提示为准，规划时按 7 天有效。",
+    "url": "https://llminferenceapi.com/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:54:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "llmkiwi-free-plan-no-card-20261111",
     "section": "provider",
     "title": "LLM.kiwi：当前免费计划免绑卡（Google/GitHub 登录，3 个 API Key，基线限速）",
@@ -3092,6 +3979,23 @@
     "type": "API",
     "has_guide": true,
     "category": "providers"
+  },
+  {
+    "id": "llmsrelay-1usd-email-plus-5usd-telegram-20261202",
+    "section": "provider",
+    "title": "LLMsRelay：确认邮箱送 1 美元用量，连接 Telegram 最多再加 5 美元，官方写免绑卡（用尽返回 HTTP 402）",
+    "model": "官方写 Basic key 可调用其目录中的 Claude 模型（Opus / Sonnet / Haiku 等）",
+    "product": "LLMsRelay API Gateway",
+    "platform": "LLMsRelay",
+    "category": "providers",
+    "summary": "据 LLMsRelay 官方试用页与额度说明本轮核验：这是独立运营的 API 网关，官方写明与 Anthropic 无隶属关系。确认邮箱后账户自动获得 1 美元用量，用于 Basic key；再连接 Telegram 可加 2.50 美元，加入官方频道再加 2.50 美元，合计最多再加 5 美元。官方对照表写 Credit card required 为 No（for the free usage），并写 You can try the Claude API on LLMsRelay without paying。促销用量是请求余额，不能提现。额度说明写余额不过期，余额为空时返回 HTTP 402；试用页 FAQ 写用尽后 Nothing is charged automatically，付费是一次性用量包而不是订阅。可为单个 key 设置消费上限，到达上限后该 key 停止工作。这不是 Anthropic 官方免费层。本轮未代为注册。不要为赠额去购买用量包或打开自动充值。",
+    "url": "https://llmsrelay.com/docs/learn/claude-api-free-trial",
+    "type": "注册赠金",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:10:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "logfare-free-openai-compatible-gateway-discord-20261112",
@@ -3182,6 +4086,23 @@
     "type": "API",
     "has_guide": true,
     "category": "providers"
+  },
+  {
+    "id": "meragpt-1usd-signup-credit-7days-no-card-20261202",
+    "section": "provider",
+    "title": "meraGPT：新账号 $1 免费额度，官方免绑卡，7 天有效（按量扣费额度，不是单价免费）",
+    "model": "以官方目录为准（本轮 https://meragpt.com/docs/models 共 4 个 id：decider-1、extractor-1、restyler-1、fanout-1）",
+    "product": "meraGPT API",
+    "platform": "meraGPT",
+    "category": "providers",
+    "summary": "meraGPT 提供官方托管的任务型模型 API，可直接调用，不必自行部署。官方文档写：The base URL is https://meragpt.com/v1。官方注册页写：New accounts start with $1 of free credit for 7 days, no card needed。同一页写：Google is the only way in for now。官方文档 Quickstart：Sign in with Google and $1 of credit lands in your balance for 7 days, no card, which is tens of thousands of calls at these rates。官方首页写 $1 free credit for your first week，以及 Signing in puts $1 of credit in your balance, no card。FAQ：Is there a free tier? Two ways in, no card for either. The playgrounds run every model without an account, on a daily allowance. And signing in puts $1 of credit in your balance for 7 days … One per account。这是按量扣费额度，不是单价免费：官方文档写 Usage is metered per token against prepaid USD credit. There is no subscription and no seat count；模型目录单价例如 decider-1 / extractor-1 为每百万输入 token $0.04、输出 $0.00，restyler-1 / fanout-1 为每百万输入 $0.04、输出 $0.16。Key 以 mg-live- 开头，只显示一次。四个模型共用同一笔 USD 余额，本条为一条伞型，不按模型拆条。任务原生端点分别为 POST /v1/systemone（decider-1）、/v1/extract（extractor-1）、/v1/restyle（restyler-1）、/v1/fanout（fanout-1）；restyler-1 与 fanout-1 也可走 OpenAI 兼容的 /v1/chat/completions，但 decider-1 只能走 /v1/systemone，不要按聊天接口调用。官方错误页：账户余额为空返回 402 insufficient_credit（error.type 为 insufficient_quota）；容量饱和返回 429 capacity_saturated，并带 Retry-After（10 到 30 秒）；单 Key 终身花费上限用尽返回 402 key_spend_limit_reached。FAQ 也写 Requests return a 402 with a message saying so。不要为领取这 $1 去购买最低 $10 的充值，也不要打开自动充值。Playground 官方写无需账号、每 IP 每天 10 次，那是网页试用，不是这条 API 赠额。官方未公布这条注册赠额活动本身的结束日期；赠额从注册起 7 天有效，过期以控制台余额为准。",
+    "url": "https://meragpt.com/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T05:38:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "merkium-current-models-permanently-free-api-20261120",
@@ -3296,6 +4217,23 @@
     "category": "providers"
   },
   {
+    "id": "modelseed-1-2-usd-welcome-credits-20261202",
+    "section": "provider",
+    "title": "Modelseed：新验证账号随机送 $1–$2 欢迎额度，官方写免绑卡",
+    "model": "以官方目录为准（文档示例含 deepseek-v4-1-flash；定价页还可选 glm-5.3-flash、qwen3.8-flash、gpt-6.2-sol 等按量模型）",
+    "product": "Modelseed API",
+    "platform": "Modelseed",
+    "category": "providers",
+    "summary": "Modelseed 是官方托管的第三方 API 网关，提供 OpenAI 兼容（基址 https://api.modelseed.dev/v1 ）与 Anthropic Messages（基址 https://api.modelseed.dev ）接口，可直接调用，不必自行部署；官方页写 Independent API gateway，与所转模型厂商无隶属关系。官方英文定价页写明：Start with a $1–$2 welcome bonus, no card required；New accounts receive a random $1–$2 welcome bonus (1,000–2,000 credits) to test requests；以及 No card required to start。官方 Key 文档标题为 Get an AI API Key (No Card · $1–$2 Free Test)，并写 New verified accounts receive a random $1–$2 welcome bonus (1,000–2,000 credits) to test requests before topping up。官方支付说明：Create an account with Google, GitHub, Telegram, or email — no billing card is requested；1,000 Modelseed credits equal $1.00 USD。这 $1–$2 是按量扣费注册额度，不是把模型单价标成免费；具体到账金额官方写是随机的。调用示例为 POST https://api.modelseed.dev/v1/chat/completions ，模型示例 deepseek-v4-1-flash。官方计费文档：Paid requests stop when no credits are available。官方错误码文档把 402 概括为 402 insufficient balance，并写 For 402 or 403, check available balance, credit expiry, key budget。预付充值官方写有效 365 天；欢迎额度被写成 prepaid test balance，计费页没有单独再给一个欢迎额度到期日，站点页头同时写 Credits last 365 days。不要把 30 天的 Pro $20 / Max $100 / Ultra $200 预付套餐写成新条，也不要为续用去充值，除非你自己决定付费。注册：https://console.modelseed.dev/sign-up?lng=en 。活动本身官方未写总截止日。",
+    "url": "https://en.modelseed.dev/pricing/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:58:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "modulate-audio-api-1000-free-credits-20261020",
     "section": "provider",
     "title": "Modulate 语音 AI API：注册送 1,000 免费额度，无需绑卡（转写约 400 小时）",
@@ -3387,6 +4325,23 @@
     "has_guide": true
   },
   {
+    "id": "nabh-cloud-free-plan-50-credits-monthly-20261202",
+    "section": "provider",
+    "title": "nabh.cloud：Free 档注册送 50 credits，之后每月 50，官方写免绑卡",
+    "model": "gpt-oss-20b（官方写 Free 档仅此模型；其他模型需充值后的 Developer / Pro）",
+    "product": "nabh.cloud API",
+    "platform": "nabh.cloud",
+    "category": "providers",
+    "summary": "nabh.cloud 是官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行部署。官方定价与 Quickstart 写明：注册即送 50 free credits，立刻到账，「no card needed / no card required」。Free 档为 ₹0，注册 50 credits 之后每月再发 50；官方 FAQ 写 Free 档账户会在每月 1 日自动再得 50 free credits，叠加在注册赠额之上。1 nabh credit = ₹1。这是按量扣费额度，不是把模型单价标成免费：调用按官方目录从余额扣费。Free 档只能调用 GPT OSS 20B（文档模型 id 为 gpt-oss-20b）；首次充值 ₹500 及以上才会升到 Developer 并打开更多模型，未解锁模型返回 403 PERMISSION_DENIED。余额用尽时请求被拒绝，错误码 INSUFFICIENT_BALANCE，HTTP 402，不会透支。官方限速为每分钟 5 次、每天 500 次。调用基址为 https://api.nabh.cloud/v1 ，例如 POST /chat/completions ，Authorization: Bearer，Key 以 nbh_ 开头。注册入口为 https://app.nabh.cloud/signup 。已购买 credits 官方写永不过期；不要把 UPI/国内卡支付说明理解成 Free 档仍要绑国际卡。",
+    "url": "https://nabh.cloud/pricing/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:28:30+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "nace-console-drex-25-credit-20261013",
     "section": "provider",
     "title": "Nace Console：符合条件的新账号送 $5 API 额度（3 个月有效，Drex 决策模型 + 文档处理）",
@@ -3399,6 +4354,40 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://console.nace.ai/login"
+  },
+  {
+    "id": "nagaai-free-models-zero-balance-20261202",
+    "section": "provider",
+    "title": "NagaAI：官方 Free 档 :free 模型单价 $0，零余额即可调用（Free 档不含支付方式）",
+    "model": "以官方 GET https://api.naga.ac/v1/models 中 id 以 :free 结尾、pricing 为 0 的条目为准（官方定价页写 15+ models；本轮模型页筛选可见 Free 16；本轮公开目录 API 列出 19 个：scaledown/toolcall:free、inclusionai/ling-3.2-flash:free、baidu/ernie-5.5-flash-preview:free、liquid/lfm-3-1.7b:free、particle-ai/particle-1:free、recursive/flint-v1.0:free、nvidia/nemotron-3.5-embed-1b:free、nvidia/nemotron-3.5-embed-8b:free、nvidia/nemotron-3.5-rerank-8b:free、nvidia/nemotron-3.5-super-vl:free、google/gemini-3.8-flash-lite-tts:free、google/gemini-3.8-flash-tts:free、nvidia/nemotron-3.5-lightning:free、fish-audio/s2.1-pro-free:free、nvidia/nemotron-3-embed-1b:free、nvidia/nemotron-3-ultra-550b-a55b:free、nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free、google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free）",
+    "product": "NagaAI API",
+    "platform": "NagaAI",
+    "category": "providers",
+    "summary": "NagaAI 提供官方托管的 OpenAI / Anthropic 兼容 API，可直接调用，不必自行部署。基址为 https://api.naga.ac/v1 。官方定价页写 Start free on zero-cost models, then switch to pay-as-you-go for the full catalog；Free 档为 $0，Free models only，15+ models，Chat and API access，限速 10 RPM / 100 RPD，按钮为 Get started for free。官方对照表 Compare plans Free and Pay-as-you-go compared 把 Free 档的 Payment options 写成 Not included，付费档才是 Card, PayPal, crypto。定价页 FAQ 写：What does Free mean on NagaAI? Free means your balance is zero and you can still use models with zero-cost usage, usually exposed as :free variants；Paid model access stops until you top up again, but free models remain available when they support zero-cost usage；Free users share a 10 RPM / 100 RPD limit across free models。官方首页写创建 Key 后 It opens with a first request ready to run, and free models answer right away，随后才是 Add credits for paid models。官方计费文档写 Models whose id ends in :free cost nothing。这是单价免费的官方 :free 目录，不是按量扣费额度，也不要把付费模型的充值积分或 Auto top-up 写成新条。官方未使用「no credit card required」原句，但 Free 档官方写明不含支付方式，且可在余额为 0 时调用 :free 模型。本条为一条伞型，不按 :free 模型拆条。本轮公开 GET /v1/models 列出 19 个 id 以 :free 结尾、标价为 0 的模型（定价页写 15+，模型页筛选为 Free 16），目录会变化，调用前以该接口为准。不要给任意付费 id 自行加 :free，也不要把去掉 :free 的付费 id 或 OpenRouter 等其他网关上的同名 :free 条目当成本条。NagaAI 是聚合路由，不要把它写成 OpenAI / Anthropic / Google / NVIDIA 等模型厂商的第一方接口。官方 FAQ 写 NagaAI does not train on your requests. Each request is processed by a third-party inference provider under its own terms, which may include training, so do not send data that may not be shared with third parties。注册：https://naga.ac/auth/sign-up （官方写 Google、GitHub、Discord 或 email）。创建 API Key：https://naga.ac/dashboard/api-keys ；官方鉴权文档写 Key 形如 ng- 加 32 个字符，模型接口用 Authorization: Bearer 或 x-api-key。调用可用官方示例的 OpenAI SDK（base_url https://api.naga.ac/v1 ）走 Responses / Chat Completions，或 Anthropic Messages。官方鉴权文档写 GET /v1/models 和 GET /v1/startups need no key。免费模型共用一个限速（任意余额、所有 Key 与所有 :free 模型合计）：每分钟 10 次、每天 100 次；超限官方返回 429 rate_limit_exceeded，并带 Retry-After。官方 402 insufficient_quota 只用于付费模型余额不足，不是 :free 目录的用尽码。不要为提高限速去充值并改调去掉 :free 的付费模型，除非你自己决定付费。官方未公布这条免费目录的结束日期。本轮未代注册、也未创建 Key。若注册或创建 Key 时被要求绑卡或打开自动充值，请停止。",
+    "url": "https://naga.ac/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T07:52:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "nanonets-50usd-starter-credits-no-card-20261202",
+    "section": "provider",
+    "title": "Nanonets：Starter Free 起步送 $50 credits，官方写免绑卡，含 API access",
+    "model": "以控制台 My Models 的 model_id 为准（官方有发票等预置模型，也可自建）",
+    "product": "Nanonets API",
+    "platform": "Nanonets",
+    "category": "providers",
+    "summary": "Nanonets 提供官方托管的文档抽取 / OCR API，可直接调用，不必自行部署。官方定价页 Starter Free 写明：Start automating with $50 in free credits, no card required；套餐能力包含 Data extraction AI 与 API access。官方 FAQ：every account starts with $50 in free credits, no card required。这是按量扣费起步额度，不是把调用单价标成免费。官方 API 基址为 https://app.nanonets.com ；预测示例为 POST https://app.nanonets.com/api/v2/OCR/Model/{model_id}/LabelFile/ ，使用 HTTP Basic（API Key 作为用户名，密码留空）。model_id 从控制台 My Models 复制。注册：https://accounts.nanonets.com/signup 或 https://app.nanonets.com/ 。Key 在 app.nanonets.com/#keys 创建。定价页里随后的 $100/month for 100 credits 是付费档，不要与这条起步赠额混为一谈。官方错误码文档写明额度用尽返回 402 Exhausted Free API Calls（“You have exhausted your free API calls please change your plan.”）。不要为此去开通付费档，除非你自己决定付费。",
+    "url": "https://nanonets.com/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:21:20+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "nararouter-free-7m-tokens-daily-20261108",
@@ -3584,6 +4573,23 @@
     "go": "https://numes.ai/dashboard"
   },
   {
+    "id": "nutrient-ai-gateway-free-5usd-monthly-20261202",
+    "section": "provider",
+    "title": "Nutrient AI Gateway 免费档：每月 $5 用量，官方写免绑卡，超额无钱包即暂停",
+    "model": "nutrient-s / nutrient-m / nutrient-l / nutrient-document-decision / nutrient-systemone / nutrient-embedding",
+    "product": "AI Gateway API",
+    "platform": "Nutrient",
+    "category": "providers",
+    "summary": "Nutrient 官方云端 AI Gateway 是可直接调用的托管模型接口，不是要自行部署的权重。官方定价页本轮核验：免费档 $0，每月包含 $5 用量，不需要信用卡；没有钱包时，用量用完请求会暂停，等到下个周期重置，不会自动扣费。支付方式只在你主动开通钱包或付费计划时才需要。同一笔每月 $5 用量也覆盖 Nutrient 其他云端 API。AI Gateway 兼容 OpenAI Responses 与 Chat Completions，官方可调用模型包括 nutrient-s（Small）、nutrient-m（Medium）、nutrient-l（Large）、nutrient-document-decision、nutrient-systemone、nutrient-embedding。各模型按官方每百万 tokens 单价从这 $5 里扣；Document Decision 与 System One 的 Output 在报价表标 Free，但输入仍计价。Processor 免费档输出带评估水印。官方未为该免费档公布结束日期。不要为使用这条免费档去开通钱包或绑卡。",
+    "url": "https://www.nutrient.io/api/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:18:24+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "nvidia-nim-deepseek-v41-flash-free-endpoint-20261019",
     "section": "provider",
     "title": "NVIDIA NIM：DeepSeek V4.1 Flash 免费 API endpoint（OpenAI 兼容）",
@@ -3684,6 +4690,23 @@
     "go": "https://github.com/HRuiCcc/RuiC-oc-ferry"
   },
   {
+    "id": "oceantoken-free-models-1usd-starter-20261202",
+    "section": "provider",
+    "title": "OceanToken：官方 :free 模型可在 $0 余额调用，个人账号另送 $1 起步额度（免绑卡）",
+    "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free / nvidia/nemotron-3-embed-1b:free 等官方 :free 模型（以目录为准）",
+    "product": "OceanToken API",
+    "platform": "OceanToken",
+    "category": "providers",
+    "summary": "OceanToken 是官方提供的托管聚合网关，OpenAI 兼容，可直接调用，不必自行部署。官方文档本轮核验：模型 id 以 :free 结尾的为免费、限速版本，计价为 $0，即使账户余额为 0 也可以调用。本轮官方目录确认的 :free 模型包括 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free（文本）与 nvidia/nemotron-3-embed-1b:free（嵌入）；调用前请从 https://oceantoken.ai/models 或文档目录复制当前 id，不要给付费模型名自行加 :free。base URL 为 https://api.oceantoken.ai/v1 ，聊天走 /v1/chat/completions ，嵌入走 /v1/embeddings 。此外，用 Google、GitHub 或常见个人邮箱（如 Gmail、Outlook、iCloud、Yahoo、Proton）注册的个人账号通常会获得一次性 $1 起步额度，有效期 14 天，官方写不需要信用卡；组织账号没有这笔赠额。这 $1 可试付费模型，但须能覆盖请求的预估费用，用尽或过期后付费模型会 402。不要把首次充值 10% 赠送理解成领取免费档的前提。官方写 :free 吞吐受限且不保证；具体每分钟请求/token 上限按账户在响应头下发，本轮官方未公布一个固定的 :free RPM 数字。官方未为 :free 档公布结束日期。",
+    "url": "https://docs.oceantoken.ai/get-started/add-credits",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:42:10+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "odyssey-3-free-research-preview-20261011",
     "section": "provider",
     "title": "Odyssey-3：世界模型公开研究预览免费可玩（浏览器）",
@@ -3743,6 +4766,23 @@
     "go": "https://getonespace.com/"
   },
   {
+    "id": "open-hasa-free-dev-key-daily-quota-20261202",
+    "section": "provider",
+    "title": "Open AI Service Hub（GITC）：官方免费开发键 sk-dev-*（每日成功调用 500 次等，邮件认证后发放）",
+    "model": "以官方目录为准（本轮官方 GET https://open.hasa.re.kr/v1/models 列出 LTX-2、qwen3-coder、llama-3.3-70b、exaone-4.0-32b 等托管模型；利用案内示例亦为 qwen3-coder、llama-3.3-70b、exaone-4.0-32b）。同一套免费开发键限额覆盖官方目录，不按模型拆条。",
+    "product": "Open AI Service Hub 开发键（sk-dev-*）",
+    "platform": "Open AI Service Hub",
+    "category": "providers",
+    "summary": "Open AI Service Hub 是庆北 IT 融合产业技术院（GITC）运营的公共托管模型平台，提供 OpenAI 兼容接口，可直接调用，不必自行部署。官方利用案内写：누구나 무료로 AI를 체험·개발할 수 있고，실서비스를 운영할 때는 월 정액으로 CPU·GPU 인프라를 이용할 수 있습니다。免费开发档面向市民、学生、个人开发者与企业 PoC：가입 후 발급(sk-dev-*)；官方限制为 키별 하루 성공 호출 500건(임베딩·리랭크 10,000건)，以及日 tokens、RPM、并发上限；官方开发键管理页还写계정당 활성 개발키 최대 1개(추가 불가)；대고객 실서비스에는 사용 불가。对照表写明开发键 RPM 10、并发 1、日 tokens 2천만、日成功事务 500（嵌入/重排 10,000）；성공(2xx)만 키별로 세고 KST 자정에 초기화합니다。官方注册页写个人可 개발키로 바로 시작、가입·인증 후 즉시 이용。官方开发者中心写 OpenAI 호환 API，第一步是「Base URL만 바꿔 OpenAI SDK로 호출」，并在利用案内示例中给出 Base URL: https://open.hasa.re.kr/v1 ，模型从 /v1/models 选取。本轮官方目录接口返回 object=list 的托管模型列表。官方写베타 기간에는 포털 내 결제(PG)가 없습니다，运营月费与门户自助支付仍为 도입 예정；门户 Beta 标记还写정식 유료 서비스 전 베타입니다. 기능·한도가 바뀔 수 있습니다。不要把运营键或未来付费写成新条。官方未公布用尽时的 HTTP 状态码，本条不臆造 402 或 429。本轮未代注册。",
+    "url": "https://open.hasa.re.kr/guide",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T07:13:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "openai-chatgpt-pro-business-monthly-api-credits-20261108",
     "section": "provider",
     "title": "ChatGPT Pro / Business 订阅送每月 OpenAI API 额度（最高 $500/月）",
@@ -3784,6 +4824,24 @@
     "go": "https://developers.openai.com/community/students"
   },
   {
+    "id": "openai-daybreak-50k-aws-credits-essential-services-20261202",
+    "section": "provider",
+    "title": "OpenAI × AWS Daybreak：基本服务行业合格客户可申请每户最高 5 万美元额度（至 2027-03-31）",
+    "model": "GPT-6 Cyber / GPT-6 Sol / GPT-6 Luna（Daybreak）；GPT-6.2 Cyber 即将上线",
+    "product": "OpenAI Daybreak Credit Program on Amazon Bedrock",
+    "platform": "OpenAI",
+    "category": "providers",
+    "summary": "据 OpenAI 2026 年 12 月 1 日官方新闻与 AWS 合作伙伴页本轮核验：OpenAI 为基本服务行业的合格 AWS 客户提供由 OpenAI 出资的 AWS credits，总额度池最多 2500 万美元，每名合格客户最多 5 万美元，用于 Amazon Bedrock 上符合条件的 Daybreak 模型。官方点名的行业包括医疗、金融、交通、食品系统、水务、通信和能源；资格还取决于其他计划要求。积分与优惠有效期至 2027 年 3 月 31 日，官方未标明时区。须先在合作伙伴页登记兴趣；若获选，还要完成 AWS 与 OpenAI 的联合网络安全工作坊才能领到积分。登记不保证获批，模型访问与积分资格分开审核。获批后需与 AWS 客户团队在 Bedrock 开通。官方点名 Daybreak Red 的 GPT-6 Cyber、Daybreak Blue 的 GPT-6 Sol 与 GPT-6 Luna；GPT-6.2 Cyber 即将上线 Bedrock。这不是面向普通开发者的注册即送额度，合作伙伴页也未写免绑卡。本轮未代为登记。",
+    "deadline": "2027-03-31T23:59:59Z",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "type": "活动赠额",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:10:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "openai-gpt6-luna-free-chatgpt-20261009",
     "section": "provider",
     "title": "ChatGPT 免费档：GPT-6 Luna + Intelligent UI 向 Free / Go 推送",
@@ -3810,6 +4868,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://help.openai.com/en/articles/20001602-rosalind-academic-plan"
+  },
+  {
+    "id": "openalchemy-2000-credits-signup-20261202",
+    "section": "provider",
+    "title": "OpenAlchemy：新账号送 2,000 credits（$2）起步额度，官方写免绑卡",
+    "model": "官方示例 llama-3.1-8b-instruct；目录会变动，调用前以 GET /v1/models 为准",
+    "product": "OpenAlchemy API",
+    "platform": "OpenAlchemy",
+    "category": "providers",
+    "summary": "OpenAlchemy 提供官方托管的 OpenAI / Anthropic 兼容推理 API，把请求发到 https://api.openalchemy.io ，由平台调度到网上的 GPU worker，可直接调用，不必自行部署。官方定价与 Quick Start 写明：每个新账号在注册时获得 2,000 free credits（$2），「no credit card required」；Quick Start FAQ 对「Do I need a credit card?」的回答是 No。这是按量扣费的起步额度，不是把目录单价标成免费：官方 1 credit = $0.001，每次调用从余额扣费，价格按能力档（chat 按 small/medium/large 等）而不是按单个模型名。余额不足时，官方 API 参考返回 402 insufficient_balance（预估费用超过可花余额）。调用基址为 https://api.openalchemy.io ，OpenAI 兼容面为 https://api.openalchemy.io/v1 ，头为 Authorization: Bearer；可用 GET /v1/models 列出当前在线模型。官方示例模型 id 为 llama-3.1-8b-instruct，但模型页同时写 Grid 上的在线集合会经常变化，不要在代码里写死 id。官方写已购买 credits 永不过期；定价页总述也写 Credits never expire，但没有另写免费赠额会到期。这不是 Charbit 消费应用条目，尽管官方写同一套 credits 也可在 Charbit 花。也不要把它当成已拒绝的 thegrid.ai。",
+    "url": "https://openalchemy.io/en/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:20:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "opencode-deepseek-v41-flash-free-20261015",
@@ -3926,6 +5001,23 @@
     "go": "https://opencode.ai/v2/docs/console/models/"
   },
   {
+    "id": "opencode-zen-big-pickle-free-20261202",
+    "section": "provider",
+    "title": "OpenCode Zen：隐身推理模型 Big Pickle 限时 $0（约 200K 上下文）",
+    "model": "big-pickle",
+    "product": "Big Pickle",
+    "platform": "OpenCode",
+    "category": "providers",
+    "summary": "OpenCode 官方文档与 zen/v1/models、inference/v1/models 目录本轮核验：Big Pickle（模型 ID big-pickle，客户端里也可写 opencode/big-pickle）仍在免费名单。官方 Free models 一节原文：这是隐身模型，限时在 OpenCode 上免费，团队用这段时间收集反馈并改进模型。目录 API 中文本输入/输出/缓存读写价格均为 0，上下文约 200K、单次最多约 32K 输出，支持工具调用与推理，仅文本输入输出。隐私条款写「During its free period, collected data may be used to improve the model」，不要提交机密代码或个人数据。官方同时写明免费档聊天模型须在 OpenCode 客户端内使用，其他客户端应改用付费模型或 Go，否则可能 403。不要为这条免费模型去控制台加账单、充值或打开自动充值。官方未公布截止日期，也未在 Free models 一节公布每日请求上限。",
+    "url": "https://opencode.ai/docs/console/models/",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:26:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "opencode-zen-cat-jam-free-20261013",
     "section": "provider",
     "title": "OpenCode Zen：新隐身模型 Cat Jam Free（cat-jam-free）限时免费",
@@ -3954,18 +5046,38 @@
     "go": "https://opencode.ai/zen"
   },
   {
-    "id": "opencode-zen-free-roster-20261010",
+    "id": "opencode-zen-flint-40b-free-20261202",
     "section": "provider",
-    "title": "OpenCode Zen：十余个限时免费模型（Exo / Ling / LongCat / Space Bunny 等）",
-    "model": "OpenCode Zen free 合集",
-    "product": "OpenCode Zen free models",
+    "title": "OpenCode Zen：Flint 40B Free 限时 $0（约 262K 上下文）",
+    "model": "flint-40b-free",
+    "product": "Flint 40B Free",
     "platform": "OpenCode",
-    "summary": "OpenCode Zen 官方定价表当前将一批模型标为 Free（输入/输出/缓存读均为 $0），社区帖汇总约 11+ 个：Exo Free、Ling 3.1 Flash Free、LongCat 2.5 Preview Free、Space Bunny Free、MiMo-V2.6-Flash Free、Step 5 Preview Free、Muse Spark 1.3 Contributor Free、Ling 3.0 Flash Fin Free、Nemotron 3.5 Lightning Free、Nemotron 3 Ultra Free、Big Pickle，另有 Jev 1.13 Free、MiMo-V2.5 Free 等。用法：登录 Zen 取 API Key，OpenCode 里 /models 选 free 模型，或 Base URL https://opencode.ai/zen/v1。限时，结束日未统一公布；条件：需 OpenCode Zen 账号与 API Key。部分模型免费期可能用于训练，见官方 Privacy 说明；部分免费期可能用于训练（Exo/Big Pickle/Ling/Nemotron 等例外说明见文档），敏感代码慎用。",
-    "url": "https://x.com/Israfilv2/status/2108778555429756958",
+    "category": "providers",
+    "summary": "OpenCode 官方文档与 zen/v1/models、inference/v1/models 目录本轮核验：Flint 40B Free（模型 ID flint-40b-free，客户端里也可写 opencode/flint-40b-free）仍在免费名单。官方 Free models 一节原文：限时免费，团队用这段时间收集反馈并改进模型。隐私条款写「During its free period, collected data may be used to improve the model. Data is retained for 30 days」。目录 API 描述为开源权重 MoE、约 2.5B 激活参数，适合编程 agent，上下文约 262K、单次最多约 65K 输出，支持工具调用、结构化输出与推理。不要提交机密代码或个人数据。免费档聊天模型须在 OpenCode 客户端内使用。不要为这条去加账单、充值或打开自动充值。官方未公布截止日期，也未公布每日请求上限。这是 OpenCode 托管调用；目录里虽提到 open-weight / local coding agents，本条记录的是官方已提供的免费托管接口，不是让你下载权重自己部署。",
+    "url": "https://opencode.ai/docs/console/models/",
     "type": "限时",
-    "has_guide": true,
-    "category": "agents",
-    "go": "https://opencode.ai/docs/zen/"
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:26:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "opencode-zen-hy4-flash-free-20261202",
+    "section": "provider",
+    "title": "OpenCode Zen：Hy4 flash Free 限时 $0（约 1M 上下文，含图像理解）",
+    "model": "hy4-flash-free",
+    "product": "Hy4 flash Free",
+    "platform": "OpenCode",
+    "category": "providers",
+    "summary": "OpenCode 官方文档与 zen/v1/models、inference/v1/models 目录本轮核验：Hy4 flash Free（模型 ID hy4-flash-free，客户端里也可写 opencode/hy4-flash-free）仍在免费名单。官方 Free models 一节原文：限时免费，其提供方遵循 zero-retention policy，不把你的数据用于模型训练。目录 API 描述为腾讯较低成本的 Hy4 档，面向日常 agent 与效率任务，带图像理解，上下文约 1M、最大输入约 983K、单次最多约 65K 输出，支持工具调用与推理（effort 可选 none / high），输入可为文本或图像。免费档聊天模型须在 OpenCode 客户端内使用。不要为这条去加账单、充值或打开自动充值。官方未公布截止日期，也未公布每日请求上限。",
+    "url": "https://opencode.ai/docs/console/models/",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:26:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "opencode-zen-iceman-free-20261107",
@@ -3979,6 +5091,57 @@
     "has_guide": true,
     "category": "agents",
     "go": "https://opencode.ai/zen"
+  },
+  {
+    "id": "opencode-zen-mimo-v26-flash-free-20261202",
+    "section": "provider",
+    "title": "OpenCode Zen：MiMo-V2.6-Flash Free 限时 $0（多模态，约 200K 上下文）",
+    "model": "mimo-v2.6-flash-free",
+    "product": "MiMo-V2.6-Flash Free",
+    "platform": "OpenCode",
+    "category": "providers",
+    "summary": "OpenCode 官方文档与 zen/v1/models、inference/v1/models 目录本轮核验：MiMo-V2.6-Flash Free（模型 ID mimo-v2.6-flash-free，客户端里也可写 opencode/mimo-v2.6-flash-free）仍在免费名单。官方 Free models 一节原文：限时在 OpenCode 上可用，团队用这段时间收集反馈。目录 API 中文本输入/输出/缓存读价格均为 0，上下文约 200K、单次最多约 32K 输出，支持工具调用与推理；输入模态包括文本、图像、音频和视频，输出为文本。本轮官方 Privacy 例外名单没有单独写该模型在免费期会把数据用于训练，因此不把「用于改进模型」写成已核实条款；但仍不要提交机密内容。官方写明免费档聊天模型须在 OpenCode 客户端内使用，不要为这条去加账单、充值或打开自动充值。官方未公布截止日期，也未公布每日请求上限。这是 OpenCode 托管调用，不是让你下载权重自己部署。",
+    "url": "https://opencode.ai/docs/console/models/",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:26:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "opencode-zen-nemotron35-lightning-free-20261202",
+    "section": "provider",
+    "title": "OpenCode Zen：Nemotron 3.5 Lightning Free 限时 $0（约 262K 上下文；NVIDIA 试用条款）",
+    "model": "nemotron-3.5-lightning-free",
+    "product": "Nemotron 3.5 Lightning Free",
+    "platform": "OpenCode",
+    "category": "providers",
+    "summary": "OpenCode 官方文档与 zen/v1/models、inference/v1/models 目录本轮核验：Nemotron 3.5 Lightning Free（模型 ID nemotron-3.5-lightning-free，客户端里也可写 opencode/nemotron-3.5-lightning-free）仍在免费名单。官方 Free models 一节原文：限时在 OpenCode 上可用，团队用这段时间收集反馈并改进模型。隐私条款把它标为 NVIDIA free endpoints：仅限试用，不要提交个人或机密数据；使用会被记录用于安全以及改进 NVIDIA 产品与服务，用于改进的日志不会与你的身份或持久标识符关联；使用即视为同意 NVIDIA API Trial Terms of Service。目录 API 中输入/输出/缓存读价格均为 0，上下文约 262K、最大输出约 262K，支持工具调用、结构化输出与推理。免费档聊天模型须在 OpenCode 客户端内使用。不要为这条去加账单、充值或打开自动充值。官方未公布截止日期，也未公布每日请求上限。本条只记 OpenCode 这条托管入口，不是 NVIDIA build.nvidia.com 或 Vercel / OpenRouter 上的同名模型。",
+    "url": "https://opencode.ai/docs/console/models/",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:26:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "opencode-zen-seaglass-alpha-free-20261201",
+    "section": "provider",
+    "title": "OpenCode Zen：匿名推理模型 Seaglass Alpha Free 限时 $0（1M 上下文）",
+    "model": "seaglass-alpha-free",
+    "product": "Seaglass Alpha Free",
+    "platform": "OpenCode",
+    "category": "providers",
+    "summary": "OpenCode 官方文档与 zen/v1/models 目录本轮核验：Seaglass Alpha Free（模型 ID seaglass-alpha-free，在客户端里也可写 opencode/seaglass-alpha-free）仍在免费名单，定价页输入/输出/缓存读均为 Free，目录 API 价格为 0。这是隐身推理模型，约 1M 上下文、单次最多约 131K 输出，支持工具调用，推理强度可选 minimal 到 max，仅文本输入输出。官方原文：限时免费，团队用这段时间收集反馈并改进模型；隐私条款写「During its free period, collected data is retained and used to improve the model」，不要提交机密代码或个人数据。官方同时写明免费档聊天模型须在 OpenCode 客户端内使用，其他客户端（即使有 Console API Key）应改用付费模型或 Go，否则可能 403。不要为这条免费模型去控制台加账单、充值或打开自动充值。官方未公布截止日期，也未在 Free models 一节公布每日请求上限。文档端点表里仍能看到 Tidepool Alpha Free，但本轮官方模型目录 API 已无该 ID，故不把 Tidepool 当作当前可调用的免费入口。",
+    "url": "https://opencode.ai/docs/console/models/",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T00:15:23+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "opencrabs-builtin-free-deepseek-v41-flash-20261019",
@@ -3997,12 +5160,12 @@
   {
     "id": "openference-glm53-flash-dsv41-flash-free-20261125",
     "section": "provider",
-    "title": "Openference：GLM-5.3-Flash 与 DeepSeek-V4.1-Flash-1017 限免；Free 档现需至少 $1 余额（免费调用不扣）",
-    "model": "GLM-5.3-Flash-Free / DeepSeek-V4.1-Flash-1017-Free",
+    "title": "Openference：GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017 与 Inkling-2-Mini-Uncensored 限免；Free 档现需至少 $1 余额（免费调用不扣）",
+    "model": "GLM-5.3-Flash-Free / DeepSeek-V4.1-Flash-1017-Free / Inkling-2-Mini-Uncensored-Free",
     "product": "Openference Free",
     "platform": "Openference",
     "category": "providers",
-    "summary": "据 Openference 官方免费 API 页本轮核验：现有 2 个限时免费模型，调用不占用套餐额度、也不扣除 credit 余额。GLM-5.3-Flash-Free 免费至 2026-12-04 UTC（约北京时间 12/05 07:59），DeepSeek-V4.1-Flash-1017-Free 免费至 2026-12-31 UTC（约北京时间 2027-01-01 07:59），到期后下线。本轮官方表只列出这两款，并写 2 models are free to call right now；下午核验时第三席还是 Inkling-2-Mini-Uncensored-Free，现已不再列出。未订阅的 Free 账号必须先有至少 $1 credit 余额，余额只是门槛、免费调用不会扣掉；余额不足时免费模型返回 HTTP 402（free_model_requires_credits）。已订阅 Minion / Boss / Teams 的账号调用免费模型不需要这笔余额。必须开启流式（stream=true），否则返回 400。当日额度用尽时返回 429 并给出重置时间。本项零费用路径仅适用于已经订阅或账户里已经有至少 $1 余额的用户；不要为了用免费模型去充值或订阅。",
+    "summary": "据 Openference 官方免费 API 页 2026-12-03 核验：现有 3 个限时免费模型，调用不占用套餐额度、也不扣除 credit 余额。GLM-5.3-Flash-Free 免费至 2026-12-04 UTC（约北京时间 12/05 07:59），DeepSeek-V4.1-Flash-1017-Free 与重新列出的 Inkling-2-Mini-Uncensored-Free 免费至 2026-12-31 UTC inclusive（约北京时间 2027-01-01 07:59），到期后下线。未订阅的 Free 账号必须先有至少 $1 credit 余额，余额只是门槛、免费调用不会扣掉；余额不足时免费模型返回 HTTP 402（free_model_requires_credits）。已订阅 Minion / Boss / Teams 的账号调用免费模型不需要这笔余额。必须开启流式（stream=true），否则返回 400。当日额度用尽时返回 429 并给出重置时间。本项零费用路径仅适用于已经订阅或账户里已经有至少 $1 余额的用户；不要为了用免费模型去充值或订阅。",
     "deadline": "2026-12-05T07:59:59+08:00",
     "url": "https://www.openference.com/free-ai-api",
     "type": "API 限时免费模型",
@@ -4222,16 +5385,33 @@
   {
     "id": "openrouter-recursive-flint-free-20261022",
     "section": "provider",
-    "title": "OpenRouter：Recursive Flint (free) 编程模型免费上线",
-    "model": "recursive/flint-v1.0:free",
+    "title": "OpenRouter：Recursive Flint v1.1 (free) 编程模型免费上线（v1.0:free 已下架）",
+    "model": "recursive/flint-v1.1:free",
     "product": "OpenRouter",
     "platform": "OpenRouter",
-    "summary": "OpenRouter 官方宣布上架 Recursive 首个模型 Flint：开源权重 40B MoE（约 2.5B 激活），专为编程 Agent 打造，262K 上下文，支持推理和工具调用。OpenRouter 上的 flint-v1.0:free 版本输入输出均为 $0，注册拿 API Key 即可调用；未公布免费截止时间。更新：编码 Agent Traycer 已通过 OpenRouter 接入免费 Flint（据 X @TraycerAI）。OpenRouter 免费模型（:free 后缀），需 OpenRouter 账号与 API Key，受免费模型限速约束。",
+    "summary": "OpenRouter 上 Recursive Flint 编程模型的免费线路已换代：官方模型目录显示 recursive/flint-v1.0:free 已下架，现为 recursive/flint-v1.1:free，输入输出均为 $0，262K 上下文，支持推理和工具调用；另有别名 ~recursive/flint-latest:free 始终指向该家族最新版。需 OpenRouter 账号与 API Key，受免费模型限速约束；未公布免费截止时间。这是托管推理接口，不是开源权重下载。",
     "url": "https://x.com/OpenRouter/status/2113007405563052313",
     "type": "模型",
     "has_guide": true,
     "category": "providers",
     "go": "https://openrouter.ai/settings/keys"
+  },
+  {
+    "id": "openrouter-scaledown-toolcall-free-20261201",
+    "section": "provider",
+    "title": "OpenRouter：ScaleDown Toolcall 免费上架（scaledown/toolcall:free，1M 上下文）",
+    "model": "scaledown/toolcall:free",
+    "product": "ScaleDown Toolcall (free)",
+    "platform": "OpenRouter",
+    "category": "providers",
+    "summary": "OpenRouter 官方模型页与模型目录 API 本轮核验：ScaleDown Toolcall 的免费变体 scaledown/toolcall:free 已上架，Released 标注 Dec 1, 2026，输入/输出均为 Free（目录 API 中 prompt 与 completion 均为 0），约 1M 上下文。这是约束解码模型，不是通用聊天模型：按你提供的 tools（及可选 tool_choice）只返回一条符合 JSON Schema 的 tool call（标准 OpenAI / OpenRouter tool_calls 格式），不会生成普通文本，也不会执行工具；不支持并行工具调用，也不支持 tool_choice 为 none。由 ScaleDown 一家托管，OpenRouter 转发。:free 变体官方写明不必先购买额度；免费模型默认限速为每分钟 20 次、每天 50 次，账户累计购买至少 10 credits 后每天提到 1,000 次（官方为吸收充值取整与手续费，更高档约从 9 credits 起生效）；失败请求也计入每日上限，余额为负时不能用免费模型。不要在 fallback 列表里混入付费模型，否则被限流后会改走计费通道。官方未在该模型页公布结束日期。ScaleDown 自家新账号 5000 万免费 token 是另一条已有记录，不要和本条 OpenRouter :free 入口混为一谈。",
+    "url": "https://openrouter.ai/scaledown/toolcall:free",
+    "type": "API",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T00:15:23+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "openrouter-startup-program-5k-20261016",
@@ -4278,14 +5458,14 @@
   {
     "id": "opper-kolibri-11-free-week-20261201",
     "section": "provider",
-    "title": "Opper：Aleph Alpha Kolibri 1.1 上线首周输入输出均 $0（须为 premium 模型加卡，至 12/7 08:00 北京）",
-    "model": "alephalpha/kolibri-1.1",
+    "title": "Opper：Aleph Alpha Bienenelfe 1.1（原 Kolibri 1.1）上线优惠输入输出均 $0（须为 premium 模型加卡，至 12/15 08:00 北京）",
+    "model": "alephalpha/bienenelfe-1.1",
     "product": "Opper API",
     "platform": "Opper",
     "category": "providers",
-    "summary": "欧洲推理网关 Opper 于 2026-11-30 宣布上线 Aleph Alpha Kolibri 1.1，并提供一周免费试用。本轮打开的官方模型页仍显示目录价输入每百万 tokens 0.41 美元、输出 0.78 美元，现价均为 0 美元。官方模型 API 写明活动自 2026-11-30T00:00:00Z 起、至 2026-12-07T00:00:00Z 止（北京时间 12月7日 08:00），折扣 100%，之后恢复标准价按量计费。官方未在已打开页面公布请求次数或 token 上限。注册本身官方写无需信用卡即可创建 API key，但该模型被归为 premium：官方写调用 premium 模型必须先添加支付方式，按量付费且无最低消费。因此这不是免绑卡即可调用的免费层。加卡后若在活动结束后继续调用，会按标准价计费；预算提醒不是支出硬上限。本轮不代为加卡，也不能保证永不扣费。这与已收录的 Kolibri 开源权重不是同一项权益。",
-    "deadline": "2026-12-07T00:00:00Z",
-    "url": "https://opper.ai/aleph-alpha/kolibri-1-1",
+    "summary": "欧洲推理网关 Opper 将 Aleph Alpha 该模型由 Kolibri 1.1 更名为 Bienenelfe 1.1，旧模型 id alephalpha/kolibri-1.1 仍是别名。官方模型 API 显示进行中的上线优惠为 Launch offer: free until 14 Dec，自 2026-11-30T00:00:00Z 起、至 2026-12-15T00:00:00Z 止（北京时间 12月15日 08:00），折扣 100%，输入输出现价均为 0 美元；目录价仍为输入每百万 tokens 约 0.41 美元、输出约 0.78 美元，到期后恢复标准价按量计费。官方未在已打开页面公布请求次数或 token 上限。注册本身官方写无需信用卡即可创建 API key，但该模型被归为 premium：官方写调用 premium 模型必须先添加支付方式，按量付费且无最低消费。因此这不是免绑卡即可调用的免费层。加卡后若在活动结束后继续调用，会按标准价计费；预算提醒不是支出硬上限。本轮不代为加卡，也不能保证永不扣费。这与开源权重发布不是同一项权益。",
+    "deadline": "2026-12-15T00:00:00Z",
+    "url": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
     "type": "限时",
     "auto_claim": {
       "status": "needs_user",
@@ -4486,6 +5666,23 @@
     "has_guide": true
   },
   {
+    "id": "photoroom-api-sandbox-and-10-prod-calls-20261202",
+    "section": "provider",
+    "title": "Photoroom API：每月 1,000 次沙盒调用 + 新账号 10 次去背生产调用，官方写免绑卡",
+    "model": "Image Editing API / Remove Background API（官方端点 POST /v2/edit 与 POST /v1/segment）",
+    "product": "Photoroom API（Image Editing / Remove Background）",
+    "platform": "Photoroom",
+    "category": "providers",
+    "summary": "Photoroom 官方 API 定价 FAQ 写明：「Is the Photoroom API free to try? Yes, and you don't need a card。」官方给出两条免费路径：Image Editing API 每月 1,000 次沙盒调用（结果带水印，官方写 No card, no commitment）；创建账号后，Remove Background API 另送 10 次生产调用（无水印）。官方文档 Sandbox Mode 进一步写明：使用时在 API Key 前加 sandbox_ 前缀，沙盒每月最多 1,000 次、每天最多 100 次，用于测试和原型，输出带水印；文档也写沙盒模式可用于 Image Editing API 与 Remove Background API。可直接调用的官方端点：Image Editing 为 POST https://image-api.photoroom.com/v2/edit ，Remove Background 为 POST https://sdk.photoroom.com/v1/segment ，请求头均为 x-api-key。账户用量可查 GET https://image-api.photoroom.com/v2/account 。沙盒输出带水印，10 次生产去背是一次性赠送，不是每月刷新。Basic / Plus 等付费订阅不要为了继续调用去开通。官方未公布这些免费条件的结束日期。",
+    "url": "https://www.photoroom.com/api/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:50:15+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "plamo-api-free-plan-31-prime-20261116",
     "section": "provider",
     "title": "PLaMo API Free 套餐：日本 PFN 的 PLaMo 3.1 Prime 输入输出 0 元（限额限速，数据会用于训练）",
@@ -4516,6 +5713,23 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-12-01T15:17:38+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "pollinations-classic-api-free-no-signup-20261202",
+    "section": "provider",
+    "title": "Pollinations Classic API：免注册免 Key 的限速免费文本与生图接口",
+    "model": "GPT-6 Luna（text.pollinations.ai；文档与 /models 均写 openai-fast / 别名 openai）；生图为 Classic 单一模型（JPEG，带水印）",
+    "product": "Pollinations Classic API",
+    "platform": "Pollinations",
+    "category": "providers",
+    "summary": "Pollinations 官方 Classic API 文档与 FAQ 本轮核验：这是仍在维护的免注册、免 API Key、按 IP 限速的托管接口，不是要自己部署的权重。文本入口为 https://text.pollinations.ai/{问题} ，也可用 POST https://text.pollinations.ai/ 或 OpenAI 兼容的 https://text.pollinations.ai/openai （或 /v1/chat/completions）。官方文档与本轮 /models 响应均写当前文本模型是 GPT-6 Luna（无推理；/models 中 name 为 openai-fast，描述为 GPT-6 Luna, no reasoning (Azure)，别名含 openai）。提示最多 16,000 字符（约 4,000 tokens），回复最多 1,500 tokens。生图入口为 https://image.pollinations.ai/prompt/{提示} ，最长边面积不超过 768×768，返回带 Pollinations 角标的 JPEG。限额：匿名按 IP；图片与文本都是同一时间只能有一个请求，且至少间隔 45 秒；文本每天最多 100 次回复，在 00:00 UTC 重置。超限返回 402 Payment Required（附 Retry-After）；文档还提供 enter.pollinations.ai 的 Key，以及每次 0.01 美元的 x402 付费通道，这两条都不是本条记录的免费档。官方写 best effort，没有可用性承诺，限额、模型和行为可能变化。本轮最短文本请求返回 HTTP 200。不要为这条去注册付费、绑卡或打开自动充值。",
+    "url": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md",
+    "type": "API",
+    "auto_claim": {
+      "status": "not_claimed",
+      "at": "2026-12-02T01:37:05+08:00"
     },
     "has_guide": true
   },
@@ -4579,6 +5793,23 @@
     "type": "额度",
     "has_guide": true,
     "category": "providers"
+  },
+  {
+    "id": "protoface-api-50-free-credits-20261202",
+    "section": "provider",
+    "title": "Protoface API：起步 50 免费 credits，官方写免绑卡（免费额度视频带水印）",
+    "model": "官方目录中的托管生成模型（文档示例 bytedance/seedance-2.5；以 https://www.protoface.com/pricing 与官方 catalog 为准）",
+    "product": "Protoface API",
+    "platform": "Protoface",
+    "category": "providers",
+    "summary": "Protoface 官方定价页写明：起步免费，「Start free, with no credit card needed, and pay-as-you-go。」同一页列出 50 Free credits，并写 1 credit = 1 cent、API 可按量付费、不必先订订阅。无付款记录的账户用免费 credits 生成的视频仅供评估，会带水印。官方文档把 API 用量按 credits 计费，每个 credit 0.01 美元。可直接调用：POST https://api.protoface.com/v1/run/bytedance/seedance-2.5 （或其他官方 catalog 路径），请求头 Authorization: Bearer，再 GET /v1/runs/{id} 取结果。余额可用 GET /v1/billing/quota。官方额度文档在实时会话一节写明「Free monthly credits do not roll over」，购买的 credits 可结转且不过期；定价页的 50 免费 credits 表述为起步额度（Free To start），不要自行写成每月自动刷新 50 credits。余额为 0 时，官方写会话创建返回 402 insufficient_credit_balance。不要为继续调用去绑卡购买 credits。官方未公布这 50 起步 credits 的结束日期。",
+    "url": "https://www.protoface.com/pricing",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:10:20+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "pruna-build-program-20-300usd-credits-20261112",
@@ -4894,6 +6125,40 @@
     "has_guide": true
   },
   {
+    "id": "rightnowai-1usd-signup-credit-no-card-20261202",
+    "section": "provider",
+    "title": "RightNow AI：新账号 $1 免费额度，官方免绑卡，不过期（按量扣费额度，不是单价免费）",
+    "model": "以官方目录为准（本轮官方 Quickstart 示例 id 为 glm-5-3；同一工作区余额覆盖官方 Open models 目录，不按模型拆条）",
+    "product": "RightNow Open models API",
+    "platform": "RightNow AI",
+    "category": "providers",
+    "summary": "RightNow AI 提供官方托管的 Open models API，可直接调用，不必自行部署。官方定价页写：$1 free for a new account，以及 No subscription and no per-seat fees。官方文档 Open-model pricing and credits（Updated 2026-11-23）写：A workspace has one balance, and one credit is USD 1. Two things add to it: the free signup credit of USD 1, once per account, which never expires, and top-ups from USD 5, which last one year from purchase. Usage, priced per model, spends it. At zero balance, calls answer 402 and are not billed。同一页表格：Free on signup USD 1, once per account, never expires；No minimum spend: every account can call the open models API；How you pay Card, or USDC 仅适用于充值。官方博客 FAQ：Do I need a card to start? If you have no account yet, the first sign-in creates one, with no card required and $1 in credit。登录页 https://www.rightnowai.co/auth/sign-in 可用 Google、GitHub、passkey 或邮箱登录链接，注册即开户。这是按量扣费额度，不是单价免费：各模型按官方定价页每百万 token 计费（例如 DeepSeek V4.1 Flash 1017 输入 USD 0.15、输出 USD 0.60），从同一笔工作区余额扣除。基址为 https://api.rightnowai.co/v1 ，走 OpenAI 兼容 Chat Completions，也提供 Anthropic 风格 /v1/messages；官方 Quickstart 示例模型 id 为 glm-5-3，实际可用 id 以 GET /v1/models 与官方 Models 页为准，本条为一条伞型，不按模型拆条。请使用 workspace API key。余额用尽返回 402 Payment Required（Credits API 文档写 code: insufficient_credits，并带 topup_url）；单 Key 花费上限返回 402 spend_limit_reached。限速页写：the signup credit does not count 入提额购买；首次充值前每 Key 每分钟 10,000 次，429 带 Retry-After。不要为领取这 $1 或提高限速去绑卡、充值或打开自动充值。官方未公布这条注册赠额活动本身的结束日期；赠额官方写 never expires，以控制台余额为准。",
+    "url": "https://www.rightnowai.co/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T06:07:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "rime-free-plan-50usd-monthly-20261202",
+    "section": "provider",
+    "title": "Rime：Free 档每月 $50 语音 API 用量，官方写免绑卡（STT 限时促销已结束）",
+    "model": "Prism / Mist v3 / Coda v2 / Rime STT",
+    "product": "Rime Voice API",
+    "platform": "Rime",
+    "category": "providers",
+    "summary": "Rime 官方定价页本轮仍写：Free 档 $0/月，「No card required」，每月 $50 用量并按月刷新、不结转，覆盖 Prism（语音对语音）、Mist v3 与 Coda v2（文本转语音）以及 Rime STT。这是仍在进行的免费档，不是已结束的 STT 限时促销。官方 Flex/Scale 价目上仍残留「Rime STT Free until Nov 19」字样，但该日期已过（2026-11-19）；STT 现按 Flex $0.002/分钟等标价计费，仍可从每月 $50 免费额度里扣，不要再宣传 STT 全档免费。官方文档给出可直接调用的 Coda TTS 示例：POST https://coda.api.rime.ai/ ，请求头 Authorization: Bearer，示例 speaker=astra、lang=en。在 https://app.rime.ai/tokens 创建 API token。超出 $50 需转到 Flex 并绑卡按量付费，本条不要去开通。官方未为该每月 $50 Free 档公布结束日期。",
+    "url": "https://www.rime.ai/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:58:40+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "river-inference-25-credits-20261012",
     "section": "provider",
     "title": "River Inference：新用户注册送 $25 免费额度（DeepSeek V4.1 Flash / GLM-5.3 Flash）",
@@ -4906,6 +6171,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://console.river.ai"
+  },
+  {
+    "id": "roboflow-free-tier-10-credits-monthly-20261202",
+    "section": "provider",
+    "title": "Roboflow：Free 档每月 10 credits 托管推理 API，官方写免绑卡",
+    "model": "官方 Serverless 目录中的模型（定价页列出 RF-DETR / YOLO26 / YOLOv8 Nano、SAM 3、Qwen3-VL 等；model_id 以官方文档为准，不要自行编造）",
+    "product": "Roboflow Serverless Cloud API",
+    "platform": "Roboflow",
+    "category": "providers",
+    "summary": "Roboflow 官方定价 FAQ 写明：Free Tier 为 $0，每月包含 10 credits，「does not require a credit card」，只有购买 credit pack 或预付额度时才会收费。对照表把 Serverless Hosted API（文档现称 Serverless Cloud API）列为包含项。托管推理按官方模型价目扣 credits，例如检测类 Nano 档为每 1,000 张图 0.125 credits（即每张 0.000125 credits）；定价页营销句「约 80,000 次推理」按最便宜档估算，实际次数随模型而变，不要当成所有模型的固定张数。可直接调用的官方端点基址为 https://serverless.roboflow.com ，SDK 示例 InferenceHTTPClient(api_url=\"https://serverless.roboflow.com\")，新代码推荐把 API Key 放在 Authorization: Bearer 请求头，model_id 按官方格式填写。本条只收录官方云端 Serverless API；官方写在自有硬件上跑 Inference 免费，那不属于托管 API，不要和本条混为一谈。不要为继续调用去绑定信用卡购买 credit pack。官方未公布该免费档结束日期。",
+    "url": "https://roboflow.com/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:58:40+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "routeway-free-tier-200-requests-daily-20261113",
@@ -4981,6 +6263,23 @@
     "has_guide": true
   },
   {
+    "id": "saanora-api-020-signup-credit-20261202",
+    "section": "provider",
+    "title": "Saanora API：官方新账号邮箱验证后送 $0.20 额度，免绑卡",
+    "model": "clara-1 / mark-1x-27b",
+    "product": "Saanora API",
+    "platform": "Saanora",
+    "category": "providers",
+    "summary": "Saanora 官方开发者平台是可直接调用的托管模型 API，不是开源权重自部署。官方博客与 API 文档本轮核验：新账号完成邮箱验证后获得一次性 $0.20 预付额度，官方写不需要信用卡；额度不过期。模型本身按量计价，不是单价免费：clara-1 是决策模型，输入 $0.10/百万 tokens、输出 $0；mark-1x-27b 是推理对话模型，输入 $0.10、输出 $0.60。Clara 走 POST https://api.saanora.com/v1/decisions ，文档写 Mark 1x-27B 走 OpenAI 兼容 chat completions。新组织默认 Tier 0：每分钟 30 次请求、5 万 tokens。后续充值从 $5 起，会升到更高速率档。不要把官网消费者聊天套餐（Free/Lite/Spark）和这条 API 额度混为一谈。$0.20 用尽后继续调用需自行充值；不要为领取这 $0.20 去绑卡或开通自动续费。",
+    "url": "https://saanora.com/blog/saanora-api",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:18:24+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "sail-research-5usd-monthly-20261110",
     "section": "provider",
     "title": "Sail Research 每月 $5 免费额度（DeepSeek V4.1 Flash、GLM-5.3 Flash、Kimi K3 等）",
@@ -4994,6 +6293,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://app.sailresearch.com/sign-up"
+  },
+  {
+    "id": "saina-free-plan-daily-credit-20261202",
+    "section": "provider",
+    "title": "Saina：Free 档 $0，使用日赠 1 credit（1 万 input tokens），官方写免绑卡",
+    "model": "saina-helm-2-0.8b",
+    "product": "Saina Hosted API",
+    "platform": "Saina",
+    "category": "providers",
+    "summary": "Saina 提供官方托管的决策模型 API，可直接调用，不必自行部署。官方托管 API 文档写明：Free 档赠额为每个实际使用的 UTC 日 1 credit（相当于 10,000 input tokens），每笔赠额保留 30 天；调用 POST https://api.saina.run/v1/ask ，Authorization: Bearer，模型 id 为 saina-helm-2-0.8b；零余额返回 402 insufficient_credits。官方定价页同一张套餐表（Free $0，每日 1 credit，保留 30 天），并写「No credit card is required for the free plan。」这是按量扣费的每日赠额（官方按 input tokens 扣 credit，output 不收费），不是把模型标成单价永久免费。首页与定价页同时介绍面向座席质检的 Studio 产品，本条只收官方托管 API，不要把 Studio 监控界面当成开发者接口。文档虽提到自托管服务器可用同一 /v1/ask 格式，本条只收录 api.saina.run 上的官方托管接口，不要自行部署。注册：https://saina.run/signup （官方用邮箱登录链接，无密码）。Key 在控制台 Keys 创建。不要为续用去开通付费档或打开自动充值，除非你自己决定付费。",
+    "url": "https://saina.run/api/docs/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:21:20+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "sakana-chat-fugu-max-free-20261014",
@@ -5089,6 +6405,23 @@
     "go": "https://console.scaleway.com/generative-api/models"
   },
   {
+    "id": "scalix-world-free-plan-auto-free-20261202",
+    "section": "provider",
+    "title": "Scalix World：Free 档 $0，默认免费模型 scalix-auto/free，官方写免绑卡",
+    "model": "scalix-auto/free（官方默认免费档；省略 model 时即用此 id）",
+    "product": "Scalix AI",
+    "platform": "Scalix World",
+    "category": "providers",
+    "summary": "Scalix World 提供官方托管的 OpenAI 兼容 AI 推理 API，可直接调用，不必自行部署。本条只收录该托管推理接口，不含 Scalix Computers / Functions / 数据库等算力或平台服务，也不要把消费者向的 Chat Plus（Chat PWA）当成开发者 API。官方定价页：Free 档 $0，含 $1 trial credit、AI inference（free tier），并写 “No credit card required”“Start free with no card required.” FAQ 写明 Free 档含 $1（100 credits）试用额度，免绑卡。官方账单文档：免费默认档模型 id 为 scalix-auto/free，不从额度池扣费，在每个套餐都可用，请求省略 model 时即走它；第三方目录模型 scalix-gw/<vendor>/<model> 按 token 从额度池扣费（1 credit = 1 cent）。官方公开目录把 scalix-auto/free 描述为 “Always available at $0 — no credits or card required.” 调用示例为 POST https://api.scalix.world/v1/ai/chat/completions ，Authorization: Bearer（官方示例 Key 形如 scalix_sk_…；Quickstart 也写 Full Access Key 以 scalix_at_ 开头），在 console.scalix.world/org/keys 创建。另有官方说明：额度池耗尽时，付费模型停止服务，免费默认档继续可用。同一账单文档的 “When Credits Run Out” 总表却写 Free 档 “All services blocked. Upgrade to continue.” 两条官方表述并存，本条以更具体的 AI 段落与公开目录说明为准，把总表冲突如实记下：持续可用的是 scalix-auto/free，不要把 $1 一次性试用额度当成长期推理保证。公开目录里还有若干 scalix-gw/…:free 条目，但套餐表写明 Free / Chat Plus / Starter 的 AI 权益是 Free default tier，上游目录从 Pro 起；因此本条不把那些 :free 网关 id 算进 Free 档。$1 试用额度是按量扣费，不是单价免费。",
+    "url": "https://scalix.world/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T03:52:20+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "scnet-double11-client-unlimited-100m-newuser-20261111",
     "section": "provider",
     "title": "超算互联网 SCNet 双11：新用户可领 1 亿 Tokens（领至 12/31，到账后 30 天有效；原客户端不限量文案已撤）",
@@ -5148,6 +6481,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://platform.sensenova.cn/"
+  },
+  {
+    "id": "septor-labs-1usd-signup-and-free-models-20261202",
+    "section": "provider",
+    "title": "Septor Labs：新账号送 $1 额度（90 天）且免绑卡，另有标注免费模型每日额度",
+    "model": "标注免费目录以 https://septorlabs.com/models 为准（本轮可见 command-a-plus-free、deepseek-v4-flash-free 等；也可试官方 auto）",
+    "product": "Septor Labs API",
+    "platform": "Septor Labs",
+    "category": "providers",
+    "summary": "Septor Labs 提供官方托管的 OpenAI 兼容 API，可直接调用，不必自行部署。官方定价文档与 pricing.md 写明：Signup: $1 free credits, no card（赠额批次默认 90 天有效）；另有标注免费模型目录，每日 50 次请求与 250K tokens，以及 1 条 pipeline。$1 注册额度按量扣费（官方 1 credit = $1），不是把付费模型单价标成免费；标注免费目录才是单价免费，但受每日上限约束。官方基址：HTTP 客户端用 https://api.septorlabs.com/v1 ，OpenAI SDK 用 https://api.septorlabs.com ；Authorization: Bearer，Key 以 sk- 开头。在 https://septorlabs.com/register 注册。Quickstart 示例曾用 deepseek-v4-flash 与 auto；本轮目录里免费模型 id 带 -free 后缀（如 command-a-plus-free、deepseek-v4-flash-free），不要把去掉 -free 的付费 id 当成免费档。官方错误码：余额或预算不足返回 402 Payment required；限速返回 429。官方还写首次自行购买 $10 PAYG 后免费模型可提到每天 200 次，即使余额回到 $0——不要为提高免费限速去充值，除非你自己决定付费。本条不含按秒计费的 Hosted/Managed Agents（官方写额度空则 fail-closed），也不要把付费套餐额度当成这条免费档。",
+    "url": "https://septorlabs.com/docs/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:21:20+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "shakti-studio-10000-inr-free-credits-20261112",
@@ -5225,6 +6575,23 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-29T00:33:52+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "silvr-ai-daily-35-allowance-no-card-20261202",
+    "section": "provider",
+    "title": "SilvR AI：官方免绑卡免费档，每日 3.5 美元额度可花在托管 API 目录中的任意模型上（按量扣费额度，不是单价免费）",
+    "model": "以官方目录为准（本轮官方免费档页写额度可花在所列全部模型上，不是白名单，并点名 Claude 与 GPT；官方模型列表为 GET https://api.silvrai.net/v1/models 与 https://silvrai.net/models。同一每日额度覆盖官方托管目录，不要按模型拆条）",
+    "product": "SilvR AI gateway",
+    "platform": "SilvR AI",
+    "category": "providers",
+    "summary": "SilvR AI 提供官方托管的 OpenAI 兼容网关（官方首页写 Base URL 为 https://api.silvrai.net/v1），可直接调用，不必自行部署。官方免费档页写：Every account starts on the free plan: a $3.5 allowance every day, spendable on any model. No card, no time limit。官方 FAQ 写：The free plan renews a $3.5 allowance every day and works like balance. No card, no time limit；Which models does the allowance cover? All of them. It isn't a whitelist. Spend it on any model we list, Claude and GPT included；What happens when the allowance runs out? Requests are refused until it resets, you top up, or you buy a plan. Nothing is charged behind your back；Do I need a payment method to sign up? No. Sign in, take a key, start calling. Top-ups are optional。这是按量扣费额度，不是单价免费：官方写额度像余额一样按模型当前价计量，页上列出的「一天约 1.9M 输出 token / 88 张图」等是按中位价换算的示例，不是固定条数上限。官方模型目录以 https://silvrai.net/models 与 GET https://api.silvrai.net/v1/models 为准，本轮该列表可匿名读取。在 https://dashboard.silvrai.net 登录并获取 API key（官方写 Sign in, take a key）。本轮控制台是前端应用，未能在无脚本情况下核对具体登录方式，因此不要编造 Google 或邮箱等入口。同一免费档覆盖官方目录中的托管模型，本条为一条伞型，不要按模型拆条。不要把官方自称的 gateway / reverse proxy 当成 Anthropic 或 OpenAI 的第一方接口。官方本轮未公布额度用尽时的 HTTP 状态码，只写请求会被拒绝，直到当日额度重置、你自行充值或购买套餐；不要臆造 402 或 429。官方也未写每日额度的具体重置时刻，以控制台为准。不要为领取这每日 3.5 美元额度去绑卡、充值或购买 Lite / Regular / Cuties。官方写免费档无时间限制，未公布这条免费档本身的活动截止日。",
+    "url": "https://silvrai.net/free",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T06:50:00+08:00"
     },
     "has_guide": true
   },
@@ -5312,6 +6679,40 @@
     "go": "https://specstream.ai/pricing"
   },
   {
+    "id": "speechflow-asr-free-plan-monthly-20261202",
+    "section": "provider",
+    "title": "SpeechFlow：Free 档每月 0.5 小时 ASR API 转写，官方写免绑卡",
+    "model": "SpeechFlow ASR（官方 14 种语言；文档示例 lang=en，完整语言代码见 https://docs.speechflow.io/#/?id=ap-lang-list）",
+    "product": "SpeechFlow ASR API",
+    "platform": "SpeechFlow",
+    "category": "providers",
+    "summary": "SpeechFlow（Bluepulse Inc.）是托管语音转写 ASR API。官方定价页 Free 档写明：每月 10 分钟在线转写、每月 0.5 小时 API 转写，14 种语言全部可用，带时间轴对齐，并发 1 个音频文件，注册「No credit card required to sign up」。页首营销句是「Get started with up to 5 free hours per month / No credit card required」，与 Free 档表格的 0.5 小时 API + 10 分钟在线并不相符，本条只按表格收录，不要把 5 小时当成 API 额度。官网给出可直接调用的接口：先 POST https://api.speechflow.io/asr/file/v1/create（远程文件用 remotePath，本地文件用 multipart file），请求头 keyId 与 keySecret，查询参数或表单里带 lang；再 GET https://api.speechflow.io/asr/file/v1/query?taskId=… 取结果。语言代码以官方文档 https://docs.speechflow.io/#/?id=ap-lang-list 为准，官网示例为 en。付费 On Demand 档是每秒 $0.0002、并发 10，是另一条付费方案，不要为用完免费额度去开通。官方未写 Free 档用尽后的状态码；因官方写免绑卡，未绑卡时不应被扣费。官方未公布 Free 档结束日期。",
+    "url": "https://speechflow.io/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:50:15+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "speechify-ai-free-plan-500k-chars-monthly-20261202",
+    "section": "provider",
+    "title": "SpeechifyAI：Free 档每月 50 万字符 TTS API，官方写免绑卡",
+    "model": "simba-3.5 / simba-3.2 / simba-3.0（推荐 simba-3.5；官方 GET /v1/audio/models 以当前工作区为准）",
+    "product": "SpeechifyAI Text-to-Speech API",
+    "platform": "SpeechifyAI",
+    "category": "providers",
+    "summary": "SpeechifyAI 是 Speechify 的托管文本转语音开发者 API，与 Reader 应用分开计费。官方定价页写明：Free 档 $0/月，「No credit card」，每月包含 50 万字符（若用推荐模型 simba-3.5 则为 33.3 万字符）；额度用尽后暂停到下个月，Free 档不能充值。可用目录音色、流式和 SSML，官方写明可用于商业用途。官方模型 id：simba-3.5（48 种语言，推荐）、simba-3.2（英语）、simba-3.0（英/德/西/法/意/葡，缺省模型）；已退役的 simba-english / simba-multilingual 新工作区会返回 400 model_retired。接口基址 https://api.speechify.ai，在 https://platform.speechify.ai/api-keys 创建 Key 后，POST https://api.speechify.ai/v1/audio/speech，请求头 Authorization: Bearer，字段为 input、voice_id、model（文档示例 voice_id=geffen_32、model=simba-3.5）。流式可用 POST /v1/audio/stream。不要为继续调用去开通 Starter/Pro/Scale 或打开自动充值。官方未公布该免费档结束日期。",
+    "url": "https://speechify.ai/pricing/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:58:40+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "speechmatics-100usd-free-credit-20261024",
     "section": "provider",
     "title": "Speechmatics：新账号送 $100 免费语音 API 额度（免绑卡）",
@@ -5324,6 +6725,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://www.speechmatics.com/pricing"
+  },
+  {
+    "id": "speka-1usd-lifetime-credit-free-plan-20261202",
+    "section": "provider",
+    "title": "Speka：官方 Free 档 $0，每账号终身 $1 额度，免绑卡",
+    "model": "官方写 Free 档可用单价不超过 $1/1M tokens 的在线模型（首页示例含 nvidia/nemotron-3.5-lightning-30b-a3b）",
+    "product": "Speka API",
+    "platform": "Speka",
+    "category": "providers",
+    "summary": "Speka 提供官方托管的 OpenAI 兼容网关 API，可直接调用，不必自行部署。官方首页写明：Free to start — $1 lifetime credit on every account. No credit card required；并单独列出 Free 套餐：$0 to start. $1 lifetime credit. No card。官方 FAQ：Free includes a one-time $1 lifetime usage credit (no card)。这 $1 是按量扣费终身额度，不是把模型单价标成免费。官方限制：2 requests / minute、1 API key，以及 Every live model up to $1 / 1M tokens。官方调用：POST https://speka.me/v1/chat/completions，Authorization: Bearer，Key 示例前缀 sk-speka-live-；OpenAI SDK 基址 https://speka.me/v1。注册：https://speka.me/signup 。Starter 的 $8 预付额度是付费包，不要与这条 Free 档混用。官方 API 文档写明额度用尽返回 402 Usage allowance exhausted（“upgrade or add credits”）。不要为续用去购买预付额度，除非你自己决定付费。",
+    "url": "https://speka.me/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:31:20+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "stark-relay-20usd-new-user-credit-20261024",
@@ -5368,6 +6786,24 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://platform.stepfun.com"
+  },
+  {
+    "id": "streamlake-wanqing-newuser-20yuan-voucher-20261202",
+    "section": "provider",
+    "title": "快手万擎（StreamLake）：新户实名开通后自动发放 20 元体验券，可用于 API（活动至 2026-12-31）",
+    "model": "万擎在线推理模型（以活动页为准）",
+    "product": "万擎在线推理 / API",
+    "platform": "快手万擎",
+    "category": "providers",
+    "summary": "据快手万擎官方「万擎四重礼遇」活动页本轮核验：活动期为 2026 年 9 月 7 日至 12 月 31 日。活动期间完成注册、实名认证并首次开通万擎的用户，资格确认后自动发放 20 元代金券，无需手动领取，可用于模型广场体验和 API 在线推理。代金券自发放起 30 个自然日有效，逾期未使用自动作废。为保障上线前已开通用户的权益，2026 年 8 月 6 日 00:00 至 9 月 6 日 23:59 开通万擎的用户视同新户；官方另写 2026 年 8 月 6 日 23:59 及以前已开通的用户不适用上述过渡安排。同一实名身份只能领一次，不可提现、转让或开票。抵扣顺序为适用资源包优先，剩余费用再按赠送代金券、充值本金的顺序抵扣。官方未写必须绑卡，也未写账户没有本金时券用尽是否硬停止；若账户已有充值本金，券用尽后可能继续扣本金。同页的限时秒杀资源包、新户首充翻倍和每周 95 折都涉及付费或先充值，不计入本条，也不要为领券去充值。",
+    "deadline": "2026-12-31T23:59:59+08:00",
+    "url": "https://www.streamlake.com/marketing/wanqing-privilege",
+    "type": "新户体验券",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:10:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "suanli-maas-enterprise-100m-free-tokens-20261111",
@@ -5446,6 +6882,23 @@
     "go": "https://console.systalyze.com"
   },
   {
+    "id": "system-one-models-free-cpu-500-daily-20261202",
+    "section": "provider",
+    "title": "System One Models：Free 档每天 500 次 CPU 决策 API，官方写免绑卡",
+    "model": "supersonic-labs/julia-1 / convai-innovations/laya / mapika/decider 等官方标 Free on CPU 的模型（以定价页为准）",
+    "product": "System One API",
+    "platform": "System One Models",
+    "category": "providers",
+    "summary": "System One Models（systemonemodels.ai）官方定价页写明：Free 档「$0 no card needed」。CPU 服务器上的模型每天 500 次决策免费；验证邮箱后可在 Settings → Billing 一次性领取 $5 GPU 额度（有效 90 天）。定价表本轮列出 Free on CPU 的模型包括 supersonic-labs/julia-1、convai-innovations/laya、mapika/decider；convai-innovations/laya-noulxp-gpu 官方标 Free on CPU 为 No，不要按免费 CPU 调用。这些是返回结构化决策、不生成普通文本的决策模型。官方模型页给出可直接调用的接口：POST https://api.systemonemodels.ai/v1/systemone ，请求头 Authorization: Bearer $SYSTEMONE_TOKEN，JSON 含 model（如 supersonic-labs/julia-1）以及 state、questions。julia-1 页写明：「Without credit, our CPU servers answer it free, within your plan's decisions。」GPU 推理按每百万输入 tokens 计价（julia-1 为 $0.01），从计划额度或 $5 免费 GPU 额度扣除，输出 tokens 官方为 Free。不要为继续调用去开通需团队审批的付费计划。官方未公布该 Free 档结束日期。",
+    "url": "https://systemonemodels.ai/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:58:40+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "tabbit-browser-free-claude-sonnet-haiku-20261017",
     "section": "provider",
     "title": "Tabbit AI 浏览器：免费周额度可用 Claude Sonnet / Haiku 等模型，设为默认浏览器解锁 10 倍用量",
@@ -5458,6 +6911,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://www.tabbit.ai/"
+  },
+  {
+    "id": "tabscanner-starter-plan-200-credits-monthly-no-card-20261202",
+    "section": "provider",
+    "title": "Tabscanner：官方 Starter 档每月 200 credits，免绑卡（按件额度，不是单价免费）",
+    "model": "Tabscanner receipt OCR APIs",
+    "product": "Tabscanner Receipt OCR API (Starter plan)",
+    "platform": "Tabscanner",
+    "category": "providers",
+    "summary": "Tabscanner 官方定价页与首页本轮核验：价格表写 “1 credit = 1 receipt scan. No credit card required for starter plan.” Starter 档标 “integrate and test $0 FREE” 与 “200 credits per month”。同页还写 “Free to use now Start extracting receipt data from day 1. No credit card required for the starter plan.” 首页 FAQ 写 “you can sign up to the free plan (no credit card required)”。官方文档写 “The Starter plan includes free monthly credits, and each processed image uses one credit.” 这是官方托管收据 OCR API：生产基址 https://api.tabscanner.com ，仅 HTTPS；官方示例将图片发到 POST https://api.tabscanner.com/api/2/process （multipart 字段 file），响应里拿到 token 后再轮询 GET https://api.tabscanner.com/api/result/{token} ，直到 JSON body 的 code 为 202；查询剩余额度用 GET https://api.tabscanner.com/api/credit 。鉴权是请求头 apikey，官方写没有其他鉴权方案、也没有 query-string 替代。Starter 每月 200 credits、1 credit 对应一次被接受的扫描，是按件额度，不是按张单价免费。同一 Starter 额度覆盖官方收据 OCR API，不要按地区或 documentType 拆成多条。不要把 Per Credit（官方写 $24 / 300 monthly credits）、Business、Enterprise 或 Pro Service 付费档写成新条。官方写所有接口的 HTTP 状态都是 200，结果看 JSON body 的 code；body code 401 表示 Not enough credit，body code 402 官方明确写 “Token not found”，并写明 “402 means the token was not found, not payment required.” 不要把 body 402 写成付款失败，也不要臆造 HTTP 402/429。官方限速写 “Depend on your plan. Contact support before sending sustained bursts of more than a few requests per second.” 本轮未代注册。",
+    "url": "https://tabscanner.com/pricing/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T08:42:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "tavily-keyless-search-extract-free-20261115",
@@ -5612,6 +7082,23 @@
     "go": "https://cloud.tencent.com/product/wsa"
   },
   {
+    "id": "textgears-free-plan-500-requests-monthly-no-card-20261202",
+    "section": "provider",
+    "title": "TextGears：官方 Free 档每月 500 次文本检查，免绑卡（按量额度，不是单价免费）",
+    "model": "TextGears text analysis APIs",
+    "product": "TextGears Grammar and spelling check API (Free plan)",
+    "platform": "TextGears",
+    "category": "providers",
+    "summary": "TextGears 官方首页价格表本轮核验：Free 档标 “Free $ 0.00/month No credit card required.” 额度写 “Text checking requests 500/month”、“Characters to translate or rephrase 200k/month”、“Length of text in request up to 4k characters”，以及 “Payment fee 0%”。这是官方托管文本分析 API，不要把同页面向消费者的 “Free online check” 或 “Free on textgears.com!” 当成开发者 API 证据。官方文档写所有请求发到 api.textgears.com，也可显式使用 https://eu.api.textgears.com 、https://us.api.textgears.com 、https://sg.api.textgears.com 集群。官方语法检查示例为 GET https://api.textgears.com/grammar?key=DEMO_KEY&text=… ；鉴权可将 key 作为 GET/POST 参数、JSON 字段，或放在 HTTP 头 Authorization: Basic YOURKEY。每月 500 次文本检查等是按量额度，不是按次单价免费。同一 Free 额度覆盖官方语法/拼写/改写等文本 API，不要按接口形态拆成多条。不要把 Silver（官方写 $29.95/month）、Gold 或 Platinum 付费档写成新条。官方错误示例在 JSON 里返回 status: false 与 error_code；额度用尽时官方写 607 Allowed number of requests exceeded。官方未公布用尽时的 HTTP 状态，不要臆造 HTTP 402/429。官方价格表 Free 档对 24/7 support、Usage statistics、AI、Choosing a data center 为勾选，对 Dictionary setup 标了 −；不要按这些能力拆成多条。本轮未代注册。",
+    "url": "https://textgears.com/#pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T08:42:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "tinyfish-free-search-fetch-api-20261017",
     "section": "provider",
     "title": "TinyFish：Search 与 Fetch API 永久免费（无需绑卡），已接入 treg 开源 WebAccess",
@@ -5736,6 +7223,40 @@
     "go": "https://tuqu.ai/explore"
   },
   {
+    "id": "typecast-api-free-plan-15k-credits-monthly-20261202",
+    "section": "provider",
+    "title": "Typecast API：Free 档每月 1.5 万 credits TTS，官方写无需支付信息",
+    "model": "ssfm-v31 / ssfm-v30 / ssfm-v21（voice_id 以 GET /v3/voices 为准）",
+    "product": "Typecast TTS API",
+    "platform": "Typecast",
+    "category": "providers",
+    "summary": "Typecast（Neosapience）官方 API 定价页列出独立于 Studio 网页的 API 套餐：Free 档 $0/月，每月 1.5 万 credits，并发 2。页脚写明「*No payment info required」。官方同时写明：免费档生成的音频不能商用，且必须按归因指南标注。官方计费为 1 credit 对应 1 个字符。可直接调用：在 https://studio.typecast.ai/developers/api 开通 Free API 计划并取得自动发放的 Key；GET https://api.typecast.ai/v3/voices?model=ssfm-v31 检索音色，POST https://api.typecast.ai/v1/text-to-speech 合成，请求头均为 X-API-KEY。官方模型 id 包括 ssfm-v31、ssfm-v30、ssfm-v21。付费档超额会按固定增量自动计费，本条不要去开通 Lite/Plus。官方未公布该免费档结束日期。",
+    "url": "https://typecast.ai/pricing/api/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T02:58:40+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "uclassify-free-500-calls-per-day-20261202",
+    "section": "provider",
+    "title": "uClassify：官方 Free 档每天 500 次托管 Web API 调用（注册只需用户名、邮箱与密码）",
+    "model": "uClassify/Sentiment",
+    "product": "uClassify Web API (Free)",
+    "platform": "uClassify",
+    "category": "providers",
+    "summary": "uClassify 官方定价页本轮核验：Web API 标明 “Using the web service is free up to 500 calls per day.”，Free 档写 “Everyone can use our web service for free up to 500 calls per day.” 官方托管接口基址为 https://api.uclassify.com/v1/ ，须走 HTTPS；请求头为 Content-Type: application/json 与 Authorization:Token YOUR_API_KEY_HERE（官方写用 read 或 write key，登录后见 Api keys）。官方示例把文本发到 POST https://api.uclassify.com/v1/uClassify/Sentiment/classify 。这是官方同一套 Free 托管分类 API。官方文档把 URL REST、JSON REST 与 XML 都列在 Web API 下，定价页按 web service 计算每天 500 次，不要按分类器或接口形态拆成多条。官方条款写 “To use uClassify apis you need to register an account, the account requires a username, an email and a password.” 官方注册页标题为 “Create a new free account”，表单只有 Username、Email、Password、Confirm password；官方页没有出现 “no credit card required” 这句原词。免费订阅若做公开作品，官方要求可见署名 uClassify.com。官方错误码只公布 400=BAD_REQUEST、413=REQUEST_ENTITY_TOO_LARGE、500=INTERNAL_SERVER_ERROR、530=SERVICE_UNAVAILABLE，未公布用尽每天 500 次时的 HTTP 状态，不要臆造 402 或 429。不要把 Indie / Professional 付费订阅，或可本地下载的 Local Classification Server（含 Evaluation 评估许可）写成新条。本轮未代注册。",
+    "url": "https://www.uclassify.com/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T08:22:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "ucloud-astraflow-newuser-50-yuan-credit-20261111",
     "section": "provider",
     "title": "UCloud 星图 AstraFlow：新客注册 + 实名领 50 元算力金（一个 Key 调 200+ 模型，每人限领一张）",
@@ -5782,6 +7303,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://unorouter.com/en"
+  },
+  {
+    "id": "unstructured-personal-150-usd-free-credit-no-card-20261202",
+    "section": "provider",
+    "title": "Unstructured：官方 Personal 档一次性 150 美元免费额度，免绑卡（按量额度，不是单价免费）",
+    "model": "Unstructured Transform parse/extract APIs",
+    "product": "Unstructured Transform API (Personal)",
+    "platform": "Unstructured",
+    "category": "providers",
+    "summary": "Unstructured 官方定价页本轮核验：标题写 “Unstructured Pricing: Free Tier, Pay-As-You-Go and Enterprise Plans”，正文写 “Free to start. Pay only for what you process.” Personal 档写 “$150 / free credit”、“Includes $150 in credit, one time. No card required.” 这是一次性注册赠金，按官方单价从余额扣减，不是按页单价免费，也不是每月自动重置的常设免费件数。用尽后同页写 “Add balance any time, from $50.” 不要为提额去充值，除非你自己决定付费。这是官方托管文档解析 / 抽取 API（Transform）：生产示例为 POST https://transform.unstructured.io/api/v2/parse ，请求头 unstructured-api-key；在 https://transform.unstructured.io 登录后于 Transform 管理 API key。官方文档写 HTTP 200 直接返回 Parse 结果，HTTP 202 表示任务仍在进行，需按 Location 查询进度。官方计费与恢复文档写余额不足以覆盖预估费用时请求失败并返回 HTTP 402、code 为 insufficient_balance，且不会创建 job；另写 HTTP 403 与 quota_exceeded。官方还写 API 参考里保留了 rate_limited 码，但 “Transform does not currently return this code”，不要臆造 429。同一 Personal 余额覆盖官方 Parse / Extract 等 Transform 接口，不要按接口或文件类型拆成多条。不要把 Team（官方写 Add a card and balance from $50. No free credit.）或 Business，以及需自行部署的 Open Source，写成新条。定价页可见文案是 Personal 一次性 $150 credit、No card required；同页 meta 仍写 “Start free with 10,000 fee pages, then pay $0.015 per page”，页内旧结构化数据仍写每月 15,000 free pages，站点 llms.txt 仍写 “Free tier: 10,000 pages; then $0.015 per page”。本条以定价页可见的 Personal 档为准，不要把 10,000/15,000 页月额度写成现行条件。计费文档写充值会把整笔余额有效期延长到付款日起十二个月，这是付费充值条款，不能据此把 $150 赠金写成 12 个月到期，也不要覆盖 Personal 的 No card required。文档登录步骤另写 “If you do not have access, contact your account team.”，但定价页 Personal 是自助 Get Started。本轮未代注册。",
+    "url": "https://unstructured.io/pricing",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T08:52:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "upstage-console-10usd-signup-credit-20261111",
@@ -5865,6 +7403,24 @@
     "go": "https://velork.com/download"
   },
   {
+    "id": "vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro-free-dec31-20261202",
+    "section": "provider",
+    "title": "Vercel AI Gateway：Fish Audio S3 Pro 与 Transcribe 2 Pro 限时免费至 2026-12-31",
+    "model": "fish-audio/s3-pro / fish-audio/transcribe-2-pro / fish-audio/s3-pro-free",
+    "product": "Vercel AI Gateway",
+    "platform": "Vercel AI Gateway",
+    "category": "providers",
+    "summary": "据 Vercel 官方 Changelog（2026-12-02）核验：Fish Audio 的 S3 Pro（TTS，模型名 fish-audio/s3-pro）与 Transcribe 2 Pro（STT，fish-audio/transcribe-2-pro）已在 AI Gateway 上线，文案为 Both models are free through December 31。官方未写截止时区，本条截止暂记 2026-12-31。另有 fish-audio/s3-pro-free，同一模型走免费端点，更慢且无延迟或可用性保证，适合批处理。S3 Pro 文本按 UTF-8 字节计。可用同一把 AI Gateway API key 调用，不必另开 Fish Audio 账号。官方未在该 Changelog 公布公平使用限额，也未写使用这两款 $0 模型是否必须绑定支付方式；文档里「使用免费 AI Gateway Credits 需为团队添加有效支付方式」是另一套额度说明，不能直接等同于这两款模型的计费边界。不要为了这条去新加支付方式或打开自动充值。这与 Fish Audio 自家官网的 s3-pro-free 不是同一条入口。",
+    "deadline": "2026-12-31",
+    "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-03T09:25:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "vercel-ai-gateway-parallel-web-search-fast-free-jan31-20261120",
     "section": "provider",
     "title": "Vercel AI Gateway：Parallel 网页搜索 fast 模式限免至 2027-01-31",
@@ -5879,6 +7435,23 @@
     "auto_claim": {
       "status": "success",
       "at": "2026-11-20T00:21:30+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "vercel-beam-free-20261202",
+    "section": "provider",
+    "title": "Vercel AI Gateway：Reflection Beam 1.0（reflection/beam-free）当前标价输入输出均 $0",
+    "model": "reflection/beam-free",
+    "product": "Vercel AI Gateway",
+    "platform": "Vercel AI Gateway",
+    "category": "providers",
+    "summary": "Vercel 官方模型页、模型目录 API 与 AI Gateway 首页本轮核验：Reflection Beam 的免费变体模型 ID 为 reflection/beam-free，页面标题写作 Beam 1.0 (Free)，目录 API 中输入/输出价格均为 0，首页促销把它标为 Free。官方说明这是 Reflection 面向编程与 agent 工作流的推理模型。上下文 1,048,576，最大输出 131,072，支持工具调用与结构化输出。首页把促销标为 Limited time / Ongoing promotions，但该模型页没有公布截止日期。调用走 https://ai-gateway.vercel.sh/v1/chat/completions ，需 Vercel 账号与 AI Gateway API Key。必须使用 reflection/beam-free；同目录里的 reflection/beam 虽然当前也显示 input/output 为 0，但带 varies_by_provider，可能被路由到付费提供方，不要当成免费入口。官方入门文档要求使用每月免费 Credits 须添加付款方式；若只想调用这条 $0 模型却被强制绑卡或自动充值，请停止，也不要为了用这条去购买 Credits。",
+    "url": "https://vercel.com/ai-gateway/models/reflection/beam-free",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:26:00+08:00"
     },
     "has_guide": true
   },
@@ -5982,6 +7555,23 @@
     "category": "providers"
   },
   {
+    "id": "veryfi-free-plan-100-documents-monthly-no-card-20261202",
+    "section": "provider",
+    "title": "Veryfi：官方 Free 档每月 100 份文档，免绑卡（先 14 天试用，其后按件额度，不是单价免费）",
+    "model": "Veryfi document OCR APIs",
+    "product": "Veryfi OCR API (Free plan)",
+    "platform": "Veryfi",
+    "category": "providers",
+    "summary": "Veryfi 官方定价页本轮核验：FAQ 写 “Is there a free plan? Yes. Start with a free 14-day trial. After that, up to 100 documents a month, free. No credit card required.” 同页还写 “The Free plan includes 100 documents a month.” 以及 “Free 14-day trial, no credit card required.” 官方文档写 “You can start building with Veryfi for free.” 这是官方托管 OCR / 文档抽取 API：生产基址 https://api.veryfi.com/ ，官方示例将文档发到 POST https://api.veryfi.com/api/v8/partner/documents ；鉴权需 CLIENT-ID 请求头，并在 Authorization 中使用官方推荐的 Bearer API key，或仍支持的 Standard API key 形态 Authorization: apikey USERNAME:API_KEY。14 天试用结束后的 Free 档是每月 100 份文档的按件额度，不是按文档单价免费。同一 Free 额度覆盖官方文档抽取 API，不要按收据、发票、W-2、银行对账单等文档类型拆成多条。不要把 Starter（官方写每月 $500 文档额度）或 Growth 付费档写成新条。官方错误码写 429 Too many bad requests / Exceeded request quota，官方限速文档将其对应为每秒/每分钟请求上限（例如 POST Documents 60 RPS），并写明超限返回 429 与 retry-after；官方未公布每月 100 份文档用尽时的 HTTP 状态，不要把它写成 429，也不要臆造 402。本轮未代注册。",
+    "url": "https://www.veryfi.com/pricing/",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T08:38:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "vgenv-minimax-h3-free-credits-20261013",
     "section": "provider",
     "title": "vgenv：MiniMax H3 文生视频 / 图生视频，登录送免费额度",
@@ -6083,6 +7673,23 @@
     "has_guide": true
   },
   {
+    "id": "voicegain-50usd-signup-credit-no-card-20261202",
+    "section": "provider",
+    "title": "Voicegain：官方注册赠 $50 平台额度（免绑卡，按量扣费，不是单价免费）",
+    "model": "Omega / Kappa / Voicegain-Whisper",
+    "product": "Voicegain Cloud APIs",
+    "platform": "Voicegain",
+    "category": "providers",
+    "summary": "Voicegain 提供官方托管的语音识别与相关云 API，可直接调用，不必自行部署。官方开发者页写：Sign up free with $50 of credit — no credit card, no demo call.；Create a free account. Email and password, or sign in with Google. No credit card required. You get $50 of platform credit on signup.；定价区标题为 Free to start. Pay only for what you use.；Free 卡片标题为 Free to start，标额为 $50 Credit，并写 Enough to evaluate, build, and ship a real integration — no credit card required，以及 All Cloud APIs included。官方 FAQ：Is there a free tier? Yes — every account starts with $50 of platform credit, no credit card required。额度用尽后按量计费（官方 Cloud $0.00020 / sec，每请求最少 6 秒），这是按量扣费额度，不是单价免费。官方同一套额度覆盖全部 Cloud API，不要按 Speech-to-text、Telephony Bot、Speech Analytics 或 MRCP ASR 拆条。官方模型：Batch 的 Omega、Streaming 的 Kappa、多语的 Voicegain-Whisper（Hosted Whisper-Large-V3 plus Voicegain fine-tunes）。官方开发者控制台为 https://console.voicegain.ai/ （官方 portal.voicegain.ai 现已跳转到此）；营销站另有 https://app.voicegain.ai/（Voicegain Apps），注册与创建 Key 以开发者控制台为准。官方 FAQ 写 Every request uses a bearer token generated from your project-scoped API key in the console。官方 Python SDK 默认基址为 https://api.voicegain.ai/v1 ，示例路径 https://api.voicegain.ai/v1/asr/transcribe/async ，并把该 token 写作 JWT。不要采用同一份 SDK README 里可能过时的「每月 600 分钟 Free Tier」或按分钟单价，以当前开发者页的 $50 平台额度和 Cloud $0.00020 / sec 为准。官方未在本轮可读页面公布用尽时的 HTTP 状态码，不要臆造 402 或 429。本轮未代注册或创建 Key。",
+    "url": "https://www.voicegain.ai/developers",
+    "type": "免费档",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T07:39:00+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "volcengine-ark-500k-tokens-per-model-free-20261112",
     "section": "provider",
     "title": "火山方舟：新用户每个文本模型各送 50 万 Tokens 免费推理额度（可开「安心体验模式」用完即停）",
@@ -6173,6 +7780,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://www.whatstoken.ai/home/models?tab=models&provider=51&model=Deepseek-V4.1-Flash-1017"
+  },
+  {
+    "id": "wiozen-015-usd-email-verify-trial-credit-20261202",
+    "section": "provider",
+    "title": "Wiozen API：验证邮箱后送 $0.15 试用额度（30 天），官方写免绑卡",
+    "model": "wiozen-coder（官方文档默认示例；试用额度可用于 Models 页全部已发布模型）",
+    "product": "Wiozen API",
+    "platform": "Wiozen",
+    "category": "providers",
+    "summary": "Wiozen 提供官方托管的 OpenAI / Anthropic 兼容 API，可直接调用，不必自行部署。官方试用说明写明：A new Wiozen account gets $0.15 of trial credit the moment it verifies its email address, and no card is needed。FAQ 同样写 No. You create an account and verify your email; the $0.15 trial credit is added at verification。这是按量扣费试用额度（普通美元余额的一部分），不是把模型单价标成免费；官方写试用额在加入后 30 天过期，自充余额不过期。官方文档基址为 https://api.wiozen.com/v1 ；POST /v1/chat/completions，Authorization: Bearer，Key 以 sk-gw- 开头；示例模型 wiozen-coder。注册：https://account.wiozen.com/register 。官方限制：每个账号、邮箱和 IP 只能领取一次；用 Outlook、Hotmail、Live 或 MSN 邮箱注册拿不到试用额。官方写余额不足以覆盖预扣（含未设置时按 max_tokens=4096 预留）时返回 429 Quota exhausted；另一篇官方说明也写余额用尽返回 429。不要为续用去充值，除非你自己决定付费。",
+    "url": "https://api.wiozen.com/guides/ai-api-free-trial-credit?lang=en",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T04:31:20+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "workbuddy-education-teachers-2000-credits-12mo-20261019",
@@ -6439,6 +8063,91 @@
     "go": "https://docs.bigmodel.cn/cn/coding-plan/quick-start"
   },
   {
+    "id": "zhipuai-cogvideox-flash-free-api-20261202",
+    "section": "provider",
+    "title": "智谱开放平台：CogVideoX-Flash 长期免费视频生成 API（cogvideox-flash，异步）",
+    "model": "cogvideox-flash",
+    "product": "CogVideoX-Flash",
+    "platform": "智谱开放平台",
+    "category": "providers",
+    "summary": "智谱官方 /free/ 模型文档、定价页、模型概览与视频生成 OpenAPI 本轮核验：CogVideoX-Flash（调用名 cogvideox-flash）是官方托管的免费视频生成 API。文档原文称「免费视频生成模型」；定价表将该模型单价标为免费，Batch API 不支持；模型概览将其标为免费视频生成模型，并写支持图像、文本输入。这是异步接口：先 POST 到 https://open.bigmodel.cn/api/paas/v4/videos/generations ，再通过官方「查询异步结果」接口取回视频。官方 OpenAPI 将 cogvideox-flash 列在 CogVideoXRequest 的模型枚举中。需创建 API Key。速率以控制台为准，官方未公布每日总量上限，也未公布截止日期。需要智谱开放平台账号（通常要国内手机号）。不要为这条免费模型去绑卡或打开自动充值。",
+    "url": "https://docs.bigmodel.cn/cn/guide/models/free/cogvideox-flash",
+    "type": "API",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:46:37+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "zhipuai-cogview-3-flash-free-api-20261202",
+    "section": "provider",
+    "title": "智谱开放平台：CogView-3-Flash 长期免费文生图 API（cogview-3-flash）",
+    "model": "cogview-3-flash",
+    "product": "CogView-3-Flash",
+    "platform": "智谱开放平台",
+    "category": "providers",
+    "summary": "智谱官方 /free/ 模型文档、定价页、模型概览与图像生成 OpenAPI 本轮核验：CogView-3-Flash（调用名 cogview-3-flash）是官方托管的免费文生图 API。文档原文称「免费图像生成模型」；定价表将该模型单价标为免费，Batch API 不支持；模型概览将其标为免费模型并写支持多分辨率。官方模型页列出的分辨率包括 1024x1024、768x1344、864x1152、1344x768、1152x864、1440x720、720x1440。调用接口是 https://open.bigmodel.cn/api/paas/v4/images/generations （不是对话补全；该免费模型页上的「接口文档」卡片曾链到对话接口，本条以官方图像生成 API 与 OpenAPI 为准）。需创建 API Key。速率以控制台为准，官方未公布每日总量上限，也未公布截止日期。需要智谱开放平台账号（通常要国内手机号）。不要为这条免费模型去绑卡或打开自动充值。",
+    "url": "https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash",
+    "type": "API",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:46:37+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "zhipuai-glm-4-flash-250414-free-api-20261202",
+    "section": "provider",
+    "title": "智谱开放平台：GLM-4-Flash-250414 长期免费文本 API（glm-4-flash-250414，128K 上下文）",
+    "model": "glm-4-flash-250414",
+    "product": "GLM-4-Flash-250414",
+    "platform": "智谱开放平台",
+    "category": "providers",
+    "summary": "智谱官方 /free/ 模型文档、定价页与模型概览本轮核验：GLM-4-Flash-250414（官方 OpenAPI 调用名 glm-4-flash-250414）是官方托管的免费文本 API。文档原文称「智谱首个免费的大模型 API」，支持流式输出、工具调用、上下文缓存、结构化输出与 MCP。官方定价表上下文 128K，输入、输出标为免费，缓存存储限时免费，缓存命中不支持；模型概览写最大输出 16K。接口为 https://open.bigmodel.cn/api/paas/v4/chat/completions 。请使用官方 OpenAPI 中的 glm-4-flash-250414，不要用付费的 glm-4-flashx-250414。体验中心页面参数写成 modelCode=glm-4-flash，该短名不在本轮 OpenAPI 枚举中，调用时以带日期后缀的官方模型名为准。速率以控制台为准，官方未公布每日总量上限，也未公布截止日期。需要智谱开放平台账号（通常要国内手机号）。不要为这条免费模型去绑卡或打开自动充值。",
+    "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4-flash-250414",
+    "type": "API",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:46:37+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "zhipuai-glm-41v-thinking-flash-free-api-20261202",
+    "section": "provider",
+    "title": "智谱开放平台：GLM-4.1V-Thinking-Flash 长期免费视觉推理 API（glm-4.1v-thinking-flash，64K 上下文）",
+    "model": "glm-4.1v-thinking-flash",
+    "product": "GLM-4.1V-Thinking-Flash",
+    "platform": "智谱开放平台",
+    "category": "providers",
+    "summary": "智谱官方 /free/ 模型文档、定价页与模型概览本轮核验：GLM-4.1V-Thinking-Flash（调用名 glm-4.1v-thinking-flash）是官方托管的免费视觉推理 API。文档原文称「免费视觉推理模型」，默认内置深度思考，支持图片、视频、文件理解与流式输出。官方定价表上下文 64K，输入、输出标为免费，缓存存储限时免费，缓存命中不支持；模型概览写最大输出 16K。接口为 https://open.bigmodel.cn/api/paas/v4/chat/completions ，需创建 API Key。官方 OpenAPI 枚举包含该调用名。付费的 glm-4.1v-thinking-flashx 不在本条范围内。速率以控制台为准，官方未公布每日总量上限，也未公布截止日期。需要智谱开放平台账号（通常要国内手机号）。不要为这条免费模型去绑卡或打开自动充值。",
+    "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.1v-thinking-flash",
+    "type": "API",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:46:37+08:00"
+    },
+    "has_guide": true
+  },
+  {
+    "id": "zhipuai-glm-46v-flash-free-api-20261202",
+    "section": "provider",
+    "title": "智谱开放平台：GLM-4.6V-Flash 长期免费视觉 API（glm-4.6v-flash，128K 上下文）",
+    "model": "glm-4.6v-flash",
+    "product": "GLM-4.6V-Flash",
+    "platform": "智谱开放平台",
+    "category": "providers",
+    "summary": "智谱官方免费模型文档与定价页本轮核验：GLM-4.6V-Flash（调用名 glm-4.6v-flash）是官方托管的视觉理解 API，文档原文称「GLM-4.6V 的免费版本」。输入可为视频、图像、文本、文件，输出为文本，上下文 128K（模型概览还写最大输出 32K），支持开关思考模式、工具调用、流式输出与上下文缓存。接口为 https://open.bigmodel.cn/api/paas/v4/chat/completions ，需在开放平台创建 API Key。官方 FAQ 将它与文本模型 GLM-4.7-Flash 列为平台当前的免费 API 模型，输入、输出、缓存均免费；定价表视觉栏对缓存存储另写「限时免费」、对缓存命中写「免费」，以官方最新定价页为准。速率按账户并发限制，具体以控制台「速率限制」为准，官方未在该模型页公布每日总量上限，也未公布截止日期。需要智谱开放平台账号（通常要国内手机号）。不要为这条免费模型去开通 Coding Plan、绑卡或打开自动充值。权重开源与否不影响本条：这里只记官方已提供的免费托管接口，不是让你自行部署。",
+    "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.6v-flash",
+    "type": "API",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:37:05+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "zhipuai-glm-47-flash-free-api-20261013",
     "section": "provider",
     "title": "智谱 GLM-4.7-Flash：开放平台长期免费 API（限并发不限总量）",
@@ -6451,6 +8160,23 @@
     "has_guide": true,
     "category": "providers",
     "go": "https://open.bigmodel.cn/"
+  },
+  {
+    "id": "zhipuai-glm-4v-flash-free-api-20261202",
+    "section": "provider",
+    "title": "智谱开放平台：GLM-4V-Flash 长期免费图像理解 API（glm-4v-flash，4K 上下文）",
+    "model": "glm-4v-flash",
+    "product": "GLM-4V-Flash",
+    "platform": "智谱开放平台",
+    "category": "providers",
+    "summary": "智谱官方 /free/ 模型文档与定价页本轮核验：GLM-4V-Flash（调用名 glm-4v-flash）是官方托管的免费图像理解 API。文档原文称「首个完全免费的图像理解模型」，支持图片理解与流式输出；官方 FAQ 写它专注于高效的单一图像理解。官方定价表上下文为 4K，输入、输出标为免费，缓存存储限时免费，缓存命中不支持。接口为 https://open.bigmodel.cn/api/paas/v4/chat/completions ，需在开放平台创建 API Key。官方 OpenAPI 枚举包含 glm-4v-flash，体验中心参数为 modelCode=glm-4v-flash。速率以控制台「速率限制」为准，官方未在该模型页公布每日总量上限，也未公布截止日期。需要智谱开放平台账号（通常要国内手机号）。不要为这条免费模型去开通 Coding Plan、绑卡或打开自动充值。本条只记官方已提供的免费托管接口。",
+    "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4v-flash",
+    "type": "API",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T01:46:37+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "zoom-ai-launchpad-startup-credits-150k-20261111",

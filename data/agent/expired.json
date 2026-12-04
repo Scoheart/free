@@ -150,9 +150,27 @@
     "expired": true
   },
   {
+    "id": "opencode-beam-free-still-free-20261111",
+    "section": "agent",
+    "title": "已结束：OpenCode：官方文档已不再列出 Reflection Beam Free（beam-free）",
+    "model": "beam-free",
+    "product": "OpenCode Zen",
+    "platform": "OpenCode",
+    "category": "agents",
+    "summary": "本轮核验 OpenCode 官方 zen.md / console 模型文档：Beam Free（beam-free）已从免费模型名单中撤下，文档未另写 Ended。这与 provider 条目 opencode-zen-beam-free-20261202 是同一 OpenCode 入口，不要和 Vercel AI Gateway 的 reflection/beam-free 混淆。原条款回顾：输入输出和缓存读取曾为免费，限时免费，约 1M 上下文，须 OpenCode 账号，不对中国大陆（含港澳）等多个地区开放。",
+    "url": "https://opencode.ai/docs/zen/#free-models",
+    "type": "Agent",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:10:00+08:00"
+    },
+    "has_guide": true,
+    "expired": true
+  },
+  {
     "id": "openkodo-dsv41-flash-eco-free-dec3-20261201",
     "section": "agent",
-    "title": "OpenKodo：已有 Go/Pro 订阅可免费调用 DeepSeek V4.1 Flash Eco 至 12/3 23:59（曼谷）；官方 12/1 下午称暂时不可用",
+    "title": "已结束：OpenKodo：已有 Go/Pro 订阅可免费调用 DeepSeek V4.1 Flash Eco 至 12/3 23:59（曼谷）；官方 12/1 下午称暂时不可用",
     "model": "DeepSeek V4.1 Flash Eco",
     "product": "OpenKodo",
     "platform": "OpenKodo",
@@ -165,7 +183,8 @@
       "status": "needs_user",
       "at": "2026-12-01T09:19:43+08:00"
     },
-    "has_guide": true
+    "has_guide": true,
+    "expired": true
   },
   {
     "id": "poppixs-newuser-500-coins-nov30-20261112",
@@ -247,7 +266,7 @@
   {
     "id": "qwenwork-minimax-m31-flash-free-dec2-20261128",
     "section": "agent",
-    "title": "千问办公：MiniMax M3.1 Flash 限时免积分至 2026-12-02 23:59 北京（个人版/企业标准版）",
+    "title": "已结束：千问办公：MiniMax M3.1 Flash 限时免积分至 2026-12-02 23:59 北京（个人版/企业标准版）",
     "model": "MiniMax M3.1 Flash",
     "product": "千问办公",
     "platform": "千问办公",
@@ -260,7 +279,8 @@
       "status": "needs_user",
       "at": "2026-11-28T00:25:01+08:00"
     },
-    "has_guide": true
+    "has_guide": true,
+    "expired": true
   },
   {
     "id": "testmu-kanecli-hackathon-10000-credits-nov19-20261115",
