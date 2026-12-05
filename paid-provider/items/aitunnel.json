@@ -1,0 +1,20 @@
+{
+  "id": "aitunnel",
+  "name": "AITUNNEL",
+  "official_url": "https://aitunnel.ru/faq",
+  "api_base": "https://api.aitunnel.ru/v1",
+  "pricing_summary": "官方 FAQ 写没有订阅，需先充值余额，只按实际使用从每次请求扣费。对个人和公司均可从 500 卢布起充值；银行卡和 SBP 从 500 ₽ 起，到账即用。官方把 API 地址写作 api.aitunnel.ru/v1。首页「Начать бесплатно」是营销 CTA，不是免绑卡免费档。本条不把各聊天/图像/视频模型拆开。",
+  "official_quote": "Пополните баланс от 500 рублей для физ. и юр. лиц. Банковская карта и СБП — от 500 ₽, деньги зачисляются сразу. Есть ли подписка? Подписки нет. Вы пополняете баланс и платите только за то, что использовали: стоимость списывается с каждого запроса, а точная сумма видна сразу. Замените API-адрес на api.aitunnel.ru/v1 — и всё работает.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:02:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://aitunnel.ru/faq",
+      "https://aitunnel.ru/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w32-catalogs/_extracts/aitunnel_ru_.txt"
+    ],
+    "research_wave": 32
+  }
+}

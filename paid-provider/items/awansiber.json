@@ -1,0 +1,19 @@
+{
+  "id": "awansiber",
+  "name": "AwanSiber",
+  "official_url": "https://ai.awansiber.co.id/",
+  "api_base": "https://ai.awansiber.co.id/v1",
+  "pricing_summary": "官方首页写可以免费开户，但使用时付费，最低充值 Rp10.000；也写没有月费或合约。支付走 Midtrans（QRIS、银行转账、GoPay、ShopeePay）。OpenAI 兼容示例 base_url 为 https://ai.awansiber.co.id/v1。免费注册不等于免绑卡免费调用档，这是最低充值后的按量预付 API。",
+  "official_quote": "Membuat akun gratis. Bayar saat memakai, topup mulai Rp10.000. Topup lewat Midtrans dengan QRIS, transfer bank (virtual account), GoPay, atau ShopeePay. Topup minimal Rp10.000. Tidak ada biaya bulanan atau kontrak. base_url=\"https://ai.awansiber.co.id/v1\"",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:02:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://ai.awansiber.co.id/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w34-catalogs/_extracts/ai_awansiber_co_id_.txt"
+    ],
+    "research_wave": 34
+  }
+}

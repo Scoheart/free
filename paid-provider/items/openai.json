@@ -1,0 +1,22 @@
+{
+  "id": "openai",
+  "name": "OpenAI API",
+  "official_url": "https://platform.openai.com/docs/pricing",
+  "api_base": "https://api.openai.com/v1",
+  "pricing_summary": "这是 OpenAI 生产 API 的按量价目，官方写 Prices per 1M tokens，按模型公布 input / output / cached input 等费率（例如官方表中 gpt-4.1 为 input $2.00、output $8.00、cached input $0.50，均按每 1M tokens）。不是 ChatGPT 消费端 Free/Plus/Pro 套餐。免费账本里已有的 Codex 用量重置、学生额度、Daybreak 申请等促销条仍是那些条目，本条不复写。定价表中个别工具行出现 1 GB free 或 Moderation 为 Free，那是功能级说明，不是聊天模型推理的常设免费档。本条不按模型拆开。预付账单的最低充值等细则本轮未在第一方定价页摘录中重取，不编造。",
+  "official_quote": "Flagship models Speed Prices per 1M tokens. Standard. gpt-4.1 $2.00 $8.00 $0.50. Multimodal models Prices per 1M tokens unless noted. Specialized models Prices per 1M tokens.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:07:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://platform.openai.com/docs/pricing",
+      "https://developers.openai.com/api/docs/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/scan-20261201-1500/official-raw/_extracts/platform.openai.com_docs_pricing.txt",
+      "/workspace/free-models/scan-20261201-1500/official-raw/_extracts/developers.openai.com_api_docs_pricing.txt",
+      "/workspace/free-models/scan-20261128/official-raw/_extracts/platform.openai.com_docs_guides_rate-limits.txt"
+    ],
+    "collected_from": "official pricing extracts saved 2026-12-01; api_base from official rate-limits docs excerpt curl https://api.openai.com/v1/..."
+  }
+}

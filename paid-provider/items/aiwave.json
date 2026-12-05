@@ -1,0 +1,21 @@
+{
+  "id": "aiwave",
+  "name": "AIWave",
+  "official_url": "https://aiwave.live/pricing",
+  "api_base": "https://aiwave.live/v1",
+  "pricing_summary": "官方托管 OpenAI 兼容 API，文档写把客户端指向 https://aiwave.live/v1。定价页写 Fund one USD balance，以及 Minimum top-up: $5。当前公开结账配置列出 PayPal。这是预付余额后的按量调用，不是官方免绑卡免费档。模型单价以控制台当时公布为准，本条不把模型目录拆开。",
+  "official_quote": "Fund one USD balance and use one invoice surface. Minimum top-up: $5. The current public checkout configuration lists PayPal. Point the OpenAI-compatible client to https://aiwave.live/v1",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://aiwave.live/pricing",
+      "https://aiwave.live/docs"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w32-catalogs/_extracts/aw_price.txt",
+      "/workspace/free-models/_research/w32-catalogs/_extracts/aw_docs.txt"
+    ],
+    "research_wave": 32
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "beget-ai-gateway",
+  "name": "Beget AI Gateway",
+  "official_url": "https://beget.com/ru/cloud/ai-gateway",
+  "pricing_summary": "官方产品名 ИИ-Шлюз（AI Gateway），是 Beget 云上的托管 LLM 网关。官方原文：「Один API-ключ, единый баланс и оплата в рублях」；「платите только за фактическое использование」；「Цена указывается в рублях за 1 млн входящих и исходящих токенов. Все расходы списываются с баланса Beget — независимо от поставщика модели。」官方还写 OpenAI-совместимый формат /「единый OpenAI-совместимый API」，但抓取的产品页未写出字面调用基址，不编造 api_base。官方每百万 tokens 单价示例（入/出，卢布）：GPT-5.6 Sol 1 218 / 5 481 ₽；GPT-5.6 Luna 49 / 220 ₽；Claude Sonnet 5 244 / 1 218 ₽；Claude Opus 5 609 / 3 045 ₽；Gemini 3.1 Pro Preview 488 / 2 193 ₽；MiniMax M3 27 / 105 ₽；Llama 4 Maverick 42 / 120 ₽；Grok 4.20 299 / 597 ₽。同页还有 DeepSeek / Qwen / Kimi / GLM 等价目，以及 text-embedding-3-small 3 / 0 ₽、text-embedding-3-large 16 / 0 ₽——输出 0 ₽ 是 embedding 计费列，不是官方 Free 标记。GPT / Claude / Gemini / DeepSeek 等只作价目示例，不拆已发布 umbrella。导航「Бесплатный хостинг」是免费网站托管，不是模型 API 免费档。未见官方 Free 计划或免绑卡表述。未见官方 402/429，不编造。同站「Аренда сервера с GPU」等 IaaS 不写入本条，也不写入冻结的 compute 目录。已有付费行 salad-ai-gateway、timeweb-ai-gateway 是不同公司产品，未改写。",
+  "official_quote": "Один API-ключ, единый баланс и оплата в рублях — без отдельных аккаунтов у разных провайдеров, зарубежных способов оплаты и множества интеграций. Выбирайте модель под задачу и платите только за фактическое использование. Стоимость зависит от выбранной модели и количества обработанных токенов. Цена указывается в рублях за 1 млн входящих и исходящих токенов. Все расходы списываются с баланса Beget — независимо от поставщика модели. GPT-5.6 Sol Вх. токены / 1M 1 218 ₽ Исх. токены / 1M 5 481 ₽. GPT-5.6 Luna 49 ₽ / 220 ₽. Claude Sonnet 5 244 ₽ / 1 218 ₽. Claude Opus 5 609 ₽ / 3 045 ₽. Gemini 3.1 Pro Preview 488 ₽ / 2 193 ₽. MiniMax M3 27 ₽ / 105 ₽. Llama 4 Maverick 42 ₽ / 120 ₽. Grok 4.20 299 ₽ / 597 ₽. text-embedding-3-small 3 ₽ / 0 ₽. OpenAI-совместимый формат упрощает интеграцию и смену моделей. Работайте с каталогом LLM через единый OpenAI-совместимый API. Запросы оплачиваются с баланса Beget в рублях — без отдельных платежей поставщикам и зарубежных сервисов.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T11:52:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://beget.com/ru/cloud/ai-gateway"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w88-verify-fetch/beget-gateway.html"
+    ],
+    "research_wave": 88,
+    "authorization": "t124u"
+  }
+}

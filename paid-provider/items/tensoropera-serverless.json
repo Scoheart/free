@@ -1,0 +1,22 @@
+{
+  "id": "tensoropera-serverless",
+  "name": "TensorOpera serverless model serving",
+  "official_url": "https://tensoropera.ai/pricing",
+  "pricing_summary": "官方是托管 serverless 开源模型端点：Pay-as-you-go for popular open-source LLM and generative AI models，并可 Rapid API integration in minutes without any GPU server setup。价目按 1 million tokens 计，chat/voice/code 模型为输入+输出合计（embeddings 仅按输入）。示例：Large Language, Code, and Voice Models ≤ 3.5B $0.10、3.5B–7B $0.20、7B–14B $0.30、14B–40B $0.45、40B–70B $0.90；Embedding Models ≤ 270M $0.016；Image Models 512 x 512 $0.0001。AI Platform 的 Starter 为 “$0/month +compute”，Advanced 为 “$199/month +compute”；平台月费 $0 另加按量/算力计费，不是免费模型 API。首页 “Model API Access leading LLMs with one key: OpenAI, Anthropic, plus TensorOpera-deployed DeepSeek, Qwen, and Llama” 含第三方/BYOK 与 TensorOpera 托管部署模型，不拆已有伞型，也不按模型拆条。摘录中无免绑卡原句，也无足够明确的模型调用基址（页面内嵌 apiBase 未当作官方推理基址），不编造。Dedicated endpoints 与 Serverless/Dedicated Secure GPU Cloud 的时租（如 RTX 3090 $0.44 / Hour、H100 $3.00 / Hour）是基础设施，不写入本条为模型价目，也不写入冻结的 compute 目录。",
+  "official_quote": "Starter $0/month +compute Get Started Advanced $199/month +compute Get Started Enterprise Contact us Schedule Demo. 2.1 Serverless Endpoints for Open Source Model Pay-as-you-go for popular open-source LLM and generative AI models. Rapid API integration in minutes without any GPU server setup. Easy upgrade to dedicated endpoints with MLOps support. Total Parameter or Image Size Price Large Language, Code, and Voice Models ≤ 3.5B $0.10 3.5B - 7B $0.20 7B - 14B $0.30 14B - 40B $0.45 40B - 70B $0.90 Mixture of Experts ≤ 56B $0.50 56B - 154B $1.20 Embedding Models ≤ 270M $0.016 Image Models 512 x 512 $0.0001 1024 x 1024 $0.0002 Video Models 576 x 1024 $0.009 Audio Models ≤ 1.5B $0.001 * The prices listed are for 1 million tokens, which includes both the input and output tokens for chat, voice, and code models. For embedding models, the price is based only on the input tokens. Model API Access leading LLMs with one key: OpenAI, Anthropic, plus TensorOpera-deployed DeepSeek, Qwen, and Llama.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://tensoropera.ai/pricing",
+      "https://tensoropera.ai/",
+      "https://tensoropera.ai/model/hub"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w79-catalogs/_extracts/to_pricing.txt",
+      "/workspace/free-models/_research/w79-catalogs/_extracts/tensoropera.txt",
+      "/workspace/free-models/_research/w79-catalogs/_extracts/to_hub.txt"
+    ],
+    "research_wave": 79
+  }
+}

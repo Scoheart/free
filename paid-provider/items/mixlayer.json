@@ -1,0 +1,25 @@
+{
+  "id": "mixlayer",
+  "name": "Mixlayer",
+  "official_url": "https://www.mixlayer.com/pricing",
+  "api_base": "https://models.mixlayer.ai/v1",
+  "pricing_summary": "本条只记录 Mixlayer 平台的付费档/付费模型价目，不把官方 Free models 写成付费或已核实免费条，也不按模型拆条。官方定价页写 Free models stay free; pay-as-you-go for everything else，并按每 1M tokens 列出付费模型价，例如 z-ai/glm-5.3 为 input $1.15、output $3.90。文档写 Billing accounts can operate in prepaid or post-paid mode；Paid model usage on a prepaid account draws from the credit balance。官方 HTTP 402 仅适用于余额不足的付费模型：Prepaid credits are required to use this model. / insufficient_prepaid_credits。官方 429 是平台 Rate limit exceeded，不要写成月度额度用尽。同一站点的 qwen/qwen3.5-4b-free（官方 $0.00 / $0.00，并写 Free models do not require prepaid credit）仍待核：缺少官方 no credit card required / 无需支付方式即可注册或调用的表述，本条不将其记为已核实免费或已核实付费。调用示例基址包括 https://models.mixlayer.ai/v1 与 https://mixlayer.ai/v1/chat/completions。",
+  "official_quote": "Transparent rates per million tokens. Free models stay free; pay-as-you-go for everything else. z-ai/glm-5.3 262K $1.15 $3.90 Text Generation. Prices shown per 1M tokens. Billing accounts can operate in prepaid or post-paid mode. Paid model usage on a prepaid account draws from the credit balance attached to your organization's billing account. Free models do not require prepaid credit. When a paid model cannot run because the balance is empty, Mixlayer returns HTTP 402 with an OpenAI-compatible billing error: { \"error\": { \"message\": \"Prepaid credits are required to use this model.\", \"type\": \"billing_error\", \"code\": \"insufficient_prepaid_credits\" } }. baseURL: \"https://models.mixlayer.ai/v1\". curl https://mixlayer.ai/v1/chat/completions.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:25:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.mixlayer.com/pricing",
+      "https://docs.mixlayer.com/credits-and-limits",
+      "https://docs.mixlayer.com/introduction",
+      "https://www.mixlayer.com/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w70-catalogs/_extracts/mixlayer_pricing.txt",
+      "/workspace/free-models/_research/w70-catalogs/_extracts/mixlayer_credits.txt",
+      "/workspace/free-models/_research/w70-catalogs/_extracts/mixlayer.txt",
+      "/workspace/free-models/_research/w70-catalogs/_extracts/mixlayer_docs.txt"
+    ],
+    "research_wave": 70
+  }
+}

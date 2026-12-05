@@ -1,0 +1,20 @@
+{
+  "id": "wafer-serverless",
+  "name": "Wafer Serverless",
+  "official_url": "https://app.wafer.ai/pricing",
+  "pricing_summary": "官方 Serverless 是 OpenAI 兼容的托管开放模型 API：Pay per token for open models through an OpenAI-compatible API。定价页写 Serverless is pay as you go: buy credits, then each request is charged for the tokens it uses. No subscription is required。价目为美元每百万 tokens，例如 GLM-5.3 input $0.20、cached input $0.18、output $1.80。另写 Credits are prepaid；Requests rejected before generation starts (authentication, validation and rate-limit errors) are free——这不是常设免费档。本条只记 Serverless 按量预付，不把 Reserved / Dedicated / Batch 写成模型价目，也不按模型拆条。本轮摘录未给出公开 api_base，不编造。",
+  "official_quote": "Serverless Pay per token for open models through an OpenAI-compatible API. Serverless is pay as you go: buy credits, then each request is charged for the tokens it uses. No subscription is required. List prices in US dollars per million tokens. GLM-5.3 $0.20 $0.18 $1.80. A request is charged for exactly the tokens it uses. Requests rejected before generation starts (authentication, validation and rate-limit errors) are free. Credits are prepaid. Before a request runs, Wafer checks that your balance covers its maximum possible cost.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:28:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://app.wafer.ai/pricing",
+      "https://www.wafer.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w71-catalogs/_extracts/wafer_app_pricing.txt",
+      "/workspace/free-models/_research/w71-catalogs/_extracts/wafer.txt"
+    ],
+    "research_wave": 71
+  }
+}

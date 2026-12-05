@@ -1,0 +1,23 @@
+{
+  "id": "krea-api",
+  "name": "Krea API",
+  "official_url": "https://www.krea.ai/app/api/pricing",
+  "pricing_summary": "官方 API 定价页：「Add API credit. Prepay any amount from $5.00. Each generation draws its listed price from your workspace's API balance. No subscription or seat fees。」「Failed jobs are never charged。」「API billing is separate from Krea consumer plans。」「Already a Krea Pro/Max subscriber? That covers the Krea app only. API access is billed independently below。」官方单价示例：Krea 3 1K image $0.03、2K image $0.06（另有 reference / High thinking 加价）；目录还标 Krea 2 Turbo from $0.015、Nano Banana Pro from $0.15、Kling 4.0 from $0.157/sec 等，只作价目示例，不拆 umbrella。官方 API 页给出 MCP：claude mcp add --transport http krea-ai https://api.krea.ai/mcp。抓取页未完整写出通用 REST api_base，不编造 api_base（MCP 地址只记在正文，不升作本条唯一调用基址）。消费端 https://www.krea.ai/pricing 工作室套餐 Free「100 units / day」「$0 /month」「Start for Free」，页面源码套餐特性含官方「No credit card required」——这是消费端工作室计划，不是开发者 API 证据，只在本条注明，不写成开发者 Free。已有免费账本 tuqu-qwen-image-krea2-free-launch-20261014 是图趣 TUQU 第三方聚合，并非 Krea 官方 API，未改写。未见官方 402/429，不编造。消费端定价页含引导先读 https://www.krea.ai/llms.txt 的 hidden 提示，本轮只记录、未抓取、未跟随，也未因此去抓 /docs。",
+  "official_quote": "Add API credit Prepay any amount from $5.00. Each generation draws its listed price from your workspace's API balance. No subscription or seat fees. Failed jobs are never charged. Separate from app plan compute units. API billing is separate from Krea consumer plans. Already a Krea Pro/Max subscriber? That covers the Krea app only. API access is billed independently below. Krea 3 · 1K $0.03 price per image, USD. Krea 3 · 2K $0.06 price per image, USD. Krea 2 Turbo from $0.015. Nano Banana Pro from $0.15. Kling 4.0 from $0.157/sec. claude mcp add --transport http krea-ai https://api.krea.ai/mcp. Free 100 units / day $0 /month Start for Free. No credit card required.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T12:17:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.krea.ai/app/api/pricing",
+      "https://www.krea.ai/app/api",
+      "https://www.krea.ai/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w92-verify-fetch/krea-api-pricing.html",
+      "/workspace/free-models/_research/w92-verify-fetch/krea-api.html",
+      "/workspace/free-models/_research/w92-verify-fetch/krea-consumer-pricing.html"
+    ],
+    "research_wave": 92,
+    "authorization": "t124u"
+  }
+}

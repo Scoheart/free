@@ -1,0 +1,23 @@
+{
+  "id": "unifically",
+  "name": "UnificAlly",
+  "official_url": "https://unifically.com/pricing",
+  "api_base": "https://api.unifically.com/v1",
+  "pricing_summary": "官方是统一托管模型 API：Pay per generation across 129 models from 18 providers. No subscriptions, packs from $5。首页写 Pay only for what you generate，以及 $0.50 signup balance · +$5 on first top-up of $25+ · No subscription · Pay per generation。$0.50 注册赠额和首次满 $25 充值加送 $5 是开户/充值优惠，不是常设免费档。文档写 LLMs via /v1/chat/completions，示例 POST https://api.unifically.com/v1/tasks。价目示例包括 MAGI-2 $0.072 per sec、Kling Image 4.0 From $0.0504 per image、SeeDream 5.5 From $0.018 per generation。余额官方写 never expires。本条不按模型拆条，不把注册赠额写成免费计划。",
+  "official_quote": "Pay per generation across 129 models from 18 providers. No subscriptions, packs from $5. Rates as of Dec 2, 2026. Pay only for what you generate — no subscriptions, no contracts, no per-provider onboarding. $0.50 signup balance · +$5 on first top-up of $25+ · No subscription · Pay per generation. No subscription, and your balance never expires. $5 $25 · Most popular. Unified Interface One API for all models — LLMs via /v1/chat/completions , /v1/responses , and /v1/messages ; media generation via /v1/tasks. curl -X POST https://api.unifically.com/v1/tasks. MAGI-2 ... $0.072 per sec. Kling Image 4.0 ... From $0.0504 per image. SeeDream 5.5 ... From $0.018 per generation.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:31:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://unifically.com/pricing",
+      "https://unifically.com/",
+      "https://docs.unifically.com/introduction"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w72-catalogs/_extracts/uni_pricing.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/unifically.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/uni_docs.txt"
+    ],
+    "research_wave": 72
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "hyperstack-ai-studio",
+  "name": "Hyperstack AI Studio",
+  "official_url": "https://www.hyperstack.cloud/ai-studio",
+  "pricing_summary": "官方是托管 Gen AI 推理平台：Run open-source LLM Inference via serverless APIs or dedicated setups。AI Studio 公布 Token-based Pricing（Input/Output Price per 1M tokens）：Llama 3.3 70B $0.80 / $0.80；Llama 3.1 8B $0.20 / $0.20；Mistral Small 3 $0.40 / $0.40；GPT OSS 120b $0.10 / $0.40。Fine-tuning 为 $0.063 per minute。这是付费托管模型 API，不是免费档。同一站点的 GPU Cloud 是按分钟计费的 IaaS，本条不写入，也未写入冻结的 compute 目录。本轮摘录未给出可落账的调用基址，不编造。不按模型拆条。",
+  "official_quote": "Gen AI Inference Run open-source LLM Inference via serverless APIs or dedicated setups. AI Studio Pricing Token-based Pricing Model Input Price (per 1M tokens) Output Price (per 1M tokens) Llama 3.3 70B $0.80 $0.80 Llama 3.1 8B $0.20 $0.20 Mistral Small 3 $0.40 $0.40 GPT OSS 120b $0.10 $0.40 Finetuning Pricing Time Unit Price Per Minute $0.063. AI Studio is a full-stack Gen AI platform built on Hyperstack’s high-performance infrastructure. GPU Cloud: Our billing cycles are accurate to the minute, so you only pay for what you use.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:41:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.hyperstack.cloud/ai-studio",
+      "https://www.hyperstack.cloud/",
+      "https://www.hyperstack.cloud/gpu-pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w75-catalogs/_extracts/hyperstack_studio.txt",
+      "/workspace/free-models/_research/w75-catalogs/_extracts/hyperstack.txt",
+      "/workspace/free-models/_research/w75-catalogs/_extracts/hyperstack_pricing.txt"
+    ],
+    "research_wave": 75
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "greennode-maas",
+  "name": "GreenNode MaaS",
+  "official_url": "https://greennode.ai/pricing",
+  "pricing_summary": "官方产品为 VNG 旗下 GreenNode 的托管 Model as a Service（页脚：Công ty Cổ phần Dịch vụ - Dữ liệu Công nghệ thông tin Vi Na (GreenNode)）。产品页 FAQ 原文：GreenNode MaaS 是 thư viện AI model serverless，developer 可通过 API 立即访问 20+ 现成模型（chat、生成图、embedding、rerank、speech），全部托管在 GreenNode 高性能 NVIDIA GPU 上；「Không cần tự trang bị hay vận hành hạ tầng, chỉ cần gọi model qua API。」另有 GreenMind（官方写 tối ưu riêng cho tiếng Việt do GreenNode phát triển）。官方写 API 兼容 OpenAI 标准：在 AI Platform Console 创建 API key，「trỏ base URL về endpoint của MaaS」即可调用——抓取的定价页与产品页未写出字面调用基址，不编造 api_base。官方计费：「MaaS tính phí theo cơ chế credit-token dựa trên mức sử dụng, trong đó 1 credit = 1 VNĐ。」文本模型按 input/output token，图像模型按生成图片数；可 prepaid（先充 credit）或 postpaid（月末账单），「không phí cố định hàng tháng, không phụ phí ẩn。」定价页 Serverless API 表头为「Giá cho 1M token」，列 Model / Hosting / Input / Cached input / Output，并写「* Giá chưa bao gồm VAT。」官方单价示例（不含 VAT）：Qwen 3.8 27B Self-host 13.250 / 缓存 2.650 / 79.500 VND；GLM-5.3 Flash Self-host 4.253 / 851 / 14.178 VND；DeepSeek V4.1 Flash Third-party 8.507 / 170 / 34.026 VND。另有 GLM-5.3 Self-host 37.100 / 6.890 / 116.600 VND、DeepSeek V4 Pro Third-party 54.442 / 5.387 / 108.883 VND 等。官方 Hosting 列的 Self-host / Third-party 是托管来源，不是要求客户自部署。价目中的 Qwen / GLM / DeepSeek / Kimi / MiniMax 等只作单价示例，不拆已发布 umbrella。各行按钮「Dùng thử API」链到 https://aiplatform.console.greennode.ai/models，只是试用 CTA，不写成常设 Free。定价页与产品页未见官方 Free 计划或免绑卡表述；页上「Miễn phí」出现在 Storage/Database 等非 MaaS 条目，不当作模型 API 免费档。未见官方 402/429，不编造。同一定价页另有 GPU instances / CPU instances 等 IaaS 价目，不写入本条，也不写入冻结的 compute 目录。已有付费行 greenpt（GreenPT API，greenpt.com / api.greenpt.ai，荷兰推理商）是不同公司与产品，并非本条，未改写。",
+  "official_quote": "GreenNode MaaS là thư viện AI model serverless, cho phép developer truy cập ngay lập tức qua API tới 20+ model sẵn dùng — bao gồm chat, tạo ảnh, embedding, rerank và speech — được host toàn bộ trên hạ tầng GPU NVIDIA hiệu năng cao của GreenNode. Không cần tự trang bị hay vận hành hạ tầng, chỉ cần gọi model qua API. GreenNode MaaS cung cấp model theo 6 nhóm: chat hội thoại (Claude, Gemini, GPT, DeepSeek, Qwen, Llama), tạo ảnh (DALL·E, GPT-image-1), embedding (OpenAI, Gemini, Qwen), rerank và speech-to-text/text-to-speech — cùng với GreenMind, model tối ưu riêng cho tiếng Việt do GreenNode phát triển. GreenNode MaaS tính phí như thế nào? MaaS tính phí theo cơ chế credit-token dựa trên mức sử dụng, trong đó 1 credit = 1 VNĐ. Model văn bản tính phí theo input/output token, model tạo ảnh tính theo số ảnh tạo ra. Bạn có thể chọn hình thức prepaid (nạp credit trước) hoặc postpaid (thanh toán theo hoá đơn cuối tháng) — không phí cố định hàng tháng, không phụ phí ẩn. GreenNode MaaS sử dụng API tương thích chuẩn OpenAI, giúp bạn tích hợp ngay với SDK và công cụ hiện có chỉ trong vài phút. Chỉ cần tạo API key trong AI Platform Console, trỏ base URL về endpoint của MaaS và bắt đầu gọi model — không cần thiết lập hạ tầng. Serverless API Giá cho 1M token. Model Hosting Input Cached input Output. Qwen 3.8 27B Self-host 13.250 VND 2.650 VND 79.500 VND Dùng thử API. GLM-5.3 Flash Self-host 4.253 VND 851 VND 14.178 VND Dùng thử API. DeepSeek V4.1 Flash Third-party 8.507 VND 170 VND 34.026 VND Dùng thử API. GLM-5.3 Self-host 37.100 VND 6.890 VND 116.600 VND. DeepSeek V4 Pro Third-party 54.442 VND 5.387 VND 108.883 VND. * Giá chưa bao gồm VAT. Giá dịch vụ được công khai trên nền tảng là giá chưa bao gồm thuế giá trị gia tăng (VAT), trừ trường hợp có thông báo khác. Công ty chủ quản: Công ty Cổ phần Dịch vụ - Dữ liệu Công nghệ thông tin Vi Na (GreenNode).",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T11:38:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://greennode.ai/pricing",
+      "https://greennode.ai/product/model-as-a-service"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w86-verify-fetch/pricing.html",
+      "/workspace/free-models/_research/w86-verify-fetch/maas.html"
+    ],
+    "research_wave": 86,
+    "authorization": "t124u"
+  }
+}
