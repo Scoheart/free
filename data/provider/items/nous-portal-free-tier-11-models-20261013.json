@@ -1,11 +1,11 @@
 {
   "id": "nous-portal-free-tier-11-models-20261013",
-  "title": "Nous Portal 免费档：11 个模型 $0（LongCat 2.5 Preview / Step 5 Preview / Laguna S 2.1 等）",
-  "model": "LongCat 2.5 Preview、LongCat 2.0、Step 5 Preview、Step 3.7 Flash、Laguna S/XS 2.1、Solar Mini 4、Ling 3.1 Flash、Ling 3.0 Flash Fin/Sante、MISSINGNO",
+  "title": "Nous Portal 免费档：当前官方 Free Models 为 3 个 $0 模型（Tinsel Alpha / Step 3.7 Flash / Solar Mini 4.5）",
+  "model": "stealth/tinsel-alpha、stepfun/step-3.7-flash:free、upstage/solar-mini-4-5:free",
   "type": "API",
   "deadline": null,
-  "url": "https://x.com/dextune/status/2109676718877458501",
-  "summary": "Nous Portal 免费档当前有 11 个模型标价 $0（已用 Portal 公开模型接口核对）。Portal 模型列表 $0/1M；Laguna S/XS 2.1 免费至 2026-10-31；在 Hermes Agent 里运行 hermes model 选 Nous Portal 即可用；条件：需 Nous Portal 账号与 API Key。截止：其他未公布截止日，随时可能调整，Nous Portal 免费档当前有 11 个模型标价 $0（已用 Portal 公开模型接口核对）：美团 LongCat 2.5 Preview（1M 上下文，社区称 Portal 日用量第一）、LongCat 2.0、阶跃 Step 5 Preview（1M 上下文）、Step 3.7 Flash、Poolside Laguna S/XS 2.1（免费截止 10/31）、Upstage Solar Mini 4、inclusionAI Ling 3.1 Flash / Ling 3.0 Flash Fin / Sante，以及 stealth/missingno。",
+  "url": "https://portal.nousresearch.com/models",
+  "summary": "据 Nous Portal 官方模型目录本轮核验：Free Models 分区当前有且仅有 3 个标 FREE、isFree 为 true、输入输出 $0 / 1M 的模型，分别是隐身模型 Tinsel Alpha（stealth/tinsel-alpha）、StepFun: Step 3.7 Flash (free)（stepfun/step-3.7-flash:free）和 Upstage: Solar Mini 4.5 (free)（upstage/solar-mini-4-5:free）。这与 2026-10 入库时「11 个免费模型」的名单已经不同，免费档本身并未整体结束，只是在架模型减少并更换。后两款以及 Tinsel 的 Nous 入口另有专条。需 Nous Portal 账号。此前实测免费档账户余额为 $0 时不能创建 API Key，免费模型可在 Portal 网页或 Hermes Agent 里用。官方未公布这三款当前的结束日，名单可能随时调整。不要为调用这些 $0 模型去绑卡或充值。",
   "source": "dextune",
   "collected_at": "2026-10-13T01:05:00+08:00",
   "expired": false,
@@ -67,5 +67,9 @@
     "status": "needs_user",
     "note": "账户余额为 $0，无法创建 API key；免费模型只能在网页使用",
     "at": "2026-11-10"
-  }
+  },
+  "updated_at": "2026-12-05T21:10:27+08:00",
+  "update_note": "官方 Free Models 现为 3 个 $0 模型，不再是标题原先写的 11 个；免费档未整体结束",
+  "last_verified_at": "2026-12-05T21:10:27+08:00",
+  "category": "providers"
 }
