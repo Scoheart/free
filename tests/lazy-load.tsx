@@ -97,6 +97,8 @@ try {
   const html = readFileSync(join(scratch, "provider", "index.html"), "utf8");
   check(html.includes("免费 &lt; API") && html.includes('data-slug="groq"'), "built HTML includes the first offer and platform tabs");
   check(html.includes("加载更多活动"), "built HTML includes pagination");
+  check(html.includes('href="https://github.com/Scoheart/model-providers/edit/main/overlay-providers.json"'),
+    "built model page links to the shared catalog overlay");
   const json = html.match(/<script id="catalog-snapshot" type="application\/json">(.*?)<\/script>/)?.[1];
   check(json && !json.includes("<") && JSON.parse(json).firstPage[0].title === "免费 < API", "bootstrap data is safe in HTML");
   check(!readFileSync(join(scratch, "compute", "index.html"), "utf8").includes('class="offer"'), "empty catalog renders without page zero");

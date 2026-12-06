@@ -35,11 +35,10 @@ test('keeps an ambiguous name unresolved and accepts an explicit provider ID', (
   assert.equal(findSharedOfferModels(ambiguous, { provider_id: 'openrouter', model_ids: ['openrouter/free'] })?.models.length, 1);
 });
 
-test('reads the same public snapshot as Gateway when requested', async () => {
-  let called = '';
-  await loadSharedModelProviders(async (input) => {
-    called = String(input);
+test('loads the published model catalog when requested', async () => {
+  const catalog = await loadSharedModelProviders(async (input) => {
+    assert.equal(String(input), 'https://raw.githubusercontent.com/Scoheart/model-providers/main/dist/models/model-providers.json');
     return Response.json(snapshot);
   });
-  assert.equal(called, 'https://raw.githubusercontent.com/Scoheart/model-providers/main/data/model-providers.json');
+  assert.deepEqual(catalog, snapshot);
 });

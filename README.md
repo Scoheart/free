@@ -63,7 +63,7 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 
 ## 数据源
 
-模型活动的「共享模型目录」按需读取 Model Providers 的 `data/model-providers.json`，并显示与 AI Gateway 相同的供应商 ID 和模型 ID。已确认的 ID 可以直接记录在活动的 `provider_id` 和 `model_ids` 字段。供应商和模型的公共资料通过共享编辑入口维护。 [公开快照](https://raw.githubusercontent.com/Scoheart/model-providers/main/data/model-providers.json) · [共享编辑入口](https://github.com/Scoheart/model-providers/edit/main/overrides.json)
+模型活动的「共享模型目录」按需读取 Model Providers 发布的 `dist/models/model-providers.json`，并显示与 AI Gateway 相同的供应商 ID 和模型 ID。已确认的 ID 可以直接记录在活动的 `provider_id` 和 `model_ids` 字段。供应商和模型的公共资料通过共享编辑入口维护。 [公开快照](https://raw.githubusercontent.com/Scoheart/model-providers/main/dist/models/model-providers.json) · [SHA-256 校验值](https://raw.githubusercontent.com/Scoheart/model-providers/main/dist/models/model-providers.json.sha256) · [共享编辑入口](https://github.com/Scoheart/model-providers/edit/main/overlay-providers.json)
 
 详情文件是源数据。扫描按栏目写入 `data/<topic>/items/<id>.json`，不要再写一份总的 `items.json`。构建根据这些详情生成索引。模型、Agent 和算力在构建时把平台目录和第一批活动写进 HTML。浏览器直接显示首屏，随后接管筛选和分页。
 
