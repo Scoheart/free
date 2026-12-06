@@ -1,4 +1,5 @@
 import { useContext, useSyncExternalStore, type ReactNode } from "react";
+import { editSharedModelProvidersUrl } from "../catalog/shared-model-providers";
 import { sectionTitles, sectionUrl, type Section } from "../routes";
 import { followSection, SiteNavigationContext } from "../site/navigation";
 import { safeUrl } from "./text";
@@ -78,5 +79,7 @@ export function PageHeader({ page, stats, counts, controls }: {
 export function PageFooter({ page }: { page: Section }) {
   return <footer className="foot">{page === "vps"
     ? "库存、价格和资格会变，下单前请打开官方页面核对。页面不展示账号、邮箱或密钥。"
-    : "数据来自公开帖子，领取前请自行核对官方条款。页面不展示 API Key。"}</footer>;
+    : "数据来自公开帖子，领取前请自行核对官方条款。页面不展示 API Key。"}
+    {page === "provider" && <> · <ExternalLink url={editSharedModelProvidersUrl}>编辑共享模型目录</ExternalLink></>}
+  </footer>;
 }

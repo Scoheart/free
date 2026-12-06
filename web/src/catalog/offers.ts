@@ -24,6 +24,8 @@ export interface Offer {
   model?: string | null;
   product?: string;
   platform?: string;
+  provider_id?: string;
+  model_ids?: string[];
   category?: string | null;
   kind?: string;
   summary?: string;

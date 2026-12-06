@@ -17,6 +17,7 @@ export const TOPICS = ["provider", "agent", "compute"];
 
 const LIST_FIELDS = [
   "title", "model", "product", "platform", "category", "summary",
+  "provider_id", "model_ids",
   "deadline", "url", "official_url", "terms_url", "docs_url", "go", "type",
 ];
 

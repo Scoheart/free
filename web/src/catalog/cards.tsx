@@ -7,6 +7,7 @@ import {
   statusLabels, summaryStatus, titleOf, type ClaimStatus, type GuideStep, type Offer,
 } from "./offers";
 import { categoryOf, goUrl } from "./platforms";
+import { SharedModelDetails } from "./shared-model-details";
 import { ExternalLink, useMobileLayout } from "../shared/ui";
 import { linkLabel, normalize, redactSecrets, safeUrl } from "../shared/text";
 
@@ -148,6 +149,7 @@ const OfferCard = memo(function OfferCard({ offer, urgent, platform, loadDetail 
         </div>
       )}
       {steps.length > 0 && <ClaimSteps steps={steps} />}
+      {offer.section === "provider" && <SharedModelDetails offer={{ ...offer, ...shown }} />}
     </article>
   );
 });
