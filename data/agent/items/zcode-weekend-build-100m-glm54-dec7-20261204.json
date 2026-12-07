@@ -1,6 +1,6 @@
 {
   "id": "zcode-weekend-build-100m-glm54-dec7-20261204",
-  "title": "智谱 ZCode Weekend Build：可领 1 亿 GLM-5.4 tokens（领完即止；使用窗至 2026-12-07 09:00 北京）",
+  "title": "已结束：智谱 ZCode Weekend Build：可领 1 亿 GLM-5.4 tokens（领完即止；使用窗至 2026-12-07 09:00 北京）",
   "deadline": "2026-12-07T09:00:00+08:00",
   "url": "https://zcode.z.ai/cn",
   "summary": "据 X 上的报道，智谱官方账号 @zcode_ai 于 2026-12-04 21:06 / 21:07 北京时间宣布本周末 ZCode Weekend Build：每份可领取 100M（1 亿）GLM-5.4 tokens。领取从 2026-12-04 11:00 UTC（北京 19:00）开始，数量有限、领完即止。额度使用窗为 2026-12-04 15:00 UTC 至 2026-12-07 01:00 UTC（北京 12 月 4 日 23:00 至 12 月 7 日 09:00）。需更新到最新版 ZCode，从应用内弹窗领取，再把供应商切换到 Start Plan；每个账号限领一次。这是客户端内的限时额度，不是对外可导出的零价托管 API，也不要并入已有的新用户 Start Plan 5 天每天 800 万体验套餐，或已过期的 Weekend Build 第 8–10 轮（当时送的是数亿 GLM-5.3-Flash tokens）。官方配置文档在本轮抓取时尚未写本轮活动，条款以官方 X 帖为准。官方帖未要求为这项领取绑卡。社区在北京 20:14 已有「已被抢空」的说法，但官方 21:06 发帖时仍只写供应有限、未宣布结束；本轮未登录客户端核查库存。社区称仅限官方客户端、导不出 API Key，官方帖未写这些细节，不能当已核条款。",
@@ -11,7 +11,7 @@
     "额度自北京 23:00 起可用，至 2026-12-07 09:00 结束"
   ],
   "collected_at": "2026-12-04T21:16:19+08:00",
-  "expired": false,
+  "expired": true,
   "auto_claim": {
     "status": "needs_user",
     "note": "只能在最新版 ZCode 客户端里从弹窗领取，并把供应商切到 Start Plan；无法在网页代领。官方写领完即止，社区 20:14 已有抢空说法，本轮未登录客户端核查库存。不要为此开通付费套餐或绑卡。",
@@ -38,7 +38,7 @@
   "product": "ZCode Weekend Build（GLM-5.4，100M tokens）",
   "model": "GLM-5.4",
   "type": "限时免费",
-  "source": "据 X 上的报道 https://x.com/zcode_ai/status/2128838475898372480（@zcode_ai，2026-12-04T13:06:38Z / 北京 21:06）、https://x.com/zcode_ai/status/2128838589165531483（同账号约 1 分钟后的英文帖）；官网 https://zcode.z.ai/cn",
+  "source": "据 X 上的报道 https://x.com/zcode_ai/status/2128838475898372480（@zcode_ai，2026-12-04T13:06:38Z / 北京 21:06）、https://x.com/zcode_ai/status/2128838589165531483（同账号约 1 分钟后的英文帖）；官网 https://zcode.z.ai/cn；2026-12-07 09:00 档再核 https://zcode.z.ai/cn 、changelog 与 docs/welcome ，未见延期。",
   "providers": [
     {
       "name": "智谱 ZCode",
@@ -65,5 +65,8 @@
     "need_app",
     "limited_supply"
   ],
-  "section": "agent"
+  "section": "agent",
+  "updated_at": "2026-12-07T09:14:00+08:00",
+  "last_verified_at": "2026-12-07T09:14:00+08:00",
+  "update_note": "2026-12-07 09:00 档：使用窗至 2026-12-07 09:00 北京已过；官网首页、更新日志与文档未见延期，不再展示该周末包，标为过期。"
 }
