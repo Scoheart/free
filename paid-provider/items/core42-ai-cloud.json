@@ -1,0 +1,20 @@
+{
+  "id": "core42-ai-cloud",
+  "name": "Core42 AI Cloud / Compass",
+  "official_url": "https://www.core42.ai/products/ai-cloud",
+  "pricing_summary": "官方 Sovereign AI Cloud 提供 Model catalog / Model-as-a-service，并有 Compass 统一 API（官方写 compatible with OpenAI and Azure OpenAI，含 API key management）。目录包括 OpenAI、Anthropic、Cohere、Meta、Mistral 等提供商模型。定价官方写 Immediate, pay-as-you-go pricing via the sovereign AI Cloud console。这是按量付费的托管模型接口，未核实常设免费档。docs.aicloud.core42.ai 本轮几乎为空，未作为证据；公开摘录未给出 api_base 或具体 token 单价，不编造。",
+  "official_quote": "Immediate, pay-as-you-go pricing via the sovereign AI Cloud console. Perfect for prototyping, model testing, and ML experiments that need to launch fast without commitment. How it works ... Model Hosting & Inference Inference Model catalog Model-as-a-service. Compass offers a single unified API that allows developers to integrate AI models directly into applications. Compass API protocol is compatible with OpenAI and Azure OpenAI. We regularly onboard new closed-source and open-source releases and currently offers models from 12 providers including OpenAI, Anthropic, Cohere, Meta, Mistral, Stability AI, xAI, DeepSeek, Qwen, MBZUAI, Liquid AI, and Inception. Compass provides platform-level governance through API key management.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:25:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.core42.ai/products/ai-cloud",
+      "https://www.core42.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w70-catalogs/_extracts/core42_cloud.txt",
+      "/workspace/free-models/_research/w70-catalogs/_extracts/core42.txt"
+    ],
+    "research_wave": 70
+  }
+}

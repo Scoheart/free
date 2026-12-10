@@ -1,0 +1,22 @@
+{
+  "id": "picsart",
+  "name": "Picsart API Platform",
+  "official_url": "https://picsart.com/api-platform",
+  "api_base": "https://api.picsart.com",
+  "pricing_summary": "官方托管 API，文档写生产环境 Base URL 为 https://api.picsart.com，请求头 Authorization: Bearer。计费是按次生成付费，官方写 no seats and no subscription minimum；视频按输出秒数、图像按 generation、语音按 1K 字符或按分钟、文本按 1M tokens。例如页面列出 Picsart Makeup from $0.011 / gen、Picsart Image Edit from $0.01 / gen。未找到官方 Free API 档或免绑卡句子。",
+  "official_quote": "How does API pricing work? You pay per generation, with no seats and no subscription minimum. Video bills per second of output, images per generation, speech per 1K characters or per minute, and text per 1M tokens. Base URL # Production https://api.picsart.com",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://picsart.com/api-platform",
+      "https://picsart.com/api-platform/docs/api-reference"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w57-catalogs/_extracts/picsart_pricing.txt",
+      "/workspace/free-models/_research/w57-catalogs/_extracts/picsart_docs.txt",
+      "/workspace/free-models/_research/w57-catalogs/_extracts/picsart_home.txt"
+    ],
+    "research_wave": 57
+  }
+}

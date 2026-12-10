@@ -1,0 +1,19 @@
+{
+  "id": "inco",
+  "name": "Inco Platform",
+  "official_url": "https://platform.inco.ai/docs",
+  "api_base": "https://api.inco.ai/v1",
+  "pricing_summary": "官方文档写 Access is prepaid：每次请求按 token 计量，按模型费率从 credit 余额扣费，缓存输入按更低的 cached-input 费率。余额为零时请求返回官方 402，直到充值。官方错误文案是 credit_balance_exhausted：Your credit balance is empty. Add credit to resume。OpenAI / Anthropic 兼容，base 为 https://api.inco.ai/v1。未找到官方 Free 档。",
+  "official_quote": "Access is prepaid : each request is metered to the token and paid from your credit balance at the model's rates, with cached input tokens at the lower cached-input rate. When the balance reaches zero, requests return 402 until you add credit. 402 credit_balance_exhausted 402 Your credit balance is empty. Add credit to resume. OpenAI SDK base_url https://api.inco.ai/v1",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:02:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://platform.inco.ai/docs"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w34-catalogs/_extracts/platform_inco_ai_docs.txt"
+    ],
+    "research_wave": 34
+  }
+}

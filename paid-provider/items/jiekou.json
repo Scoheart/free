@@ -1,0 +1,19 @@
+{
+  "id": "jiekou",
+  "name": "接口AI（JieKou.AI）",
+  "official_url": "https://docs.jiekou.ai/docs/support/quickstart",
+  "pricing_summary": "官方快速开始第 3 步写使用服务需要账户余额不为 0，余额不足需按支付方式充值，并推荐设置自动充值。这是预付余额后的托管模型 API，不是免绑卡免费档。页面 meta 出现过「新用户赠送体验代金券」，但快速开始正文没有定量额度或免绑卡句子，本条不把该券写成常设免费档。本轮未在该页钉死官方 api_base，故不填写。",
+  "official_quote": "3. 保持账户中有足够的账户余额 使用接口AI的服务需要账户中余额不为0，请访问 充值页面 检查余额，如果余额不足请按照 支付方式 指南进行充值。 此外，为避免服务中断，请确保您的账户中有足够的账户余额， 设置自动充值 是推荐的做法。",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:02:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.jiekou.ai/docs/support/quickstart",
+      "https://jiekou.vip/billing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w32-catalogs/_extracts/docs_jiekou_ai_docs_support_quickstart.txt"
+    ],
+    "research_wave": 32
+  }
+}

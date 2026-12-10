@@ -1,0 +1,789 @@
+{
+  "generated_at": "2026-12-02T12:49:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "count": 91,
+  "note": "High-confidence paid hosted model APIs from already-verified official pages. This is not a complete non-free total and is not published to the free site.",
+  "items": [
+    {
+      "id": "360-zhinao",
+      "name": "360智脑开放平台",
+      "official_url": "https://ai.360.com/open/zh/models/360zhinao/360zhinao-pro",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:02:00+08:00",
+      "path": "items/360-zhinao.json",
+      "api_base": "https://api.360.cn/v1"
+    },
+    {
+      "id": "acapela-cloud",
+      "name": "Acapela Cloud",
+      "official_url": "https://www.acapela-cloud.com/docs_api/",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:07:00+08:00",
+      "path": "items/acapela-cloud.json",
+      "api_base": "https://www.acapela-cloud.com/api/"
+    },
+    {
+      "id": "aimlapi",
+      "name": "AI/ML API",
+      "official_url": "https://docs.aimlapi.com/faq/free-tier",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/aimlapi.json"
+    },
+    {
+      "id": "aitunnel",
+      "name": "AITUNNEL",
+      "official_url": "https://aitunnel.ru/faq",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:02:00+08:00",
+      "path": "items/aitunnel.json",
+      "api_base": "https://api.aitunnel.ru/v1"
+    },
+    {
+      "id": "aiwave",
+      "name": "AIWave",
+      "official_url": "https://aiwave.live/pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/aiwave.json",
+      "api_base": "https://aiwave.live/v1"
+    },
+    {
+      "id": "aki-io",
+      "name": "AKI.IO",
+      "official_url": "https://aki.io/models/",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:31:00+08:00",
+      "path": "items/aki-io.json"
+    },
+    {
+      "id": "ambient",
+      "name": "Ambient",
+      "official_url": "https://ambient.xyz/pricing/",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/ambient.json"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic Claude API",
+      "official_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:07:00+08:00",
+      "path": "items/anthropic.json"
+    },
+    {
+      "id": "awansiber",
+      "name": "AwanSiber",
+      "official_url": "https://ai.awansiber.co.id/",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:02:00+08:00",
+      "path": "items/awansiber.json",
+      "api_base": "https://ai.awansiber.co.id/v1"
+    },
+    {
+      "id": "beget-ai-gateway",
+      "name": "Beget AI Gateway",
+      "official_url": "https://beget.com/ru/cloud/ai-gateway",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T11:52:00+08:00",
+      "path": "items/beget-ai-gateway.json"
+    },
+    {
+      "id": "bhashini-apis",
+      "name": "Bhashini.ai APIs",
+      "official_url": "https://www.bhashini.ai/pricing",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T11:23:00+08:00",
+      "path": "items/bhashini-apis.json"
+    },
+    {
+      "id": "civo-relaxai",
+      "name": "Civo relaxAI",
+      "official_url": "https://www.civo.com/ai/relaxai",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T10:25:00+08:00",
+      "path": "items/civo-relaxai.json"
+    },
+    {
+      "id": "claid",
+      "name": "Claid API",
+      "official_url": "https://claid.ai/api-pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/claid.json"
+    },
+    {
+      "id": "cloud-ru-evolution-foundation-models",
+      "name": "Cloud.ru Evolution Foundation Models",
+      "official_url": "https://cloud.ru/products/evolution-foundation-models",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T11:13:00+08:00",
+      "path": "items/cloud-ru-evolution-foundation-models.json",
+      "api_base": "https://foundation-models.api.cloud.ru/v1/"
+    },
+    {
+      "id": "core42-ai-cloud",
+      "name": "Core42 AI Cloud / Compass",
+      "official_url": "https://www.core42.ai/products/ai-cloud",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:25:00+08:00",
+      "path": "items/core42-ai-cloud.json"
+    },
+    {
+      "id": "coreshub-model-online-server",
+      "name": "基石智算 CoreHub 大模型在线推理",
+      "official_url": "https://docs.coreshub.cn/console/big_model_server/introduce/model_online_server/",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T11:16:00+08:00",
+      "path": "items/coreshub-model-online-server.json",
+      "api_base": "https://openapi.coreshub.cn/v1"
+    },
+    {
+      "id": "crusoe-serverless-inference",
+      "name": "Crusoe Serverless Inference",
+      "official_url": "https://www.crusoe.ai/cloud/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T12:11:00+08:00",
+      "path": "items/crusoe-serverless-inference.json",
+      "api_base": "https://api.inference.crusoecloud.com/v1"
+    },
+    {
+      "id": "cutout-pro",
+      "name": "Cutout.pro API",
+      "official_url": "https://www.cutout.pro/image-pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:07:00+08:00",
+      "path": "items/cutout-pro.json"
+    },
+    {
+      "id": "databyte-cloud",
+      "name": "DataByte Cloud LLM API Gateway",
+      "official_url": "https://ai.databyte.co.id/",
+      "pricing_model": "subscription",
+      "collected_at": "2026-12-02T10:07:00+08:00",
+      "path": "items/databyte-cloud.json",
+      "api_base": "https://ai.databyte.co.id/v1"
+    },
+    {
+      "id": "domoai-enterprise-api",
+      "name": "DomoAI Enterprise API",
+      "official_url": "https://docs.domoai.app/pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T12:49:00+08:00",
+      "path": "items/domoai-enterprise-api.json",
+      "api_base": "https://api.domoai.com"
+    },
+    {
+      "id": "e2e-blaze",
+      "name": "E2E Networks Blaze",
+      "official_url": "https://www.e2enetworks.com/blaze",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:25:00+08:00",
+      "path": "items/e2e-blaze.json",
+      "api_base": "https://blaze.e2enetworks.net/v1"
+    },
+    {
+      "id": "forefront",
+      "name": "Forefront",
+      "official_url": "https://forefront.ai/pricing",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T12:25:00+08:00",
+      "path": "items/forefront.json",
+      "api_base": "https://api.forefront.ai/v1"
+    },
+    {
+      "id": "fotor-ai-apis",
+      "name": "Fotor AI APIs",
+      "official_url": "https://developers.fotor.com/",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T12:42:00+08:00",
+      "path": "items/fotor-ai-apis.json",
+      "api_base": "https://api-b.fotor.com"
+    },
+    {
+      "id": "generated-photos-api",
+      "name": "Generated Photos API",
+      "official_url": "https://generated.photos/api",
+      "pricing_model": "subscription",
+      "collected_at": "2026-12-02T12:42:00+08:00",
+      "path": "items/generated-photos-api.json"
+    },
+    {
+      "id": "gooseai",
+      "name": "GooseAI",
+      "official_url": "https://goose.ai/pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T12:17:00+08:00",
+      "path": "items/gooseai.json",
+      "api_base": "https://api.goose.ai/v1"
+    },
+    {
+      "id": "greennode-maas",
+      "name": "GreenNode MaaS",
+      "official_url": "https://greennode.ai/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T11:38:00+08:00",
+      "path": "items/greennode-maas.json"
+    },
+    {
+      "id": "greenpt",
+      "name": "GreenPT API",
+      "official_url": "https://www.greenpt.com/eu-inference-api",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:25:00+08:00",
+      "path": "items/greenpt.json",
+      "api_base": "https://api.greenpt.ai/v1"
+    },
+    {
+      "id": "hao-ai",
+      "name": "Hao.ai",
+      "official_url": "https://hao.ai/",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/hao-ai.json",
+      "api_base": "https://api.hao.ai/v1"
+    },
+    {
+      "id": "hopper",
+      "name": "Hopper",
+      "official_url": "https://withhopper.com/",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/hopper.json",
+      "api_base": "https://api.withhopper.com/v1"
+    },
+    {
+      "id": "hostinger-ai-router",
+      "name": "Hostinger AI Router",
+      "official_url": "https://www.hostinger.com/ai-router",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T11:57:00+08:00",
+      "path": "items/hostinger-ai-router.json"
+    },
+    {
+      "id": "huru",
+      "name": "Huru",
+      "official_url": "https://www.huruai.xyz/docs",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:07:00+08:00",
+      "path": "items/huru.json",
+      "api_base": "https://www.huruai.xyz/v1"
+    },
+    {
+      "id": "hyperstack-ai-studio",
+      "name": "Hyperstack AI Studio",
+      "official_url": "https://www.hyperstack.cloud/ai-studio",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:41:00+08:00",
+      "path": "items/hyperstack-ai-studio.json"
+    },
+    {
+      "id": "icons8-image-ai-apis",
+      "name": "Icons8 image AI APIs",
+      "official_url": "https://developers.icons8.com/",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T12:42:00+08:00",
+      "path": "items/icons8-image-ai-apis.json"
+    },
+    {
+      "id": "illuminarty",
+      "name": "Illuminarty",
+      "official_url": "https://illuminarty.ai/en/",
+      "pricing_model": "subscription",
+      "collected_at": "2026-12-02T12:49:00+08:00",
+      "path": "items/illuminarty.json"
+    },
+    {
+      "id": "inception-labs-mercury-api",
+      "name": "Inception Labs Mercury API",
+      "official_url": "https://docs.inceptionlabs.ai/get-started/models",
+      "pricing_model": "trial_then_paid",
+      "collected_at": "2026-12-02T11:45:00+08:00",
+      "path": "items/inception-labs-mercury-api.json",
+      "api_base": "https://api.inceptionlabs.ai/v1"
+    },
+    {
+      "id": "inco",
+      "name": "Inco Platform",
+      "official_url": "https://platform.inco.ai/docs",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:02:00+08:00",
+      "path": "items/inco.json",
+      "api_base": "https://api.inco.ai/v1"
+    },
+    {
+      "id": "inference-sh",
+      "name": "inference.sh",
+      "official_url": "https://inference.sh/pricing",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T10:36:00+08:00",
+      "path": "items/inference-sh.json",
+      "api_base": "https://api.inference.sh"
+    },
+    {
+      "id": "jiekou",
+      "name": "接口AI（JieKou.AI）",
+      "official_url": "https://docs.jiekou.ai/docs/support/quickstart",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:02:00+08:00",
+      "path": "items/jiekou.json"
+    },
+    {
+      "id": "krea-api",
+      "name": "Krea API",
+      "official_url": "https://www.krea.ai/app/api/pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T12:17:00+08:00",
+      "path": "items/krea-api.json"
+    },
+    {
+      "id": "krutrim-ai-studio",
+      "name": "Krutrim Cloud AI Studio",
+      "official_url": "https://www.olakrutrim.com/ai-studio",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:41:00+08:00",
+      "path": "items/krutrim-ai-studio.json",
+      "api_base": "https://cloud.olakrutrim.com/v1"
+    },
+    {
+      "id": "liquid-ai-hosted-api",
+      "name": "Liquid AI Hosted API",
+      "official_url": "https://www.liquid.ai/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T11:52:00+08:00",
+      "path": "items/liquid-ai-hosted-api.json",
+      "api_base": "https://api.liquid.ai/openai/v1"
+    },
+    {
+      "id": "magalu-cloud-ai-hub",
+      "name": "Magalu Cloud AI Hub",
+      "official_url": "https://docs.magalu.cloud/docs/ai-hub/prices",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T11:29:00+08:00",
+      "path": "items/magalu-cloud-ai-hub.json"
+    },
+    {
+      "id": "meituhub",
+      "name": "MeituHub",
+      "official_url": "https://www.meituhub.com/zh-cn/pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T12:33:00+08:00",
+      "path": "items/meituhub.json"
+    },
+    {
+      "id": "melious",
+      "name": "Melious",
+      "official_url": "https://melious.ai/pricing",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T10:31:00+08:00",
+      "path": "items/melious.json",
+      "api_base": "https://api.melious.ai/v1"
+    },
+    {
+      "id": "microsoft-foundry",
+      "name": "Microsoft Foundry (Azure AI Foundry)",
+      "official_url": "https://azure.microsoft.com/en-us/pricing/details/microsoft-foundry/",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/microsoft-foundry.json"
+    },
+    {
+      "id": "mixlayer",
+      "name": "Mixlayer",
+      "official_url": "https://www.mixlayer.com/pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:25:00+08:00",
+      "path": "items/mixlayer.json",
+      "api_base": "https://models.mixlayer.ai/v1"
+    },
+    {
+      "id": "modal-model-apis",
+      "name": "Modal Model APIs",
+      "official_url": "https://modal.com/products/model-apis",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T11:05:00+08:00",
+      "path": "items/modal-model-apis.json"
+    },
+    {
+      "id": "modelfront-qe-ape-api",
+      "name": "ModelFront QE/APE API",
+      "official_url": "https://www.modelfront.com/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T12:46:00+08:00",
+      "path": "items/modelfront-qe-ape-api.json",
+      "api_base": "https://api.modelfront.com"
+    },
+    {
+      "id": "nanogpt",
+      "name": "NanoGPT API",
+      "official_url": "https://nano-gpt.com/pricing",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T10:46:00+08:00",
+      "path": "items/nanogpt.json",
+      "api_base": "https://api.nano-gpt.com/api/v1"
+    },
+    {
+      "id": "naver-clova-studio",
+      "name": "NAVER Cloud CLOVA Studio",
+      "official_url": "https://guide.ncloud-docs.com/docs/en/clovastudio-spec",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/naver-clova-studio.json"
+    },
+    {
+      "id": "near-ai-cloud",
+      "name": "NEAR AI Cloud",
+      "official_url": "https://near.ai/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T12:17:00+08:00",
+      "path": "items/near-ai-cloud.json",
+      "api_base": "https://cloud-api.near.ai/v1"
+    },
+    {
+      "id": "neuronai-uz",
+      "name": "NeuronAI",
+      "official_url": "https://neuronai.uz/en/pricing/",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:02:00+08:00",
+      "path": "items/neuronai-uz.json",
+      "api_base": "https://my.neuronai.uz/api/v1"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI API",
+      "official_url": "https://platform.openai.com/docs/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:07:00+08:00",
+      "path": "items/openai.json",
+      "api_base": "https://api.openai.com/v1"
+    },
+    {
+      "id": "phala-tee",
+      "name": "Phala TEE model endpoints",
+      "official_url": "https://phala.com/models",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:31:00+08:00",
+      "path": "items/phala-tee.json",
+      "api_base": "https://inference.phala.com/v1"
+    },
+    {
+      "id": "picpurify",
+      "name": "PicPurify",
+      "official_url": "https://www.picpurify.com/pricing.html",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T12:49:00+08:00",
+      "path": "items/picpurify.json"
+    },
+    {
+      "id": "picsart",
+      "name": "Picsart API Platform",
+      "official_url": "https://picsart.com/api-platform",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/picsart.json",
+      "api_base": "https://api.picsart.com"
+    },
+    {
+      "id": "pika-api-club",
+      "name": "Pika API Club",
+      "official_url": "https://dev.pika.art/pricing",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T10:51:00+08:00",
+      "path": "items/pika-api-club.json"
+    },
+    {
+      "id": "pixelcut",
+      "name": "Pixelcut API",
+      "official_url": "https://www.pixelcut.ai/api",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/pixelcut.json"
+    },
+    {
+      "id": "poe",
+      "name": "Poe OpenAI-compatible API",
+      "official_url": "https://creator.poe.com/docs/external-applications/openai-compatible-api",
+      "pricing_model": "subscription",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/poe.json",
+      "api_base": "https://api.poe.com/v1"
+    },
+    {
+      "id": "prem-api",
+      "name": "Prem API",
+      "official_url": "https://docs.prem.io/models-and-pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:02:00+08:00",
+      "path": "items/prem-api.json",
+      "api_base": "https://gateway.prem.io"
+    },
+    {
+      "id": "prime-intellect",
+      "name": "Prime Intellect Inference API",
+      "official_url": "https://docs.primeintellect.ai/inference/overview",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:02:00+08:00",
+      "path": "items/prime-intellect.json",
+      "api_base": "https://api.pinference.ai/api/v1"
+    },
+    {
+      "id": "reka-chat-completions",
+      "name": "Reka Chat Completions",
+      "official_url": "https://docs.reka.ai/pricing.md",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/reka-chat-completions.json",
+      "api_base": "https://api.reka.ai/v1"
+    },
+    {
+      "id": "retell-ai",
+      "name": "Retell AI",
+      "official_url": "https://www.retellai.com/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/retell-ai.json"
+    },
+    {
+      "id": "runpod-public-endpoints",
+      "name": "RunPod Public Endpoints",
+      "official_url": "https://docs.runpod.io/public-endpoints/overview",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:46:00+08:00",
+      "path": "items/runpod-public-endpoints.json",
+      "api_base": "https://api.runpod.ai/v2"
+    },
+    {
+      "id": "salad-ai-gateway",
+      "name": "Salad AI Gateway",
+      "official_url": "https://docs.salad.com/ai-gateway/reference/pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T11:05:00+08:00",
+      "path": "items/salad-ai-gateway.json",
+      "api_base": "https://ai.salad.cloud/v1"
+    },
+    {
+      "id": "sand-ai",
+      "name": "Sand AI Platform (MAGI-2)",
+      "official_url": "https://platform.sand.ai/docs/model-pricing/",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:33:00+08:00",
+      "path": "items/sand-ai.json",
+      "api_base": "https://api.sand.ai"
+    },
+    {
+      "id": "scenario",
+      "name": "Scenario API",
+      "official_url": "https://help.scenario.com/articles/7934059476-api-usage-and-credits-compute-units",
+      "pricing_model": "subscription",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/scenario.json"
+    },
+    {
+      "id": "scx",
+      "name": "SCX.ai",
+      "official_url": "https://scx.ai/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:31:00+08:00",
+      "path": "items/scx.json",
+      "api_base": "https://api.scx.ai/v1"
+    },
+    {
+      "id": "segmind",
+      "name": "Segmind",
+      "official_url": "https://www.segmind.com/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/segmind.json",
+      "api_base": "https://api.segmind.com/v1"
+    },
+    {
+      "id": "silma",
+      "name": "SILMA AI",
+      "official_url": "https://silma.ai/",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:25:00+08:00",
+      "path": "items/silma.json"
+    },
+    {
+      "id": "sk-telecom-ax-tts",
+      "name": "SK Telecom A.X TTS",
+      "official_url": "https://openapi.sk.com/products/calc?svcSeq=67",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T12:25:00+08:00",
+      "path": "items/sk-telecom-ax-tts.json"
+    },
+    {
+      "id": "skypilot-tokens",
+      "name": "SkyPilot Tokens",
+      "official_url": "https://skypilot.ai/tokens",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:57:00+08:00",
+      "path": "items/skypilot-tokens.json",
+      "api_base": "https://tokens.skypilot.ai/v1"
+    },
+    {
+      "id": "stockimg-ai-api",
+      "name": "Stockimg.ai API",
+      "official_url": "https://stockimg.ai/api-docs/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T12:46:00+08:00",
+      "path": "items/stockimg-ai-api.json"
+    },
+    {
+      "id": "tensoropera-serverless",
+      "name": "TensorOpera serverless model serving",
+      "official_url": "https://tensoropera.ai/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:57:00+08:00",
+      "path": "items/tensoropera-serverless.json"
+    },
+    {
+      "id": "tensorx",
+      "name": "TensorX",
+      "official_url": "https://docs.tensorx.ai/billing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:31:00+08:00",
+      "path": "items/tensorx.json",
+      "api_base": "https://api.tensorx.ai/v1"
+    },
+    {
+      "id": "textsynth",
+      "name": "TextSynth",
+      "official_url": "https://textsynth.com/pricing.html",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T12:17:00+08:00",
+      "path": "items/textsynth.json",
+      "api_base": "https://api.textsynth.com/v1"
+    },
+    {
+      "id": "therouter",
+      "name": "TheRouter.ai",
+      "official_url": "https://therouter.ai/pricing/",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:41:00+08:00",
+      "path": "items/therouter.json",
+      "api_base": "https://api.therouter.ai/v1"
+    },
+    {
+      "id": "thinking-machines-tinker",
+      "name": "Thinking Machines Lab Tinker",
+      "official_url": "https://thinkingmachines.ai/tinker/pricing/",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T11:45:00+08:00",
+      "path": "items/thinking-machines-tinker.json"
+    },
+    {
+      "id": "timeweb-ai-gateway",
+      "name": "Timeweb Cloud AI Gateway",
+      "official_url": "https://timeweb.cloud/services/ai-gateway",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:28:00+08:00",
+      "path": "items/timeweb-ai-gateway.json"
+    },
+    {
+      "id": "topaz-labs-api",
+      "name": "Topaz Labs API",
+      "official_url": "https://www.topazlabs.com/api",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T10:33:00+08:00",
+      "path": "items/topaz-labs-api.json"
+    },
+    {
+      "id": "unifically",
+      "name": "UnificAlly",
+      "official_url": "https://unifically.com/pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:31:00+08:00",
+      "path": "items/unifically.json",
+      "api_base": "https://api.unifically.com/v1"
+    },
+    {
+      "id": "vapi",
+      "name": "Vapi",
+      "official_url": "https://vapi.ai/pricing",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/vapi.json"
+    },
+    {
+      "id": "veed",
+      "name": "VEED API",
+      "official_url": "https://www.veed.io/api",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/veed.json",
+      "api_base": "https://api.veed.io/v1"
+    },
+    {
+      "id": "verda-inference",
+      "name": "Verda Inference",
+      "official_url": "https://verda.com/inference",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T10:31:00+08:00",
+      "path": "items/verda-inference.json",
+      "api_base": "https://inference.verda.com/v1"
+    },
+    {
+      "id": "vivgrid",
+      "name": "Vivgrid Model API",
+      "official_url": "https://vivgrid.com/docs/models",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T10:28:00+08:00",
+      "path": "items/vivgrid.json",
+      "api_base": "https://api.vivgrid.com/v1"
+    },
+    {
+      "id": "wafer-serverless",
+      "name": "Wafer Serverless",
+      "official_url": "https://app.wafer.ai/pricing",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T10:28:00+08:00",
+      "path": "items/wafer-serverless.json"
+    },
+    {
+      "id": "weaviate-cloud-embeddings",
+      "name": "Weaviate Cloud Embeddings",
+      "official_url": "https://weaviate.io/product/embeddings",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T12:46:00+08:00",
+      "path": "items/weaviate-cloud-embeddings.json"
+    },
+    {
+      "id": "writer",
+      "name": "Writer",
+      "official_url": "https://writer.com/plans/",
+      "pricing_model": "trial_then_paid",
+      "collected_at": "2026-12-02T09:57:00+08:00",
+      "path": "items/writer.json",
+      "card_required": "no_for_14_day_trial"
+    },
+    {
+      "id": "xiaomi-mimo-api",
+      "name": "Xiaomi MiMo API",
+      "official_url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "pricing_model": "subscription_and_pay_as_you_go",
+      "collected_at": "2026-12-02T11:34:00+08:00",
+      "path": "items/xiaomi-mimo-api.json",
+      "api_base": "https://api.xiaomimimo.com/v1"
+    },
+    {
+      "id": "yunxin-maas-api",
+      "name": "网易云信大模型 API",
+      "official_url": "https://doc.yunxin.163.com/maas-api/concept/DU1Nzk4Nzk?platform=client",
+      "pricing_model": "prepaid_credits",
+      "collected_at": "2026-12-02T11:23:00+08:00",
+      "path": "items/yunxin-maas-api.json",
+      "api_base": "https://ai.yunxinapi.com/hub/v1"
+    },
+    {
+      "id": "zyphra-inference-api",
+      "name": "Zyphra Inference API",
+      "official_url": "https://www.zyphra.com/open-intelligence",
+      "pricing_model": "pay_as_you_go",
+      "collected_at": "2026-12-02T12:11:00+08:00",
+      "path": "items/zyphra-inference-api.json",
+      "api_base": "https://api.zyphracloud.com/api/v1"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "inference-sh",
+  "name": "inference.sh",
+  "official_url": "https://inference.sh/pricing",
+  "api_base": "https://api.inference.sh",
+  "pricing_summary": "官方是托管模型/应用网格 API（any ai model, one api）。Starter 官方为 get started with basic access $0，对比表 credits/mo $0，不是赠送推理额度的免费模型档。定价页写 subscribe for monthly credits and higher limits, or pay as you go；each app call costs based on compute time + app fee。模型/应用按量或按次计费，例如 alibaba / qwen-image-2 $0.035/image。Pro 为 $20/mo 含 $20 credits/mo included，Team 为 $200/mo 含 $200 credits/mo included。FAQ 写 included credits 用尽后 you can keep running tasks on a pay-as-you-go basis. add credits anytime；付款 we accept credit/debit cards, bank transfers, and stablecoins — all processed securely via Stripe。博客所称 The platform has a free tier 是平台起步档（$0 计划、$0 含额），模型仍按价目计费，不要写成免费档。个别决策模型标 $0.042/M input, output free 或 $0.10/M input, output free，是付费 input 上的 $0 output 费率，不是常设免费档。调用示例为 POST https://api.inference.sh/apps/run。本条不按应用拆条，不编造 402/429。",
+  "official_quote": "simple, transparent pricing. subscribe for monthly credits and higher limits, or pay as you go. every app shows its cost upfront. starter get started with basic access $0. compare plans starter pro team price $0 $20/mo $200/mo credits/mo $0 $20 $200. pro for individuals building with AI $20 /mo $20 credits/mo included. app pricing per-call pricing for every app on the grid. pay only for what you run. alibaba / qwen-image-2 $0.035/image. how does pricing work? subscribe for monthly credits and higher limits, or pay as you go. each app call costs based on compute time + app fee. what happens when i run out of included credits? you can keep running tasks on a pay-as-you-go basis. add credits anytime — no surprises, you set spending limits. what payment methods do you accept? we accept credit/debit cards, bank transfers, and stablecoins — all processed securely via Stripe. enterprise customers can also pay by invoice. curl https://api.inference.sh/apps/run -H \"Authorization: Bearer inf_your_key\". The platform has a free tier, so you can experiment before committing. typesafe / jev $0.042/M input, output free.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T10:36:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://inference.sh/pricing",
+      "https://inference.sh/docs/api/authentication",
+      "https://inference.sh/blog/guides/what-is-inference-sh",
+      "https://inference.sh/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w74-catalogs/_extracts/inf_pricing.txt",
+      "/workspace/free-models/_research/w74-catalogs/inf_pricing",
+      "/workspace/free-models/_research/w74-catalogs/_extracts/inf_auth.txt",
+      "/workspace/free-models/_research/w74-catalogs/_extracts/inf_what.txt"
+    ],
+    "research_wave": 74,
+    "note": "FAQ answers including Stripe wording are in the official pricing page JSON-LD, saved in w74-catalogs/inf_pricing; the text extract did not expand the accordion."
+  }
+}

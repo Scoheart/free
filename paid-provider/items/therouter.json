@@ -1,0 +1,26 @@
+{
+  "id": "therouter",
+  "name": "TheRouter.ai",
+  "official_url": "https://therouter.ai/pricing/",
+  "api_base": "https://api.therouter.ai/v1",
+  "pricing_summary": "官方是 OpenAI 兼容的按量/BYOK 路由网关，基址 https://api.therouter.ai/v1。价目示例：Claude Sonnet 4.6 Input $3.24 / 1M tokens、Output $16.20 / 1M tokens；GPT-4o $2.70 / $10.80。官方写 Payments are processed through Stripe Checkout。定价页 FAQ（JSON-LD）：Does BYOK mean TheRouter becomes free? No. BYOK keeps model charges on your own cloud account, but TheRouter may still charge a platform fee depending on your plan and account settings。Schema.org 有 Free to start, pay-as-you-go / price 0，这不是免绑卡句，也不是常设免费模型档。目录将 zhipu/glm-4.7-flash 描述为 free-tier lightweight model，但 Pricing 栏为 --，没有官方 $0.00 费率；付费变体 zhipu/glm-4.7-flashx 为 $0.0756 / $0.432 per 1M tokens。不要把标 “--” 的 glm-4.7-flash 写成免费模型，也不按模型或 MiniMax 等目录提供商拆伞型。",
+  "official_quote": "Compare current model pricing for pay-as-you-go and BYOK options. anthropic Claude Sonnet 4.6 Input $3.24 / 1M tokens Output $16.20 / 1M tokens. openai GPT-4o Input $2.70 / 1M tokens Output $10.80 / 1M tokens. Payments are processed through Stripe Checkout. Does BYOK mean TheRouter becomes free? No. BYOK keeps model charges on your own cloud account, but TheRouter may still charge a platform fee depending on your plan and account settings. baseURL: \"https://api.therouter.ai/v1\". zhipu/glm-4.7-flash Zhipu AI GLM 4.7 Flash — free-tier lightweight model ... Pricing --. zhipu/glm-4.7-flashx ... Pricing Input $0.0756 / 1M tokens Output $0.432 / 1M tokens. Schema.org offers: Free to start, pay-as-you-go, price 0 USD.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:41:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://therouter.ai/pricing/",
+      "https://therouter.ai/models/",
+      "https://therouter.ai/",
+      "https://therouter.ai/docs/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w75-catalogs/_extracts/therouter_pricing.txt",
+      "/workspace/free-models/_research/w75-catalogs/therouter_pricing",
+      "/workspace/free-models/_research/w75-catalogs/_extracts/therouter_models.txt",
+      "/workspace/free-models/_research/w75-catalogs/_extracts/therouter.txt"
+    ],
+    "research_wave": 75,
+    "note": "BYOK FAQ answer and Schema.org 'Free to start, pay-as-you-go' wording are in the official pricing page JSON-LD, saved in w75-catalogs/therouter_pricing; the text extract did not expand the accordion."
+  }
+}

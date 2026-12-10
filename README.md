@@ -13,6 +13,8 @@
 
 页面标题是「免费 · 模型」「免费 · Agent」「免费 · 算力」「免费 · VPS」。根页面是「免费 · Free」。
 
+`paid-provider/` 是单独的付费 / 非免费托管模型 API 账本，不属于这个免费站。
+
 ## 地址
 
 - Netlify：https://scoheart-free.netlify.app/

@@ -1,0 +1,23 @@
+{
+  "id": "360-zhinao",
+  "name": "360智脑开放平台",
+  "official_url": "https://ai.360.com/open/zh/models/360zhinao/360zhinao-pro",
+  "api_base": "https://api.360.cn/v1",
+  "pricing_summary": "官方模型页给出按量价目，并以 360zhinao/360zhinao-pro 为例：输入价格 ¥2 / 1M tokens，输出价格 ¥5 / 1M tokens。示例 baseURL 为 https://api.360.cn/v1。官方错误码文档写 1004 余额不足，处理建议是充值或调整账户额度后重试；10133 为厂商侧返回 429 超频。这是按量、余额门控的托管模型 API，不是 Free 档。不要按模型拆条，也不要把官方 1004/10133 改写成未出现的 402。",
+  "official_quote": "输入价格 ¥2 / 1M tokens 输出价格 ¥5 / 1M tokens。baseURL : \"https://api.360.cn/v1\" , apiKey : process . env . ZHINAO_API_KEY , model : \"360zhinao/360zhinao-pro\"。1004 余额不足 充值或调整账户额度。1004 — 余额不足 账户余额不足以完成本次调用。处理建议 ：充值或调整账户额度后重试。",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:02:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://ai.360.com/open/zh/models/360zhinao/360zhinao-pro",
+      "https://ai.360.com/docs/errno"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w64-catalogs/_extracts/zhinao_model.txt",
+      "/workspace/free-models/_research/w64-catalogs/_quotes/zhinao_model.txt",
+      "/workspace/free-models/_research/w64-catalogs/_extracts/zhinao_errno.txt",
+      "/workspace/free-models/_research/w64-catalogs/_quotes/zhinao_errno.txt"
+    ],
+    "research_wave": 64
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "neuronai-uz",
+  "name": "NeuronAI",
+  "official_url": "https://neuronai.uz/en/pricing/",
+  "api_base": "https://my.neuronai.uz/api/v1",
+  "pricing_summary": "官方托管 API 在 https://my.neuronai.uz/api/v1，四个产品共用一个 base URL、一把 key 和一笔余额。按用量从组织 credits 扣费：语音按字符、转写按秒、语言模型按 token；官方写无月费、无最低期限。定价页示例：TTS Standard 0.3 UZS / character，Voice clone 0.5 UZS / character。充值通过 Payme 或 Click，从 10,000 UZS 起。TTS/STT 产品页的 free attempts 是消费端试听/试转写，不是常设免绑卡开发者 API 档。不要把开源权重 MustaqiLLM 写成这条。",
+  "official_quote": "Four products under one base URL, one key and one balance. Base URL https://my.neuronai.uz/api/v1. How is the API billed? Per use, from your organization’s balance of credits: characters for speech, seconds for transcription and tokens for the language model. There is no monthly fee. Top up when you need to and pay only for what you use. Text-to-Speech (TTS) Standard 0.3 UZS / character Voice clone 0.5 UZS / character. How do I pay? Top up your balance at my.neuronai.uz with Payme or Click, from 10,000 UZS. The text to speech and speech to text pages have free attempts, so you can hear the voices and check a transcript before you top up.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:02:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://neuronai.uz/en/pricing/",
+      "https://neuronai.uz/en/api/",
+      "https://docs.neuronai.uz/api"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w45-catalogs/_extracts/neuronai_pricing.txt",
+      "/workspace/free-models/_research/w45-catalogs/_extracts/neuronai_api.txt",
+      "/workspace/free-models/_research/w34-catalogs/_extracts/neuronai_uz_en_api_.txt"
+    ],
+    "research_wave": 45
+  }
+}
