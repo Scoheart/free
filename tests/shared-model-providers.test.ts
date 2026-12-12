@@ -37,7 +37,7 @@ test('keeps an ambiguous name unresolved and accepts an explicit provider ID', (
 
 test('loads the published model catalog when requested', async () => {
   const catalog = await loadSharedModelProviders(async (input) => {
-    assert.equal(String(input), 'https://raw.githubusercontent.com/Scoheart/model-providers/main/dist/models/model-providers.json');
+    assert.equal(String(input), 'https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/model-providers.json');
     return Response.json(snapshot);
   });
   assert.deepEqual(catalog, snapshot);

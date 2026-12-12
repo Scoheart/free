@@ -1,7 +1,7 @@
 import type { Offer } from "./offers";
 
-export const sharedModelProvidersUrl = "https://raw.githubusercontent.com/Scoheart/model-providers/main/dist/models/model-providers.json";
-export const editSharedModelProvidersUrl = "https://github.com/Scoheart/model-providers/edit/main/overlay-providers.json";
+export const sharedModelProvidersUrl = "https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/model-providers.json";
+export const editSharedModelProvidersUrl = "https://github.com/Scoheart/ai-registry/edit/main/data/models/overlay-providers.json";
 
 type CatalogRecord = Record<string, unknown>;
 type OfferReference = Pick<Offer, "platform" | "providers" | "model" | "models" | "provider_id" | "model_ids">;
