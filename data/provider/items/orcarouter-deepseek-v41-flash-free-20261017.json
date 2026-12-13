@@ -1,5 +1,9 @@
 {
   "id": "orcarouter-deepseek-v41-flash-free-20261017",
+  "provider_id": "orcarouter",
+  "model_ids": [
+    "deepseek/deepseek-v4.1-flash-free"
+  ],
   "title": "OrcaRouter：DeepSeek V4.1 Flash 免费版上线（$0/token，限速）",
   "model": "deepseek/deepseek-v4.1-flash-free",
   "type": "API",

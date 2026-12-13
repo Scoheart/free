@@ -1,5 +1,14 @@
 {
   "id": "orcarouter-free-lineup-glm53-hy4-20261019",
+  "provider_id": "orcarouter",
+  "model_ids": [
+    "z-ai/glm-5.3-flash-free",
+    "tencent/hy4-preview-free",
+    "tencent/hy3-free",
+    "deepseek/deepseek-v4-flash-free",
+    "orca/orcaverify-text1.0-free",
+    "orcarouter/free"
+  ],
   "title": "OrcaRouter 免费模型扩到 6 个：GLM 5.3 Flash、腾讯 Hy4 preview 等 $0 调用",
   "model": "GLM 5.3 Flash（z-ai/glm-5.3-flash-free）、Tencent Hy4 preview / Hy3、DeepSeek V4 Flash、OrcaVerify Text 1.0、orcarouter/free",
   "type": "API",
