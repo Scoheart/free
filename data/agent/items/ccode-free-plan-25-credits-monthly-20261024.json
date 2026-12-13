@@ -1,12 +1,12 @@
 {
   "id": "ccode-free-plan-25-credits-monthly-20261024",
-  "title": "CCode 终端编程 Agent：GitHub 注册免费档每月送 $10 额度（官方已从 $25 下调）",
-  "model": "GLM-5.3 Flash、DeepSeek-V4.1-Flash（CCode Pro 还接 Claude/GPT）",
+  "title": "CCode 终端编程 Agent：连 GitHub 每月 $10，免费档含 GLM 5.4 等 7 款模型",
+  "model": "GLM 5.4 / GLM 5.3 / Kimi K3.1 Pro / Qwen 4 Max / Qwen 3.8 Max / DeepSeek V4.1 Flash / GLM 5.3 Flash",
   "type": "额度",
   "deadline": null,
   "url": "https://ccode.si/docs/plans/free-plan",
-  "summary": "据 CCode 官方文档 Free plan：用 GitHub 注册或把已有邮箱账号连上 GitHub，即可开通免费档，无需绑卡。免费档现在每月提供 $10 credits（本轮核验时官方页已不再写 $25），按各模型官方 API 标价扣减，只包含 6 个开源模型；Claude / GPT 等不在免费档。额度按 5 小时、每周和每月三档节奏恢复，以便把 $10 摊到整月。每个 GitHub 账号只能绑定一个 CCode 免费档。这是对已有条目的条款更新，不是新活动。",
-  "source": "CCode 官方文档 Free plan（本轮核验）；原发现来源为官方 X 帖",
+  "summary": "CCode 免费档免绑卡，需要连接 GitHub，一个 GitHub 账号对应一个 CCode 账号。7 款模型共用每月 $10，另受每 5 小时 $2、每周 $5 的额度窗口限制，三档额度不相加；最多并行 4 个请求。按模型价格扣减，不能换算为固定请求数或固定 Token 额度。官方 API 文档明确：免费档限 CCode 客户端，接其他工具需要付费档。地区限制未见公开说明。",
+  "source": "CCode 官方免费档文档及 API 文档（https://ccode.si/docs/api）",
   "collected_at": "2026-10-24T01:50:00+08:00",
   "expired": false,
   "source_post_id": "2113682393198711276",
@@ -19,37 +19,53 @@
       "action_url": "https://ccode.si/"
     }
   ],
-  "models": [],
+  "models": [
+    {
+      "name": "GLM 5.4",
+      "action_url": "https://ccode.si/docs/plans/free-plan#models"
+    },
+    {
+      "name": "GLM 5.3",
+      "action_url": "https://ccode.si/docs/plans/free-plan#models"
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "action_url": "https://ccode.si/docs/plans/free-plan#models"
+    },
+    {
+      "name": "Qwen 4 Max",
+      "action_url": "https://ccode.si/docs/plans/free-plan#models"
+    },
+    {
+      "name": "Qwen 3.8 Max",
+      "action_url": "https://ccode.si/docs/plans/free-plan#models"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "action_url": "https://ccode.si/docs/plans/free-plan#models"
+    },
+    {
+      "name": "GLM 5.3 Flash",
+      "action_url": "https://ccode.si/docs/plans/free-plan#models"
+    }
+  ],
   "scenes": [
     "coding"
   ],
   "barriers": [
-    "need_key",
     "need_client"
   ],
   "platform": "CCode",
   "claim_guide": [
     {
-      "step": "打开官方站点或下载页",
-      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：注册/登录入口：https://alysiscode.com",
-      "url": "https://alysiscode.com"
+      "step": "查看官方免费档",
+      "detail": "用 GitHub 注册，或用邮箱注册后在 CCode 账号中连接 GitHub。免绑卡。",
+      "url": "https://ccode.si/docs/plans/free-plan"
     },
     {
-      "step": "安装应用",
-      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
-    },
-    {
-      "step": "在应用内登录",
-      "detail": "需要先安装对应的客户端、插件或 IDE。安装后在应用内登录：若有 Google 登录请优先使用，否则按应用支持的 GitHub / 邮箱方式登录",
-      "url": "https://alysiscode.com"
-    },
-    {
-      "step": "领取或启用免费额度",
-      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。都要装客户端/插件，或 GitHub 登录，或候补邀请。不适合批量自动网页申请。GitHub 注册 Free 档每月 $25 额度（官网）。帖称折合 GLM-5.3 Flash 50M / DeepSeek-V4.1-Flash 20M token"
-    },
-    {
-      "step": "验证是否成功",
-      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+      "step": "在 CCode 客户端选模型",
+      "detail": "按官网指引安装后选择免费档内的模型，在用量面板核对三档剩余额度。免费档不能接第三方 API 客户端。",
+      "url": "https://ccode.si/"
     }
   ],
   "category": "agents",
@@ -57,5 +73,7 @@
     "打开 https://ccode.si/docs/plans/free-plan 阅读免费档说明",
     "在 CCode 用 GitHub 注册，或邮箱注册后再连接 GitHub",
     "GitHub 连上后免费档即开始，按文档安装 CLI 并选用免费档模型"
-  ]
+  ],
+  "last_verified_at": "2026-12-02T09:24:46+08:00",
+  "updated_at": "2026-12-02T09:24:46+08:00"
 }

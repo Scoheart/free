@@ -216,6 +216,24 @@
     "category": "agents"
   },
   {
+    "id": "build54-model-citizens-adaption-800-credits-dec10-20261205",
+    "section": "provider",
+    "title": "Build54 Model Citizens：尼日利亚、肯尼亚、卢旺达报名并与 Adaption 共享资料，可获 800 美元 API 额度（报名至 2026-12-10）",
+    "model": "Adaption API",
+    "product": "Build54 Model Citizens（Adaption API credits）",
+    "platform": "Build54 / Adaption",
+    "category": "providers",
+    "summary": "据 Build54 官方活动页核验：Model Citizens 面向尼日利亚、肯尼亚、卢旺达的学生与开发者，可单人或最多四人组队。官方原文写明，凡报名并开启与 Adaption 共享资料的人，可获得 800 美元 Adaption API 额度。报名期为 11 月 30 日至 12 月 10 日（页面时间戳 2026-12-10T22:59:00Z）。须用报名时的同一邮箱注册 Adaption 账户，并在 12 月 12 日 12:00 WAT 前创建 API key 以激活额度。共享内容包括姓名、邮箱、国家、机构、团队和项目链接。这是限定三国的黑客松赠额，不是对所有人开放的注册即用赠额。活动页未见绑卡或自动续费要求，但 Adaption 开户条款本轮未逐条打开，是否另有支付门槛尚不确定。不要在出现绑卡或付费时继续。",
+    "deadline": "2026-12-10T22:59:00Z",
+    "url": "https://build54.com/builds/model-citizens",
+    "type": "黑客松赠额",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-05T09:12:48+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "chatgpt-students-plus-4-months-free-oct31-20261019",
     "section": "provider",
     "title": "ChatGPT for Students：美国在校大学生免费领 4 个月 ChatGPT Plus（10/31 前领取）",
@@ -275,6 +293,25 @@
     "has_guide": true,
     "superseded_by": "claude-duet-limit-resets-extended-dec15-20261108",
     "platform": "Anthropic",
+    "category": "agents",
+    "go": "https://claude.ai/settings/usage"
+  },
+  {
+    "id": "claude-one-free-full-reset-dec10-20261111",
+    "section": "provider",
+    "title": "Claude：Pro / Max / Ultra / Team 全员送一次免费「全额度重置」（所有模型和限额，12/10 14:00 PT 前用）",
+    "model": "Claude 全部模型（订阅额度）",
+    "product": "Claude 订阅用量重置",
+    "platform": "Anthropic",
+    "summary": "据 X 上的报道（Claude 官方开发者账号 @claudedevs）：Anthropic 给所有 Pro、Max、Ultra、Team 用户发了一次免费的完整重置，覆盖所有模型和所有限额。官方说明是修复了几个多耗额度的小问题，且此前 Fable 重置对已用满每周全部模型限额的人帮助不大，作为补偿。1 次全额度重置（所有模型、所有限额），可在截止前任意时间使用。需 Pro / Max / Ultra / Team 订阅。截止：2026-12-10 14:00 PT（北京时间 12 月 11 日 06:00）。",
+    "deadline": "2026-12-11T06:00:00+08:00",
+    "url": "https://x.com/claudedevs/status/2120275296637321476",
+    "type": "额度",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-11T06:05:00+08:00"
+    },
+    "has_guide": true,
     "category": "agents",
     "go": "https://claude.ai/settings/usage"
   },
@@ -493,6 +530,24 @@
     "category": "providers"
   },
   {
+    "id": "fireworks-muse-glimmer-30b-free-sft-nov30-20261022",
+    "section": "provider",
+    "title": "Fireworks Meta Muse Glimmer 30B：微调文档现写免费 SFT 至 12/7 PT，定价页仍写 11/30",
+    "model": "Meta Muse Glimmer 30B",
+    "product": "Fireworks AI",
+    "platform": "Fireworks",
+    "summary": "本轮对照 2026-12-01 21:00 快照，Fireworks 官方微调文档 https://docs.fireworks.ai/fine-tuning/models.md 已将 Muse Glimmer 30B SFT “free to train until November 30, 2026” 改为 “until December 7, 2026。”cookbook 同步改为免费可通过 UI 和 Serverless Training API 用到 12/7，并写优惠覆盖在 2026-12-08T00:00:00-08:00 之前启动的 LoRA SFT 任务，超时除非传入 --allow-paid；仍写 No credit card required。免费范围仍仅限该模型的 LoRA SFT；RL、DPO、全参训练、部署及训练之外的推理不在范围内。但 https://fireworks.ai/pricing 仍写 free through November 30，与文档冲突。上一轮曾按当时 cookbook 把 11/30 PT 截止视为已结束；现文档出现延期，定价页未跟进。应以控制台或 API 能否在不传 --allow-paid 的情况下启动 LoRA SFT 为准。本轮未登录控制台，也未提交训练任务。",
+    "deadline": "2026-12-08T00:00:00-08:00",
+    "url": "https://docs.fireworks.ai/fine-tuning/models.md",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T09:10:00+08:00"
+    },
+    "has_guide": true,
+    "category": "providers"
+  },
+  {
     "id": "fortytwo-engine-qwen38-27b-free-24h-20261111",
     "section": "provider",
     "title": "Fortytwo Engine：Qwen3.8-27B 免费 24 小时（API）",
@@ -507,6 +562,20 @@
     "has_guide": true,
     "expired": true,
     "category": "providers"
+  },
+  {
+    "id": "freebuff-gemini-4-argon-free-1h-20261014",
+    "section": "provider",
+    "title": "Freebuff：Gemini 4 Argon 免费体验（模型已下架）",
+    "model": "Gemini 4 Argon",
+    "product": "Freebuff Gemini 4 Argon",
+    "platform": "Freebuff",
+    "summary": "Freebuff 官方模型目录已将 Gemini 4 Argon 标为下架。此前 Tier 1 地区每天 1 小时的广告资助体验不再列为可用；官方未给出具体下架日期。这不代表 Freebuff 的其他免费模型也已下架。",
+    "url": "https://github.com/CodebuffAI/freebuff#models",
+    "type": "限时",
+    "has_guide": true,
+    "expired": true,
+    "category": "agents"
   },
   {
     "id": "google-cloud-300-trial-gemini-platform-cutoff-nov16-20261111",
@@ -680,6 +749,23 @@
     "go": "https://www.jio.com/google-gemini-offer/"
   },
   {
+    "id": "kimi-for-science-api-credits-round1-20261208",
+    "section": "provider",
+    "title": "月之暗面 Kimi for Science：科研人员可申请 API 额度，入选最高 15 万元（约 70 亿 tokens），首期申请至 12/8",
+    "product": "Kimi for Science",
+    "platform": "Kimi 开放平台",
+    "category": "providers",
+    "summary": "据 Kimi 官网并经 36氪、IT之家报道，以及据 X 上官方账号 @Kimi_Moonshot 的报道：Kimi for Science 科研支持计划现已开放申请。首期面向自然科学、工程学及相关交叉学科的科研人员与研究团队，欢迎不同职业阶段。入选者可获最高 15 万元 Kimi API 模型调用额度（约合 70 亿 tokens）；英文页写为最高 2 万美元 API credits（约 70 亿 tokens），是同一计划的双语表述，不是两笔额度。具体金额按研究需求与评审结果确定，仅用于模型调用，不是现金资助。另可获得 Kimi 团队技术支持、新模型优先体验和社区资源，优秀项目有长期合作机会。可多次提交，只审最新一版；结果发到申请邮箱。联系 ai4science@moonshot.ai。官网只写「首期截止时间 12月8日」，未给时刻与时区，条目截止按北京时间当日结束展示，更多批次将陆续开放。这是审核发放，不是注册即送，未入选没有赠额。官网未写必须绑卡。",
+    "deadline": "2026-12-08T23:59:59+08:00",
+    "url": "https://www.kimi.com/news/kimi-for-science-program",
+    "type": "科研申请赠额",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-28T00:25:01+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "kiro-pro-first-month-free-oct-20261021",
     "section": "provider",
     "title": "Kiro Pro 订阅本月显示 ¥0：社区实测可白嫖到 10 月底",
@@ -739,6 +825,24 @@
     "platform": "LLMTR",
     "category": "providers",
     "go": "https://llmtr.com/"
+  },
+  {
+    "id": "llmtr-mark-1x-27b-free-dec7-20261204",
+    "section": "provider",
+    "title": "LLMTR：Mark 1x-27B 免费 API（至 2026-12-07 24:00 土耳其时间）",
+    "model": "saanora/mark-1x-27b-free",
+    "product": "LLMTR Mark 1x-27B (Free) free",
+    "platform": "LLMTR",
+    "category": "providers",
+    "summary": "据 LLMTR 官方模型页与 llms-full.txt 核验：saanora/mark-1x-27b-free 输入/输出均为 $0/百万 tokens，免费至 2026-12-07 24:00 土耳其时间（合北京 2026-12-08 05:00）；若免费使用提前结束，会更早关闭。到期后可改用付费 ID saanora/mark-1x-27b。上下文 262,144，支持文本和图像、工具调用，默认可思考（reasoning_effort 为 low / medium / high，none 可关闭）。未设 max_tokens 时回答最多 32,768 tokens。高峰或冷启动可能返回 503，需按 Retry-After 重试。官方目录将 Hosting 记为 provider infrastructure。LLMTR 是土耳其 OpenAI 兼容网关，不是模型原厂；充值另收 8% 平台加价，模型标价本身不再加价。官方模型页未写明是否必须先有余额或绑卡。不要与已过期的 LLMTR 其他限免条目合并。",
+    "deadline": "2026-12-08T05:00:00+08:00",
+    "url": "https://llmtr.com/en/models/saanora/mark-1x-27b-free",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-04T21:16:19+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "llmtr-qwen38-max-free-3m-tokens-nov13-20261111",
@@ -1144,6 +1248,24 @@
     "has_guide": true
   },
   {
+    "id": "openference-qwen4-35b-a3b-uncensored-free-dec11-20261205",
+    "section": "provider",
+    "title": "Openference：Qwen4-35B-A3B-Uncensored-Free 限免至 2026-12-11 UTC（含当日）",
+    "model": "Qwen4-35B-A3B-Uncensored-Free",
+    "product": "Openference Qwen4-35B-A3B-Uncensored-Free",
+    "platform": "Openference",
+    "category": "providers",
+    "summary": "据 Openference 官方免费 API 页本轮核验，目录中仍有 Qwen4-35B-A3B-Uncensored-Free：上下文现为 256K（下午 15:00 档该格曾为 48K，本轮活页已改回 256K，页上已搜不到 48K），仍支持视觉与工具调用，最后免费日仍为 2026-12-11 UTC（含当日，合北京 2026-12-12 07:59:59）。免费调用不占用套餐额度、也不扣除余额；无套餐账号须至少有 1 美元余额作为门槛，免费调用不会花掉这笔余额，余额不足时返回 HTTP 402。已订阅套餐的账号不必另备这笔余额。必须开启流式请求，否则返回 400。受公平使用和每日限额约束，超限返回 429。过了最后免费日后会停止提供，不是转成低价计费。不要为了调用这条免费模型去充值或订阅。不要与 OpenRouter 上的付费 Qwen4 35B A3B 混用。",
+    "deadline": "2026-12-12T07:59:59+08:00",
+    "url": "https://www.openference.com/free-ai-api",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-05T09:12:48+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "openrouter-apodex-11-mini-free-20261113",
     "section": "provider",
     "title": "OpenRouter：Apodex 1.1 Mini 免费上架（apodex/apodex-1.1-mini:free，256K 上下文）",
@@ -1204,6 +1326,28 @@
     "expired": true,
     "category": "providers",
     "go": "https://openrouter.ai/settings/keys"
+  },
+  {
+    "id": "openrouter-ernie-55-flash-preview-free-20261111",
+    "section": "provider",
+    "title": "已结束：OpenRouter：百度 ERNIE 5.5 Flash Preview 免费上架（baidu/ernie-5.5-flash-preview:free，1M 上下文）",
+    "model": "baidu/ernie-5.5-flash-preview:free",
+    "product": "OpenRouter",
+    "platform": "OpenRouter",
+    "category": "providers",
+    "summary": "百度 11 月 11 日发布文心 ERNIE 5.5 Flash Preview（据 IT之家、每经网报道：总参 280B、每 Token 激活 14B，1M 上下文，主打编程、3D 建模、知识工作和内容创作，是后训练中间版本，权重计划 11 月 25 日前开源）。OpenRouter 官方模型列表同时上架了免费版 baidu/ernie-5.5-flash-preview:free，输入、输出都是 $0，由百度千帆提供，上下文 1,024,000、最长输出 921,600 Token，只支持文本，强制开启推理（只有 high 一档），支持工具调用和结构化输出。限额按 OpenRouter 免费模型通用规则：每天免费请求次数有限，累计充值过 $10 的账号额度更高。门槛：只需 OpenRouter 账号，不用绑卡。官方没有公布免费截止时间，随时可能下架；付费版在千帆按量计费（输入 2 元/百万、输出 8 元/百万，限时五折）。",
+    "provider_id": "openrouter",
+    "model_ids": [
+      "baidu/ernie-5.5-flash-preview:free"
+    ],
+    "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+    "type": "API",
+    "auto_claim": {
+      "status": "success",
+      "at": "2026-11-11 16:30 北京"
+    },
+    "has_guide": true,
+    "expired": true
   },
   {
     "id": "openrouter-inkling-2-small-free-20261111",
@@ -1301,6 +1445,24 @@
     "has_guide": true,
     "expired": true,
     "category": "providers"
+  },
+  {
+    "id": "openrouter-perplexity-decider-v13-free-nov19-20261114",
+    "section": "provider",
+    "title": "OpenRouter：Perplexity Decider V1.3 / Flash V1.3 限时免费再延长约三周（决策模型）",
+    "model": "perplexity/pplx-decider-v1.3:free",
+    "product": "OpenRouter",
+    "platform": "OpenRouter",
+    "category": "providers",
+    "summary": "据 X 上的报道，Perplexity CEO 于 2026-11-19 宣布，已决定将决策模型 Decider V1.3 及其 Flash 在 OpenRouter 上的免费期再延长约三周；OpenRouter 官方账号同日转发并写明 “3 more weeks of free Perplexity Decider-v1.3”。官方只说 another 3 weeks，没有精确日历截止日，本条暂按发帖日加三周记到 2026 年 12 月 10 日，实际以模型页是否仍标 Free 为准。这是结构化决策和抽取模型，不是聊天生成：对传入内容一次回答多个具名问题，须走 OpenRouter 的 Decisions 接口，普通聊天补全调用不了。免费线路有速率限制，不提供欧盟区域内路由。只需 OpenRouter 账号，不用绑卡。更早的条目曾把免费期写到 11 月 19 日，此次为同一活动的延期。",
+    "deadline": "2026-12-10T23:59:59+08:00",
+    "url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free",
+    "type": "限免",
+    "auto_claim": {
+      "status": "success",
+      "at": "2026-11-14T00:25:00+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "openrouter-poolside-laguna-free-20261011",
@@ -1537,6 +1699,20 @@
     "expired": true,
     "category": "agents",
     "go": "https://qoder.com/download"
+  },
+  {
+    "id": "qoder-qwen38-flash-free-extended-20261010",
+    "section": "provider",
+    "title": "Qoder：Qwen3.8-Flash 旧 0× 活动不再确认，现行参考倍率 0.1×",
+    "model": "Qwen3.8-Flash",
+    "product": "Qoder Qwen3.8-Flash",
+    "platform": "Qoder",
+    "summary": "旧限时活动描述的是面向个人用户的 0× Credits 优惠。旧活动页现在无法核验；Qoder 国际版与国内版现行模型选择器均列 Qwen3.8-Flash 参考倍率为 0.1×。不再列作默认免费或零余额可用，也不推断准确结束日期。可用性、活动标识及实际参考倍率以当前账号的模型选择器为准。",
+    "url": "https://docs.qoder.com/qoder/model-selector",
+    "type": "限时",
+    "has_guide": true,
+    "expired": true,
+    "category": "agents"
   },
   {
     "id": "qwen-gmi-free-week-20261009",

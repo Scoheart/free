@@ -1,6 +1,6 @@
 {
   "id": "qiniu-conatus-free-1e8-tokens-daily-20261024",
-  "title": "七牛云 Conatus Free：实名每天 1 亿 Token（充值≥¥100 可到每天 10 亿，至 12/31）",
+  "title": "七牛云 Conatus Free：实名每天 1 亿 Token（单笔到账充值 >¥100 可到每天 10 亿，至 12/31）",
   "model": "qiniu/conatus-free",
   "type": "限时",
   "deadline": "2026-12-31T23:59:59+08:00",
@@ -66,6 +66,6 @@
   "claim_steps": [
     "模型页 https://api.qnaigc.com/v1"
   ],
-  "last_verified_at": "2026-11-28T00:25:01+08:00",
-  "updated_at": "2026-11-28T00:25:01+08:00"
+  "last_verified_at": "2026-12-02T09:24:46+08:00",
+  "updated_at": "2026-12-02T09:24:46+08:00"
 }
