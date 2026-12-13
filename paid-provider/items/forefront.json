@@ -1,0 +1,28 @@
+{
+  "id": "forefront",
+  "name": "Forefront",
+  "official_url": "https://forefront.ai/pricing",
+  "api_base": "https://api.forefront.ai/v1",
+  "pricing_summary": "官方是开源文本模型的微调与推理托管 API。定价页写明计划 Free $0 per month、Team $99 per month、Enterprise Custom pricing，并写「Every plan includes $20 in free credits to fine-tune and inference any model。」同一价目表给出单价：Inference Mistral-7B $0.001 per 1k tokens，Fine-tuning Mistral-7B $0.008 per 1k tokens（三档相同）。$20 赠额与 Free $0/月档不是常设免绑卡 Free：页上无官方免绑卡原句；「Start for free」「Try Forefront for free」是 CTA。该赠额与 Free 档只在本付费条目注明，不写成常设 Free，不写入 maybe_later。官方文档 Quickstart 须创建账号并 Generate API key；Authentication 写 Authorization: Bearer FOREFRONT_API_KEY。Chat / Completions 参考页官方路径为 POST https://api.forefront.ai/v1/chat/completions，本条 api_base 记为 https://api.forefront.ai/v1。未见官方 402/429，不编造。Mistral-7B 只作价目示例，不按模型拆条。文档「For the complete documentation index, see llms.txt」（https://docs.forefront.ai/llms.txt）本轮只记录、未抓取、未跟随。",
+  "official_quote": "Every plan includes $20 in free credits to fine-tune and inference any model. Free $0 per month. Team $99 per month. Enterprise Custom pricing. Inference Mistral-7B $0.001 per 1k tokens. Fine-tuning Mistral-7B $0.008 per 1k tokens. The Forefront platform can be used to start—or transition to—fine-tuning and inferencing open-source models. First, create a Forefront account or sign in. Next, go to the API key page and click \"Generate API key\". The Forefront API uses API keys for authentication. All API requests should include your API key in an Authorization HTTP header as follows: Authorization: Bearer FOREFRONT_API_KEY. Create chat completion POST https://api.forefront.ai/v1/chat/completions. Start for free. Try Forefront for free.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T12:25:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://forefront.ai/pricing",
+      "https://forefront.ai/",
+      "https://docs.forefront.ai/",
+      "https://docs.forefront.ai/api-reference/authentication",
+      "https://docs.forefront.ai/api-reference/chat"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w93-verify-fetch/forefront-pricing.html",
+      "/workspace/free-models/_research/w93-verify-fetch/forefront-home.html",
+      "/workspace/free-models/_research/w93-verify-fetch/forefront-docs.html",
+      "/workspace/free-models/_research/w93-verify-fetch/forefront-authentication.html",
+      "/workspace/free-models/_research/w93-verify-fetch/forefront-chat-ref.html"
+    ],
+    "research_wave": 93,
+    "authorization": "t124u"
+  }
+}

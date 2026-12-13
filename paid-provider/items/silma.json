@@ -1,0 +1,18 @@
+{
+  "id": "silma",
+  "name": "SILMA AI",
+  "official_url": "https://silma.ai/",
+  "pricing_summary": "官方是付费语音/TTS 模型 API，支持 WebSockets、SSE 与 HTTP REST。官方写 Our best plan starts at just $0.020 per minute，并有 Subscribe now。这是按分钟计费的付费托管语音模型接口，不是免费档。本轮摘录未给出公开 api_base 或免绑卡说明，不编造。",
+  "official_quote": "Our best plan starts at just $0.020 per minute. We support multiple streaming methods for our APIs, including WebSockets, Server-Sent Events (SSE), and HTTP-based REST. Pricing Clear, straightforward pricing with no hidden costs. Subscribe now.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:25:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://silma.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w70-catalogs/_extracts/silma.txt"
+    ],
+    "research_wave": 70
+  }
+}

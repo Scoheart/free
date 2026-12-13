@@ -1,0 +1,28 @@
+{
+  "id": "domoai-enterprise-api",
+  "name": "DomoAI Enterprise API",
+  "official_url": "https://docs.domoai.app/pricing",
+  "api_base": "https://api.domoai.com",
+  "pricing_summary": "官方 DomoAI Enterprise API 是按 credit 计费的托管视频生成 API。文档定价页：「$0.02 USD per credit Purchase credits anytime from your Dashboard - Billing — they never expire。」公开单价（Credits per Second / Cost per Second USD）：Image to Video animate-2.4-faster 2 / $0.04，animate-2.4-advanced 5 / $0.10；Text to Video t2v-2.4-faster 2 / $0.04，t2v-2.4-advanced 5 / $0.10；Template to Video ALL 2 / $0.04；Talking Avatar talking-avatar-v1 3 / $0.06；Video to Video 各 anime/illustration 模型 5 / $0.10。官方 API Introduction 写明「Base URL https://api.domoai.com」，认证为 Bearer API key。Quick Start 示例为 POST https://api.domoai.com/v1/video/text2video。官方 402：「402 Payment Required Problem : “Insufficient credits” Quick Fix : Check your credit balance in Dashboard - Billing Purchase additional credits。」原文记录。另有组织封禁时官方 HTTP 403 / error code 4002「Organization is banned」。未见官方 429，不编造。Mintlify 文档索引 /llms.txt 只记录、未抓取、未跟随。消费端 https://www.domoai.app/pricing 为工作室套餐（如 Basic $9 per month, billed annually，600 Monthly credits），不是开发者 Enterprise API 免费证据，只在本条注明，不写成常设 Free，不写入 maybe_later。模型价目不按模型拆条。",
+  "official_quote": "DomoAI Enterprise API pricing and credit consumption Credit Pricing $0.02 USD per credit Purchase credits anytime from your Dashboard - Billing — they never expire. Image to Video Pricing Model Credits per Second Cost per Second (USD) animate-2.4-faster 2 $0.04 animate-2.4-advanced 5 $0.10 Text to Video Pricing Model Credits per Second Cost per Second (USD) t2v-2.4-faster 2 $0.04 t2v-2.4-advanced 5 $0.10 Template to Video Pricing Template Credits per Second Cost per Second (USD) ALL 2 $0.04 Talking Avatar Pricing Model Credits per Second Cost per Second (USD) talking-avatar-v1 3 $0.06 Video to Video Pricing Model Credits per Second Cost per Second (USD) anime-v5.5 5 $0.10 illustration-v9.1 5 $0.10. API Overview Base URL https://api.domoai.com Authentication DomoAI Enterprise API uses API Key authentication with Bearer tokens. curl -X POST \"https://api.domoai.com/v1/video/text2video\" -H \"Authorization: Bearer <YOUR_API_KEY>\". 402 Payment Required Problem : “Insufficient credits” Quick Fix : Check your credit balance in Dashboard - Billing Purchase additional credits. Open APIs authenticated with a valid API key whose organization is banned return HTTP 403 with error code 4002 and message Organization is banned.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T12:49:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.domoai.app/pricing",
+      "https://docs.domoai.app/",
+      "https://docs.domoai.app/getting-started",
+      "https://docs.domoai.app/api-reference/introduction",
+      "https://www.domoai.app/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w97-verify-fetch/domoai-docs-pricing.html",
+      "/workspace/free-models/_research/w97-verify-fetch/domoai-docs.html",
+      "/workspace/free-models/_research/w97-verify-fetch/domoai-getting-started.html",
+      "/workspace/free-models/_research/w97-verify-fetch/domoai-api-intro.html",
+      "/workspace/free-models/_research/w97-verify-fetch/domoai-pricing.html"
+    ],
+    "research_wave": 97,
+    "authorization": "t124u"
+  }
+}

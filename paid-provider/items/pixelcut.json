@@ -1,0 +1,18 @@
+{
+  "id": "pixelcut",
+  "name": "Pixelcut API",
+  "official_url": "https://www.pixelcut.ai/api",
+  "pricing_summary": "官方托管 API 按 credit 计价，写 One flat rate per month. Only $0.01 per credit。月度额度包从 1,000 credits（$10）起，到 1,000,000 credits（$10,000）；更大用量走 Enterprise volume pricing。不同操作用 credit 数不同（例如 Background Removal 5 credits/次）。未找到官方 Free API 档或免绑卡句子。",
+  "official_quote": "One flat rate per month. Only $0.01 per credit. 1,000 ( $10 ) 5,000 ( $50 ) 10,000 ( $100 ) 25,000 ( $250 ) 50,000 ( $500 ) 100,000 ( $1,000 ) 250,000 ( $2,500 ) 500,000 ( $5,000 ) 1,000,000 ( $10,000 ) Get Started Enterprise Need more than 1M credits per month? Get volume pricing.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.pixelcut.ai/api"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w58-catalogs/_extracts/pixelcut_api.txt"
+    ],
+    "research_wave": 58
+  }
+}

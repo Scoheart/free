@@ -1,0 +1,21 @@
+{
+  "id": "poe",
+  "name": "Poe OpenAI-compatible API",
+  "official_url": "https://creator.poe.com/docs/external-applications/openai-compatible-api",
+  "api_base": "https://api.poe.com/v1",
+  "pricing_summary": "官方托管 OpenAI 兼容 API（base https://api.poe.com/v1，文档示例含 /v1/chat/completions 与 /v1/responses）。计费用现有 Poe 订阅点数，官方写订阅者可把月度点数用于 API、无需另建计费；月度点数不够时可另购 add-on points，官方意图按底层模型商同等费用收费。公开营销定价页是消费端外壳，不是独立的 Free API 档。不要把消费端订阅点数写成常设免费模型目录。",
+  "official_quote": "Use your existing Poe subscription points with no additional setup. All Poe subscribers can use their existing subscription points with the API at no additional cost. This means you can seamlessly transition between the web interface and API without worrying about separate billing structures or additional fees. Your regular monthly point allocation works exactly the same way whether you're chatting directly on Poe or accessing bots programmatically through the API. If your Poe subscription is not enough, you can now purchase add-on points to get as much access as your application requires. Our intent in pricing these points is to charge the same amount for model access that underlying model providers charge. base_url = \"https://api.poe.com/v1\"",
+  "pricing_model": "subscription",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://creator.poe.com/docs/external-applications/openai-compatible-api",
+      "https://creator.poe.com/docs",
+      "https://poe.com/api/keys"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w60-catalogs/_extracts/poe_api.txt"
+    ],
+    "research_wave": 60
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "scenario",
+  "name": "Scenario API",
+  "official_url": "https://help.scenario.com/articles/7934059476-api-usage-and-credits-compute-units",
+  "pricing_summary": "官方帮助文档写 API access 仅在付费档（from Starter up）可用；Free plan cannot use the API，组织退回 Free 后 API key 会失效。套餐内的 Compute Units 可在网页应用和 API 间共用。本条不编造 Starter 美元价格（公开营销定价页本波次曾返回 429，未当作证据）。",
+  "official_quote": "API access is available on every paid plan, from Starter up. The Free plan cannot use the API, and API keys stop working if your organization moves back to Free. The Compute Units included in your plan can be used across both the web application and API, with no separate allocation.",
+  "pricing_model": "subscription",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://help.scenario.com/articles/7934059476-api-usage-and-credits-compute-units",
+      "https://docs.scenario.com/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w58-catalogs/_extracts/scenario_credits.txt"
+    ],
+    "research_wave": 58
+  }
+}

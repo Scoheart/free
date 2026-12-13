@@ -1,0 +1,19 @@
+{
+  "id": "hao-ai",
+  "name": "Hao.ai",
+  "official_url": "https://hao.ai/",
+  "api_base": "https://api.hao.ai/v1",
+  "pricing_summary": "官方是付费 API 网关，首页写 One API，示例 base_url 为 https://api.hao.ai/v1。公开价是按百万 token 的折扣单价，例如某模型写 HaoAI price : $0.3/M、Official reference : $2/M。未找到官方 Free 档或免绑卡句子。不要把单价里的 $0.x 片段写成免费。",
+  "official_quote": "One API for leading global models. from openai import OpenAI client = OpenAI ( base_url = \"https://api.hao.ai/v1\" , api_key = \"YOUR_HAOAI_API_KEY\" ). HaoAI price : $0.3/M Official reference : $2/M",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://hao.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w59-catalogs/_extracts/hao_home.txt"
+    ],
+    "research_wave": 59
+  }
+}

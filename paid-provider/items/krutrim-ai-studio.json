@@ -1,0 +1,27 @@
+{
+  "id": "krutrim-ai-studio",
+  "name": "Krutrim Cloud AI Studio",
+  "official_url": "https://www.olakrutrim.com/ai-studio",
+  "api_base": "https://cloud.olakrutrim.com/v1",
+  "pricing_summary": "官方是 OpenAI 兼容的托管模型目录 API，按用量以印度卢比计费。官方写 All models are billed based on usage；You are billed only for what you use；You are charged per input + output tokens, based on the model's pricing。产品页示例：Llama-4-Scout-17B-16E-Instruct ₹7 /1M TOKENS*、DeepSeek-R1-Distill-Llama-8B ₹3 /1M TOKENS*、Krutrim-spectre-V2 ₹16.60 /1M TOKENS、whisper-large-v3 ₹0.04 /MIN AUDIO。标 * 的价官方注明 Introductory launch price is applicable only for a month from launch date。账单文档的 Low Balance Handling：评估服务在余额低于阈值时 automatically pause evaluation services until funds are added；微调与部署服务也会 automatically paused，待加款后恢复。不要把这句扩写成未写明的推理 402。首页/定价页 CTA「Get Started Free」「No credit card required · Setup in under 5 minutes」是云账号注册用语，官方定价表是 IaaS（Sandbox CPU、存储、网络、Kubernetes 等），不是免绑卡免费模型档。调用示例基址 https://cloud.olakrutrim.com/v1。本条只记 AI Studio 托管模型价目，不写入冻结的 compute 目录，不按模型拆条。",
+  "official_quote": "All models are billed based on usage, with costs varying depending on the type of input/output and the model in use. You are billed only for what you use. Rate (in ₹). You are charged per input + output tokens, based on the model's pricing. meta-llama / Llama-4-Scout-17B-16E-Instruct # text-generation ₹ 7 /1M TOKENS*. deepseek_ai / DeepSeek-R1-Distill-Llama-8B # text-generation ₹ 3 /1M TOKENS*. Krutrim / Krutrim-spectre-V2 # text-generation ₹ 16.60 /1M TOKENS. openai / whisper-large-v3 # automatic-speech-recognition ₹ 0.04 /MIN AUDIO. * Introductory launch price is applicable only for a month from launch date. Low Balance Handling If your account balance drops below a certain threshold, the platform will automatically pause evaluation services until funds are added. If your account balance falls below a defined threshold: Fine-tuning and deployment services will be automatically paused. Resume once sufficient balance is added to the account. base_url=\"https://cloud.olakrutrim.com/v1\". Get Started Free Talk to Sales No credit card required · Setup in under 5 minutes.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:41:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.olakrutrim.com/ai-studio",
+      "https://docs.cloud.olakrutrim.com/basics/ai-studio/billing-for-ai-studio",
+      "https://docs.cloud.olakrutrim.com/basics/ai-studio/ai-jobs/inferencing",
+      "https://www.olakrutrim.com/",
+      "https://www.olakrutrim.com/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w75-catalogs/_extracts/krutrim_studio.txt",
+      "/workspace/free-models/_research/w75-catalogs/_extracts/krutrim_billing.txt",
+      "/workspace/free-models/_research/w75-catalogs/_extracts/krutrim_infer.txt",
+      "/workspace/free-models/_research/w75-catalogs/_extracts/krutrim.txt",
+      "/workspace/free-models/_research/w75-catalogs/_extracts/krutrim_pricing.txt"
+    ],
+    "research_wave": 75
+  }
+}

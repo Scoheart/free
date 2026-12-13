@@ -1,0 +1,22 @@
+{
+  "id": "reka-chat-completions",
+  "name": "Reka Chat Completions",
+  "official_url": "https://docs.reka.ai/pricing.md",
+  "api_base": "https://api.reka.ai/v1",
+  "pricing_summary": "官方 Chat Completions 按各模型 token 费率计费，写无平台费或加价；请在发请求前先加 credits。OpenAI 兼容 base 为 https://api.reka.ai/v1。模型单价以官方 pricing 对象为准（文档举例 prompt 值 \"0.00000011\" 等于 $0.11 per million input tokens），本条不把各模型拆开。这与 Reka Vision API 的免费评估档不是同一条；Vision 仍待核绑卡，不写入本账本。",
+  "official_quote": "Chat Completions is billed per token at each model's rate, with no platform fee or markup. Where a model supports prompt caching, repeated prompt prefixes are cached automatically and billed at the model's cached-input rate. Add credits before making requests, and track spend on the Usage page. Set the base URL to https://api.reka.ai/v1",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.reka.ai/pricing.md",
+      "https://docs.reka.ai/quickstart",
+      "https://developer.reka.ai/credits"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w59-catalogs/_extracts/reka_pricing_md.txt",
+      "/workspace/free-models/_research/w59-catalogs/_extracts/reka_quickstart.txt"
+    ],
+    "research_wave": 59
+  }
+}

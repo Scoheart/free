@@ -1,0 +1,23 @@
+{
+  "id": "skypilot-tokens",
+  "name": "SkyPilot Tokens",
+  "official_url": "https://skypilot.ai/tokens",
+  "api_base": "https://tokens.skypilot.ai/v1",
+  "pricing_summary": "官方是 OpenAI/Anthropic 兼容的托管模型 API，示例基址 https://tokens.skypilot.ai/v1。价目按每百万 token 列出 Input / Cached input / Output 两列（标价与低于标价档；官方另写 40% cheaper AI tokens 与 below list price on every model）。低于标价档示例：DeepSeek-V4.1-Flash-1017 $0.18 / 缓存 $0.0036 / $0.72；GLM-5.3-Flash $0.09 / 缓存 $0.018 / $0.30；Kimi-K3.1-Pro $1.20 / 缓存 $0.12 / $6.00。官方 CTA 为 “$5 credits to start · Zero Data Retention” 与 “Get your API key”。$5 起始额度不是常设 Free 计划，摘录中无免绑卡或无需支付路径的原句，不要写成免费档。官方 “Bring your own keys (BYOK)” 可经同一端点访问 OpenAI/Anthropic，不是第一方免费模型目录。本条只记 Tokens 托管推理价目；SkyPilot Platform / 开源页是多云 GPU 编排，不写成模型 API，也不写入冻结的 compute 目录。不按模型拆条。",
+  "official_quote": "40% cheaper AI tokens Frontier open models, optimized for speed and quality. Get your API key Estimate your savings $5 credits to start · Zero Data Retention Model · $ per 1M tokens Input Cached input Output Kimi-K3.1-Pro 1M context · text, image Input $2.00 $1.20 Cached input $0.20 $0.12 Output $10.00 $6.00 DeepSeek-V4.1-Flash-1017 1M context · text, image Input $0.30 $0.18 Cached input $0.006 $0.0036 Output $1.20 $0.72 GLM-5.3-Flash 1M context · text, image, video Input $0.15 $0.09 Cached input $0.03 $0.018 Output $0.50 $0.30 Also through the same endpoint: Kimi-K3 · Bring your own keys. below list price on every model. OpenAI and Anthropic compatible Works with both SDKs, and with Claude Code and OpenCode. Point your existing client at SkyPilot Tokens. Nothing else to be changed. from openai import OpenAI client = OpenAI( base_url= \"https://tokens.skypilot.ai/v1\" , api_key= \"YOUR_SKYPILOT_TOKENS_KEY\" , ). You can also bring your own keys (BYOK) to access OpenAI GPT or Anthropic Claude models through the same endpoint. Cut your token spend in minutes Get your API key $5 credits to start.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://skypilot.ai/tokens",
+      "https://skypilot.ai/",
+      "https://skypilot.ai/platform"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w79-catalogs/_extracts/sky_tokens.txt",
+      "/workspace/free-models/_research/w79-catalogs/_extracts/skypilot.txt",
+      "/workspace/free-models/_research/w79-catalogs/_extracts/sky_platform.txt"
+    ],
+    "research_wave": 79
+  }
+}

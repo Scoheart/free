@@ -1,0 +1,18 @@
+{
+  "id": "vapi",
+  "name": "Vapi",
+  "official_url": "https://vapi.ai/pricing",
+  "pricing_summary": "官方语音座席定价写 Get started for free, and then pay only for the minutes that run。起步写 $0 to start，并送 $5 free credits；之后是预付费 Vapi hosting $0.05/min，模型按 cost 透传。这是注册赠额后的按量付费产品，不是常设免费托管模型目录。官方未写免绑卡。不要编造 402/429。",
+  "official_quote": "Get started for free, and then pay only for the minutes that run $0 to start Pre-paid, $0.05/min Vapi hosting. Models pass-through at cost Start building $5 free credits to get you started",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://vapi.ai/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w62-catalogs/_extracts/vapi_pricing.txt"
+    ],
+    "research_wave": 62
+  }
+}

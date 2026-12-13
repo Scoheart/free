@@ -1,0 +1,19 @@
+{
+  "id": "ambient",
+  "name": "Ambient",
+  "official_url": "https://ambient.xyz/pricing/",
+  "pricing_summary": "官方订阅档从 Starter $1/mo 起，写 A small paid tier for trying Ambient，提供按月 compute allowance，用于 Web Chat 和 Ambient Desktop。另有独立的 API Pricing (Pay per token)，页面给出按百万 token 的公开示例价（例如 GLM 5.2 on Ambient $2.60 1M in + 1M out）。没有官方 Free 档或免绑卡句子。本条把订阅与按 token API 记在同一提供商下，不按模型拆条。",
+  "official_quote": "Ambient subscriptions give you a monthly compute allowance that powers everything you do across web chat and Ambient Desktop coding. Starter $1 /mo A small paid tier for trying Ambient. API Pricing (Pay per token). GLM 5.2 on Ambient $2.60 1M in + 1M out",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://ambient.xyz/pricing/",
+      "https://ambient.xyz/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w59-catalogs/_extracts/ambient_pricing.txt"
+    ],
+    "research_wave": 59
+  }
+}

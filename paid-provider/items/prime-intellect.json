@@ -1,0 +1,22 @@
+{
+  "id": "prime-intellect",
+  "name": "Prime Intellect Inference API",
+  "official_url": "https://docs.primeintellect.ai/inference/overview",
+  "api_base": "https://api.pinference.ai/api/v1",
+  "pricing_summary": "官方提供 OpenAI 兼容托管推理 API，共享模型和独立部署都走同一套接口；目录里的可用性、serving type 和定价随模型而变。调用基址为 https://api.pinference.ai/api/v1，文档示例模型为 z-ai/glm-5.3。请求默认从 API key 所有者的个人账户扣费，带 X-Prime-Team-ID 才用团队 credits。余额与用量在 billing dashboard 查看；官方写若返回 insufficient_funds，需检查所选账户余额。按需独立部署按 GPU-hour 计费，含空闲时间。未找到官方 Free 档或免绑卡句子。本波次 /pricing 与 /models 为 404，未当作证据。官方 insufficient_funds 不是编造的 402/429。不要按模型拆条。",
+  "official_quote": "Prime Inference provides an OpenAI-compatible API for shared models and dedicated endpoints. Check the model catalog for current availability, serving type, and pricing; they vary by model. base_url = \"https://api.pinference.ai/api/v1\". Requests bill the API key owner’s personal account unless you include X-Prime-Team-ID. Check usage and balances in the billing dashboard. If a request returns insufficient_funds, check the balance of the account selected by the key and optional team header. On-demand endpoints incur GPU-hour charges while serving, including idle time.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:02:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.primeintellect.ai/inference/overview",
+      "https://docs.primeintellect.ai/introduction",
+      "https://www.primeintellect.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w65-catalogs/_extracts/prime_inference.txt",
+      "/workspace/free-models/_research/w65-catalogs/_extracts/prime_docs.txt"
+    ],
+    "research_wave": 65
+  }
+}

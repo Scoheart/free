@@ -1,0 +1,27 @@
+{
+  "id": "meituhub",
+  "name": "MeituHub",
+  "official_url": "https://www.meituhub.com/zh-cn/pricing",
+  "pricing_summary": "官方 MeituHub 是美图的 AI 影像开放平台（© 2026 Meitu），提供 Agent 画布、CLI 与 OpenAPI 三种接入。OpenAPI 面向服务端集成，基于 Access Key（AK）+ Secret Key（SK）与 SDK-HMAC-SHA256 签名。文档示例接口为「POST https://openapi.meitu.com/api/v1/sdk/sync/push」，异步任务示例为「GET /api/v1/sdk/status?task_id=<task_id>」——这是示例调用路径，不是官方单独写出的通用 api_base，本条不记 api_base。官方计费：Credits 套餐按量，外加资源包；中文定价页：「部分 OpenAPI 能力采用资源包计费，调用时优先扣减资源包次数；资源包次数用尽后，超出部分自动转为扣减 Credits。」「Credits 用于按量计费的能力；部分 OpenAPI 能力按资源包（API）计费，与 Credits 相互独立，无法使用 Credits，需单独购买对应资源包。」「支付通过 Stripe 完成。」Credits 套餐价目表在本轮抓取页仍为「加载中…」/「Loading…」，不把未加载出的表格编成单价。FAQ：「新用户注册即送50 Credits，可用于体验各项AI能力。」该 50 Credits 是注册赠额，不是常设免绑卡 Free（无免绑卡原句），只在本条注明，不写成常设 Free，不写入 maybe_later。美图AI开放平台（https://open.mtlab.meitu.com/）官方接入指南写有「平台迁移预告 美图 AI 开放平台即将迁移至 MeituHub」，与 MeituHub 同属美图影像开放能力、将迁往同一新平台，故不另开一条以免重复落账。旧门户正式接入为付费：申请后「共用一个密钥并有 1000 次试用次数和 1QPS 的限制」，可「免费体验」；正式使用须「购买」/「选购API」，「多种付费方案」，支付支持微信、支付宝和线下转账，「线下转账的最低限额为 3000 元」。该 1000 次 / 1QPS 试用不是常设 Free，一并记入本条。未见官方 402/429，不编造。站点 Next.js 元数据含 llms.txt 路由 slug，本轮只记录、未抓取、未跟随。影像能力目录不按接口拆条。",
+  "official_quote": "MeituHub 是美图的 AI 影像开放平台。方式三：OpenAPI（服务端集成）接入基于 Access Key（AK）+ Secret Key（SK） 与 SDK-HMAC-SHA256 签名。示例接口：POST https://openapi.meitu.com/api/v1/sdk/sync/push。异步任务通过 GET /api/v1/sdk/status?task_id=<task_id> 轮询任务状态。选择适合您的Credits套餐。部分 OpenAPI 能力采用资源包计费，调用时优先扣减资源包次数；资源包次数用尽后，超出部分自动转为扣减 Credits。加载中… New users receive 50 Credits upon registration to try our AI capabilities. 新用户注册即送50 Credits，可用于体验各项AI能力。Credits 用于按量计费的能力；部分 OpenAPI 能力按资源包（API）计费，与 Credits 相互独立，无法使用 Credits，需单独购买对应资源包。在定价页选择技术分类与细分能力后点击「购买」，或在控制台「资源包管理 → 未开通资源包」中开通；支付通过 Stripe 完成。平台迁移预告 美图 AI 开放平台即将迁移至 MeituHub。您可在提交接入申请后自动获得试用的机会进行免费体验。目前可试用的技术无限制，但将共用一个密钥并有 1000 次试用次数和 1QPS 的限制。我们有多种付费方案供您选择。当您进入付款阶段时，您有三种方式完成支付，支付宝、微信、线下转账。线下转账的最低限额为 3000 元。",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T12:33:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.meituhub.com/zh-cn/pricing",
+      "https://www.meituhub.com/pricing",
+      "https://www.meituhub.com/zh-cn/docs?id=150",
+      "https://open.mtlab.meitu.com/doc/",
+      "https://open.mtlab.meitu.com/index/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w94-verify-fetch/meituhub-pricing-zh.html",
+      "/workspace/free-models/_research/w94-verify-fetch/meituhub-pricing.html",
+      "/workspace/free-models/_research/w94-verify-fetch/meituhub-docs.html",
+      "/workspace/free-models/_research/w94-verify-fetch/mtlab-doc.html",
+      "/workspace/free-models/_research/w94-verify-fetch/mtlab-home.html"
+    ],
+    "research_wave": 94,
+    "authorization": "t124u"
+  }
+}

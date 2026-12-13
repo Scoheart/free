@@ -1,0 +1,23 @@
+{
+  "id": "sk-telecom-ax-tts",
+  "name": "SK Telecom A.X TTS",
+  "official_url": "https://openapi.sk.com/products/calc?svcSeq=67",
+  "pricing_summary": "官方 SK open API 门户上的 SK Telecom 第一方 TTS API（产品页 https://openapi.sk.com/products/detail?svcSeq=67，页脚 SK Telecom Co., Ltd.）。资费页「API 사용 요금」官方后付费按量套餐：「후불 종량제 Basic」「월간 사용량에 따라 후불 청구됩니다。」价目：A.X TTS「1 ~ 5,000자 무료」「5,000자 초과 0.06원 / 자」。政策原文：「월 5,000자 까지 무료로 이용 가능합니다. (2024년 10월 7일 이후)」「초과 사용 건은 사용량에 따라 후불 청구됩니다。」「상품 금액은 VAT 포함가입니다。」该月度 5,000 字免费额度属于后付费 SKU 内的用量档，不是免绑卡常设 Free：抓取页无官方免绑卡原句。只在本付费条目如实记录，不写成常设 Free，不写入 maybe_later。产品页与资费计算器页未写出字面调用基址，不编造 api_base。页上另有计算器标签「무료체험」「정액제」及预估栏数字，不把未说明的计算器默认值编成官方单价。未见官方 402/429，不编造。",
+  "official_quote": "API 사용 요금 후불 종량제 Basic 월간 사용량에 따라 후불 청구됩니다. 사용량이 많거나 월별 편차가 있을 경우 적합한 요금제입니다. 요금제 Basic A.X TTS 1 ~ 5,000자 무료 5,000자 초과 0.06원 / 자 요금정책 월 5,000자 까지 무료로 이용 가능합니다. (2024년 10월 7일 이후) 초과 사용 건은 사용량에 따라 후불 청구됩니다. 상품 금액은 VAT 포함가입니다.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T12:25:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://openapi.sk.com/products/calc?svcSeq=67",
+      "https://openapi.sk.com/products/detail?svcSeq=67",
+      "https://openapi.sk.com/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w93-verify-fetch/sk-ax-calc.html",
+      "/workspace/free-models/_research/w93-verify-fetch/sk-ax-detail.html",
+      "/workspace/free-models/_research/w93-verify-fetch/sk-portal.html"
+    ],
+    "research_wave": 93,
+    "authorization": "t124u"
+  }
+}

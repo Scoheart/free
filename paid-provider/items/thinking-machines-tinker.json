@@ -1,0 +1,21 @@
+{
+  "id": "thinking-machines-tinker",
+  "name": "Thinking Machines Lab Tinker",
+  "official_url": "https://thinkingmachines.ai/tinker/pricing/",
+  "pricing_summary": "官方 Tinker 是按用量计费的托管训练/采样平台，并提供 beta serverless inference。定价页写明 Training Pricing per 1M tokens（Training, sampling, and prefill），Storage $0.10 / GB / month（Checkpoint storage for all models），以及 Serverless inference Beta，Pricing per 1M tokens。价目为「USD per 1M tokens … as of October 19, 2026」。官方训练/采样示例：Inkling 2 Mini 64K Prefill $0.15 / Cached prefill $0.015 / Sample $0.50 / Train $0.75；Inkling 2 Small 64K $0.30 / $0.03 / $1.00 / $1.50。同表还有 NVIDIA Nemotron、Z.ai GLM、Moonshot Kimi、Qwen、GPT-OSS、DeepSeek-V4.1-Flash 等付费行，部分标 50% off 或 Retiring Dec 14, 2026，只作价目示例，不拆已发布 umbrella。官方标价 $0.00 的「Inkling 2 Mini (free)」模型 ID 为 thinkingmachines/Inkling-2-Mini:peft:65536:free；脚注原文：To use the free tier, select the model ID thinkingmachines/Inkling-2-Mini:peft:65536:free. Free training and sampling have a 64K context limit and are subject to rate limits. … Prepaid accounts must have a positive balance to use the free tier。因此不写成常设 Free，不写入 maybe_later，也不拆或改写已有免费账本 OpenCode Zen / OpenRouter 的 Inkling 行。定价页 serverless beta「Currently available for Inkling 2 Small, Inkling, and Inkling-Small only」；截至 2026-10-19 的单价：Inkling 2 Small $0.30 / $0.03 / $1.00，Inkling $1.00 / $0.17 / $4.05，Inkling-Small $0.30 / $0.06 / $1.20。生产用途须发邮件加入 waitlist。文档页 https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/ 同样列出该 $0.00 SKU 与「Prepaid accounts must have a positive balance to use the free tier」，但把 serverless beta 写作「available for Inkling and Inkling-Small only」，与定价页三模型表述不完全一致，两处均按原文记录，不调和编造。抓取页未写字面 OpenAI 兼容调用基址，不编造 api_base。未见官方 402/429，不编造。",
+  "official_quote": "USD per 1M tokens Training & sampling prices in US dollars per million tokens, as of October 19, 2026. Inkling 2 Mini (free) 64K $0.00 $0.00 $0.00 $0.00. Inkling 2 Mini New 64K $0.15 $0.015 $0.50 $0.75. Inkling 2 Small New 64K $0.30 $0.03 $1.00 $1.50. Storage rate per $0.10 / GB / month Checkpoint storage for all models. To use the free tier, select the model ID thinkingmachines/Inkling-2-Mini:peft:65536:free. Free training and sampling have a 64K context limit and are subject to rate limits. Requests may be throttled when those limits are reached. To exceed the free-tier rate limits, use a paid model ID: thinkingmachines/Inkling-2-Mini or thinkingmachines/Inkling-2-Mini:peft:262144. Prepaid accounts must have a positive balance to use the free tier. Serverless inference is currently in beta. Models Currently available for Inkling 2 Small, Inkling, and Inkling-Small only. Production use If you're interested in production use, email us at [email protected] to join the waitlist. USD per 1M tokens Serverless inference prices in US dollars per million tokens, as of October 19, 2026. Inkling 2 Small New 256K $0.30 $0.03 $1.00. Inkling 256K $1.00 $0.17 $4.05. Inkling-Small 256K $0.30 $0.06 $1.20.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T11:45:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://thinkingmachines.ai/tinker/pricing/",
+      "https://tinker-docs.thinkingmachines.ai/tinker/models/models_and_pricing/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w87-verify-fetch/tinker-pricing.html",
+      "/workspace/free-models/_research/w87-verify-fetch/tinker-docs-models.html"
+    ],
+    "research_wave": 87,
+    "authorization": "t124u"
+  }
+}

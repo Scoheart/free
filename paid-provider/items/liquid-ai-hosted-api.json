@@ -1,0 +1,24 @@
+{
+  "id": "liquid-ai-hosted-api",
+  "name": "Liquid AI Hosted API",
+  "official_url": "https://www.liquid.ai/pricing",
+  "api_base": "https://api.liquid.ai/openai/v1",
+  "pricing_summary": "官方定价页把产品分成开源权重许可、定制模型与 Hosted API。Hosted API 官方标题为 Pay per token：「We host the models and you call them over an API. The price is the same on every platform below。」价目单位 Input / cached / Output per MTok。官方示例：d1.1 与 d1.2 输入 $0.02 / MTok、输出 $0.00 / MTok；d1-ultra 与 d1.2-ultra 输入 $0.042、输出 $0.00；LFM2.5-24B-A2B 输入 $0.05、缓存 $0.025、输出 $0.70；LFM3-1.7B $0.08 / $0.02 / $0.20；LFM3-Audio-2B 文本 $0.10 / $0.02 / $1.00，音频输入 $2.00、输出 $10.00；LFM3-Omni-2B 与 LFM3-VL-2B 同表亦有文本/图像/音频单价。官方写价格在各调用平台相同，付款与开票由各平台自行处理：Liquid Console「Every new organization gets $2 in free credit」、OpenRouter、Vercel AI Gateway。产品页另写「Every new organization starts with $2 in free credit」；API 页写「Every new Liquid Console organization gets $2 in credit, enough to test each model on real requests。」该 $2 新组织额度不是常设托管 Free，只在本条注明，不改写已有免费账本 liquid-console-2usd-free-credit-d1-20261023，也不改写 OpenRouter LFM 促销行。定价页「Free under $10M in annual revenue」是开源权重许可（Download the weights and run them on your own hardware），研究/教育/非营利 always free，不是托管 API 免费档。官方文档 https://docs.liquid.ai/api/overview：The API speaks OpenAI’s protocol，base_url 为 https://api.liquid.ai/openai/v1；curl 示例 https://api.liquid.ai/openai/v1/chat/completions。产品页另有决策接口 curl https://api.liquid.ai/decisions/v1/systemone（模型如 d1.1），本条 api_base 只记官方 OpenAI 兼容基址。未见官方免绑卡表述。文档页 402/429 仅出现在 CSS/JS 残留中，不是官方错误码原文，不编造。文档「Fetch the complete documentation index at: /llms.txt」及营销站路由 slug 中的 llms.txt 本轮只记录、未抓取、未跟随。",
+  "official_quote": "Hosted API Pay per token We host the models and you call them over an API. The price is the same on every platform below. Every new organization starts with $2 in free credit. d1.1 Input $0.02 / MTok Output $0.00 / MTok. d1.2 Input $0.02 / MTok Output $0.00 / MTok. d1-ultra Input $0.042 / MTok Output $0.00 / MTok. d1.2-ultra Input $0.042 / MTok Output $0.00 / MTok. LFM2.5-24B-A2B Input $0.05 / MTok cached $0.025 Output $0.70 / MTok. LFM3-1.7B Input $0.08 / MTok cached $0.02 Output $0.20 / MTok. LFM3-Audio-2B Text Input $0.10 / MTok cached $0.02 Output $1.00 / MTok. Audio Input $2.00 / MTok Output $10.00 / MTok. The price is the same wherever you call our models from. Each platform handles its own payment and invoicing. Liquid Console Direct from Liquid. Every new organization gets $2 in free credit. Every new Liquid Console organization gets $2 in credit, enough to test each model on real requests. Model license Free under $10M in annual revenue Download the weights and run them on your own hardware, from phones to servers. Research, education, and non-profit use: always free, with no revenue limit. The API speaks OpenAI’s protocol, so the official OpenAI SDKs work with a new base URL. base_url = \"https://api.liquid.ai/openai/v1\". curl https://api.liquid.ai/openai/v1/chat/completions. curl https://api.liquid.ai/decisions/v1/systemone.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T11:52:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.liquid.ai/pricing",
+      "https://www.liquid.ai/api",
+      "https://docs.liquid.ai/api/overview"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w88-verify-fetch/liquid-pricing.html",
+      "/workspace/free-models/_research/w88-verify-fetch/liquid-api.html",
+      "/workspace/free-models/_research/w88-verify-fetch/liquid-docs.html"
+    ],
+    "research_wave": 88,
+    "authorization": "t124u"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "huru",
+  "name": "Huru",
+  "official_url": "https://www.huruai.xyz/docs",
+  "api_base": "https://www.huruai.xyz/v1",
+  "pricing_summary": "官方是 OpenAI 兼容托管推理 API，示例为 POST https://www.huruai.xyz/v1/chat/completions。计费官方写 Billing is prepaid credits，可扣项目余额，或用 X-Consumer-Email 把费用转给终端用户。请求按 credits 预留和结算，约 ~1 credit per 1,000 tokens (chat)。项目充值走 Paystack 额度包（例如 Sip 50 credits 100 NGN、Starter 1000 credits 2,800 NGN）。余额不足返回官方 402 insufficient_credits；消费者耗尽时 402 含 checkout_url。首次为消费者自动开户会 awards 200 starter credits；创建项目的文档也写 get your API key + starter credits，但未公布开发者项目赠额数量。这不是常设免绑卡免费档。官方 402/429 均有文档，不另编造。",
+  "official_quote": "Billing is prepaid credits — charge your project, or pass costs to your end-users with one header. curl https://www.huruai.xyz/v1/chat/completions. API requests cost credits. ~1 credit per 1,000 tokens (chat) or ~1 per 500 KB audio. Sip 50 credits 100 NGN Sample 100 credits 200 NGN Starter 1000 credits 2,800 NGN. Auto-provision First time? Huru creates the consumer and awards 200 starter credits. 402 insufficient_credits Not enough credits. Consumer 402s include checkout_url. { \"error\": { \"type\": \"billing_error\", \"code\": \"insufficient_credits\", \"message\": \"Consumer does not have enough credits.\", \"checkout_url\": \"https://paystack.com/pay/...\" } }",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:07:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.huruai.xyz/docs",
+      "https://www.huruai.xyz/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w31-catalogs/_extracts/huru_docs.txt",
+      "/workspace/free-models/_research/w31-catalogs/_extracts/huru_home.txt"
+    ],
+    "research_wave": 31
+  }
+}

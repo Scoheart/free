@@ -1,0 +1,21 @@
+{
+  "id": "picpurify",
+  "name": "PicPurify",
+  "official_url": "https://www.picpurify.com/pricing.html",
+  "pricing_summary": "官方 Automatic moderation API 按 unit 计费：一次任务作用于一张图消耗 1 unit（例如同一张图同时做 Porn 与 Gore 检测消耗 2 units）。付费档：STARTER $19/Month 10,000 units / month；PRO $49/Month 30,000 units / month；ULTRA $99/Month 70,000 units / month（超额 $1.41 for 1000 units）；MEGA $249/Month 200,000 units / month（$1.25 for 1000 units）；SUPRA $499/Month 450,000 units / month（$1.11 for 1000 units）；更大用量可 Get a quote。超额 FAQ：「Once you've reached the quota of units included in your plan… you will be charged every 1000 additional units」。出错不扣费。文档写明 Image API Endpoint 为 https://www.picpurify.com/analyse/1.1，示例为 POST 该路径并提交 API_KEY 与 task；这是示例/端点路径，本条不记 api_base。官方限速「Max requests per second: 5 POST requests」，「When you hit the rate limit you will receive a 429 error code in the response」，另有 errorCode:429 (Too many requests)；原文记录，不是账户额度耗尽码。未见官方 402，不编造。定价表 FREE $0 为「2,000 free units」，未标 / month，并写「No matter the plan you choose, enjoy 2000 free units!」FAQ：「How long do I have to use my free 2000 first units? There is no time limit, you can take as long as you want to try our API and use your free 2000 units。」该 2,000 first units 是试用赠额，不是常设免绑卡 Free（无免绑卡原句；「Sign up for free」只是 CTA；支付接受 worldwide credit card），只在本条注明，不写成常设 Free，不写入 maybe_later。同页另有 Facebook automatic moderation API 套餐（含 FB-FREE $0 / 50 units），不另开账本行，其赠额同样不是常设 Free。",
+  "official_quote": "Automatic moderation API No matter the plan you choose, enjoy 2000 free units! Plans are based on the consumption of units. A unit is used every time you perform one task on one image. For example, performing both Porn and Gore detection tasks on one image will consume 2 units. FREE $0 2,000 free units No hidden fees SIGN UP STARTER $19/Month 10,000 units / month (No extra units by default) PRO $49/Month 30,000 units / month (No extra units by default) ULTRA $99/Month 70,000 units / month ($1.41 for 1000 units) MEGA $249/Month 200,000 units / month ($1.25 for 1000 units) SUPRA $499/Month 450,000 units / month ($1.11 for 1000 units) Larger amount of units or specific needs? Get a quote with custom pricing. How long do I have to use my free 2000 first units? There is no time limit, you can take as long as you want to try our API and use your free 2000 units. What happen if I exceed a plan? Once you've reached the quota of units included in your plan, if you need us to perform more tasks, you will be charged every 1000 additional units (please see our pricing table). Will I be charged if an error occurs? No, you won't be charged if the API returns an error. What payment methods do you accept? We accept worldwide credit card payments. When you hit the rate limit you will receive a 429 error code in the response. This limit can be increased upon request for legitimate reasons. Max requests per second: 5 POST requests Image API Endpoint https://www.picpurify.com/analyse/1.1 curl -X POST 'https://www.picpurify.com/analyse/1.1' -F 'API_KEY=XXX' -F 'task=porn_moderation,drug_moderation,gore_moderation' errorCode:429 (Too many requests).",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T12:49:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.picpurify.com/pricing.html",
+      "https://www.picpurify.com/api-services.html"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w97-verify-fetch/picpurify-pricing.html",
+      "/workspace/free-models/_research/w97-verify-fetch/picpurify-api.html"
+    ],
+    "research_wave": 97,
+    "authorization": "t124u"
+  }
+}

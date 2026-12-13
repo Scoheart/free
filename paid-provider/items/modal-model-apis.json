@@ -1,0 +1,23 @@
+{
+  "id": "modal-model-apis",
+  "name": "Modal Model APIs",
+  "official_url": "https://modal.com/products/model-apis",
+  "pricing_summary": "官方是托管 Model APIs：产品页写 Run open weight models on optimized endpoints with OpenAI-compatible APIs，以及 Pay only for the tokens you use。定价页按每 1M tokens 列出 Prompt / Cached prompt / Completion，示例 GLM 5.3 Flash Prompt $0.45 / Cached prompt $0.09 / Completion $1.50。官方 FAQ 原句：Included usage applies to compute: Functions and Sandboxes ... It does not apply to Model APIs, which are billed per token rather than per second. Token usage is always billed, starting from your first request. 以及 I'm on the Starter plan. Why am I being charged? Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month. ... Free usage of Model APIs is not part of the Starter plan. Tokens are billed from your first request, so they will appear on your invoice even if you haven't used your full $30 of included compute. This took effect September 1, 2026. Starter 的 $30 包含算力不是 Model APIs 免费档，也不写入冻结的 compute 目录。文档调用示例为 curl \"<your-model-api-url>/v1/chat/completions\"，按模型服务 URL 调用，摘录未给出单一公共基址，不编造 api_base。本条与免费账本已有的 Lightning AI Model APIs 条目不是同一产品，未改写该 umbrella。目录中的 Z.ai / GLM / Kimi 等名称不拆已有伞型，也不按模型拆条。",
+  "official_quote": "Run open weight models on optimized endpoints with OpenAI-compatible APIs. Pay only for the tokens you use, with intelligent routing to maximize KV cache hits and minimize cost. Model APIs / 1M tokens ... GLM 5.3 Flash Prompt: $0.45 Cached prompt: $0.09 Completion: $1.50 per 1M tokens. Included usage applies to compute: Functions and Sandboxes, billed by the second for CPU, memory, and GPU time. Volumes include up to 1 TiB free. It does not apply to Model APIs, which are billed per token rather than per second. Token usage is always billed, starting from your first request. I'm on the Starter plan. Why am I being charged? Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month. You're billed when you exceed that, or when you use something the included compute doesn't cover. Free usage of Model APIs is not part of the Starter plan. Tokens are billed from your first request, so they will appear on your invoice even if you haven't used your full $30 of included compute. This took effect September 1, 2026. Starter Popular ... $0 + compute / month $30 / month free credits. Model APIs support OpenAI-compatible APIs and the Anthropic-compatible Messages API. curl \"<your-model-api-url>/v1/chat/completions\".",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T11:05:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://modal.com/products/model-apis",
+      "https://modal.com/pricing",
+      "https://modal.com/docs/guide/model-apis"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w80-verify-fetch/modal_apis.html",
+      "/workspace/free-models/_research/w80-verify-fetch/modal_pricing.html",
+      "/workspace/free-models/_research/w80-verify-fetch/modal_docs_apis.html"
+    ],
+    "research_wave": 80,
+    "authorization": "t124u"
+  }
+}

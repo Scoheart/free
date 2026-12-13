@@ -1,0 +1,26 @@
+{
+  "id": "crusoe-serverless-inference",
+  "name": "Crusoe Serverless Inference",
+  "official_url": "https://www.crusoe.ai/cloud/pricing",
+  "api_base": "https://api.inference.crusoecloud.com/v1",
+  "pricing_summary": "官方 Cloud 定价页「Serverless Inference pricing」写明「flexible pay-as-you-go pricing」，表头「Model (Price per 1 million tokens)」分 Input / Output / Cached tokens。官方示例：DeepSeek V4.1 Flash $0.29 / $1.20 / $0.007；GLM-5.3 Flash $0.15 / $0.50 / $0.03；GLM-5.3 与 GLM-5.4 均为 $1.40 / $4.40 / $0.26；GPT-OSS 120B $0.05 / $0.25 / $0.05。同表还有 DeepSeek V4 Flash 0731、Gemma 4 31B、Qwen3.8 27B、Nemotron 等行，只作价目示例，不拆已发布 umbrella。官方文档：OpenAI compatible endpoints，「All models are accessible via the api.inference.crusoecloud.com path」；示例 base_url 为 https://api.inference.crusoecloud.com/v1，模型 deepseek-ai/DeepSeek-V4.1-Flash。定价页 FAQ：「Serverless Inference is shared infrastructure with pay-as-you-go token pricing」；「Crusoe Managed Inference uses a usage-based, pay-as-you-go model, billed per 1 million tokens。」产品页 CTA「Try free」与文档横幅「Use $5 in free credits to explore Serverless Inference and Serverless Fine-Tuning」是赠额/试用入口，不是常设 Free，只在本条注明，不写成免费档或 maybe_later。官方限速原文可记：概览页「Understand tokens-per-minute and requests-per-minute limits, 429 and 503 responses, and rate limit headers」；入门页「you might receive a 429 Too Many Requests response due to rate limits」——按限速记录，不改写成月度额度耗尽码。未见官方 402，不编造。无官方免绑卡表述。同页 GPU instances / Self-Serve Deployments 时租表（如 NVIDIA H200 $7.50 / GPU-hr）不写入本条，也不写入冻结的 compute 目录。文档 <link rel=\"alternate\" type=\"text/plain\" href=\"/llms.txt\"> 本轮只记录、未抓取、未跟随。",
+  "official_quote": "Serverless Inference pricing Seamlessly integrate the industry's leading Large Language Models (LLMs) and generative models into your applications with flexible pay-as-you-go pricing. Model (Price per 1 million tokens) Input tokens Output tokens Cached tokens. DeepSeek V4.1 Flash $0.29 $1.20 $0.007. GLM-5.3 Flash $0.15 $0.50 $0.03. GLM-5.3 $1.40 $4.40 $0.26. GLM-5.4 $1.40 $4.40 $0.26. GPT-OSS 120B $0.05 $0.25 $0.05. Serverless Inference is shared infrastructure with pay-as-you-go token pricing — ideal for experimentation and variable workloads. Crusoe Managed Inference uses a usage-based, pay-as-you-go model, billed per 1 million tokens. Crusoe's Serverless Inference Service provides OpenAI compatible endpoints for a number of popular open source models. All models are accessible via the api.inference.crusoecloud.com path. base_url = \"https://api.inference.crusoecloud.com/v1\". model = \"deepseek-ai/DeepSeek-V4.1-Flash\". Use $5 in free credits to explore Serverless Inference and Serverless Fine-Tuning. Try free. When interacting with a Serverless endpoint, you might receive a 429 Too Many Requests response due to rate limits. Understand tokens-per-minute and requests-per-minute limits, 429 and 503 responses, and rate limit headers for Serverless Inference.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T12:11:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.crusoe.ai/cloud/pricing",
+      "https://www.crusoe.ai/cloud/managed-inference",
+      "https://docs.crusoe.ai/serverless-inference/overview/",
+      "https://docs.crusoe.ai/quickstart/getting-started-with-serverless-inference/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w91-verify-fetch/crusoe-pricing.html",
+      "/workspace/free-models/_research/w91-verify-fetch/crusoe-managed.html",
+      "/workspace/free-models/_research/w91-verify-fetch/crusoe-docs-overview.html",
+      "/workspace/free-models/_research/w91-verify-fetch/crusoe-docs-quickstart.html"
+    ],
+    "research_wave": 91,
+    "authorization": "t124u"
+  }
+}

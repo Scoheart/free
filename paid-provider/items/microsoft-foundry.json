@@ -1,0 +1,20 @@
+{
+  "id": "microsoft-foundry",
+  "name": "Microsoft Foundry (Azure AI Foundry)",
+  "official_url": "https://azure.microsoft.com/en-us/pricing/details/microsoft-foundry/",
+  "pricing_summary": "官方 FAQ 写 Foundry 平台本身可免费浏览，但用户实际访问和消耗的各项功能按各自正常费率计费。浏览不必有 Azure 账号；开始构建 agents 需要 Azure 订阅。这不是常设免费托管模型 API 档。不要把“平台免费探索”写成模型推理免费。具体模型单价以 Azure 定价页当时公布为准，本条不编造费率。",
+  "official_quote": "Is Foundry Free? The Foundry platform is free to use and explore. Individual features customers access and consume are billed at their normal rates. Do I need an Azure account to use Foundry? You do not need an Azure account to explore Foundry. However, before you can start building agents, you will need an Azure subscription.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://azure.microsoft.com/en-us/pricing/details/microsoft-foundry/",
+      "https://azure.microsoft.com/en-us/products/ai-foundry/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w62-catalogs/_extracts/azure_pricing.txt",
+      "/workspace/free-models/_research/w62-catalogs/_extracts/azure_foundry.txt"
+    ],
+    "research_wave": 62
+  }
+}

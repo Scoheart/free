@@ -1,0 +1,25 @@
+{
+  "id": "icons8-image-ai-apis",
+  "name": "Icons8 image AI APIs",
+  "official_url": "https://developers.icons8.com/",
+  "pricing_summary": "官方 Icons8 开发者门户将 Upscaler、Background Remover、Face Swapper 与 Icons / Illustrations / Photos / Music 放在同一套 API 计划价表中；本条只记这三项托管影像 AI API，合并为一条，不拆成三行，也不把图标/插画/照片/音乐资产授权 API 另开账本行。公开价（Monthly）：Basic $15/month（100 monthly downloads，250 other calls，额外下载 $0.20、额外调用 $0.001）；Startup $250/month（1,000 / 5,000，额外下载 $0.05）；Growth $400/month（10,000 / 50,000，额外下载 $0.03）；Enterprise from $2,000/month（100,000 / 500,000，额外下载 $0.01）；各档 Additional calls $0.001。页面另有 Yearly Save 20%。官方文档 Server（各能力独立主机，故不设单一 api_base）：Upscaler https://api-upscaler.icons8.com/api；Background Remover https://api-bgremover.icons8.com/api；Face Swapper https://api-faceswapper.icons8.com/api。认证为 api-key header 与 token query。官方「Icons Renderer Free to start」（示例 curl https://img.icons8.com/color/96/rocket）是图标资产 URL 渲染器，「Access unlocks more formats and sizes」，不是托管模型 API，不另写、不写成 Free 模型档。MCP 地址 https://mcp.icons8.com/mcp/ 只作记录，不当作通用 REST 基址。开发者门户 Link 头含 llms.txt，只记录、未抓取、未跟随。消费端 Hey Photo Free / Human Generator Free 不是本条开发者 API 证据。未见官方 402/429，不编造。",
+  "official_quote": "Image utilities Upscaler Increase image resolution through API Background Remover Remove image backgrounds through API Face Swapper Swap faces in images through API Pricing Icons Illustrations Photos Music Upscaler Background Remover Face Swapper Monthly Yearly Save 20% Prices per month API plans Basic Startup Growth Enterprise Monthly downloads 100 1,000 10,000 100,000 Other calls 250 5,000 50,000 500,000 Price $15/month $250/month $400/month from $2,000/month Additional downloads $0.20 $0.05 $0.03 $0.01 Additional calls $0.001 $0.001 $0.001 $0.001. Icons Renderer Free to start Render an icon from a public URL. Access unlocks more formats and sizes. Server: https://api-upscaler.icons8.com/api Server: https://api-bgremover.icons8.com/api Server: https://api-faceswapper.icons8.com/api Authentication Required Selected Auth Type: api-key & token.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T12:42:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://developers.icons8.com/",
+      "https://developers.icons8.com/docs/upscaler",
+      "https://developers.icons8.com/docs/background-remover",
+      "https://developers.icons8.com/docs/face-swapper"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w95-verify-fetch/icons8-dev.html",
+      "/workspace/free-models/_research/w95-verify-fetch/icons8-upscaler.html",
+      "/workspace/free-models/_research/w95-verify-fetch/icons8-bg.html",
+      "/workspace/free-models/_research/w95-verify-fetch/icons8-faceswap.html"
+    ],
+    "research_wave": 95,
+    "authorization": "t124u"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "nanogpt",
+  "name": "NanoGPT API",
+  "official_url": "https://nano-gpt.com/pricing",
+  "api_base": "https://api.nano-gpt.com/api/v1",
+  "pricing_summary": "官方是 OpenAI 兼容托管 API，基址 https://api.nano-gpt.com/api/v1。PAYG 写 Top up a balance and pay only for what you use，$0 per month，No card deposit fee — start from $0.10 crypto or $1 card；首次卡充最低 $1，之后 $5，加密货币从 $0.10 起。价目示例 Claude Fable 5.2 $8.00 / $40.00 per 1M tokens、GLM 5.3 $0.60 / $1.10。Pro 为 $12 per month，含开源模型在 web 和 API 的额度（60M input tokens per week；Output on included models is free）；闭源、视频、语音等仍从余额计费。官方 One free model, available on web only 仅网页聊天，不要写成 API 免费档。$0 per month / Try for free 不是常设免绑卡免费托管模型 API。文档要求 Use the exact SDK base URL https://api.nano-gpt.com/api/v1。本条不按模型拆条，不拆 MiniMax 等目录名。",
+  "official_quote": "PAY AS YOU GO Top up a balance and pay only for what you use $0 per month Try for free Add balance Access to web + API One free model, available on web only. PRO ... $12 per month 60M input tokens per week Cached input counts in full Output on included models is free. No card deposit fee — start from $0.10 crypto or $1 card. Card / Apple Pay / Google Pay — $1 minimum for your first card deposit, then $5. Digital currencies — from $0.10. Model Name Input / 1M tokens Output / 1M tokens Claude Fable 5.2 $8.00 $40.00 GLM 5.3 $0.60 $1.10. curl https://api.nano-gpt.com/api/v1/chat/completions. Use the exact SDK base URL https://api.nano-gpt.com/api/v1. base_url = \"https://api.nano-gpt.com/api/v1\".",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T10:46:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://nano-gpt.com/pricing",
+      "https://nano-gpt.com/api",
+      "https://docs.nano-gpt.com/introduction"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w76-catalogs/_extracts/nanogpt_pricing.txt",
+      "/workspace/free-models/_research/w76-catalogs/_extracts/nanogpt_api.txt",
+      "/workspace/free-models/_research/w76-catalogs/_extracts/nanogpt_docs.txt"
+    ],
+    "research_wave": 76
+  }
+}

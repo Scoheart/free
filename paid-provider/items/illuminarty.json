@@ -1,0 +1,21 @@
+{
+  "id": "illuminarty",
+  "name": "Illuminarty",
+  "official_url": "https://illuminarty.ai/en/",
+  "pricing_summary": "官方 Illuminarty 提供 AI 生成图/文检测，并明确可通过 API 接入：「The Illuminarty API allows you to detect whether an image was AI-generated… from your program directly。」公开套餐：Basic $10.00 /mo，含「API usage (10,000 requests/day)」；Pro $30.00 /mo，含「Increased API usage (40,000 requests/day)」与「API integration support」；Enterprise「Price on Request / Contact Us」，含 Unlimited API Usage、Custom API server 与 SLA。$0.00 /mo Open Webapp 是消费端网页检测：「We will always provide the basic AI detection functionalities for free。」以及「AI detection will always be free, but we offer additional features as a monthly subscription to sustain the service。」该 $0 Open Webapp 不是常设免绑卡托管 API Free，只在本条注明，不写成常设 Free，不写入 maybe_later。已抓取页（含 app.illuminarty.ai 为前端 JS 壳）未见公开可调用 API 基址，不编造 api_base。未见官方 402/429，不编造。",
+  "official_quote": "Integrate automated AI detection into your service through our API. The Illuminarty API allows you to detect whether an image was AI-generated and find the detectors that were the most likely to be used from your program directly. our plans AI detection will always be free, but we offer additional features as a monthly subscription to sustain the service. We provide a separate service for communities and enterprises, please contact us if you would like an arrangement. Free We will always provide the basic AI detection functionalities for free. $0.00 /mo Open Webapp Included Features AI image classification AI text classification Basic Basic functionalities of Illuminarty, made for individuals. $10.00 /mo Use Basic Plan Included Features AI image classification AI image localized detection AI model identification for image generators AI text classification AI text localized detection API usage (10,000 requests/day) Pro Full functionalities of Illuminarty, made for professionals. $30.00 /mo Use Pro Plan Included Features All Basic plan functionalities, in nightly build Increased API usage (40,000 requests/day) API integration support Enterprise For the integration of Illuminarty into custom services. Price on Request Contact Us Included Features User-based custom detection Unlimited API Usage Custom API server SLA.",
+  "pricing_model": "subscription",
+  "collected_at": "2026-12-02T12:49:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://illuminarty.ai/en/",
+      "https://app.illuminarty.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w97-verify-fetch/illuminarty-home.html",
+      "/workspace/free-models/_research/w97-verify-fetch/illuminarty-app.html"
+    ],
+    "research_wave": 97,
+    "authorization": "t124u"
+  }
+}

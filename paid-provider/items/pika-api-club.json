@@ -1,0 +1,23 @@
+{
+  "id": "pika-api-club",
+  "name": "Pika API Club",
+  "official_url": "https://dev.pika.art/pricing",
+  "pricing_summary": "官方是托管 Gen Media 开发者 API（Pika API Club 会员计划）。定价页写 $10/month membership Comes back as $10 in API credits, every month，以及 Pay as you go So, you only pay for what you use。首页对比表示例 Seedance 2.0 R2V 480P video input Pika ~$0.0903 / sec、MiniMax H3 T2V 2K Pika $0.13 / sec、GPT Image 2.0 T2I Pika $22.50 / 1M tok；详细价目表同期列出 MiniMax H3 Text to Video 2K $0.13 / sec，Seedance 2.0 Reference to Video 480p standard · with video input $4.515 / 1M tok。官方注明 Prices reported as of 10.24.26, and include Pika API Club’s 5% platform fee。这是付费会员加按量计费，不是免费档。消费端 pika.art 的 Free 计划（Try all models with credit packs、无商业许可）不是开发者 API 证据。首页动画交错出现 $10/mo 与 $0 /MO，不以该动画当作 $0 API 计划。本轮摘录未给出可落账的调用基址，不编造。目录中的 MiniMax 等名称不拆已有伞型，也不按模型拆条。",
+  "official_quote": "$10/month membership Comes back as $10 in API credits, every month. Pay as you go So, you only pay for what you use. Introducing the Pika API Club: a membership program that provides access to top gen media models at previously impossible prices, all through one API. Seedance 2.0 R2V 480P video input Pika ~$0.0903 / sec. MiniMax H3 T2V 2K Pika $0.13 / sec. GPT Image 2.0 T2I Pika $22.50 / 1M tok. Prices recorded as of 10.24.26. Includes 5% platform fee. [*] Prices reported as of 10.24.26, and include Pika API Club’s 5% platform fee. MiniMax H3 Video Text to Video 2K $0.13 / sec. Seedance 2.0 Video Reference to Video 480p standard · with video input $4.515 / 1M tok. Consumer plan: Free Try all models with credit packs Start free ... Not included: Commercial license. Do you have an API? We do! The Pika API Club gives developers access to 100+ of the leading video, image, and audio models through one API.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T10:51:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://dev.pika.art/pricing",
+      "https://dev.pika.art/",
+      "https://pika.art/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w77-catalogs/_extracts/pika_dev_pricing.txt",
+      "/workspace/free-models/_research/w77-catalogs/_extracts/pika_dev.txt",
+      "/workspace/free-models/_research/w77-catalogs/_extracts/pika2.txt",
+      "/workspace/free-models/_research/w77-catalogs/_extracts/pika.txt"
+    ],
+    "research_wave": 77
+  }
+}

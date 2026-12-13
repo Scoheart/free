@@ -1,0 +1,28 @@
+{
+  "id": "coreshub-model-online-server",
+  "name": "基石智算 CoreHub 大模型在线推理",
+  "official_url": "https://docs.coreshub.cn/console/big_model_server/introduce/model_online_server/",
+  "api_base": "https://openapi.coreshub.cn/v1",
+  "pricing_summary": "官方是托管大模型在线推理 API。文档（更新时间：2024-11-07 06:26:01）写明其兼容 OpenAI 接口规范，用户可直接调用相应模型的 API。官方 curl 示例为 POST https://openapi.coreshub.cn/v1/chat/completions；对话 API 页 Python 示例 base_url='https://openapi.coreshub.cn/v1'，并写计费方式：input 和 output token 数量。产品页写按调用频次计费，以及 API/SDK 调用 Token 计费。文档价目表示例 QwQ-32B 输入价格：￥0.001 / 千 tokens，输出价格：￥0.004 / 千 tokens。计费说明原句：使用在线推理服务，调用平台内预置模型实现文本生成、语音转换以及图片生成等任务时，会产生相应的模型推理费用。平台提供专属资源部署模型，可按需或包年包月计费。同一文档费用栏对 Qwen2-0.5B-Instruct、SenseVoiceSmall、CosyVoice-300M、bce-embedding-base_v1、bce-reranker-base_v1 标「限时免费」；这是 2024-11-07 文档页上的限时费用标注，摘录未见免绑卡或无需支付路径原句，不是常设 Free 计划，不写成免费档，不按模型拆条，也不加入 maybe_later。官网「注册有礼 新人注册及认证，即赠送 5 元算力券」需注册及认证，不是 Free 模型计划，也不写入冻结的 compute 目录。首页 GPU 卡时价（如 NVIDIA 4090 D ¥ 1.79 /卡/小时）是算力租赁，不写入本条为模型价目，也不写入 compute。官方错误码页（更新时间：2025-02-18 13:18:46）原文：402 - 余额不足 原因：账号余额不足 解决方法：请确认账户余额，并前往 充值页面 进行充值；429 - 请求速率达到上限 原因：请求速率（TPM 或 RPM）达到上限。目录中的 DeepSeek / Qwen 等名称只作价目或调用示例，不拆已有伞型。",
+  "official_quote": "更新时间：2024-11-07 06:26:01。其兼容 OpenAI 接口规范，用户可直接调用相应模型的 API 进行开发任务。例如，在本地终端调用 Qwen2-0.5B-Instruct 模型： curl … 'https://openapi.coreshub.cn/v1/chat/completions'。QwQ-32B … 输入价格：￥0.001 / 千 tokens 输出价格：￥0.004 / 千 tokens。Qwen2-0.5B-Instruct … 限时免费。SenseVoiceSmall … 限时免费。CosyVoice-300M … 限时免费。bce-embedding-base_v1 … 限时免费。bce-reranker-base_v1 … 限时免费。计费说明 使用在线推理服务，调用平台内预置模型实现文本生成、语音转换以及图片生成等任务时，会产生相应的模型推理费用。用户点击某一具体模型卡片页，可查看指定模型的计费信息。此外，用户也可在平台右侧的导航栏中，选择 模型费率，查看当前平台内所有模型的计费信息。平台提供专属资源部署模型，可 按需 或 包年包月 计费，用户可点击 模型部署 查看。成本效益 按调用频次计费，降低初期投入，灵活调整使用规模。API/SDK 调用 Token 计费。计费方式：input 和 output token 数量。from openai import OpenAI client = OpenAI(api_key='sk-xxxxxxxxxx', base_url='https://openapi.coreshub.cn/v1')。注册有礼 新人注册及认证，即赠送 5 元算力券。402 - 余额不足 原因：账号余额不足 解决方法：请确认账户余额，并前往 充值页面 进行充值。429 - 请求速率达到上限 原因：请求速率（TPM 或 RPM）达到上限 解决方法：请合理规划您的请求速率。",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T11:16:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.coreshub.cn/console/big_model_server/introduce/model_online_server/",
+      "https://docs.coreshub.cn/console/big_model_server/api_key/api_list/chat_completions/",
+      "https://docs.coreshub.cn/console/big_model_server/api_key/error_code/",
+      "https://www.coreshub.cn/products/modelservice/",
+      "https://www.coreshub.cn/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w82-verify-fetch/intro.html",
+      "/workspace/free-models/_research/w82-verify-fetch/chat_completions.html",
+      "/workspace/free-models/_research/w82-verify-fetch/error_code.html",
+      "/workspace/free-models/_research/w82-verify-fetch/modelservice.html",
+      "/workspace/free-models/_research/w82-verify-fetch/home.html"
+    ],
+    "research_wave": 82,
+    "authorization": "t124u"
+  }
+}

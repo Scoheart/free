@@ -1,0 +1,18 @@
+{
+  "id": "retell-ai",
+  "name": "Retell AI",
+  "official_url": "https://www.retellai.com/pricing",
+  "pricing_summary": "官方是 Pay as you go 语音/聊天座席产品。定价写 Go live in minutes with $10 in free credits，AI Voice Agents 为 $0.07–$0.31 / min，AI Chat Agents 为 $0.002+ / msg。另写 Retell starts at $0, pay only for what you use，以及 Sign up for free CTA。这是带起步赠额的按量付费托管接口，不是常设免费模型目录。官方未写免绑卡。",
+  "official_quote": "True pay as you go. Only pay for the minutes you use. Retell starts at $0, pay only for what you use. Pay as you go Go live in minutes with $10 in free credits. Full platform access, no commitments. Just build, test, and pay as you scale. $0.07-$0.31 / min for AI Voice Agents $0.002+ / msg for AI Chat Agents Sign up for free",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.retellai.com/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w62-catalogs/_extracts/retell_pricing.txt"
+    ],
+    "research_wave": 62
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "textsynth",
+  "name": "TextSynth",
+  "official_url": "https://textsynth.com/pricing.html",
+  "api_base": "https://api.textsynth.com/v1",
+  "pricing_summary": "官方 Standard Plan 为 Stripe 预付积分：「TextSynth uses a credit system with pre-purchased credits。」「The payment is handled by Stripe. The minimum purchase is of €20 / $20。」「Purchased credits last one year。」2023-06-30 起账户余额以 credits 计，$1 = 1.00 credit，€1 = 1.17 credits。官方 USD 价目「Price per million input / generated tokens」示例：Mistral 7B、Llama3 8B、Llama3.1 8B instruct、GPT-J 6B、MADLAD400 7B 均为 $0.20 / $2.00；Gemma 3 27B instruct $0.40 / $4.00；Llama3.3 70B instruct $0.70 / $7.00。另有 embeddings、Stable Diffusion、Whisper、Parler-TTS 等单价，不按模型拆条。文档 REST 基址为 https://api.textsynth.com/v1（如 POST /v1/engines/{engine_id}/completions），认证须「create an account and get your API key」，「Get your API key」不是免绑卡证据。官方 Free Plan：「Free access to all the language models with request rate limitation and regular captcha completion」，单次最多 200 generated tokens，STT 限 3 分钟，「All requests are logged on our servers。」首页亦写「The basic service is free but rate limited。」积分归零会自动回到 Free Plan 限制。该 Free Plan 只在本付费条目注明，因须定期 captcha，不写成常设免绑卡 Free，不写入 maybe_later。未见官方 402/429，不编造。",
+  "official_quote": "Standard Plan Access to all the language models without rate limitation. No limitation on the number of generated tokens. Credit based hence no unexpected expense. How is the payment handled? TextSynth uses a credit system with pre-purchased credits. The payment is handled by Stripe. The minimum purchase is of €20 / $20. How long last the credits? Purchased credits last one year. Mistral 7B $0.20 $2.00. Llama3 8B $0.20 $2.00. Llama3.3 70B instruct $0.70 $7.00. Free Plan Free access to all the language models with request rate limitation and regular captcha completion. At most 200 generated tokens per request. Speech to text transcription duration is limited to 3 minutes. All requests are logged on our servers. The basic service is free but rate limited. What happens when my number of credits goes down to zero? Your plan is automatically set to the Free Plan with the associated limitations. In order to use the REST API, you must create an account and get your API key. POST https://api.textsynth.com/v1/engines/{engine_id}/completions. curl https://api.textsynth.com/v1/credits.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T12:17:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://textsynth.com/pricing.html",
+      "https://textsynth.com/documentation.html",
+      "https://textsynth.com/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w92-verify-fetch/textsynth-pricing.html",
+      "/workspace/free-models/_research/w92-verify-fetch/textsynth-docs.html",
+      "/workspace/free-models/_research/w92-verify-fetch/textsynth-home.html"
+    ],
+    "research_wave": 92,
+    "authorization": "t124u"
+  }
+}

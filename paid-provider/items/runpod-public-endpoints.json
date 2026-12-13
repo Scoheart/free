@@ -1,0 +1,25 @@
+{
+  "id": "runpod-public-endpoints",
+  "name": "RunPod Public Endpoints",
+  "official_url": "https://docs.runpod.io/public-endpoints/overview",
+  "api_base": "https://api.runpod.ai/v2",
+  "pricing_summary": "官方是预部署的托管模型 API：Public Endpoints use transparent, usage-based pricing。示例 Flux Dev $0.02 per megapixel、Flux Schnell $0.0024 per megapixel、WAN 2.5 $0.50 per 5 seconds、Qwen3 32B $10.00 per 1M tokens。官方写 Pricing is calculated based on actual output. You will not be charged for failed generations。入门要求 A Runpod account with at least $1 in credits 以及 A Runpod API key。调用示例为 POST https://api.runpod.ai/v2/black-forest-labs-flux-1-schnell/runsync，基址模式为 https://api.runpod.ai/v2/<model>/runsync。首页 Get started for free 不是免绑卡句，也不是常设免费模型档。本条只记 Public Endpoints 托管模型价目；RunPod Pods / Serverless GPU 实例是基础设施，不写成模型 API，也不写入冻结的 compute 目录。目录中的 MiniMax Speech 等仅作价目示例，不拆已有 MiniMax 伞型。不按模型拆条，不编造 402/429。",
+  "official_quote": "Public Endpoints use transparent, usage-based pricing: Image generation Flux Dev $0.02 per megapixel Image generation Flux Schnell $0.0024 per megapixel Video generation WAN 2.5 $0.50 per 5 seconds Text-to-speech Minimax Speech $0.05 per 1000 characters Text generation Qwen3 32B $10.00 per 1M tokens. Pricing is calculated based on actual output. You will not be charged for failed generations. Requirements A Runpod account with at least $1 in credits A Runpod API key. curl -X POST \"https://api.runpod.ai/v2/black-forest-labs-flux-1-schnell/runsync\" -H \"Authorization: Bearer YOUR_API_KEY\". Instant access to pre-deployed AI models via API. No infrastructure setup required.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:46:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.runpod.io/public-endpoints/overview",
+      "https://docs.runpod.io/public-endpoints/quickstart",
+      "https://www.runpod.io/",
+      "https://www.runpod.io/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w76-catalogs/_extracts/runpod_public.txt",
+      "/workspace/free-models/_research/w76-catalogs/_extracts/runpod_public_qs.txt",
+      "/workspace/free-models/_research/w76-catalogs/_extracts/runpod.txt",
+      "/workspace/free-models/_research/w76-catalogs/_extracts/runpod_pricing.txt"
+    ],
+    "research_wave": 76
+  }
+}

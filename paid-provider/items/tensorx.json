@@ -1,0 +1,24 @@
+{
+  "id": "tensorx",
+  "name": "TensorX",
+  "official_url": "https://docs.tensorx.ai/billing",
+  "api_base": "https://api.tensorx.ai/v1",
+  "pricing_summary": "官方是欧盟托管、OpenAI/Anthropic 兼容的推理 API。计费文档写 TensorX uses a prepaid credit system. You add credits to your account and pay only for what you use based on token consumption；Pricing displayed per 1M tokens。支付方式包括 Credit/Debit Card。When your balance falls below $0.05, your account and API keys will be automatically disabled。模型目录价目示例：glm-5.3-flash @ $0.2 in；kimi-k3.1-pro Input $3.00 / 1M、Cache Read $0.75 / 1M、Output $15.00 / 1M。官方 Base URL：OpenAI Compatible https://api.tensorx.ai/v1，Claude Code / Anthropic https://api.tensorx.ai。这不是免费档或免绑卡计划。本条只记预付按量模型 API，不把 Dedicated Inference 写成纯 GPU 云条，也不按模型拆条。",
+  "official_quote": "TensorX uses a prepaid credit system. You add credits to your account and pay only for what you use based on token consumption. Cost = (Input Tokens × Input Price) + (Output Tokens × Output Price). View Live Pricing: tensorx.ai/models - Pricing displayed per 1M tokens. Payment Methods ... Credit/Debit Card Traditional Visa, Mastercard, Amex. When your balance falls below $0.05, your account and API keys will be automatically disabled to prevent negative balance. glm-5.3-flash 41.8 @ $0.2 in. kimi-k3.1-pro ... Input $3.00 / 1M Cache Read $0.75 / 1M Output $15.00 / 1M. API Endpoints Type Base URL Claude Code / Anthropic https://api.tensorx.ai OpenAI Compatible https://api.tensorx.ai/v1. TensorX is an EU-hosted AI inference platform with OpenAI-compatible and Anthropic-compatible API endpoints.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:31:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.tensorx.ai/billing",
+      "https://tensorx.ai/models/",
+      "https://docs.tensorx.ai/",
+      "https://tensorx.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w72-catalogs/_extracts/tensorx_billing.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/tensorx_models.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/tensorx_docs.txt"
+    ],
+    "research_wave": 72
+  }
+}

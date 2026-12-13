@@ -1,0 +1,19 @@
+{
+  "id": "aimlapi",
+  "name": "AI/ML API",
+  "official_url": "https://docs.aimlapi.com/faq/free-tier",
+  "pricing_summary": "官方帮助中心写不提供 free plan，定价是 usage-based，只用多少付多少。新用户在 pay-as-you-go 档，充值后按 API 调用扣费；可关闭自动充值；充值不可退。官方文档 FAQ「How to use the Free Tier?」写 The Free Tier is currently paused。Bonus credits 官方写暂时不可用。这是 2026-11-25 交接包里已保存的第一方摘录，不是完整价目表。",
+  "official_quote": "No, we don’t offer a free plan. Pricing is usage-based, so you only pay for what you use. The Free Tier is currently paused.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.aimlapi.com/faq/free-tier",
+      "https://help.aimlapi.com/article/22-managing-your-subscription"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/codex-handoff-20261125/free-quotas.json"
+    ],
+    "handoff_review": "free-quotas.json review_log canonical_id=aimlapi, checked_at=2026-11-25T15:07:25.948250+08:00"
+  }
+}

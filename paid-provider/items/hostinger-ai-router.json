@@ -1,0 +1,19 @@
+{
+  "id": "hostinger-ai-router",
+  "name": "Hostinger AI Router",
+  "official_url": "https://www.hostinger.com/ai-router",
+  "pricing_summary": "官方 Hostinger AI Router 是积分计费、多模型托管 API：「credit-based billing」，「one API key」，FAQ 写「You pay with credits on a usage basis, charged per token, with no separate per-provider invoices。」并有「Pay per use, no subscription」「Credits are metered per request」。起步官方原文「Starting at $5.99 • 5 credits」；「Top up your credits once to access all available AI models。」公开 Featured models 单价标为 Input price / Output price「$…/ M」，与「charged per token」一并出现：Gemini 4 Argon $2.64/ M / $13.20/ M（Context 1M）；GPT 6.1 Sol $2.40/ M / $12.00/ M（Context 1.05M）；Claude Opus 5.5 $5.28/ M / $26.40/ M（Context 1M）。页上「All models」目录显示 1 to 10 of 167，未把目录拆成逐模型条目；Gemini / GPT / Claude 等只作价目示例，不拆已发布 umbrella。官方写 OpenAI SDK compatible，「Swap in one base URL and keep your existing code, SDK, and setup. Hostinger AI Router supports both API formats」——抓取的产品页未写出字面调用基址，不编造 api_base。控制台链接为 https://hpanel.hostinger.com/ai-router，不是 API 基址。无官方常设 Free 计划或免绑卡表述；页顶「30-day money-back guarantee」、页脚「Free SSL certificate」「AI Visibility Checker Free tool」等是站点其他产品/工具，不是本 API 免费档。未见官方 402/429，不编造。导航中的 GPU hosting 按时计费 IaaS 不写入本条，也不写入冻结的 compute 目录。未写 Cloudflare AI Gateway。",
+  "official_quote": "Use Hostinger AI Router to connect your apps and AI agents to leading LLMs, with built-in fallback, credit-based billing, and no separate provider accounts. 1 API key for all models. Top up your credits once to access all available AI models. Featured models Gemini 4 Argon Context 1M Input price $2.64/ M Output price $13.20/ M. GPT 6.1 Sol Context 1.05M Input price $2.40/ M Output price $12.00/ M. Claude Opus 5.5 Context 1M Input price $5.28/ M Output price $26.40/ M. Use one shared credit balance. Pay per use, no subscription. Already using OpenAI or Anthropic? Swap in one base URL and keep your existing code, SDK, and setup. Hostinger AI Router supports both API formats, plus LangChain, LlamaIndex, and other compatible clients. Get AI Router Starting at $5.99 • 5 credits. OpenAI SDK compatible, so you can change models without rewriting your app. Credits are metered per request, so you're never locked into a fixed monthly cost. How does billing and pricing work? You pay with credits on a usage basis, charged per token, with no separate per-provider invoices. Hostinger AI Router is a secure endpoint and dashboard for every AI model. Instead of opening accounts with each provider, you get an API key that reaches various leading models — all managed right here in hPanel.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T11:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.hostinger.com/ai-router"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w89-verify-fetch/hostinger-ai-router.html"
+    ],
+    "research_wave": 89,
+    "authorization": "t124u"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "acapela-cloud",
+  "name": "Acapela Cloud",
+  "official_url": "https://www.acapela-cloud.com/docs_api/",
+  "api_base": "https://www.acapela-cloud.com/api/",
+  "pricing_summary": "官方 API 文档描述托管语音接口，账户与统计端点在 https://www.acapela-cloud.com/api/。计费官方写 billing based on credit usage and price per hour，以及 purchase : online payments history (standalone account)。调用时官方错误包括 400 Not enough credit {'error':'Not enough credit.'}。未找到官方 Free 档、免绑卡句子或具体每小时单价，本条不编造价格，也不把 400 改写成 402。CereProc 官网已跳转到 Capacity TTS 营销页，本条只依据仍在线的 acapela-cloud.com 文档。",
+  "official_quote": "GET /api/stats/ Retrieve your stats (credit used, number of commands sent ...). billing : billing based on credit usage and price per hour purchase : online payments history (standalone account). 400 Not enough credit {'error':'Not enough credit.'}. https://www.acapela-cloud.com/api/account/",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:07:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.acapela-cloud.com/docs_api/",
+      "https://www.acapela-cloud.com/docs_faq/",
+      "https://www.acapela-cloud.com/docs_product/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w59-catalogs/_extracts/acapela_api.txt",
+      "/workspace/free-models/_research/w59-catalogs/_extracts/acapela_faq.txt"
+    ],
+    "research_wave": 59
+  }
+}

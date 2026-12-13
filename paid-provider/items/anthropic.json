@@ -1,0 +1,21 @@
+{
+  "id": "anthropic",
+  "name": "Anthropic Claude API",
+  "official_url": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "pricing_summary": "这是 Anthropic 第一方 Claude API / Claude Platform 的模型价目，官方写 All prices are in USD，按 MTok 公布 Base input、cache writes、Cache hits、Output 等费率（例如官方表中 Claude Opus 5.5 为 Base input $4 / MTok、Output $20 / MTok）。claude.com/pricing 的 API 区同样按 Input/Output $ / MTok 列出，并写 Save 50% with batch processing；平台文档写 Batch API 对 input 和 output tokens 均打 50 percent discount。不是 Individual 页上的 Claude Free $0 / Pro / Max 消费端套餐。免费账本里已有的 Startups 申请额度、Max/Team 订阅附带 API credits 等促销条不复写。本条不按模型拆开，也不编造绑卡或 402/429。",
+  "official_quote": "This page provides detailed pricing information for Anthropic’s models and features. All prices are in USD. For the most current pricing information, see the Claude pricing page. The following table shows pricing for all Claude models: Claude Opus 5.5 $4 / MTok (Base input tokens) $20 / MTok (Output tokens). The Batch API allows asynchronous processing of large volumes of requests with a 50 percent discount on both input and output tokens. Save 50% with batch processing.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:07:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://platform.claude.com/docs/en/about-claude/pricing",
+      "https://claude.com/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/scan-20261201-1500/official-raw/_extracts/platform.claude.com_docs_en_about-claude_pricing.txt",
+      "/workspace/free-models/scan-20261201-1500/official-raw/_extracts/docs.anthropic.com_en_docs_about-claude_pricing.txt",
+      "/workspace/free-models/scan-20261201-1500/official-raw/_extracts/claude.com_pricing.txt"
+    ],
+    "collected_from": "official pricing extracts saved 2026-12-01"
+  }
+}

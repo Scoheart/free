@@ -1,0 +1,21 @@
+{
+  "id": "verda-inference",
+  "name": "Verda Inference",
+  "official_url": "https://verda.com/inference",
+  "api_base": "https://inference.verda.com/v1",
+  "pricing_summary": "官方 Verda Inference is now in preview，提供 Frontier open-weight models per token, through one OpenAI compatible API。示例 Kimi K3.1 Pro 为 $2.00 / $10.00 1M In/Out，$0.20 1M Cached input。调用示例为 POST https://inference.verda.com/v1/chat/completions，文档环境变量 OPENAI_BASE_URL = https://inference.verda.com/v1。另写 Pay per token, with cached input for less。这是按 token 计费的托管推理 API（预览），不是常设免费档。datacrunch.io 官方重定向至此，本条记为 Verda Inference，不另拆 DataCrunch。同一站点的 GPU/集群算力产品不写入本条。",
+  "official_quote": "Verda Inference is now in preview. Frontier open-weight models per token, through one OpenAI compatible API. OpenAI compatible, so your code works as it is. Pay per token, with cached input for less. Kimi K3.1 Pro ... $2.00 / $10.00 1M In/Out price $0.20 1M Cached input. Generate an API key, point your existing OpenAI or Anthropic client at Verda’s base URL. curl -X POST \"https://inference.verda.com/v1/chat/completions\". VERDA_INFERENCE_BASE_URL = https://inference.verda.com. OPENAI_BASE_URL = https://inference.verda.com/v1.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:31:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://verda.com/inference",
+      "https://docs.verda.com/inference/quickstart/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w72-catalogs/_extracts/verda_inf.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/verda_docs.txt"
+    ],
+    "research_wave": 72
+  }
+}

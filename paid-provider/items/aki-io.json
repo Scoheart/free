@@ -1,0 +1,22 @@
+{
+  "id": "aki-io",
+  "name": "AKI.IO",
+  "official_url": "https://aki.io/models/",
+  "pricing_summary": "官方是欧洲托管推理 API，兼容 OpenAI 与 Anthropic。模型目录写 Prices are billed per 1M tokens for LLM, decision and OCR text，EUR prices are authoritative；USD prices are indicative conversions，未含 VAT。示例 Deepseek V4.1 Flash 1017 在 TL5 为 input 0.25 €、cache 0.10 €、output 1.00 €（对应示意 0.27 $ / 0.11 $ / 1.09 $）。获取密钥需 Create an account, top up your credit balance and generate an API key；文档写 create a free user account at https://aki.io/signup and top-up your credit balance。官方另写 prepaid credits never expire，可用信用卡、银行转账或 SEPA。免费开户/充值不是常设免费模型档，也不是免绑卡表述。本轮摘录未给出公开 api_base，不编造，不按模型或 Trust Level 拆条。",
+  "official_quote": "AKI.IO is the European AI API, combining AI models hosted in Germany with a global model marketplace. Yes. AKI.IO exposes OpenAI- and Anthropic-compatible interfaces so existing applications can switch with a new base URL and API key. How do I get an API key? Create an account, top up your credit balance and generate an API key in the AKI.IO workspace. To get started, create a free user account at https://aki.io/signup and top-up your credit balance. Prices are billed per 1M tokens for LLM, decision and OCR text, per MPx for image input and output, and per 1M input tokens for embeddings. All prices are exclusive of VAT. EUR prices are authoritative; USD prices are indicative conversions. Deepseek V4.1 Flash 1017 ... TL5 0.25 € 0.27 $ ... TL5 0.10 € 0.11 $ ... TL5 1.00 € 1.09 $. Do prepaid credits expire? No. Purchased prepaid credits never expire and can be used across all available models. AKI.IO accepts credit cards, bank transfers, and SEPA direct debit.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:31:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://aki.io/models/",
+      "https://aki.io/docs/",
+      "https://aki.io/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w72-catalogs/_extracts/aki_models.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/aki_docs.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/aki.txt"
+    ],
+    "research_wave": 72
+  }
+}

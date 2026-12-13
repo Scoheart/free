@@ -1,0 +1,24 @@
+{
+  "id": "inception-labs-mercury-api",
+  "name": "Inception Labs Mercury API",
+  "official_url": "https://docs.inceptionlabs.ai/get-started/models",
+  "api_base": "https://api.inceptionlabs.ai/v1",
+  "pricing_summary": "官方托管 Mercury API，入门页与模型页示例均为 OpenAI 兼容：curl https://api.inceptionlabs.ai/v1/chat/completions，模型 mercury-3；第三方库示例 base_url 为 https://api.inceptionlabs.ai/v1。模型页还列出 v1/decisions、v1/fim/completions、v1/edit/completions。公开价目（每百万 tokens，Input / Cached Input / Output）见 https://docs.inceptionlabs.ai/get-started/models：Mercury 3 $0.20→$0.10 / $0.02→$0.01 / $0.70→$0.35，并写「Mercury 3 is 50% off at launch : $0.10 per million input tokens and $0.35 per million output tokens (regularly $0.20 and $0.70)」；Mercury Voice $0.40→$0.20 / $0.04→$0.02 / $1.50→$0.75（官方写 enterprise customers，需联系 [email protected] 开通）；Mercury Decide $0.04→$0.02 / $0 / $0；Mercury 2.5 $0.20 / $0.02 / $0.75；Mercury 2 $0.25 / $0.025 / $0.75；Mercury Edit 2 $0.25 / $0.025 / $0.75。官方关停文档 https://docs.inceptionlabs.ai/support/wind-down 写明：The Mercury API remains fully available through December 28, 2026；Now – December 28, 2026 服务与 Inception Platform dashboard 仍按现有方式可用；After December 28, 2026 API requests stop being served，并无法再访问平台及已提交数据。须如实记录逐步下线，官方未写具体时刻与时区，不编造。入门页官方：Every new account includes 100 million free tokens — no payment details required；Each new user is initially assigned 100 million free tokens；额度将尽时须到 Billing 添加付款信息「for continued usage beyond the free tier」。这是新账号一次性试用额度，不是常设 Free，只在本条注明，不改写已有免费账本 Inception 100M 促销行（inception-mercury-100m-free-tokens-20261017、inception-mercury-3-launch-100m-free-tokens-20261020），也不改写 OpenRouter 上的 mercury-decide:free 行。未见官方 402/429，不编造。文档页有 Fetch the complete documentation index at /llms.txt，本轮只记录、未抓取、未跟随。",
+  "official_quote": "Every new account includes 100 million free tokens — no payment details required. Each new user is initially assigned 100 million free tokens to help get started with the API. You can start using the API immediately with your free tokens! When your free tokens are running low, navigate to Billing to add your payment information for continued usage beyond the free tier. The Mercury API is winding down. It remains fully available through December 28, 2026; after that date you will no longer have access to the service or to any data submitted to the platform. The Mercury API remains fully available through December 28, 2026. After this date you will no longer have access to the service or to any data submitted to the platform. Now – December 28, 2026: The Mercury API and the Inception Platform dashboard keep working as they do today. After December 28, 2026: API requests stop being served, and you lose access to the platform and to any data submitted to it. Mercury 3 $0.20 → $0.10 $0.02 → $0.01 $0.70 → $0.35 v1/chat/completions. Mercury Voice $0.40 → $0.20 $0.04 → $0.02 $1.50 → $0.75. Mercury Decide $0.04 → $0.02 $0 $0 v1/decisions. Mercury 2.5 $0.20 $0.02 $0.75. Mercury 2 $0.25 $0.025 $0.75. Mercury Edit 2 $0.25 $0.025 $0.75 v1/fim/completions v1/edit/completions. Mercury 3 is 50% off at launch: $0.10 per million input tokens and $0.35 per million output tokens (regularly $0.20 and $0.70). curl https://api.inceptionlabs.ai/v1/chat/completions ... \"model\": \"mercury-3\". Inception API is also fully compatible with popular Python libraries: AISuite LiteLLM LangChain OpenAI Client VercelAI. base_url: \"https://api.inceptionlabs.ai/v1\".",
+  "pricing_model": "trial_then_paid",
+  "collected_at": "2026-12-02T11:45:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.inceptionlabs.ai/get-started/models",
+      "https://docs.inceptionlabs.ai/get-started",
+      "https://docs.inceptionlabs.ai/support/wind-down"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w87-verify-fetch/inc-models.html",
+      "/workspace/free-models/_research/w87-verify-fetch/inc-start.html",
+      "/workspace/free-models/_research/w87-verify-fetch/inc-winddown.html"
+    ],
+    "research_wave": 87,
+    "authorization": "t124u"
+  }
+}

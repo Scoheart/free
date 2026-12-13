@@ -1,0 +1,30 @@
+{
+  "id": "salad-ai-gateway",
+  "name": "Salad AI Gateway",
+  "official_url": "https://docs.salad.com/ai-gateway/reference/pricing",
+  "api_base": "https://ai.salad.cloud/v1",
+  "pricing_summary": "官方是 OpenAI 兼容的托管 LLM API（文档写 Salad AI Gateway is currently in beta）。自助接入为 pay-per-token billing，按公布的输入/输出每百万 token 价计费，无并发上限。价目（Last Updated: October 19, 2026）：qwen3.6-35b-a3b $0.06 / $0.95；qwen3.6-27b $0.29 / $1.90；qwen3.5-35b-a3b $0.06 / $0.90；qwen3.5-9b $0.07 / $0.23。用量从密钥所属组织的 SaladCloud credit balance 扣减；组织须在请求被接纳时具有 positive credit balance，开通步骤为先 Add Credits to the Organization。已接纳请求会完成并计费；余额不再为正时，新请求被拒绝，官方错误为 402 credits_exhausted。官方概览写明 API Endpoint https://ai.salad.cloud/v1。本轮自行抓取的定价、开通、入门、错误与概览页未见 “free trial” 或常设免费档原句，不把未出现的“无免费试用”写成官方原句。文档头中的 /llms.txt 索引未抓取、未遵循。不按模型拆条。",
+  "official_quote": "Salad AI Gateway is currently in beta. Self-service AI Gateway access uses pay-per-token billing. Usage is charged for input and output tokens at the published rates below, with no concurrency limit. Usage is billed to the organization associated with the key and draws from that organization's SaladCloud credit balance. The organization must have a positive credit balance when a request is admitted. Requests already admitted are allowed to complete and their tokens are billed even if credits run out during generation. New requests are rejected with 402 credits_exhausted once the credit balance is no longer positive. Prices are per million tokens. qwen3.6-35b-a3b $0.06 $0.95; qwen3.6-27b $0.29 $1.90; qwen3.5-35b-a3b $0.06 $0.90; qwen3.5-9b $0.07 $0.23. Step 2: Add Credits to the Organization ... The organization must have a positive credit balance before it can process AI Gateway requests. HTTP status 402 error code credits_exhausted Meaning: The organization billed by the key no longer has a positive credit balance. Add credits through that organization’s Billing & Usage page, then retry after the balance is positive. API Endpoint https://ai.salad.cloud/v1. curl https://ai.salad.cloud/v1/chat/completions. point the base URL to https://ai.salad.cloud/v1.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T11:05:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.salad.com/ai-gateway/reference/pricing",
+      "https://docs.salad.com/ai-gateway/reference/pricing.md",
+      "https://docs.salad.com/ai-gateway/tutorials/pay-per-token-onboarding",
+      "https://docs.salad.com/ai-gateway/explanation/overview",
+      "https://docs.salad.com/ai-gateway/tutorials/getting-started",
+      "https://docs.salad.com/ai-gateway/reference/errors"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w80-verify-fetch/salad_pricing.html",
+      "/workspace/free-models/_research/w80-verify-fetch/salad_pricing.md",
+      "/workspace/free-models/_research/w80-verify-fetch/salad_onboard.html",
+      "/workspace/free-models/_research/w80-verify-fetch/salad_overview.html",
+      "/workspace/free-models/_research/w80-verify-fetch/salad_getting_started.html",
+      "/workspace/free-models/_research/w80-verify-fetch/salad_errors.html"
+    ],
+    "research_wave": 80,
+    "authorization": "t124u"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "cutout-pro",
+  "name": "Cutout.pro API",
+  "official_url": "https://www.cutout.pro/image-pricing",
+  "pricing_summary": "官方图像定价页把 Free account 写成 USD $0、5 free credits，并写 Always free: Ideal for personal use and trying out the tools（最多 5 images / 3 seconds of video）。这是消费端试用，不是开发者 API 免费档。API 客户官方指向 Pay as you go：Buy credits as needed，A top choice for API customers；例如 $5 为 100 credits（$0.050 /credit），$100 为 3,000 credits（$0.033 /credit），并写 Credits never expire。另有按月订阅档。API 页有 Get free API credits CTA，但定价表没有把它写成免绑卡的 API 免费档。本条按付费托管图像/视频 API 记录。",
+  "official_quote": "Start free, subscribe monthly, or buy credits whenever you need them. Free account Try the tools and find what works for you USD $0 5 free credits Free previews forever. Always free: Ideal for personal use and trying out the tools. Pay as you go Buy credits as needed for projects of any size. A top choice for API customers. USD $0.033 /credit $100 Credits never expire. Pay as you go $5 100 credits $0.050 /credit $100 3,000 credits $0.033 /credit.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:07:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.cutout.pro/image-pricing",
+      "https://www.cutout.pro/api"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w57-catalogs/_extracts/cutout_image_pricing.txt",
+      "/workspace/free-models/_research/w57-catalogs/_extracts/cutout_api.txt"
+    ],
+    "research_wave": 57
+  }
+}

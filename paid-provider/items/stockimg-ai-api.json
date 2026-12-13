@@ -1,0 +1,27 @@
+{
+  "id": "stockimg-ai-api",
+  "name": "Stockimg.ai API",
+  "official_url": "https://stockimg.ai/api-docs/pricing",
+  "pricing_summary": "官方 STOCKIMG.AI API 按张计费（pay-per-image）。定价页：「Pay only for what you use。」举例：账户余额 $500 时，若某模型单价 0.05，生成 1 张后余额为 $499.95。批量/企业「please contact our sales team for custom pricing options」。公开每张单价示例：Flux / Flux Schnell $0.0030、Flux / Flux Dev $0.0250、Flux / Flux Pro $0.0500、Upscale $0.0200、Remove Background $0.0200、Kling $0.7500、Product / Product Photo $0.0750，以及 Avatar、UI Design、Logo 等多数模型 $0.0500。入门页：「You must have balance in your account to make requests to the API。」须在 API Dashboard Billing 购买余额（例如购买 $500 以增加 $500 余额）。营销页 CTA「Get your free API key and start integrating right away」与功能列表「Free trial credits」是试用赠额/获 key 文案，不是常设免绑卡 Free（无免绑卡原句），只在本条注明，不写成常设 Free，不写入 maybe_later。消费端定价 FAQ「offers a free account option with limited features. Paid subscription plans range from $19 to $29 per month」是工作室账户，不是开发者 API 证据。官方示例请求为 POST https://api.stockimg.ai/v1/text-to-image（Bearer），入门/价目页未单独写出通用 api_base，不把示例路径写成 api_base。官方错误码含「401: Invalid Authorization」「403: Insufficient Balance」，原文记录；未见官方 402/429，不编造。模型价目不按模型拆条。",
+  "official_quote": "Transparent pricing for the STOCKIMG.AI API. Pay only for what you use. How Pricing Works Pay-per-image pricing model STOCKIMG.AI API pricing is calculated per image production. For example, assuming you have a balance of $500, if you produce 1 image with a model with a unit production cost of 0.05, you will have a balance of $499.95. For bulk purchases or enterprise use, please contact our sales team for custom pricing options. Model Pricing Prices per image generation for each model Version Method Model Price v1 Upscale Upscale $ 0.0200 v1 Remove Background Remove Background $ 0.0200 v1 Kling Kling $ 0.7500 v1 Product Product / Product Photo $ 0.0750 v1 Flux Flux / Flux Pro $ 0.0500 v1 Flux Flux / Flux Schnell $ 0.0030 v1 Flux Flux / Flux Dev $ 0.0250. Start Now Get your free API key and start integrating right away. Free trial credits. You must have balance in your account to make requests to the API. To add balance to your account, you must make a purchase. For example, to add a $500 balance to your account, you must make a $500 purchase on the Billing Tab on the API Dashboard page. You pay for what you use. Can I use the API in commercial products? Yes, paid API plans include commercial usage rights for the images generated. 401: Invalid Authorization 403: Insufficient Balance. Stockimg AI offers a free account option with limited features. Paid subscription plans range from $19 to $29 per month.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T12:46:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://stockimg.ai/api-docs/pricing",
+      "https://stockimg.ai/api",
+      "https://stockimg.ai/api-docs/get-started",
+      "https://stockimg.ai/api-docs/errors",
+      "https://stockimg.ai/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w96-verify-fetch/stockimg-api-pricing.html",
+      "/workspace/free-models/_research/w96-verify-fetch/stockimg-api.html",
+      "/workspace/free-models/_research/w96-verify-fetch/stockimg-get-started.html",
+      "/workspace/free-models/_research/w96-verify-fetch/stockimg-errors.html",
+      "/workspace/free-models/_research/w96-verify-fetch/stockimg-pricing.html"
+    ],
+    "research_wave": 96,
+    "authorization": "t124u"
+  }
+}

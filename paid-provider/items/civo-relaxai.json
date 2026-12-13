@@ -1,0 +1,22 @@
+{
+  "id": "civo-relaxai",
+  "name": "Civo relaxAI",
+  "official_url": "https://www.civo.com/ai/relaxai",
+  "pricing_summary": "官方 relaxAI 是托管模型 API（Universal API，兼容 OpenAI，可调用 Llama / DeepSeek / GPT OSS / GLM 等）。定价页写 From just £10 per user per month，同时在对比表中列出 relaxAI 每 1M tokens 的 input £0.10、output £0.60。这是付费托管接口，不是常设免费模型档。同一站点的 Civo 云产品 “Sign up and get $250 free credits” 与 “Get started for free” 针对云资源/注册 CTA，不是已核实的 relaxAI 免费档。本轮摘录未给出公开 api_base，不编造。",
+  "official_quote": "From just £10 per user per month, relaxAI brings unparalleled performance, scalability and reliability at a fraction of the cost of leading competitors. The prices above are based on the cost per 1M tokens, a standard unit of measurement for AI input/output. relaxAI Comparison table Feature relaxAI by Civo ... Output £0.60 ... Input £0.10. Universal API One endpoint works with Python, Node.js, REST, LangChain, LlamaIndex and OpenAI-compatible calls. Get easy access to leading models including Llama, DeepSeek, GPT OSS, and GLM 4.6.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T10:25:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.civo.com/ai/relaxai",
+      "https://www.civo.com/ai",
+      "https://www.civo.com/pricing"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w70-catalogs/_extracts/civo_relax.txt",
+      "/workspace/free-models/_research/w70-catalogs/_extracts/civo_ai.txt",
+      "/workspace/free-models/_research/w70-catalogs/_extracts/civo_pricing.txt"
+    ],
+    "research_wave": 70
+  }
+}

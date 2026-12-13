@@ -1,0 +1,21 @@
+{
+  "id": "hopper",
+  "name": "Hopper",
+  "official_url": "https://withhopper.com/",
+  "api_base": "https://api.withhopper.com/v1",
+  "pricing_summary": "官方提供 OpenAI 兼容托管推理 API，文档写接口在 https://api.withhopper.com/v1。首页给出示例推理价 $0.30 per 1M input tokens（对比 GPT-4.1 的 $2）。本波次 /pricing 为 404，未当作证据；未找到官方 Free 档或免绑卡赠额。本条只记录已核实的公开示例单价，不编造完整价目表。",
+  "official_quote": "OpenAI-compatible API at https://api.withhopper.com/v1. $0.30 per 1M input tokens vs. $2 for GPT-4.1",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://withhopper.com/",
+      "https://withhopper.com/docs"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w31-catalogs/_extracts/hopper_home.txt",
+      "/workspace/free-models/_research/w31-catalogs/_extracts/hopper_docs.txt"
+    ],
+    "research_wave": 31
+  }
+}

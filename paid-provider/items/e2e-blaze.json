@@ -1,0 +1,19 @@
+{
+  "id": "e2e-blaze",
+  "name": "E2E Networks Blaze",
+  "official_url": "https://www.e2enetworks.com/blaze",
+  "api_base": "https://blaze.e2enetworks.net/v1",
+  "pricing_summary": "官方明确 Blaze is a model inference API from E2E Networks：单一 OpenAI 兼容端点，目录含 text / voice / OCR / multi-modal / diffusion 等开源权重托管模型。官方写 Your application sends a request and receives a model response — there is no GPU capacity to source and no serving stack to build，并标 Billed in INR / Billed in USD。示例基址为 https://blaze.e2enetworks.net/v1。获取方式为 Request access，获取页未公布公开 token 或按量单价，不编造价格。这是付费托管推理 API，不是免费档，也不是纯 GPU 云。同一公司的 TIR Model Endpoints 官方价是 GPU endpoints start ₹49/hr* $0.57/hr*（indicative），属按 GPU 小时部署服务，本条不写入、不与 Blaze 合并。",
+  "official_quote": "Blaze provides API access to open-weight models. Your application sends a request and receives a model response — there is no GPU capacity to source and no serving stack to build. Request access. OpenAI-compatible endpoint. Billed in INR. Billed in USD. What is Blaze? Blaze is a model inference API from E2E Networks. It provides a single API for the open-weight models in the Blaze catalogue — text, voice, OCR, multi-modal and diffusion. Blaze runs on E2E Networks infrastructure located in Indian data centres and is billed in INR / billed in USD. client = OpenAI( api_key=\"BLAZE_API_KEY\", base_url=\"https://blaze.e2enetworks.net/v1\", default_headers={ \"x-model\": \"auto\", }, ). Tell us about the workload and we will set you up with access to the Blaze API and the console.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T10:25:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.e2enetworks.com/blaze"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w70-catalogs/_extracts/e2e_blaze.txt"
+    ],
+    "research_wave": 70
+  }
+}

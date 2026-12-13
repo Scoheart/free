@@ -1,0 +1,23 @@
+{
+  "id": "melious",
+  "name": "Melious",
+  "official_url": "https://melious.ai/pricing",
+  "api_base": "https://api.melious.ai/v1",
+  "pricing_summary": "官方 OpenAI 兼容托管 API，基址 https://api.melious.ai/v1。定价页写 Access the latest open-weight models on a pay-as-you-go basis. No commitments, no minimums. Just top up credits and go；You top up credits once and use them across every model. Each request is charged at the listed price per million tokens。示例 DeepSeek V4.1 Flash 为 Input €0.2 / Output €1 / Cache In €0.01 per 1M tokens。另有编程订阅，官方现价从 99 € € 49 /mo 起。首页 Free account · API key in under 2 minutes 不是免绑卡，也不是免费模型档。本条记付费平台与订阅+按量，不按模型拆条。",
+  "official_quote": "Or pay as you go. Pay-as-you-go Access the latest open-weight models on a pay-as-you-go basis. No commitments, no minimums. Just top up credits and go. Model Input (/ 1M tokens) Output (/ 1M tokens) Cache In (/ 1M tokens) DeepSeek V4.1 Flash €0.2 €1 €0.01. How does pay-as-you-go billing work? You top up credits once and use them across every model. Each request is charged at the listed price per million tokens, per image or per minute of audio. There is no subscription and no minimum spend. 99 € € 49 /mo. base_url = \"https://api.melious.ai/v1\". curl https://api.melious.ai/v1/chat/completions. Free account · API key in under 2 minutes. OpenAI- and Anthropic-compatible.",
+  "pricing_model": "subscription_and_pay_as_you_go",
+  "collected_at": "2026-12-02T10:31:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://melious.ai/pricing",
+      "https://melious.ai/docs/get-started/quickstart",
+      "https://melious.ai/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w72-catalogs/_extracts/melious_pricing.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/melious_docs.txt",
+      "/workspace/free-models/_research/w72-catalogs/_extracts/melious.txt"
+    ],
+    "research_wave": 72
+  }
+}

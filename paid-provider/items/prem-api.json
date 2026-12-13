@@ -1,0 +1,26 @@
+{
+  "id": "prem-api",
+  "name": "Prem API",
+  "official_url": "https://docs.prem.io/models-and-pricing",
+  "api_base": "https://gateway.prem.io",
+  "pricing_summary": "官方定价页写 All prices are pay-as-you-go, by usage。计费是预付余额：推理从组织余额扣费，最低充值 $1，走 Stripe；余额为零时会阻止新的推理请求，直到充值。官方有 Confidential 与 ZDR 两种推理模式，ZDR 网关为 https://gateway.prem.io。定价表中的 $0.00 是 confidential 推理缓存 prompt token 的促销价，官方写截至 2027-01-01，不是 Free 档。用量档资格取决于累计付款和首次付款后的时间，而不是当前余额。本条不把各模型或两种模式拆开。官方未写余额耗尽时的 HTTP 状态码，不编造 402。",
+  "official_quote": "This page shows the prices for all available models on the Prem API platform. All prices are pay-as-you-go, by usage. Zero Data Retention (ZDR) — the gateway at https://gateway.prem.io serves the inference without state. Prem API uses a prepaid balance model. Inference draws from your organization’s balance. Minimum amount: $1 Payment processing: Stripe. If your balance is zero, Prem API blocks new inference requests until you top up. Confidential models : cached prompt tokens are $0.00 / 1M tokens under a promotional offer ending on January 1, 2027. Eligibility depends on total payments and the time since the first payment, rather than the current account balance.",
+  "pricing_model": "prepaid_credits",
+  "collected_at": "2026-12-02T10:02:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://docs.prem.io/models-and-pricing",
+      "https://docs.prem.io/billing/balance",
+      "https://docs.prem.io/tiers",
+      "https://docs.prem.io/quickstart",
+      "https://www.premai.io/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w64-catalogs/_extracts/premai_pricing.txt",
+      "/workspace/free-models/_research/w64-catalogs/_quotes/premai_billing.txt",
+      "/workspace/free-models/_research/w64-catalogs/_quotes/premai_tiers.txt",
+      "/workspace/free-models/_research/w64-catalogs/_extracts/premai_quick.txt"
+    ],
+    "research_wave": 64
+  }
+}

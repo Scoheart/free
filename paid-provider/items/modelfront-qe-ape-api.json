@@ -1,0 +1,22 @@
+{
+  "id": "modelfront-qe-ape-api",
+  "name": "ModelFront QE/APE API",
+  "official_url": "https://www.modelfront.com/pricing",
+  "api_base": "https://api.modelfront.com",
+  "pricing_summary": "官方 ModelFront 质量预测 / 自动译后编辑 API。文档原文：「API Base URL: https://api.modelfront.com Endpoints: /predict , /languages , /models。」「To get your API access token and code samples, request an invite from support@modelfront.com」。定价页公开资费条件为 savings-based / outcome-based：只对已核验（verified）片段中的 saved words 计费，未核验片段不计费；官方写「The exact price per saved word depends on specifics, like volume, content types, languages, integrations and deployment requirements。」因此可记录计费规则，但不编造每词金额。页面 CTA 为 Request demo，完整文档在控制台，无常设 Free 或免绑卡表述。未见官方 402/429，不编造。",
+  "official_quote": "Savings-based pricing ModelFront offers savings-based pricing — outcome-based pricing for translation. Customers only pay for saved words — words in segments that were verified. Customers do not pay for words in segments that were not verified. This win-win pricing structure provides more secure RoI, and makes it possible to just shift budget from manual post-editing to AI. Companies translating millions of words per year get direct net cost savings, in addition to translating faster, because ModelFront keeps human quality. The exact price per saved word depends on specifics, like volume, content types, languages, integrations and deployment requirements. API Base URL: https://api.modelfront.com Endpoints: /predict , /languages , /models The full API docs are available in the ModelFront console docs tab. To get your API access token and code samples, request an invite from support@modelfront.com and visit on the API tab.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T12:46:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://www.modelfront.com/pricing",
+      "https://www.modelfront.com/docs"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w96-verify-fetch/mf-pricing.html",
+      "/workspace/free-models/_research/w96-verify-fetch/mf-docs.html"
+    ],
+    "research_wave": 96,
+    "authorization": "t124u"
+  }
+}

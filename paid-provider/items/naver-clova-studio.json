@@ -1,0 +1,22 @@
+{
+  "id": "naver-clova-studio",
+  "name": "NAVER Cloud CLOVA Studio",
+  "official_url": "https://guide.ncloud-docs.com/docs/en/clovastudio-spec",
+  "pricing_summary": "官方前置条件页写 CLOVA Studio 按使用的模型、用途和 token 数量收取 usage fees，具体价目指向控制台/门户的 Services > AI Services > CLOVA Studio。入门文档写必须先在 NAVER Cloud Platform 控制台申请订阅（Request subscription）。已核对的 overview / spec / start 页没有常设 Free 或免绑卡表述。本条不编造具体 token 单价。",
+  "official_quote": "CLOVA Studio charges usage fees based on the usage model, purpose, and number of tokens used. For details of CLOVA Studio's usage fees, see the pricing information at portal's Services > AI Services > CLOVA Studio menu. To use CLOVA Studio, you must first apply to use CLOVA Studio. You can request a subscription to CLOVA Studio and manage your subscription in NAVER Cloud Platform's console.",
+  "pricing_model": "pay_as_you_go",
+  "collected_at": "2026-12-02T09:57:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://guide.ncloud-docs.com/docs/en/clovastudio-spec",
+      "https://guide.ncloud-docs.com/docs/en/clovastudio-start",
+      "https://www.ncloud.com/product/aiService/clovaStudio"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w59-catalogs/_extracts/clova_spec_en.txt",
+      "/workspace/free-models/_research/w59-catalogs/_extracts/clova_start_en.txt",
+      "/workspace/free-models/_research/w59-catalogs/_extracts/clova_spec_md.txt"
+    ],
+    "research_wave": 59
+  }
+}

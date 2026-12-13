@@ -1,0 +1,19 @@
+{
+  "id": "databyte-cloud",
+  "name": "DataByte Cloud LLM API Gateway",
+  "official_url": "https://ai.databyte.co.id/",
+  "api_base": "https://ai.databyte.co.id/v1",
+  "pricing_summary": "官方首页将 LLM API Gateway 作为付费托管接口出售，入门档 API Gateway Starter 为 $2.00 /bulan（For personal projects and testing — 500 reqs/day），另有 Pro $5.04 /bulan 等。官方写 OpenAI 兼容工具使用 Base URL https://ai.databyte.co.id/v1，Claude Code 使用 https://ai.databyte.co.id/anthropic。这是按月套餐的模型网关，不是免费档。同一站点还有 VPS 等产品，本条只记录 LLM API Gateway，不把纯算力/VPS 写成模型接口。",
+  "official_quote": "LLM API Gateway Cloud VPS & AI Agents API Gateway Starter For personal projects and testing — 500 reqs/day $2.00 /bulan Limit harian: 2,500 request. API Gateway 28 % OFF Starter Pro For developers and power users — 1,500 reqs/day $5.04 /bulan. Untuk tool berformat OpenAI seperti Cursor atau OpenCode, gunakan Base URL https://ai.databyte.co.id/v1. Untuk Claude Code, isi ANTHROPIC_BASE_URL dengan https://ai.databyte.co.id/anthropic",
+  "pricing_model": "subscription",
+  "collected_at": "2026-12-02T10:07:00+08:00",
+  "source": {
+    "official_urls": [
+      "https://ai.databyte.co.id/"
+    ],
+    "saved_extracts": [
+      "/workspace/free-models/_research/w34-catalogs/_extracts/ai_databyte_co_id_.txt"
+    ],
+    "research_wave": 34
+  }
+}
