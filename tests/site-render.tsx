@@ -323,6 +323,7 @@ const computeOnlyIds = [
   "hackernoon-decentralize-ai-hackathon-70usd-nosana-gpu-20261113",
   "aws-sagemaker-studio-social-signin-free-credits-no-card-20261020",
   "superserve-new-account-free-trial-20261130",
+  "luxor-merry-shipmas-250usd-20261214",
 ];
 const providerArchived = readIndex("provider", "expired.json");
 const agentArchived = readIndex("agent", "expired.json");
@@ -331,8 +332,8 @@ const elsewhere = publishedProviderList.concat(publishedAgentList, providerArchi
 check(computeOnlyIds.every((id) => computeItems.some((item) => item.id === id)), "seeded compute offers stay in data/compute");
 check(computeOnlyIds.every((id) => !elsewhere.some((item) => item.id === id)), "seeded compute offers are not on 模型 or Agent");
 check(computeOnlyIds.filter((id) => publishedComputeList.some((item) => item.id === id) || computeArchived.some((item) => item.id === id)).length === computeOnlyIds.length, "seeded ids are indexed under compute");
-check(publishedComputeList.length === 47, "compute list has 47 active offers " + publishedComputeList.length);
-check(computeItems.length === 48, "compute has 48 detail files");
+check(publishedComputeList.length === 48, "compute list has 48 active offers " + publishedComputeList.length);
+check(computeItems.length === 49, "compute has 49 detail files");
 check(computeArchived.length === 1 && computeArchived[0]?.id === "boxes-dev-yc-launch-pro-3mo-20261122",
   "compute has one expired offer");
 check(publishedComputeList.every((item) => item.section === "compute" && !Object.hasOwn(item, "claim_guide")), "compute list is slim");

@@ -386,6 +386,18 @@
     "has_guide": true
   },
   {
+    "id": "luxor-merry-shipmas-250usd-20261214",
+    "section": "compute",
+    "title": "Luxor Merry Shipmas：活动入口为新工作区赠 $250 算力额度",
+    "product": "Luxor Agent Cloud",
+    "platform": "Luxor",
+    "category": "compute",
+    "summary": "从 Luxor Merry Shipmas 活动页注册并创建工作区，活动方称 $250 会自动发到工作区，不需优惠码。可用于云沙箱、GitHub Actions Runner 和代码审查，不是通用模型 API 额度。仅在活动有效且总额度池有余时可领；没有核实兑换截止时间或余额有效期。额度用尽后按标准价计费。未注册或实测到账。",
+    "url": "https://luxor.ai/events/merry-shipmas",
+    "type": "额度",
+    "has_guide": true
+  },
+  {
     "id": "microsoft-for-startups-azure-credits-20261201",
     "section": "compute",
     "title": "Microsoft for Startups：加入后可解锁 Azure 起步额度（官方页对金额与转按量表述有冲突，须绑卡）",
