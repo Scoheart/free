@@ -1,0 +1,52 @@
+{
+  "id": "luxor-merry-shipmas-250usd-20261214",
+  "title": "Luxor Merry Shipmas：活动入口为新工作区赠 $250 算力额度",
+  "platform": "Luxor",
+  "product": "Luxor Agent Cloud",
+  "model": "",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://luxor.ai/events/merry-shipmas",
+  "source": "2026-12-14 核验 Luxor 活动页与 Merry Shipmas 官方规则 https://www.merryshipmas.com/rules。",
+  "summary": "从 Luxor Merry Shipmas 活动页注册并创建工作区，活动方称 $250 会自动发到工作区，不需优惠码。可用于云沙箱、GitHub Actions Runner 和代码审查，不是通用模型 API 额度。仅在活动有效且总额度池有余时可领；没有核实兑换截止时间或余额有效期。额度用尽后按标准价计费。未注册或实测到账。",
+  "claim_steps": [
+    "先确认活动页仍显示 $250，再从活动入口创建工作区。",
+    "核对工作区余额和有效期，不把比赛提交截止当作兑换截止。",
+    "不想付费的话，在活动余额耗尽前停用计费资源。"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对活动",
+      "detail": "确认页面仍提供 $250，活动额度池用完可能提前关闭。",
+      "url": "https://luxor.ai/events/merry-shipmas"
+    },
+    {
+      "step": "由本人从活动入口注册",
+      "detail": "官方说明新工作区自动到账，不需要优惠码。未实测注册流程。",
+      "url": "https://app.luxor.ai/auth/registration?event=merry-shipmas"
+    },
+    {
+      "step": "核对余额与计费",
+      "detail": "先核对工作区实际余额和有效期；促销额度用尽后恢复标准价。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Luxor",
+      "action_url": "https://luxor.ai/events/merry-shipmas"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "sandbox",
+    "coding"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "compute",
+  "section": "compute",
+  "expired": false,
+  "collected_at": "2026-12-14T09:00:00+08:00"
+}
