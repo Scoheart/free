@@ -865,21 +865,6 @@
     "go": "https://ai.baidu.com/ai-doc/OCR/fmr1p39gb"
   },
   {
-    "id": "bailian-decision-model-preview-free-20261012",
-    "section": "provider",
-    "title": "阿里云百炼 / QwenCloud：decision-model-preview 限时免费，官方已定 2026-12-14 下线",
-    "model": "decision-model-preview（TypeSafe System One）",
-    "product": "阿里云百炼 decision-model-preview",
-    "platform": "阿里云百炼",
-    "summary": "百炼 / QwenCloud 上线结构化决策模型 decision-model-preview：一次请求对业务状态并行做 choice（多选一）、noul（是非）与 score（量表），返回概率与置信度，不生成长文。据 QwenCloud 官方下线通知（公告日 2026-11-28，本轮 2026-12-02 15:40 北京核验）：该模型将于 2026-12-14 End of Service，到期后调用不再返回结果，不会静默改道；自公告日起 QPM/TPM 限速已在下调，此前批准的提额回到默认。官方未写 12/14 的具体时区时刻。模型页在 Singapore 与 China North 2 (Beijing) 价目目前仍写 Limited-time free，并声明只展示原价、促销以控制台为准。走 POST /compatible-mode/v1/systemone（需 WorkspaceId），需百炼 API Key；不能当普通 Chat Completions 用。",
-    "deadline": "2026-12-14T23:59:59Z",
-    "url": "https://x.com/ListenJet/status/2109472007960072503",
-    "type": "限时",
-    "has_guide": true,
-    "category": "providers",
-    "go": "https://bailian.console.aliyun.com/"
-  },
-  {
     "id": "batchrate-10m-free-tokens-20261013",
     "section": "provider",
     "title": "Batchrate：新账号邮箱验证后送 1000 万免费 token（无需绑卡）",
@@ -4022,24 +4007,6 @@
     "has_guide": true
   },
   {
-    "id": "llmtr-kimi-k3.1-pro-free-dec14-20261204",
-    "section": "provider",
-    "title": "LLMTR：Kimi K3.1 Pro 免费 API（至 2026-12-14 23:59 土耳其时间）",
-    "model": "moonshot/kimi-k3.1-pro-free",
-    "product": "LLMTR Kimi K3.1 Pro (Free) free",
-    "platform": "LLMTR",
-    "category": "providers",
-    "summary": "据 LLMTR 官方模型页与 llms-full.txt 核验：moonshot/kimi-k3.1-pro-free 输入、输出和缓存命中均为 $0/百万 tokens，免费至 2026-12-14 23:59 土耳其时间（合北京 2026-12-15 04:59）；若免费使用提前结束，会更早关闭。页头另写 Retires Dec 15, 2026。上下文 1,048,576（输入输出共用）。支持图像输入、工具调用、JSON / schema；不支持视频、音频和文件输入。推理默认开启且无法关闭（reasoning_effort 为 low / high / max），推理 tokens 计入 max_tokens。高峰可能返回 429 或 503。官方目录将 Hosting 记为 provider infrastructure，并说明该免费线路经第三方基础设施提供，不是 LLMTR 土耳其本地托管；提示与补全可能被提供商记录。不要与付费 ID moonshot/kimi-k3.1-pro 混用。LLMTR 是第三方网关。官方模型页未写明是否必须先有余额或绑卡。",
-    "deadline": "2026-12-15T04:59:00+08:00",
-    "url": "https://llmtr.com/en/models/moonshot/kimi-k3.1-pro-free",
-    "type": "限时免费",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-12-04T21:16:19+08:00"
-    },
-    "has_guide": true
-  },
-  {
     "id": "llmtr-sage-s2.1-flash-free-jan1-20261204",
     "section": "provider",
     "title": "LLMTR：Sage-S2.1-Flash 免费 API（至 2026-12-31 24:00 土耳其时间）",
@@ -5543,24 +5510,6 @@
     "auto_claim": {
       "status": "needs_user",
       "at": "2026-11-22T15:57:54+08:00"
-    },
-    "has_guide": true
-  },
-  {
-    "id": "opper-kolibri-11-free-week-20261201",
-    "section": "provider",
-    "title": "Opper：Aleph Alpha Bienenelfe 1.1（原 Kolibri 1.1）上线优惠输入输出均 $0（须为 premium 模型加卡，至 12/15 08:00 北京）",
-    "model": "alephalpha/bienenelfe-1.1",
-    "product": "Opper API",
-    "platform": "Opper",
-    "category": "providers",
-    "summary": "欧洲推理网关 Opper 将 Aleph Alpha 该模型由 Kolibri 1.1 更名为 Bienenelfe 1.1，旧模型 id alephalpha/kolibri-1.1 仍是别名。官方模型 API 显示进行中的上线优惠为 Launch offer: free until 14 Dec，自 2026-11-30T00:00:00Z 起、至 2026-12-15T00:00:00Z 止（北京时间 12月15日 08:00），折扣 100%，输入输出现价均为 0 美元；目录价仍为输入每百万 tokens 约 0.41 美元、输出约 0.78 美元，到期后恢复标准价按量计费。官方未在已打开页面公布请求次数或 token 上限。注册本身官方写无需信用卡即可创建 API key，但该模型被归为 premium：官方写调用 premium 模型必须先添加支付方式，按量付费且无最低消费。因此这不是免绑卡即可调用的免费层。加卡后若在活动结束后继续调用，会按标准价计费；预算提醒不是支出硬上限。本轮不代为加卡，也不能保证永不扣费。这与开源权重发布不是同一项权益。",
-    "deadline": "2026-12-15T00:00:00Z",
-    "url": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
-    "type": "限时",
-    "auto_claim": {
-      "status": "needs_user",
-      "at": "2026-12-01T15:17:38+08:00"
     },
     "has_guide": true
   },
