@@ -1,5 +1,5 @@
 // Build the slim indexes in data/<topic>/ from the detail files.
-// Detail files are the source of truth. list.json and expired.json are the full
+// Provider and agent details are generated from Registry snapshots. list.json and expired.json are the full
 // slim indexes. directory.json, pages/, platforms/, and search-offers.json are what the
 // browser fetches. provider/index.json and agent/index.json are not read.
 

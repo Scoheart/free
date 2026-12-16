@@ -67,5 +67,6 @@
     "note": "登录或注册 Zapier 并创建 MCP server 需你本人操作；本轮未注册。不要打开 pay-per-task 或绑卡。若已有 Zapier 账号，限免会作用在现有套餐上，登录后即可在 MCP 控制台查看。"
   },
   "expired": false,
-  "collected_at": "2026-11-27T00:30:57+08:00"
+  "collected_at": "2026-11-27T00:30:57+08:00",
+  "section": "agent"
 }

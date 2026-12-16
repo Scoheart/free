@@ -187,6 +187,21 @@
     "expired": true
   },
   {
+    "id": "bailian-decision-model-preview-free-20261012",
+    "section": "provider",
+    "title": "阿里云百炼 / QwenCloud：decision-model-preview 限时免费，官方已定 2026-12-14 下线",
+    "model": "decision-model-preview（TypeSafe System One）",
+    "product": "阿里云百炼 decision-model-preview",
+    "platform": "阿里云百炼",
+    "summary": "百炼 / QwenCloud 上线结构化决策模型 decision-model-preview：一次请求对业务状态并行做 choice（多选一）、noul（是非）与 score（量表），返回概率与置信度，不生成长文。据 QwenCloud 官方下线通知（公告日 2026-11-28，本轮 2026-12-02 15:40 北京核验）：该模型将于 2026-12-14 End of Service，到期后调用不再返回结果，不会静默改道；自公告日起 QPM/TPM 限速已在下调，此前批准的提额回到默认。官方未写 12/14 的具体时区时刻。模型页在 Singapore 与 China North 2 (Beijing) 价目目前仍写 Limited-time free，并声明只展示原价、促销以控制台为准。走 POST /compatible-mode/v1/systemone（需 WorkspaceId），需百炼 API Key；不能当普通 Chat Completions 用。",
+    "deadline": "2026-12-14T23:59:59Z",
+    "url": "https://x.com/ListenJet/status/2109472007960072503",
+    "type": "限时",
+    "has_guide": true,
+    "category": "providers",
+    "go": "https://bailian.console.aliyun.com/"
+  },
+  {
     "id": "baseten-mammoth1-elephant1-free-week-20261022",
     "section": "provider",
     "title": "Baseten：Base Labs 决策模型 mammoth-1 / elephant-1 免费一周（到 10/28 14:59）",
@@ -279,6 +294,21 @@
     "platform": "Anthropic",
     "category": "agents",
     "go": "https://claude.ai/code"
+  },
+  {
+    "id": "claude-duet-limit-resets-extended-dec15-20261108",
+    "section": "provider",
+    "title": "Claude Duet 预览额度重置：Pro 三次 / Max·Ultra 一次，未用截止延至 12/15",
+    "model": "Claude（Pro/Max/Ultra 订阅额度，Duet 基于 Opus 5.5）",
+    "product": "Claude Duet preview bonus limit resets",
+    "platform": "Anthropic",
+    "summary": "Anthropic 官方帮助页已更新 Claude Duet 研究预览的赠送重置：获准的美国用户里，Pro 可获得 3 次完整额度重置，Max 和 Ultra 各 1 次。获邀后按邮件装 App 登录，再到网页或桌面端「设置 → 用量」点 Reset for free；Pro 可重置 3 次，Max 和 Ultra 各 1 次，每次补满 5 小时+周额度；未用截至 2026-12-15 失效；手机端和 Claude Code 无此按钮；Duet 后台任务也扣同一套餐额度；未使用的重置于 2026-12-15 失效（官方只写日期、未标时区，按当天北京时间 23:59 记）；原先卡片写的是「一次重置、11/30 前用」。",
+    "deadline": "2026-12-15T23:59:59+08:00",
+    "url": "https://x.com/zhongwei1988/status/2119331132390912113",
+    "type": "额度",
+    "has_guide": true,
+    "category": "agents",
+    "go": "https://claude.com/product/claude-duet"
   },
   {
     "id": "claude-duet-preview-free-limit-reset-nov30-20261022",
@@ -825,6 +855,24 @@
     "platform": "LLMTR",
     "category": "providers",
     "go": "https://llmtr.com/"
+  },
+  {
+    "id": "llmtr-kimi-k3.1-pro-free-dec14-20261204",
+    "section": "provider",
+    "title": "LLMTR：Kimi K3.1 Pro 免费 API（至 2026-12-14 23:59 土耳其时间）",
+    "model": "moonshot/kimi-k3.1-pro-free",
+    "product": "LLMTR Kimi K3.1 Pro (Free) free",
+    "platform": "LLMTR",
+    "category": "providers",
+    "summary": "据 LLMTR 官方模型页与 llms-full.txt 核验：moonshot/kimi-k3.1-pro-free 输入、输出和缓存命中均为 $0/百万 tokens，免费至 2026-12-14 23:59 土耳其时间（合北京 2026-12-15 04:59）；若免费使用提前结束，会更早关闭。页头另写 Retires Dec 15, 2026。上下文 1,048,576（输入输出共用）。支持图像输入、工具调用、JSON / schema；不支持视频、音频和文件输入。推理默认开启且无法关闭（reasoning_effort 为 low / high / max），推理 tokens 计入 max_tokens。高峰可能返回 429 或 503。官方目录将 Hosting 记为 provider infrastructure，并说明该免费线路经第三方基础设施提供，不是 LLMTR 土耳其本地托管；提示与补全可能被提供商记录。不要与付费 ID moonshot/kimi-k3.1-pro 混用。LLMTR 是第三方网关。官方模型页未写明是否必须先有余额或绑卡。",
+    "deadline": "2026-12-15T04:59:00+08:00",
+    "url": "https://llmtr.com/en/models/moonshot/kimi-k3.1-pro-free",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-04T21:16:19+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "llmtr-mark-1x-27b-free-dec7-20261204",
@@ -1529,6 +1577,24 @@
     "go": "https://openrouter.ai/keys"
   },
   {
+    "id": "opper-kolibri-11-free-week-20261201",
+    "section": "provider",
+    "title": "Opper：Aleph Alpha Bienenelfe 1.1（原 Kolibri 1.1）上线优惠输入输出均 $0（须为 premium 模型加卡，至 12/15 08:00 北京）",
+    "model": "alephalpha/bienenelfe-1.1",
+    "product": "Opper API",
+    "platform": "Opper",
+    "category": "providers",
+    "summary": "欧洲推理网关 Opper 将 Aleph Alpha 该模型由 Kolibri 1.1 更名为 Bienenelfe 1.1，旧模型 id alephalpha/kolibri-1.1 仍是别名。官方模型 API 显示进行中的上线优惠为 Launch offer: free until 14 Dec，自 2026-11-30T00:00:00Z 起、至 2026-12-15T00:00:00Z 止（北京时间 12月15日 08:00），折扣 100%，输入输出现价均为 0 美元；目录价仍为输入每百万 tokens 约 0.41 美元、输出约 0.78 美元，到期后恢复标准价按量计费。官方未在已打开页面公布请求次数或 token 上限。注册本身官方写无需信用卡即可创建 API key，但该模型被归为 premium：官方写调用 premium 模型必须先添加支付方式，按量付费且无最低消费。因此这不是免绑卡即可调用的免费层。加卡后若在活动结束后继续调用，会按标准价计费；预算提醒不是支出硬上限。本轮不代为加卡，也不能保证永不扣费。这与开源权重发布不是同一项权益。",
+    "deadline": "2026-12-15T00:00:00Z",
+    "url": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
+    "type": "限时",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-01T15:17:38+08:00"
+    },
+    "has_guide": true
+  },
+  {
     "id": "orcarouter-orcacyber-glm53-flash-abliterated-free48h-20261027",
     "section": "provider",
     "title": "OrcaRouter：OrcaCyber GLM-5.3 Flash Abliterated 安全研究模型限时免费 48 小时",
@@ -1558,6 +1624,24 @@
     "platform": "腾讯云",
     "category": "providers",
     "go": "https://orcaterm.cloud.tencent.com/"
+  },
+  {
+    "id": "packetai-token-factory-launch-free-20261119",
+    "section": "provider",
+    "title": "packet.ai Token Factory：三款开源模型免费至 2026-12-16（免绑卡，需短信验证）",
+    "model": "DeepSeek V4.1 Flash NVFP4 / MiniMax M3.1 Flash / Qwen2.5 1.5B Instruct",
+    "product": "Token Factory",
+    "platform": "packet.ai",
+    "category": "providers",
+    "summary": "据 packet.ai 官方 Token Factory 页与计费文档：三款开源权重模型 DeepSeek-V4.1-Flash-NVFP4（131K 上下文）、MiniMax-M3.1-Flash（131K）和 Qwen2.5-1.5B-Instruct（33K）在免费期内输入、输出 token 均为 $0，新老账号都可，无需绑卡，但每个账号要做一次手机短信验证。接口兼容 OpenAI，基址为 https://api.packet.ai/v1。营销页写 free until December 16, 2026；计费文档更精确：Token Factory is free until 15 Dec 2026，Usage made before 16 Dec 2026 00:00 UTC is not charged。本条截止按计费文档记为 2026-12-16T00:00:00Z（北京时间 12/16 08:00）。此后按 token 从钱包扣费，不是永久免费。",
+    "deadline": "2026-12-16T00:00:00Z",
+    "url": "https://dash.packet.ai/docs/token-factory-billing",
+    "type": "限时免费",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-19T00:16:12+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "payperq-nano-banana-veo-free-nov-20261011",
@@ -1622,6 +1706,24 @@
     "platform": "Perplexity",
     "category": "providers",
     "go": "https://www.perplexity.ai/computer"
+  },
+  {
+    "id": "perplexity-orchestrator-dsv41-flash-glm53-flash-zero-dec15-20261202",
+    "section": "provider",
+    "title": "Perplexity Orchestrator：DeepSeek V4.1 Flash 与 GLM 5.3 Flash 按 $0.00/百万 Token 计费至 2026-12-15（须另购 API credits 才能解锁）",
+    "model": "perplexity/deepseek-v4.1-flash / perplexity/glm-5.3-flash",
+    "product": "Perplexity Orchestrator API",
+    "platform": "Perplexity",
+    "category": "providers",
+    "summary": "据 Perplexity 官方 Changelog 与 Orchestrator 模型表核验：促销期内 Orchestrator API 对 perplexity/deepseek-v4.1-flash（262,144 上下文，最多 65,536 输出）和 perplexity/glm-5.3-flash（1,000,000 上下文，最多 131,072 输出）按每百万 input、cached input、output Token 均为 $0.00 计费，两款均为 Usage tier 0。官方写费率适用 through December 15, 2026，且 The $0.00 rates for both models end after December 15, 2026；未公布时区，本条截止暂记 2026-12-15T23:59:59Z。促销期内每个 API 组织、每个模型限额 1,000,000 TPM、5,000,000 TPH（cached input 计入；glm-5.3-flash 的该限额也适用于 Agent API 请求），超限返回 429 且官方写这些请求不计费。官方还写：注册赠金单独不能解锁 Agent API、Orchestrator API 或 batch creation，须向余额添加（购买）API credits 才能使用 Orchestrator；未写最低购买金额。Projects & Billing 要求准备信用卡做支付设置，并写添加支付方式当下不扣款；可开启 Auto reload，额度用尽后 key 会被挡住直到补余额。glm-5.3-flash 在该日期之后恢复 $0.15 / $0.50 / $0.03 每百万 input/output/cache-read；deepseek-v4.1-flash 促销后标价本轮模型表未列出。这与已有的新账号 $10 注册赠金不是同一项，且该赠金不能单独解锁 Orchestrator。不要为了这条去加卡、开启自动充值或购买额度。",
+    "deadline": "2026-12-15T23:59:59Z",
+    "url": "https://docs.perplexity.ai/docs/resources/changelog",
+    "type": "API 限时 $0 费率",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-12-02T21:15:46+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "pojiaai-dp41-flash-24h-free-20261026",
@@ -1828,6 +1930,24 @@
     "expired": true,
     "category": "providers",
     "go": "https://www.scnet.cn/home/subject/maas/index.html"
+  },
+  {
+    "id": "siliconflow-xing41-preview-limited-free-20261129",
+    "section": "provider",
+    "title": "硅基流动：XingChenAGI/Xing4.1-Preview 限时免费至 12/15（12/16–12/20 为 2 折）",
+    "model": "XingChenAGI/Xing4.1-Preview",
+    "product": "硅基流动 API",
+    "platform": "硅基流动",
+    "category": "providers",
+    "summary": "据硅基流动官方新闻中心 2026-12-01 稿核验：即日起至 12 月 15 日，可在硅基流动平台免费调用 Xing4.1-Preview（模型 ID XingChenAGI/Xing4.1-Preview，MoE 总参 285B / 激活 17B，上下文 1,048,576 tokens）；12 月 16 日至 12 月 20 日改为限时 2 折。本轮模型页仍将输入、输出和缓存命中标为「免费 / M Tokens」，并可见「New | 限时免费」。官方新闻未印 12/15、12/20 的具体钟点和时区，本站按北京日期理解，截止先记为 2026-12-15 23:59 北京，2 折期至 12/20；2 折的基准价本轮模型页未列出。模型页仍有「按实际使用量计费」等通用说明，免费期或折扣期结束后可能恢复计费。国内平台常见实名要求，该页未写死，以控制台为准。不要为这次限免去绑卡或预充值。这与 TokenPlus 的 teleai/xing4.1-preview:free 不是同一入口。",
+    "deadline": "2026-12-15T23:59:59+08:00",
+    "url": "https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview",
+    "type": "限免",
+    "auto_claim": {
+      "status": "needs_user",
+      "at": "2026-11-29T00:33:52+08:00"
+    },
+    "has_guide": true
   },
   {
     "id": "skyproduction-double11-video-models-0-points-20261111",

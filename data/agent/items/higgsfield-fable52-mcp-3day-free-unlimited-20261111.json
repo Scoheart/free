@@ -63,5 +63,6 @@
     "status": "needs_user",
     "note": "需要把 Higgsfield 连接器加到你本人的 Claude 账号里并开通 3 天试用，试用条款可能涉及绑卡，需你本人决定",
     "at": "2026-11-11 21:20 北京"
-  }
+  },
+  "section": "agent"
 }

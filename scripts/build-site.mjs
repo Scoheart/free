@@ -5,6 +5,7 @@ import { randomUUID } from "node:crypto";
 import { dirname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { build } from "vite";
+import { prepareData } from "./registry-offers.mjs";
 import { indexData } from "./data-index.mjs";
 import { verifyData } from "./verify-catalog.mjs";
 import { prerenderCatalog } from "./prerender-catalog.tsx";
@@ -39,6 +40,15 @@ async function mirrorPages(output) {
   await Promise.all(names.map((name) => mirrorFile(output, join(assetsDir, name))));
   await rm(join(root, "data.js"), { force: true });
   await cp(join(output, "data"), join(root, "data"), { recursive: true });
+  for (const section of ["provider", "agent"]) {
+    for (const folder of ["items", "pages", "platforms"]) {
+      const relativeDir = join("data", section, folder);
+      const generated = new Set(await readdir(join(output, relativeDir)));
+      for (const file of await readdir(join(root, relativeDir))) {
+        if (file.endsWith(".json") && !generated.has(file)) await rm(join(root, relativeDir, file));
+      }
+    }
+  }
   await Promise.all(pages.map((page) => mirrorFile(output, page)));
 
   const previous = await readdir(join(root, assetsDir), { withFileTypes: true });
@@ -89,20 +99,22 @@ function installOutput(output, previous) {
 }
 
 const now = Date.now();
-const { version } = indexData(root, now);
+
 const scratch = await mkdtemp(join(root, ".build-site-"));
 const output = join(scratch, "output");
 const previous = join(scratch, "previous-dist");
 let installed = false;
 
 try {
+  await prepareData(root, scratch);
+  const { version } = indexData(scratch, now);
   await build({
     configFile: join(root, "vite.config.ts"),
     define: { "globalThis.__DATA_VERSION__": JSON.stringify(version) },
     build: { outDir: output },
   });
-  await prerenderCatalog(root, output, now);
-  await cp(join(root, "data"), join(output, "data"), { recursive: true });
+  await prerenderCatalog(scratch, output, now);
+  await rename(join(scratch, "data"), join(output, "data"));
   const reports = verifyData(output);
   for (const topic of ["provider", "agent", "compute"]) {
     const report = reports[topic];

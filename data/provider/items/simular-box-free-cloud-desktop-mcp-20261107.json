@@ -58,5 +58,6 @@
   ],
   "claim_steps": [
     "打开 https://box.simular.ai → Google/GitHub 登录（不绑卡）→ 本机跑 npx @simular-ai/box connect 或把 MCP URL https://mcp.box.simular.ai/mcp 加到 Claude Code/Codex/Cursor/OpenCode → 浏览器 OAuth 授权。"
-  ]
+  ],
+  "section": "provider"
 }

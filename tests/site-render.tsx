@@ -212,7 +212,7 @@ check(filtered.length === 1 && filtered[0].name === "Cohere", "search matches of
 const byName = filterGroups(groups, "groq");
 check(byName.length === 1 && byName[0].offers.length === 1, "search matches platform");
 
-const repoRoot = fileURLToPath(new URL("..", import.meta.url));
+const repoRoot = fileURLToPath(new URL("../dist/", import.meta.url));
 function readDetails(topic: string): Offer[] {
   const dir = join(repoRoot, "data", topic, "items");
   return readdirSync(dir).filter((name) => name.endsWith(".json")).sort().map((name) => {

@@ -54,5 +54,6 @@
   "claim_steps": [
     "在 MCP 客户端填入 https://api.you.com/mcp?profile=free（VS Code 可用 code --add-mcp '{\"name\":\"youdotcom\",\"url\":\"https://api.you.com/mcp?profile=free\",\"type\":\"http\"}'",
     "相关链接 https://you.com/platform"
-  ]
+  ],
+  "section": "provider"
 }

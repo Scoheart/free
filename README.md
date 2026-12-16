@@ -67,12 +67,14 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 
 模型活动的「共享模型目录」按需读取 AI Registry 发布的 `dist/models/model-providers.json`，并显示与 AI Gateway 相同的供应商 ID 和模型 ID。已确认的 ID 可以直接记录在活动的 `provider_id` 和 `model_ids` 字段。供应商和模型的公共资料通过共享编辑入口维护。 [公开快照](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/model-providers.json) · [SHA-256 校验值](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/model-providers.json.sha256) · [共享编辑入口](https://github.com/Scoheart/ai-registry/edit/main/data/models/overlay-providers.json)
 
-详情文件是源数据。扫描按栏目写入 `data/<topic>/items/<id>.json`，不要再写一份总的 `items.json`。构建根据这些详情生成索引。模型、Agent 和算力在构建时把平台目录和第一批活动写进 HTML。浏览器直接显示首屏，随后接管筛选和分页。
+模型、MCP 和 Agent 活动由 [AI Registry](https://github.com/Scoheart/ai-registry) 统一维护。巡查只更新 Registry 下的 `data/models/offers/`、`data/mcps/offers/` 或 `data/agents/offers/`，每个活动一个文件。MCP 活动通过 `section` 选择现有的 `provider` 或 `agent` 页面。算力和 VPS 继续在本站维护。
+
+在 Registry 运行 `npm run build:offers`。Free 在开发和构建时读取三个 `dist/<topic>/offers.json`，核对 SHA-256，再生成详情、索引和首屏。可指定 `AI_REGISTRY_DIST=/绝对路径/ai-registry/dist` 或 `AI_REGISTRY_REF=<完整提交哈希>`，二者不同时使用。都未指定时优先读取同级 `../model-providers/dist`，独立检出时从 GitHub 获取 Registry main 的同一个提交。缺失、校验失败和重复 ID 都会阻止构建。先发布 Registry 快照，再重新构建 Free。
 
 | 路径 | 内容 |
 | --- | --- |
-| `data/provider/items/<id>.json` | 模型条目全文。新的模型扫描写到这里 |
-| `data/agent/items/<id>.json` | Agent 条目全文。新的 Agent 扫描写到这里 |
+| `data/provider/items/<id>.json` | 模型和关联 MCP 活动的 GitHub Pages 产物，禁止手改 |
+| `data/agent/items/<id>.json` | Agent 和关联 MCP 活动的 GitHub Pages 产物，禁止手改 |
 | `data/compute/items/<id>.json` | 算力条目全文。`category` 用 `compute` |
 | `data/vps/items/<id>.json` | 一条免费方案、一家补货厂商、一条黑五官方或线索 |
 | `data/<topic>/list.json` | 进行中的短索引，给校验和工具用。不含 `claim_guide` / `claim_steps`。浏览器首屏不请求它 |
@@ -155,7 +157,7 @@ npm ci
 npm run dev
 ```
 
-运行 `npm test` 执行回归测试。
+运行 `npm run build` 后再运行 `npm test`，回归测试会读取最新的 `dist/`。
 
 ## 部署
 
@@ -164,4 +166,4 @@ npm run dev
 
 Netlify 的跳转规则写在 `web/public/_redirects`，构建时复制到发布目录。运行 `npm run preview` 可预览产物。
 
-Netlify 发布整个 `dist/`。四个栏目都从 `dist/data/<topic>/` 读取。构建会把仓库里的 `data/` 复制进去，并先按详情文件重写各栏目的 `list.json`。
+Netlify 发布整个 `dist/`。四个栏目都从 `dist/data/<topic>/` 读取。构建在临时目录合并 Registry 活动与本站的算力和 VPS 数据，验证通过后才替换 `dist/`。

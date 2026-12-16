@@ -263,7 +263,7 @@ if (invoked) {
     rmSync(emptyRoot, { recursive: true, force: true });
   }
 
-  const reports = verifyData(root);
+  const reports = verifyData(join(root, "dist"));
   for (const topic of TOPICS) {
     const report = reports[topic];
     console.log(

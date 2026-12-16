@@ -1,7 +1,9 @@
+import { mkdtemp, rm } from "node:fs/promises";
+import { prepareData } from "./scripts/registry-offers.mjs";
 import { posix, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import react from "@vitejs/plugin-react";
-import { defineConfig, normalizePath } from "vite";
+import { defineConfig, normalizePath, type ViteDevServer } from "vite";
 import { indexData } from "./scripts/data-index.mjs";
 
 const project = fileURLToPath(new URL("./", import.meta.url));
@@ -15,48 +17,63 @@ function isDataFile(path: string): boolean {
   return /^data\/(?:provider|agent|compute|vps)\/items\/[A-Za-z0-9][A-Za-z0-9._-]{0,180}\.json$/.test(path);
 }
 
-export default defineConfig(({ command, isPreview }) => ({
-  root: web,
-  base: "./",
-  define: command === "serve" && !isPreview
-    ? { "globalThis.__DATA_VERSION__": JSON.stringify(indexData(project).version) }
-    : undefined,
-  plugins: [react(), {
-    name: "free-data-feeds",
-    configureServer(server) {
-      server.middlewares.use((request, _response, next) => {
-        const raw = request.url?.slice(1).split("?", 1)[0];
-        if (!raw || raw.includes("..")) {
+export default defineConfig(async ({ command, isPreview }) => {
+  const dataRoot = command === "serve" && !isPreview ? await mkdtemp(resolve(project, ".build-site-dev-")) : undefined;
+  let version: string | undefined;
+  if (dataRoot) {
+    try {
+      await prepareData(project, dataRoot);
+      version = indexData(dataRoot).version;
+    } catch (error) {
+      await rm(dataRoot, { recursive: true, force: true });
+      throw error;
+    }
+  }
+  return {
+    root: web,
+    base: "./",
+    define: version
+      ? { "globalThis.__DATA_VERSION__": JSON.stringify(version) }
+      : undefined,
+    plugins: [react(), {
+      name: "free-data-feeds",
+      configureServer(server: ViteDevServer) {
+        if (!dataRoot) return;
+        server.httpServer?.once("close", () => { void rm(dataRoot, { recursive: true, force: true }); });
+        server.middlewares.use((request, _response, next) => {
+          const raw = request.url?.slice(1).split("?", 1)[0];
+          if (!raw || raw.includes("..")) {
+            next();
+            return;
+          }
+          let path = raw;
+          try {
+            path = decodeURIComponent(raw);
+          } catch {
+            next();
+            return;
+          }
+          if (isDataFile(path)) {
+            request.url = posix.join("/@fs", normalizePath(resolve(dataRoot, path)));
+          }
           next();
-          return;
-        }
-        let path = raw;
-        try {
-          path = decodeURIComponent(raw);
-        } catch {
-          next();
-          return;
-        }
-        if (isDataFile(path)) {
-          request.url = posix.join("/@fs", normalizePath(resolve(project, path)));
-        }
-        next();
-      });
-    },
-  }],
-  server: { fs: { allow: [project] } },
-  build: {
-    outDir: "../dist",
-    emptyOutDir: true,
-    assetsInlineLimit: 0,
-    rolldownOptions: {
-      input: ["index.html", "provider/index.html", "agent/index.html", "compute/index.html", "vps/index.html"]
-        .map((path) => resolve(web, path)),
-      output: {
-        assetFileNames: "site-assets/[name]-[hash][extname]",
-        entryFileNames: "site-assets/[name]-[hash].js",
-        chunkFileNames: "site-assets/[name]-[hash].js",
+        });
+      },
+    }],
+    server: { fs: { allow: [project] } },
+    build: {
+      outDir: "../dist",
+      emptyOutDir: true,
+      assetsInlineLimit: 0,
+      rolldownOptions: {
+        input: ["index.html", "provider/index.html", "agent/index.html", "compute/index.html", "vps/index.html"]
+          .map((path) => resolve(web, path)),
+        output: {
+          assetFileNames: "site-assets/[name]-[hash][extname]",
+          entryFileNames: "site-assets/[name]-[hash].js",
+          chunkFileNames: "site-assets/[name]-[hash].js",
+        },
       },
     },
-  },
-}));
+  };
+});
