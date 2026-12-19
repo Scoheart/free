@@ -1,17 +1,17 @@
 import { useState } from "react";
 import { redactSecrets } from "../shared/text";
 import type { Offer } from "./offers";
-import { findSharedOfferModels, loadSharedModelProviders } from "./shared-model-providers";
+import { loadSharedOfferModels } from "./shared-model-providers";
 
 export function SharedModelDetails({ offer }: { offer: Offer }) {
   const [state, setState] = useState<"idle" | "loading" | "ready" | "error">("idle");
-  const [reference, setReference] = useState<ReturnType<typeof findSharedOfferModels>>(null);
+  const [reference, setReference] = useState<Awaited<ReturnType<typeof loadSharedOfferModels>>>(null);
 
   function load() {
     if (state === "loading" || state === "ready") return;
     setState("loading");
-    void loadSharedModelProviders().then((catalog) => {
-      setReference(findSharedOfferModels(catalog, offer));
+    void loadSharedOfferModels(offer).then((reference) => {
+      setReference(reference);
       setState("ready");
     }, () => setState("error"));
   }

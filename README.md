@@ -65,7 +65,7 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 
 ## 数据源
 
-模型活动的「共享模型目录」按需读取 AI Registry 发布的 `dist/models/model-providers.json`，并显示与 AI Gateway 相同的供应商 ID 和模型 ID。已确认的 ID 可以直接记录在活动的 `provider_id` 和 `model_ids` 字段。供应商和模型的公共资料通过共享编辑入口维护。 [公开快照](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/model-providers.json) · [SHA-256 校验值](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/model-providers.json.sha256) · [共享编辑入口](https://github.com/Scoheart/ai-registry/edit/main/data/models/overlay-providers.json)
+模型活动的「共享模型目录」按需读取 AI Registry 的 v2 索引，校验 SHA-256 后仅加载唯一匹配的供应商分片。分片通过索引中的 SHA-256、字节数和模型数校验。已确认的 ID 可以直接记录在活动的 `provider_id` 和 `model_ids` 字段。共享编辑入口下，每家供应商的 `provider.toml` 和 `models/` 维护标准资料，`gateway.toml` 和 `extensions/` 维护别名、免费资格等扩展。 [公开索引](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/index.json) · [SHA-256 校验值](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/index.json.sha256) · [共享编辑入口](https://github.com/Scoheart/ai-registry/tree/main/data/models/providers)
 
 模型、MCP 和 Agent 活动由 [AI Registry](https://github.com/Scoheart/ai-registry) 统一维护。巡查只更新 Registry 下的 `data/models/offers/`、`data/mcps/offers/` 或 `data/agents/offers/`，每个活动一个文件。MCP 活动通过 `section` 选择现有的 `provider` 或 `agent` 页面。算力和 VPS 继续在本站维护。
 
