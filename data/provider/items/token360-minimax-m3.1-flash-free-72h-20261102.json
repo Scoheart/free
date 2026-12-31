@@ -34,5 +34,9 @@
   ],
   "claim_steps": [
     "去 token360.ai 点 Sign up free 注册 → 控制台创建 API Key → Base URL 填 https://api.token360.ai/v1，模型 id 填 minimax-m3.1-flash。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

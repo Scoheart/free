@@ -1,0 +1,49 @@
+{
+  "id": "pinecone-inference-starter-free-embedding-rerank-20261220",
+  "title": "Pinecone Starter：5 款集成嵌入模型各 5M Tokens/月（年末各 10M）+ 500 次 Rerank",
+  "platform": "Pinecone",
+  "provider_id": "pineconeinference",
+  "model_ids": [
+    "llama-text-embed-v2",
+    "multilingual-e5-large",
+    "pinecone-sparse-english-v0",
+    "bge-reranker-v2-m3"
+  ],
+  "summary": "官方定价表按模型分别列出 Starter 免费配额：llama-text-embed-v2、multilingual-e5-large、pinecone-sparse-english-v0、text-embedding-3-large、text-embedding-3-small 各 5M tokens/月，2026-12-31 前各翻倍至 10M/月（不假设具体时区/时刻）；OpenAI 两款明确是每模型独立额度、通过 Pinecone serverless Documents API 集成嵌入，不需要 OpenAI Key。gemini-embedding-2 不列入 Starter 免费额度。Integrated Reranking 每月 500 次 bge-reranker-v2-m3；同含 2 GB 向量/文档存储、2M 写单元/月、1M 读单元/月、1 GB 出流量/月（AWS us-east-1）及 Assistant 每月 500k 输入 + 300k 输出 tokens。官方 Starter 用尽月度配额后阻止超额使用，至下个计费周期或自行升级；不将集成嵌入活动推定为其他独立原生模型 API 零价。",
+  "free_terms": "Starter free plan: each of the five listed integrated embedding models 5M/month (10M each through Dec 31 date-only); bge-reranker-v2-m3 500/month; monthly limits hard stop, not billed unless upgraded.",
+  "url": "https://www.pinecone.io/pricing/",
+  "collected_at": "2026-12-20T10:58:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "确认 Starter 档推理配额",
+      "detail": "打开 Pinecone 定价页核对 Integrated Embedding 与 Integrated Reranking 的月度免费额度及 2026-12-31 翻倍活动。",
+      "url": "https://www.pinecone.io/pricing/"
+    },
+    {
+      "step": "注册并创建免费 API Key",
+      "detail": "注册 Pinecone 账号保持在 Starter 免费档，创建 API Key 调用 https://api.pinecone.io 的嵌入与重排接口。",
+      "url": "https://app.pinecone.io/"
+    }
+  ],
+  "product": "Pinecone Inference",
+  "model": "llama-text-embed-v2、multilingual-e5-large、pinecone-sparse-english-v0、bge-reranker-v2-m3（另含 text-embedding-3-large/small）",
+  "type": "每月免费额度",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "embedding",
+    "rerank"
+  ],
+  "source": "https://www.pinecone.io/pricing/ · https://www.pinecone.io/blog/integrated-embedding-openai/",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "unresolved"
+  }
+}

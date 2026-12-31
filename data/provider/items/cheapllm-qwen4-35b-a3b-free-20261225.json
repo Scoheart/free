@@ -1,0 +1,21 @@
+{
+  "id": "cheapllm-qwen4-35b-a3b-free-20261225",
+  "title": "CheapLLM：Qwen4 35B A3B 原免费 API 已结束（现付费）",
+  "summary": "2026-12-27 06:00 北京时间复核，官方文档与条款更新明确 Qwen4 35B A3B（qwen4-35b-a3b）已改为仅接受预充值余额，输入 $0.04/百万 tokens、输出 $0.30/百万 tokens，余额不足 402；原免费的 OpenAI Chat Completions 调用资格已不存在。官方未公告具体停用时刻，deadline 保留 null。当前其他所有列出模型同样仅限付费余额，省略 model 默认为收费的 DeepSeek 1017；不承诺再次免费。收费使用与原免费条款不同，原免费请求禁止转售或向他人共享。此独立优惠归档不新建或改动未在当前目录列出的 Qwen 部署；历史 DeepSeek 1017 优惠与部署价格另行同步修复。",
+  "url": "https://cheapllm.shop/docs#models",
+  "platform": "cheapllm.shop",
+  "product": "Qwen4 35B A3B API",
+  "type": "免费模型",
+  "free_terms": "已归档：官方当前仅接受付费余额，$0.04/M 输入、$0.30/M 输出，余额不足 402；无可验证免费档。",
+  "source": "https://cheapllm.shop/docs#models · https://cheapllm.shop/terms",
+  "collected_at": "2026-12-25T04:00:00Z",
+  "expired": true,
+  "deadline": null,
+  "provider_id": "cheapllm",
+  "updated_at": "2026-12-26T22:06:19Z",
+  "last_verified_at": "2026-12-26T22:06:19Z",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "unresolved"
+  }
+}

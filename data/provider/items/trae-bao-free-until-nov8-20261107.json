@@ -31,5 +31,9 @@
   ],
   "claim_steps": [
     "打开 trae.cn 下载并更新桌面端到最新版 → 登录账号 → 使用「TRAE 宝」个人助理问答/下任务即可，活动期内不扣积分，无需兑换码。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -67,5 +67,9 @@
   ],
   "claim_steps": [
     "打开 apinex.bond 点 Create account 注册（官网称无需订阅/绑卡）→ 控制台创建 sk-apx… Key → Base URL 填 https://api.apinex.bond/v1，模型填 free/kimi-k3。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

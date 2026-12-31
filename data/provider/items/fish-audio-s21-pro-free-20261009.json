@@ -51,5 +51,9 @@
   "official_url": "https://fish.audio/blog/s2-1-pro-free-api/",
   "last_verified_at": "2026-12-03T09:25:00+08:00",
   "update_source": "https://docs.fish.audio/developer-guide/getting-started/changelog",
-  "update_note": "2026-12-03 核验官方 Changelog（2026-12-02）：s3-pro-free 取代 s2.1-pro-free；仍发送 model: s2.1-pro-free 的请求会路由到 s3-pro-free 并保持免费。模型总览已改推 s3-pro-free。本条不标完全不可调用。"
+  "update_note": "2026-12-03 核验官方 Changelog（2026-12-02）：s3-pro-free 取代 s2.1-pro-free；仍发送 model: s2.1-pro-free 的请求会路由到 s3-pro-free 并保持免费。模型总览已改推 s3-pro-free。本条不标完全不可调用。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

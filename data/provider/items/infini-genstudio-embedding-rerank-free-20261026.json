@@ -65,5 +65,9 @@
   "claim_steps": [
     "打开 https://cloud.infini-ai.com 注册/登录智算云（需绑手机）→ 控制台创建 sk- 开头 API Key → Base URL 用 https://cloud.infini-ai.com/maas/v1",
     "官方文档 政策以 https://docs.infini-ai.com/support/faq.html 为准"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

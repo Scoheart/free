@@ -77,5 +77,9 @@
     "status": "success",
     "note": "已用 Google 登录并领到 $100 Gemini 额度，仅限 Traycer 应用内用，北京时间 11/13 03:29 到期",
     "at": "2026-11-11T06:20:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

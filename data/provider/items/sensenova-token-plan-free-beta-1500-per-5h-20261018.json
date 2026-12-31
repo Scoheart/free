@@ -63,5 +63,9 @@
   "claim_steps": [
     "模型页 https://token.sensenova.cn/v1",
     "需注册商汤日日新平台并实名验证后创建 API Key"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

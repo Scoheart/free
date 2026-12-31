@@ -64,5 +64,9 @@
   ],
   "claim_steps": [
     "模型页 https://integrate.api.nvidia.com/v1/chat/completions"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

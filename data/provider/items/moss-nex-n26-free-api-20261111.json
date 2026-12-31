@@ -81,5 +81,9 @@
     "status": "failed",
     "note": "platform.mosi.cn 证书无效（ERR_CERT_AUTHORITY_INVALID），页面打不开，未注册",
     "at": "2026-11-11 21:16 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

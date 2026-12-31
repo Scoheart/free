@@ -66,5 +66,9 @@
       "detail": "绑定 Google Cloud 结算账户即可解除每日上限，按标准 Google Maps Platform 价格计费（含每月免费用量）",
       "url": "https://developers.google.com/maps/ai/usage-and-billing"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -62,5 +62,9 @@
     "status": "needs_user",
     "note": "账号已用 bot inbox 注册并完成 onboarding；控制台当时显示 Free、API 每日 10 次（与定价页 Mini 100 次/天不一致，以控制台为准）。尚未创建 API key，需你在 https://kyrune.com/api/ 自行创建。",
     "at": "2026-11-22T00:24:27+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

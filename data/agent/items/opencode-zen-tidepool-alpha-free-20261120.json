@@ -65,5 +65,9 @@
     "status": "needs_user",
     "note": "需在你本机的 OpenCode 客户端里用 /models 选择 Tidepool Alpha Free；注册表里没有 OpenCode 账号，本轮未代登录。",
     "at": "2026-11-20T00:21:30+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

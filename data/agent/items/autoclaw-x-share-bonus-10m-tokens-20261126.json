@@ -69,5 +69,9 @@
     "note": "必须由你本人发 X 公开体验帖并提交表单，审核通过后才到账；本轮未代发也未提交。"
   },
   "expired": false,
-  "collected_at": "2026-11-27T00:30:57+08:00"
+  "collected_at": "2026-11-27T00:30:57+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

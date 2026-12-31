@@ -58,5 +58,9 @@
   ],
   "claim_steps": [
     "打开 studio.ai21.com 注册账号，额度自动到账→控制台创建 API Key→调用 API/SDK/Playground。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -82,5 +82,9 @@
     "status": "needs_user",
     "note": "已用 Google 注册并建 key（$0.50 上限），但免费模型要先在控制台同意免费模型数据使用条款，需你本人决定",
     "at": "2026-11-11 19:25 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

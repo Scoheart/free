@@ -84,5 +84,9 @@
     "status": "needs_user",
     "note": "官方现要求 Stripe 验卡后才能解锁免费额度（写明不扣费），这已超出零费用自动领取门槛。本轮未代为注册或验卡。",
     "at": "2026-11-30T21:28:10+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

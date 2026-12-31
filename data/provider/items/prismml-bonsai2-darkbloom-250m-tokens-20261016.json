@@ -63,5 +63,9 @@
     }
   ],
   "updated_at": "2026-12-01T22:29:42+08:00",
-  "update_note": "2026-12-01 校对：去掉开源权重下载作为主权益，只保留 Darkbloom 托管免费 token。"
+  "update_note": "2026-12-01 校对：去掉开源权重下载作为主权益，只保留 Darkbloom 托管免费 token。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

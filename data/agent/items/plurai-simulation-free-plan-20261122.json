@@ -51,5 +51,9 @@
     "status": "needs_user",
     "note": "需自行注册 Plurai 账号并安装插件跑模拟；本轮不代注册。",
     "at": "2026-11-22T15:57:54+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

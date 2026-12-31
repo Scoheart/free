@@ -60,5 +60,9 @@
   "claim_steps": [
     "注册 NVIDIA 账号并生成 API Key",
     "OpenAI 兼容调用 https://integrate.api.nvidia.com/v1/chat/completions，模型 id 填 minimaxai/minimax-m3.1-flash"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

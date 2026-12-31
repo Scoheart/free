@@ -69,5 +69,9 @@
     "status": "success",
     "note": "已用 Google 注册并建 Key（额度 $1，11/18 过期）",
     "at": "2026-11-11T06:20:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

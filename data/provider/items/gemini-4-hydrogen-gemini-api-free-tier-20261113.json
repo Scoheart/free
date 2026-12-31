@@ -76,5 +76,9 @@
     "status": "success",
     "note": "你已有 Google AI Studio 账号和免费档 key，不用新领，直接用模型名 gemini-4-hydrogen 调用即可。",
     "at": "2026-11-13T04:20:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

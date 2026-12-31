@@ -66,5 +66,9 @@
     "status": "needs_user",
     "note": "需你本人操作：移动云注册需国内手机号与实名认证，之后在 MoMA 模型广场手动点领取",
     "at": "2026-11-16T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

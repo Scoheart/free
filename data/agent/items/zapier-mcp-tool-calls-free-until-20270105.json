@@ -68,5 +68,9 @@
   },
   "expired": false,
   "collected_at": "2026-11-27T00:30:57+08:00",
-  "section": "agent"
+  "section": "agent",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

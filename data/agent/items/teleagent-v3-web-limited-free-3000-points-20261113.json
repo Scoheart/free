@@ -63,5 +63,9 @@
     "status": "needs_user",
     "note": "需要手机号注册（以手机号认定新用户），且为网页/客户端内权益、无 API Key；请你本人用手机号在 https://www.teleai.com.cn/teleagent 注册登录并领取 3000 积分。",
     "at": "2026-11-13T00:40:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

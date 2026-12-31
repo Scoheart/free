@@ -62,5 +62,9 @@
       "note": "未核验是否强制绑卡。"
     }
   ],
-  "last_verified_at": "2026-11-26T00:27:20+08:00"
+  "last_verified_at": "2026-11-26T00:27:20+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

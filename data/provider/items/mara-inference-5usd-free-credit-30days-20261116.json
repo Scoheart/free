@@ -64,5 +64,9 @@
     "status": "needs_user",
     "note": "待浏览器领取：需在 cloud.mara.com 注册账号后于控制台建 Key；Gmail 未见 MARA 账号",
     "at": "2026-11-16T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

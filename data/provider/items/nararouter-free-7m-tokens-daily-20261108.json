@@ -56,5 +56,9 @@
   ],
   "claim_steps": [
     "到 router.bynara.id/register 注册账号（不绑卡，免费额度立即生效）→ 控制台 API keys 页生成 Key（sk-nry- 开头，只显示一次）→ base URL 填 https://router.bynara.id/v1，模型用 /v1/models 里列出的免费别名。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

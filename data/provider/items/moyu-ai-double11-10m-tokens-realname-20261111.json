@@ -66,5 +66,9 @@
     "status": "needs_user",
     "note": "需要中国手机号和个人实名认证，必须本人操作，今晚 24:00 截止",
     "at": "2026-11-11T12:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

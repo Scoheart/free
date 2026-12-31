@@ -80,5 +80,9 @@
     "status": "success",
     "note": "你已有 Vercel 账号和 AI Gateway key，不用新领；按 Changelog 把搜索工具设为 mode: 'fast' 即可。本轮未实测调用。",
     "at": "2026-11-20T00:21:30+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

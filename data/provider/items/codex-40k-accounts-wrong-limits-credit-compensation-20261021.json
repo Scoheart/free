@@ -50,5 +50,9 @@
       "step": "验证是否到账",
       "detail": "若你属于受影响名单，credits 到账后用量或账单页会增加相应额度。可用 /status 或用量页对照"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

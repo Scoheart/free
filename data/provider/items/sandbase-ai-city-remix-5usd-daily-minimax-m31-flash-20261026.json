@@ -38,5 +38,9 @@
   ],
   "claim_steps": [
     "sandbase.ai/lab/event/aicityremix → 注册/登录账号 → 点「Claim $5 free & create」（无 API Key 时弹窗可直接创建）→ 系统每天自动兑 $5 MiniMax M3.1 Flash 创作额度（每账号每天 1 次，数量有限领完即止，额度约 7 天有效"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

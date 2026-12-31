@@ -52,5 +52,9 @@
   ],
   "claim_steps": [
     "打开 cloud.giotto.ai 直接聊天，官方称匿名可用、无需注册"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

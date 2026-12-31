@@ -31,5 +31,9 @@
   ],
   "claim_steps": [
     "打开 autoclaw.zhipuai.cn → 下载/打开 AutoClaw 客户端并登录（国内站"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -72,5 +72,9 @@
     "status": "needs_user",
     "note": "需在本机安装豆包桌面客户端并用国内手机号登录，云端浏览器无法代领",
     "at": "2026-11-12 04:35 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

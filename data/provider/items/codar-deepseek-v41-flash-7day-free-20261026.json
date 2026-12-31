@@ -57,5 +57,9 @@
   ],
   "claim_steps": [
     "到 https://codar.speedai.com/download 下载 Mac/Windows 客户端 → 微信扫码/手机号/账号登录 → 点工作台左下角「免费领取 AI 模型」→ 切到「免费模型」页点领取 → 选活动支持的模型使用。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

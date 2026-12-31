@@ -67,5 +67,9 @@
   "claim_steps": [
     "打开 OpenCode → /connect 选 Zen 并粘贴 Console API Key → /models 选 Inkling 2 Small Free（inkling-2-small-free）。",
     "入口文档 https://opencode.ai/docs/zen/"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

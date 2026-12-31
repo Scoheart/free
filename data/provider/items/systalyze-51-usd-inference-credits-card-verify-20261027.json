@@ -55,5 +55,9 @@
   ],
   "claim_steps": [
     "打开 console.systalyze.com 用邮箱注册 → 按提示绑一张卡做验证（社区说不扣钱，0 余额卡也能过）→ 余额显示约 $51 → 在控制台建 API Key，按 OpenAI 兼容格式改 base URL 调用。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

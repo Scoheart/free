@@ -68,5 +68,9 @@
     "打开 nodecode.ai 注册，到 account/top-up 充值至少 $2/€2",
     "用官网 install.sh 安装 CLI，运行 nodecode login，页面选 Free key 并 Allow",
     "/models 选 nodecode-free/nodecode-cyber-v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -84,5 +84,9 @@
     "status": "needs_user",
     "note": "需在 MobileClaw 客户端用国内手机号实名注册，只能你本人操作",
     "at": "2026-11-12 00:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

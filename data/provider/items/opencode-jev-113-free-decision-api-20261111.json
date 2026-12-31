@@ -73,5 +73,9 @@
     "status": "failed",
     "note": "OpenCode Console 登录页空白、无登录选项，本轮没领成，下轮重试",
     "at": "2026-11-11T14:12:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

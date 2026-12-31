@@ -70,5 +70,9 @@
     "need_email_verify"
   ],
   "section": "provider",
-  "last_verified_at": "2026-12-07T09:14:00+08:00"
+  "last_verified_at": "2026-12-07T09:14:00+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

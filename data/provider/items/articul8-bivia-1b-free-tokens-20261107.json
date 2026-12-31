@@ -69,5 +69,9 @@
   ],
   "claim_steps": [
     "打开 https://www.articul8.ai/bivia → Claim/注册（可用 https://app.articul8.ai/registration?source=bivia&code=bivia）→ 平台创建 API Key → 调 https://api.articul8.ai/bivia（见 docs.articul8.ai/bivia/quickstart）。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

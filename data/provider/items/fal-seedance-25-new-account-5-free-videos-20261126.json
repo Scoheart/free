@@ -70,5 +70,9 @@
   "expired": false,
   "collected_at": "2026-11-27T00:30:57+08:00",
   "updated_at": "2026-11-28T00:25:01+08:00",
-  "last_verified_at": "2026-11-28T00:25:01+08:00"
+  "last_verified_at": "2026-11-28T00:25:01+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

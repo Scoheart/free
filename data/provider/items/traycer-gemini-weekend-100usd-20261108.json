@@ -40,5 +40,9 @@
   "claim_steps": [
     "打开 https://traycer.ai/campaigns/gemini-weekend ，活动有效期内点 Claim $100 in credits，按提示登录",
     "使用需安装 Traycer 桌面端（macOS / Windows / Linux）"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -75,5 +75,9 @@
     "status": "success",
     "note": "已有 OpenRouter 账号，model 填 openrouter/free 即可用账号现有 key 调用",
     "at": "2026-11-11T10:12:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

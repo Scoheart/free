@@ -64,5 +64,9 @@
       "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
     }
   ],
-  "section": "provider"
+  "section": "provider",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

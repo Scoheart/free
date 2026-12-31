@@ -47,5 +47,9 @@
   ],
   "claim_steps": [
     "③GitHub Copilot Free 每月约 2000 补全 + 50 次对话（长期）"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

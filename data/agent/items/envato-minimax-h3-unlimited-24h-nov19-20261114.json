@@ -62,5 +62,9 @@
   },
   "expired_reason": "Envato 写明 MiniMax H3 不限量免费窗口为 24 小时（自 11/19 8AM EST 起），截止 2026-11-20 21:00 北京时间，现已过点。",
   "expired_at": "2026-11-21T00:20:29+08:00",
-  "updated_at": "2026-11-21T00:20:29+08:00"
+  "updated_at": "2026-11-21T00:20:29+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

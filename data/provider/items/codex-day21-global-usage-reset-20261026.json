@@ -61,5 +61,9 @@
   ],
   "claim_steps": [
     "已是 ChatGPT 付费档（Plus/Pro 等）用户打开 chatgpt.com/codex 或 Codex 客户端，用量已由官方全局重置，无需额外领取码或绑卡"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -60,5 +60,9 @@
   ],
   "claim_steps": [
     "打开 app.edenai.run 注册/登录 → Settings → API Keys 创建 Key → Base URL 填 https://api.edenai.run/v3，模型填 google/gemma-4-31b-it（官方 Google Cloud 端点，输入/输出 $0，262K）。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

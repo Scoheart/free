@@ -77,5 +77,9 @@
     "status": "needs_user",
     "note": "加入需填写申请并绑定账单信息（信用卡），只能你本人操作",
     "at": "2026-11-12 00:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

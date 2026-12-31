@@ -69,5 +69,9 @@
   ],
   "claim_steps": [
     "打开 cloud.siliconflow.cn 用手机/邮箱注册 → 用户中心完成实名认证（个人可用支付宝人脸）→ 在 API 密钥页创建 Key → 到 siliconflow.cn/pricing 选仍标「免费」的模型 ID（勿加 Pro/ 前缀）→ base URL 填 https://api.siliconflow.cn/v1。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

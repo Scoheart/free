@@ -78,5 +78,9 @@
     "status": "success",
     "note": "已有 DeepSeek 账号，无需另领；在模型调用里启用 web tools 或 web_search 即可，独立 Search/Fetch API 仍按次收费。",
     "at": "2026-11-19T00:16:12+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

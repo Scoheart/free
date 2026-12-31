@@ -70,5 +70,9 @@
     "status": "needs_user",
     "note": "11/23 才开放申请，且需合格高校研究教职或博士后身份；该计划不含 API 额度，未代申请。",
     "at": "2026-11-20T00:21:30+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

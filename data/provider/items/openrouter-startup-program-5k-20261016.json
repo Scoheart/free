@@ -79,5 +79,9 @@
       "detail": "无 partner 推荐时不要反复提交无效申请",
       "note": "仅限符合条件的初创团队"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

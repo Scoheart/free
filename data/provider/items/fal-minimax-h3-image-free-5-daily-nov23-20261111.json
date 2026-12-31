@@ -69,5 +69,9 @@
     "at": "2026-11-11T04:14:00+08:00"
   },
   "updated_at": "2026-11-25T00:21:35+08:00",
-  "update_note": "2026-11-25 核验：领取截止 2026-11-23 23:59 北京已过。官网 https://fal.ai/minimax-h3-image 不再写每 24 小时最多 5 张限免，改为 pay-per-use；未见延期公告。"
+  "update_note": "2026-11-25 核验：领取截止 2026-11-23 23:59 北京已过。官网 https://fal.ai/minimax-h3-image 不再写每 24 小时最多 5 张限免，改为 pay-per-use；未见延期公告。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

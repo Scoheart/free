@@ -101,5 +101,9 @@
     "at": "2026-11-20T00:21:30+08:00"
   },
   "updated_at": "2026-11-25T00:21:35+08:00",
-  "update_note": "2026-11-25 控制台 https://chat.merkium.nl 已可打开，页面提示 Charon 与 Ceres 即将弃用。未登录，未能复核「当前 7 个自研模型 API 永久免费」是否仍成立。不要因此自动注册。"
+  "update_note": "2026-11-25 控制台 https://chat.merkium.nl 已可打开，页面提示 Charon 与 Ceres 即将弃用。未登录，未能复核「当前 7 个自研模型 API 永久免费」是否仍成立。不要因此自动注册。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { existsSync } from "node:fs";
+import {validQuota} from "./free-quota.mjs";
 import { cp, mkdir, readFile, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 
@@ -13,14 +13,15 @@ async function download(url) {
 
 // Pin all six reads to one revision, even if the publishing workflow runs during the build.
 async function source(root) {
-  const sibling = resolve(root, "../model-providers/dist");
+
   const { AI_REGISTRY_DIST: local, AI_REGISTRY_REF: ref } = process.env;
   if (local && ref) throw new Error("Select one Registry source");
-  if (local || (!ref && existsSync(sibling))) return path => readFile(resolve(local || sibling, path));
+  if (local) return {read:path=>readFile(resolve(local,path)), base:"/data/registry/"};
   const revision = ref || JSON.parse((await download("https://api.github.com/repos/Scoheart/ai-registry/commits/main")).toString()).sha;
   if (!/^[a-f0-9]{40}$/.test(revision)) throw new Error("Expected a full AI Registry commit SHA");
   console.log("AI Registry", revision);
-  return path => download(`https://raw.githubusercontent.com/Scoheart/ai-registry/${revision}/dist/${path}`);
+  const url = `https://raw.githubusercontent.com/Scoheart/ai-registry/${revision}/dist/`;
+  return {read:path=>download(url+path),base:url+"models/"};
 }
 
 export async function readRegistryOffers(read) {
@@ -44,6 +45,7 @@ export async function readRegistryOffers(read) {
           || !["provider", "agent"].includes(section) || (item.section !== undefined && item.section !== section)) {
         throw new Error("Invalid Registry offer in " + topic);
       }
+      if(!validQuota(item.free_quota))throw new Error("Invalid Registry quota for "+id);
       if (seen.has(id)) throw new Error("Duplicate offer ID " + id);
       seen.add(id);
       pages[section].push(item);
@@ -54,7 +56,11 @@ export async function readRegistryOffers(read) {
 
 // Build inside a fresh directory. The tracked GitHub Pages mirrors are never inputs.
 export async function prepareData(root, destination) {
-  const pages = await readRegistryOffers(await source(root));
+  const {read,base} = await source(root);
+  const pages = await readRegistryOffers(read);
+  if(process.env.AI_REGISTRY_DIST){
+    for(const file of ["index.json","index.json.sha256","providers"])await cp(join(process.env.AI_REGISTRY_DIST,"models",file),join(destination,"data/registry",file),{recursive:true});
+  }
   for (const [section, items] of Object.entries(pages)) {
     const dir = join(destination, "data", section, "items");
     await mkdir(dir, { recursive: true });
@@ -65,4 +71,5 @@ export async function prepareData(root, destination) {
   for (const topic of ["compute", "vps"]) {
     await cp(join(root, "data", topic), join(destination, "data", topic), { recursive: true });
   }
+  return base;
 }

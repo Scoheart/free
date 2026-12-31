@@ -37,5 +37,9 @@
   "claim_steps": [
     "模型页 https://support.claude.com/en/articles/17007452-what-is-a-limit-reset",
     "模型页 https://clau.de/reset"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

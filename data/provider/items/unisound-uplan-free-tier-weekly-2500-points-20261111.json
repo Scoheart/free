@@ -81,5 +81,9 @@
     "status": "needs_user",
     "note": "只支持 +86 手机号短信或密码登录，没有 Google 或邮箱注册",
     "at": "2026-11-11 21:16 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

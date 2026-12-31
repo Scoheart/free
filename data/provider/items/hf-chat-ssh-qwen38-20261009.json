@@ -57,5 +57,9 @@
     "status": "needs_user",
     "note": "登录页只支持账号密码，未能自动完成申请",
     "at": "2026-11-10"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

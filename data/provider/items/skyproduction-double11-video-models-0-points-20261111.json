@@ -48,5 +48,9 @@
     "status": "needs_user",
     "note": "0 积分需『符合条件』且条件未公开，可能涉及年包付费/实名/手机号；产品内权益非 API，且今日 24:00 到期，不进自动队列",
     "at": "2026-11-11T07:10:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

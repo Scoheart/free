@@ -82,5 +82,9 @@
     "status": "failed",
     "note": "本机浏览器访问 synap402.com 证书报错，HTTP 跳到阿里云安全验证页，未登录、未建 key，下轮再试。",
     "at": "2026-11-12T04:30:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

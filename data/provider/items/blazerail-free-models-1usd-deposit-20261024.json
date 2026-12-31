@@ -80,5 +80,9 @@
   ],
   "claim_steps": [
     "模型页 https://api.blazerail.com/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

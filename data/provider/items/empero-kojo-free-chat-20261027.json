@@ -49,5 +49,9 @@
   ],
   "claim_steps": [
     "打开 kojo.sh 直接对话，不用注册不绑卡（聊天记录存在本浏览器）"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

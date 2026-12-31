@@ -58,5 +58,9 @@
   ],
   "claim_steps": [
     "将 base_url 设为 https://api.indicstack.ai/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

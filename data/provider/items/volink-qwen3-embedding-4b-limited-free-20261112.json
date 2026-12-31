@@ -62,5 +62,9 @@
     "status": "needs_user",
     "note": "官网是应用页，本轮未能核出额度和截止时间，也无法代填登录。请你打开 https://volink.org/ 自行查看并领取；不要绑卡。",
     "at": "2026-11-12T20:17:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

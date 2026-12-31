@@ -32,5 +32,9 @@
   "scenes": [
     "coding"
   ],
-  "barriers": []
+  "barriers": [],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

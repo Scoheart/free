@@ -73,5 +73,9 @@
   "claim_steps": [
     "打开 opencode.ai 客户端 → /connect 选 OpenCode Zen，粘贴 Console API Key（opencode.ai 控制台登录拿 Key，一般）→ /models 选 Iceman Free（iceman-free）。",
     "接口地址 https://opencode.ai/inference/openai/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

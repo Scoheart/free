@@ -60,5 +60,9 @@
   ],
   "claim_steps": [
     "打开 workbuddy.ai（或国内 workbuddy.cn）注册/登录 → 更新客户端 → 模型列表选 Hy3/Hy4，确认倍率为 0.00× 即可调用。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -42,5 +42,9 @@
     "status": "needs_user",
     "note": "产品内生图次数，无 API key 可建；登录 MiniMax 需手机号或已有账号，需本人使用",
     "at": "2026-11-11T08:10:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

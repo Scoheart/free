@@ -63,5 +63,9 @@
       "step": "验证是否成功",
       "detail": "在 OpenCode 会话里对所选免费模型发一条短消息，能正常回复即成功。若只在别的 IDE 里填同一个名字，可能会无法使用（有的条目写明免费档只能在 OpenCode 客户端用）"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

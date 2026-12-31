@@ -52,5 +52,9 @@
     "status": "needs_user",
     "note": "需自行注册 IBM 账号并开通 Lite 计划；本轮不代注册。免费档内容以 IBM 官方定价页为准。",
     "at": "2026-11-22T02:18:25+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

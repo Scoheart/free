@@ -63,5 +63,9 @@
   ],
   "claim_steps": [
     "模型页 https://api.apinex.bond/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

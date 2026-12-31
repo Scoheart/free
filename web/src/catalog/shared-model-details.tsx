@@ -1,3 +1,4 @@
+import {quotaLabel} from "./free-quota";
 import { useState } from "react";
 import { redactSecrets } from "../shared/text";
 import type { Offer } from "./offers";
@@ -28,7 +29,7 @@ export function SharedModelDetails({ offer }: { offer: Offer }) {
           <p>{redactSecrets(reference.name)} · <code>{redactSecrets(reference.id)}</code></p>
           {reference.models.length > 0
             ? <ul>{reference.models.map((model) => (
-              <li key={model.id}>{redactSecrets(model.name)} · <code>{redactSecrets(model.id)}</code></li>
+              <li key={model.id}>{redactSecrets(model.name)} · <code>{redactSecrets(model.id)}</code>{model.free_quota && <p>{quotaLabel(model.free_quota)}</p>}</li>
             ))}</ul>
             : <p>此活动暂无已匹配的模型 ID。</p>}
         </>

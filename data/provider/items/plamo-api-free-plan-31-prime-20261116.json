@@ -67,5 +67,9 @@
     "status": "needs_user",
     "note": "待浏览器领取：需在 PLaMo 平台注册（社区称支持 Google 注册）后建 Key；Gmail 未见 PLaMo 账号",
     "at": "2026-11-16T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

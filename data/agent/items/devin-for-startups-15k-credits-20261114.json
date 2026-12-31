@@ -55,5 +55,9 @@
     "status": "needs_user",
     "note": "这是初创申请制，需要你本人介绍团队并提交申请，未代为申请。",
     "at": "2026-11-14T00:25:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

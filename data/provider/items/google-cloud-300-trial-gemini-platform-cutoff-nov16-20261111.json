@@ -70,5 +70,9 @@
     "status": "needs_user",
     "note": "开通要绑信用卡，且你的 Google 账号此前已用过 Google Cloud，大概率不符合新客户条件，需你本人判断",
     "at": "2026-11-11 21:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

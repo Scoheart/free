@@ -50,5 +50,9 @@
   ],
   "claim_steps": [
     "模型页 https://llmtr.com/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

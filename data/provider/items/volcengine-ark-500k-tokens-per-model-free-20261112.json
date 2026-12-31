@@ -84,5 +84,9 @@
     "status": "needs_user",
     "note": "火山引擎注册需国内手机号短信验证，开启安心体验模式需实名认证，只能你本人操作",
     "at": "2026-11-12 00:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

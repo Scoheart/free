@@ -77,5 +77,9 @@
   "updated_at": "2026-12-02T15:40:00+08:00",
   "update_note": "2026-12-02 15:40 北京核验官方 Credits 页：新申请窗口已过，标记 expired；兑码至 12/4、已兑换额度至 12/31 23:59 PT 的说明仍有效。",
   "last_verified_at": "2026-12-02T15:40:00+08:00",
-  "update_source": "https://kiroween.devpost.com/details/credit-info"
+  "update_source": "https://kiroween.devpost.com/details/credit-info",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

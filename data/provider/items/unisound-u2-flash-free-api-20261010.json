@@ -45,5 +45,9 @@
     "模型页 https://maas.unisound.com/docs/price/overview",
     "模型页 https://maas.unisound.com/model-hub/u2-flash",
     "接口地址 https://maas-api.unisound.com/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

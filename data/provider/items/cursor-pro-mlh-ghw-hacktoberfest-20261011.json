@@ -40,5 +40,9 @@
     "模型页 https://events.mlh.com/events/14553-global-hack-week-open-source",
     "模型页 https://ghw.mlh.com/events/open-source",
     "模型页 https://www.mlh.com/events/global-hack-week-open-source-90/challenges/01a11d20-ae76-fc13-f55f-3f3158847e88"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

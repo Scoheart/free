@@ -30,5 +30,9 @@
   ],
   "claim_steps": [
     "打开 chatgpt.com/students/2026 登录后用 SheerID 验证学籍，再绑定付款方式"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

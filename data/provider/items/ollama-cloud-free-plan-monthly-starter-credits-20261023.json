@@ -51,5 +51,9 @@
     }
   ],
   "updated_at": "2026-11-12T09:00:00+08:00",
-  "expired_reason": "官方现行方案为所有云模型按 token 计费，不再列出旧免费月度入门额度；$0 为无订阅费。"
+  "expired_reason": "官方现行方案为所有云模型按 token 计费，不再列出旧免费月度入门额度；$0 为无订阅费。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

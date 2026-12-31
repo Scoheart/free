@@ -56,5 +56,9 @@
     "note": "需你本人申请并等待录取，不是公开注册赠金；本轮未代为提交申请。"
   },
   "expired": true,
-  "collected_at": "2026-11-27T00:30:57+08:00"
+  "collected_at": "2026-11-27T00:30:57+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

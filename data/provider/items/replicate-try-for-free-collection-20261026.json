@@ -63,5 +63,9 @@
   ],
   "claim_steps": [
     "打开 replicate.com/collections/try-for-free，用 GitHub 或邮箱注册登录 Replicate，选合集里的模型（如 google/imagen-4、black-forest-labs/flux-1.1-pro）在网页 Playground 直接运行，也可在账户里建 API Token 调用。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

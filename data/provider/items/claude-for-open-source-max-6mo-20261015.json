@@ -67,5 +67,9 @@
       "step": "注意事项",
       "detail": "未获批即无法领取。期满后注意是否恢复原套餐或产生订阅费用"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

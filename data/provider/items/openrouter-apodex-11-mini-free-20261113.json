@@ -68,5 +68,9 @@
     "status": "success",
     "note": "你已有 OpenRouter 账号和 key，不用新领，现有 key 直接调用 apodex/apodex-1.1-mini:free 即可。",
     "at": "2026-11-13T04:20:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

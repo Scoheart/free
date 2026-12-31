@@ -56,5 +56,9 @@
       "step": "注意事项",
       "detail": "本地工具的效果取决于你的硬件或上游额度"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -67,5 +67,9 @@
     "status": "failed",
     "note": "已有 NVIDIA 账号，但登录页一直空白，本轮没建成 key，下轮重试",
     "at": "2026-11-11T14:12:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

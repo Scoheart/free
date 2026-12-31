@@ -66,5 +66,9 @@
   ],
   "claim_steps": [
     "模型页 https://claude.com/programs/startups"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

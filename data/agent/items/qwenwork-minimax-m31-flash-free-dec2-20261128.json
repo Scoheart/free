@@ -72,5 +72,9 @@
   "updated_at": "2026-12-03T09:25:00+08:00",
   "last_verified_at": "2026-12-03T09:25:00+08:00",
   "update_note": "2026-12-03 约 09:15 北京核验官方活动页，仍写截止 2026-12-02 23:59 北京，未见延期；现已过点，标为过期。",
-  "update_source": "https://docs.qwenwork.cn/activity/minimax-m3-1-flash-free"
+  "update_source": "https://docs.qwenwork.cn/activity/minimax-m3-1-flash-free",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -59,5 +59,9 @@
       "step": "注意限额",
       "detail": "账户累计充值满 $10 后，每天上限提到 1000 次。免费模型可能随时下架或改价，以模型页为准"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

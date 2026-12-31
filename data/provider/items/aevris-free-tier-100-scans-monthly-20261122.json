@@ -52,5 +52,9 @@
     "status": "needs_user",
     "note": "需自行在 AEVRIS 官网领取免费 API Key；免费档免信用卡。本轮不代注册。",
     "at": "2026-11-22T15:57:54+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

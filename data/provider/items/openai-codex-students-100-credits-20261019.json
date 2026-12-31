@@ -62,5 +62,9 @@
   ],
   "claim_steps": [
     "用 ChatGPT Free / Go / Plus / Pro 账号登录领取页，通过 SheerID 用学校邮箱验证学生身份后自动到账"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -75,5 +75,9 @@
     "at": "2026-11-11 19:20 北京"
   },
   "updated_at": "2026-11-25T00:21:35+08:00",
-  "update_note": "2026-11-25 核验：领取窗至 2026-11-24 23:59 北京已过。GitHub Qwen Code 1.0 Preview 仍在，但公开页仍未见 500 Credits 或延期说明。"
+  "update_note": "2026-11-25 核验：领取窗至 2026-11-24 23:59 北京已过。GitHub Qwen Code 1.0 Preview 仍在，但公开页仍未见 500 Credits 或延期说明。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

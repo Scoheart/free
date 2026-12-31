@@ -62,5 +62,9 @@
     "status": "success",
     "note": "OpenRouter 已有账号和 key，直接用现有 key 调 parallel/decisions-fast:free 即可，无需新领",
     "at": "2026-11-11T04:14:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -63,5 +63,9 @@
     "status": "needs_user",
     "note": "桌面客户端/CLI 内权益，且需 Pro/Max/Teams 付费自助套餐，没有 API Key 可建；如你已有付费套餐，本人在 Devin Desktop 或 CLI 里选 SWE-2 即可。",
     "at": "2026-11-13T00:40:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

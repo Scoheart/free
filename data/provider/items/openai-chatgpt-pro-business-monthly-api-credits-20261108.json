@@ -61,5 +61,9 @@
   ],
   "claim_steps": [
     "ChatGPT 网页 → 设置 → 账单（https://chatgpt.com/settings/billing"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

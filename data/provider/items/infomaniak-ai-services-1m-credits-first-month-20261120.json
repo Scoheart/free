@@ -71,5 +71,9 @@
     "status": "needs_user",
     "note": "官方要求登记信用卡才能开通 API，未代办、不绑卡。网页应用是否能免绑卡试用，本轮未登录核实。",
     "at": "2026-11-20T00:21:30+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

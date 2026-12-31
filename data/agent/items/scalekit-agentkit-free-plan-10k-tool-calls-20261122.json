@@ -51,5 +51,9 @@
     "status": "needs_user",
     "note": "需自行注册 Scalekit 账号开通免费档；本轮不代注册。",
     "at": "2026-11-22T15:05:30+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

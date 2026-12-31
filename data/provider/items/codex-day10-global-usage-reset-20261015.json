@@ -53,5 +53,9 @@
       "step": "验证当前状态",
       "detail": "以现在的 /status 或用量页为准，确认当前周期剩余。若显示未回满，说明要么当时不是付费档，要么该次重置窗口已过"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

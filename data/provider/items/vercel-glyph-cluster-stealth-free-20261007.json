@@ -75,5 +75,9 @@
     "status": "success",
     "note": "已创建 API key，有效期 7 天至 11/17 23:35，预算 $1，团队每月 $5 额度",
     "at": "2026-11-10"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

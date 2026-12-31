@@ -68,5 +68,9 @@
   ],
   "official_url": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
   "updated_at": "2026-11-20T00:21:30+08:00",
-  "update_note": "2026-11-20 官方定价页将「适用限时免费政策的模型」截止改为北京时间 2026-11-23 11:59:59，新价自当天 12:00:00 起生效。本轮定价页未再列出 realtime/chat/gen/music 的 preview 模型 ID。"
+  "update_note": "2026-11-20 官方定价页将「适用限时免费政策的模型」截止改为北京时间 2026-11-23 11:59:59，新价自当天 12:00:00 起生效。本轮定价页未再列出 realtime/chat/gen/music 的 preview 模型 ID。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

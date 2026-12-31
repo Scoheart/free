@@ -62,5 +62,9 @@
     "at": "2026-12-02T15:40:00+08:00"
   },
   "expired": false,
-  "collected_at": "2026-12-02T15:40:00+08:00"
+  "collected_at": "2026-12-02T15:40:00+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

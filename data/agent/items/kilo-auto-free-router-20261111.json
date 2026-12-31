@@ -68,5 +68,9 @@
     "status": "success",
     "note": "Google 注册成功，账号 API token 已存；余额 $0 下实测 kilo-auto/free 调用成功（base https://api.kilo.ai/api/gateway）；token 无法设额度上限和过期",
     "at": "2026-11-11T10:14:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

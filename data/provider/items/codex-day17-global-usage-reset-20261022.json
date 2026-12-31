@@ -58,5 +58,9 @@
       "step": "注意事项",
       "detail": "后续是否还有重置，只看 OpenAI 当时的每日公告，不要假定会持续到现在"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -66,5 +66,9 @@
   "updated_at": "2026-12-03T09:25:00+08:00",
   "last_verified_at": "2026-12-03T09:25:00+08:00",
   "update_note": "2026-12-03 约 09:15 北京核验官方提醒文，仍写 ends on December 2, 2026 (UTC)，未见延期；现已过点，标为过期。",
-  "update_source": "https://blog.meganova.ai/free-quota-reminder-artemis-31b-v1-2-skyfall-31b-v4-2-preview/"
+  "update_source": "https://blog.meganova.ai/free-quota-reminder-artemis-31b-v1-2-skyfall-31b-v4-2-preview/",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

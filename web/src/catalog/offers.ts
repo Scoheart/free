@@ -29,7 +29,9 @@ export interface Offer {
   category?: string | null;
   kind?: string;
   summary?: string;
+  has_detail?: boolean;
   free_terms?: string;
+  free_quota?:import("./free-quota").FreeQuota;
   desc?: string;
   description?: string;
   deadline?: string | null;

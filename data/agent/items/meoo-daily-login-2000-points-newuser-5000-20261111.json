@@ -63,5 +63,9 @@
     "status": "needs_user",
     "note": "需要国内手机号登录，积分只能在秒悟产品内使用，需你本人每天登录领取",
     "at": "2026-11-11 21:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -72,5 +72,9 @@
   "updated_at": "2026-11-21T00:20:29+08:00",
   "update_note": "官方定价页仍写 Rime STT Free until Nov 19，时区未写明。2026-11-20 00:16 北京时美东仍是 11/19，故暂不标过期；每月 $50 免绑卡额度另行有效。",
   "expired_reason": "官方写明 Rime STT 全档免费到 2026-11-19，该限免已结束。",
-  "expired_at": "2026-11-21T00:20:29+08:00"
+  "expired_at": "2026-11-21T00:20:29+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

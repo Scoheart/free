@@ -71,5 +71,9 @@
     "status": "needs_user",
     "note": "需要国内手机号注册、实名认证，且只允许中国大陆 IP，需你本人操作",
     "at": "2026-11-11 21:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -72,5 +72,9 @@
     "at": "2026-11-20T00:21:30+08:00"
   },
   "updated_at": "2026-11-25T00:21:35+08:00",
-  "update_note": "2026-11-25 核验：截止 2026-11-24 03:25 北京已过。https://portal.nousresearch.com 目录现将 Qwen4 Max 标为付费，不再标 FREE。同页仍有其他轮换免费模型，不能当作本条仍有效。"
+  "update_note": "2026-11-25 核验：截止 2026-11-24 03:25 北京已过。https://portal.nousresearch.com 目录现将 Qwen4 Max 标为付费，不再标 FREE。同页仍有其他轮换免费模型，不能当作本条仍有效。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

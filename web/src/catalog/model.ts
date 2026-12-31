@@ -21,7 +21,7 @@ export interface DirectoryPlatform {
   name: string;
   slug: string;
   count: number;
-  status: ClaimStatus;
+  status?: ClaimStatus;
 }
 
 export interface CatalogDirectory {

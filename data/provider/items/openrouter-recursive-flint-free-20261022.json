@@ -74,5 +74,9 @@
   "updated_at": "2026-12-03T09:25:00+08:00",
   "last_verified_at": "2026-12-03T09:25:00+08:00",
   "update_source": "https://openrouter.ai/api/v1/models",
-  "update_note": "2026-12-03 核验 OpenRouter 模型目录：flint-v1.0:free 已下架（页面 404），改为 flint-v1.1:free（输入输出 $0，约北京 2026-12-03 05:54 创建，262K 上下文），并新增别名 ~recursive/flint-latest:free，始终指向 Flint 家族最新版。不把别名或开源权重单独入库。"
+  "update_note": "2026-12-03 核验 OpenRouter 模型目录：flint-v1.0:free 已下架（页面 404），改为 flint-v1.1:free（输入输出 $0，约北京 2026-12-03 05:54 创建，262K 上下文），并新增别名 ~recursive/flint-latest:free，始终指向 Flint 家族最新版。不把别名或开源权重单独入库。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -61,5 +61,9 @@
       "detail": "$5 是一次性额度，按每次调用或每百万 Token 计价扣费（如 Claude Opus 5.5 每百万 Token $5.91/$29.54），用完需充值",
       "url": "https://aifree.dev/offer/yepapi-free-credit"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -60,5 +60,9 @@
   ],
   "claim_steps": [
     "打开 qoder.com 注册/登录国际版个人账号（Free/Pro Trial/Lite/Pro/Pro+/Ultra 均可"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

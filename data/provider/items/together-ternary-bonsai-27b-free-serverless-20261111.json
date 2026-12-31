@@ -76,5 +76,9 @@
     "status": "failed",
     "note": "已用 Google 注册 Together AI，但创建 API key 需先充值至少 $15，不花钱未建 key。",
     "at": "2026-11-11T09:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

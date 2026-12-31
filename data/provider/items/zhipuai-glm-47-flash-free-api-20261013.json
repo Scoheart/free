@@ -64,5 +64,9 @@
   ],
   "claim_steps": [
     "接口地址 https://open.bigmodel.cn/api/paas/v4"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

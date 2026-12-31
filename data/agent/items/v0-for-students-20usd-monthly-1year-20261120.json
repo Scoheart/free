@@ -59,5 +59,9 @@
     "status": "needs_user",
     "note": "需指定 15 所合作院校的在读学生邮箱完成验证，本轮无法代领。",
     "at": "2026-11-20T00:21:30+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

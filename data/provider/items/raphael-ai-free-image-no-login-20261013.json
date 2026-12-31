@@ -36,5 +36,9 @@
       "step": "直接使用",
       "detail": "免费档免登录、不限次（Seedream 3.5，0.5K）。高阶模型需积分/订阅"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

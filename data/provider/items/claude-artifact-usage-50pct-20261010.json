@@ -31,5 +31,9 @@
   ],
   "claim_steps": [
     "模型页 https://support.claude.com/en/articles/17274727-artifact-usage-promotion"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

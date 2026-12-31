@@ -76,5 +76,9 @@
     "status": "needs_user",
     "note": "积分只在 Mac / Windows 桌面客户端登录时发放，网页登录不送，无法在云端浏览器代领",
     "at": "2026-11-12 00:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

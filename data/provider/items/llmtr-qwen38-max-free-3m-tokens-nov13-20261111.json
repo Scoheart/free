@@ -60,5 +60,9 @@
       "step": "其他免费模型",
       "detail": "同一接口还列有 liquid/lfm3-1.7b-free（至 12/30 免费）、qwen/qwen3.8-27b-free（每日配额）、parallel/parallel-free 网搜（至 2027-01-04）等，以 /v1/models 实时描述为准"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

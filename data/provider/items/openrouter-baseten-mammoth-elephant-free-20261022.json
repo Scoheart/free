@@ -36,5 +36,9 @@
     "need_key"
   ],
   "expired_reason": "baseten/mammoth-1 与 elephant-1 已从 OpenRouter 模型列表下架（2026-11-11 13:15 北京核对）",
-  "expired_at": "2026-11-11T13:10:00+08:00"
+  "expired_at": "2026-11-11T13:10:00+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

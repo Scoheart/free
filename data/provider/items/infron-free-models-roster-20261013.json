@@ -68,5 +68,9 @@
   ],
   "claim_steps": [
     "模型页 https://llm.onerouter.pro/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

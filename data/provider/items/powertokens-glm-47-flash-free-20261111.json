@@ -68,5 +68,9 @@
     "status": "success",
     "note": "已用 Google 注册并建 key（总额度上限 1 credit，11/17 过期），实测 glm-4.7-flash 可调用",
     "at": "2026-11-11 11:17 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

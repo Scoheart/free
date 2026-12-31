@@ -55,5 +55,9 @@
     "status": "needs_user",
     "note": "需要在 studio.reducto.ai 注册。本轮无法代填登录或完成需本人确认的授权，请你自行打开注册页领取 Standard 的 150 美元免费用量；若弹出绑卡或付款就停下。",
     "at": "2026-11-12T20:17:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

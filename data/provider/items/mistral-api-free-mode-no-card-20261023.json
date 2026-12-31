@@ -60,5 +60,9 @@
     "at": "2026-11-10"
   },
   "updated_at": "2026-11-12T09:00:00+08:00",
-  "expired_reason": "官方 Docs 与 Help Center 对 Free mode API 资格的说明冲突；保留原有隐藏状态，免费资格待核实。"
+  "expired_reason": "官方 Docs 与 Help Center 对 Free mode API 资格的说明冲突；保留原有隐藏状态，免费资格待核实。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

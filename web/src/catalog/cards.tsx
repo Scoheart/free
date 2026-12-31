@@ -1,3 +1,4 @@
+import {quotaLabel} from "./free-quota";
 import { Collapsible } from "radix-ui";
 import { Fragment, memo, useEffect, useRef, useState } from "react";
 import type { PlatformGroup } from "./model";
@@ -118,7 +119,7 @@ const OfferCard = memo(function OfferCard({ offer, urgent, platform, loadDetail 
   const href = safeUrl(goUrl(shown));
   const source = safeUrl(itemUrl(shown));
 
-  const canLoadGuide = steps.length === 0 && offer.has_guide;
+  const canLoadGuide = !loaded && (offer.has_detail || (steps.length === 0 && offer.has_guide));
   return (
     <article className="offer" data-kind={categoryOf(shown)} data-claim={claim?.kind} data-urgent={dueSoon ? "" : undefined}>
       <div className="offer-meta">
@@ -136,13 +137,14 @@ const OfferCard = memo(function OfferCard({ offer, urgent, platform, loadDetail 
           {claim.at && <span className="auto-claim-at">{claim.at}</span>}
         </p>
       )}
+      {shown.free_quota && shown.free_quota.status!=="unknown" && <p className="body">{quotaLabel(shown.free_quota)}</p>}
       {(summary || terms) && <OfferIntro summary={summary} terms={terms} />}
       {(href || source || canLoadGuide) && (
         <div className="offer-actions">
           <ExternalLink url={href} className="go">去领取</ExternalLink>
           {canLoadGuide && (
             <button className="guide-load" type="button" disabled={guideState === "loading" || Boolean(loaded)} onClick={openDetail}>
-              {guideLabel}
+              {offer.has_detail ? (guideState==="loading"?"正在加载…":guideState==="error"?"加载失败，重试":"查看完整详情") : guideLabel}
             </button>
           )}
           {source !== href && <ExternalLink url={source} className="source">来源</ExternalLink>}

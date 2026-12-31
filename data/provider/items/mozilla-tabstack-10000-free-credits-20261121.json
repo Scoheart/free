@@ -57,5 +57,9 @@
     "status": "needs_user",
     "note": "需在 console.tabstack.ai 注册新账号并创建 API Key；本轮自动化不能代填登录或保存新密码。",
     "at": "2026-11-21T00:20:29+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

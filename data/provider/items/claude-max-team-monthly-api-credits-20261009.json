@@ -61,5 +61,9 @@
   ],
   "claim_steps": [
     "模型页 https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-and-team-plans"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

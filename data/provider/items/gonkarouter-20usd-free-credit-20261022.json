@@ -55,5 +55,9 @@
       "step": "注意事项",
       "detail": "宣传中的无限免费、高额赠金可能随时失效"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

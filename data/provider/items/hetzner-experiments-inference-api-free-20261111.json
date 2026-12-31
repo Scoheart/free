@@ -83,5 +83,9 @@
     "at": "2026-11-11T09:15:00+08:00"
   },
   "expired_reason": "Hetzner 11/4 邮件通知：实验版不再发放新 Token，旧 Base URL 11/10 停用，实验 12/8 结束并转正式付费产品（LINUX DO 转载原文、EMIT Solution 更新说明，2026-11-11 13:15 北京核对）；新用户已无法领取",
-  "expired_at": "2026-11-11T13:10:00+08:00"
+  "expired_at": "2026-11-11T13:10:00+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -68,5 +68,9 @@
     "status": "needs_user",
     "note": "请登录已有 Antigravity 客户端查看用量，确认全部模型配额是否已重置；本轮不能代为登录客户端。",
     "at": "2026-11-19T00:16:12+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

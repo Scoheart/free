@@ -65,5 +65,9 @@
     "need_eligibility",
     "not_yet_open",
     "need_id_verification"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

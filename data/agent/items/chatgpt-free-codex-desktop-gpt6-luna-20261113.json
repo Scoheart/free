@@ -67,5 +67,9 @@
     "status": "needs_user",
     "note": "需在 ChatGPT 桌面 App 里用你的 OpenAI 账号切到 Codex，功能逐步开放，部分账号要验证手机号，没有 API Key 可建。",
     "at": "2026-11-13T04:20:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

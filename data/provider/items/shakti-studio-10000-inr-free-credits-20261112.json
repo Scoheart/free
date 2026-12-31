@@ -72,5 +72,9 @@
     "status": "needs_user",
     "note": "需企业邮箱、企业 KYC 和客服电话核实，面向印度企业客户，无法代领；是否申请由你决定",
     "at": "2026-11-12 08:05 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -1,0 +1,33 @@
+{
+  "id": "oaklm-025usd-free-credit-no-card-20261225",
+  "title": "OakLM 历史 $0.25 新账号赠送（当前公开条款不再列示）",
+  "platform": "OakLM",
+  "product": "OakLM",
+  "model": null,
+  "type": "新用户赠送",
+  "deadline": null,
+  "url": "https://oaklm.com/faq",
+  "source": "https://oaklm.com/faq · https://oaklm.com/pricing · https://oaklm.com/（2026-12-30 核验）",
+  "summary": "此前公开 FAQ 曾列示符合条件的新账号赠送 $0.25；2026-12-30 复核官方 FAQ、首页和定价页均改为订阅或预付余额，当前已不再列示该赠送资格。归档旧免费领取记录，不推定原有余额失效或确切停用时间；现行预付充值最低 $5，勿为领取免费赠金付款。",
+  "free_terms": "历史一次性 $0.25 活动已从当前公开条款移除；不保证新账号赠送，实际旧余额及结束时刻未核实。",
+  "providers": [
+    {
+      "id": "oaklm",
+      "name": "OakLM",
+      "action_url": "https://oaklm.com/faq"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [],
+  "category": "models",
+  "expired": true,
+  "collected_at": "2026-12-25T08:05:00Z",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "unresolved"
+  }
+}

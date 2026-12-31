@@ -71,5 +71,9 @@
     "status": "needs_user",
     "note": "需要你本人在千问 AI 平台完成实名认证并开通后，用通用 API Key 调用 qwen4-max；本轮不能代做实名。",
     "at": "2026-11-17T00:14:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

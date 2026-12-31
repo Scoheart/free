@@ -67,5 +67,9 @@
   ],
   "updated_at": "2026-12-05T15:10:35+08:00",
   "update_note": "补充官方账号帖文：还将免费数日，未公布具体结束日",
-  "last_verified_at": "2026-12-05T15:10:35+08:00"
+  "last_verified_at": "2026-12-05T15:10:35+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

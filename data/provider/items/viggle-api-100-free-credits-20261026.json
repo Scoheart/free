@@ -62,5 +62,9 @@
   ],
   "claim_steps": [
     "打开 https://portal.viggle.ai/getting-started 注册/登录 → 在 Dashboard 创建 API Key"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

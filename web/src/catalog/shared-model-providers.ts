@@ -1,6 +1,8 @@
+import {validModelQuotas,type FreeQuota} from "./free-quota";
 import type { Offer } from "./offers";
 
-const registryModels = "https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/";
+declare const __MODEL_REGISTRY_BASE__: string;
+const registryModels = typeof __MODEL_REGISTRY_BASE__ === "string" ? __MODEL_REGISTRY_BASE__ : "/data/registry/";
 export const sharedModelIndexUrl = registryModels + "index.json";
 export const editSharedModelProvidersUrl = "https://github.com/Scoheart/ai-registry/tree/main/data/models/providers";
 
@@ -8,11 +10,12 @@ type OfferReference = Pick<Offer, "platform" | "providers" | "model" | "models" 
 type RecordValue = Record<string, unknown>;
 type IndexEntry = {
   id: string; name: string; doc?: string; aliases?: string[]; search_names?: string[];
+  has_free_models:boolean; all_models_free:boolean; free_model_count:number; free_until?:string;
   hash: string; bytes: number; model_count: number; types: string[]; pack: string;
 };
-type ModelIndex = { version: 2; providers: Record<string, IndexEntry> };
-type Shard = { id: string; name: string; models: Record<string, { name: string; canonical_model_id?: string }> };
-type Reference = { id: string; name: string; models: { id: string; name: string }[] };
+type ModelIndex = { version: 4; providers: Record<string, IndexEntry> };
+type Shard = { id: string; name: string; models: Record<string, { name: string; free_quota?:FreeQuota; canonical_model_id?: string }> };
+type Reference = { id: string; name: string; models: { id: string; name: string; free_quota?:FreeQuota }[] };
 
 const safeId = (id: string) => id.length <= 250 && /^[a-z0-9][a-z0-9._-]*$/.test(id) &&
   !["__proto__", "constructor", "prototype"].includes(id);
@@ -94,9 +97,9 @@ async function download(fetcher: typeof fetch, url: string, maxBytes: number): P
 }
 
 function validateIndex(value: unknown): ModelIndex {
-  if (!isRecord(value) || value.version !== 2 || !isRecord(value.providers) ||
+  if (!isRecord(value) || value.version !== 4 || !isRecord(value.providers) ||
       !Object.keys(value.providers).length || Object.keys(value).some(k => !["version", "providers"].includes(k))) throw invalid();
-  const fields = new Set(["id", "name", "doc", "aliases", "search_names", "hash", "bytes", "model_count", "types", "pack"]);
+  const fields = new Set(["id", "name", "doc", "aliases", "search_names", "hash", "bytes", "model_count", "types", "pack","has_free_models","all_models_free","free_model_count","free_until"]);
   for (const [id, entry] of Object.entries(value.providers)) {
     if (!safeId(id) || !isRecord(entry) || entry.id !== id || typeof entry.name !== "string" || !entry.name.trim() ||
         Object.keys(entry).some(k => !fields.has(k)) ||
@@ -106,6 +109,9 @@ function validateIndex(value: unknown): ModelIndex {
         typeof entry.hash !== "string" || !hashPattern.test(entry.hash) ||
         !Number.isSafeInteger(entry.bytes) || Number(entry.bytes) < 1 || Number(entry.bytes) > 32 * 1024 * 1024 ||
         !Number.isSafeInteger(entry.model_count) || Number(entry.model_count) < 0 ||
+        !Number.isSafeInteger(entry.free_model_count) || Number(entry.free_model_count)<0 || Number(entry.free_model_count)>Number(entry.model_count) ||
+        entry.has_free_models!==(Number(entry.free_model_count)>0) || entry.all_models_free!==(Number(entry.model_count)>0 && entry.free_model_count===entry.model_count) ||
+        (entry.free_until!==undefined && (typeof entry.free_until!=="string" || !Number.isFinite(Date.parse(entry.free_until)))) ||
         !strings(entry.types) || typeof entry.pack !== "string" || !/^[a-f0-9]$/.test(entry.pack)) throw invalid();
   }
   return value as ModelIndex;
@@ -124,12 +130,12 @@ function matchProvider(index: ModelIndex, offer: OfferReference): IndexEntry | n
 function matchModels(shard: Shard, offer: OfferReference): Reference {
   const requested = [...(Array.isArray(offer.model_ids) ? offer.model_ids : []),
     ...(Array.isArray(offer.models) ? offer.models.map(model => model?.name) : []), offer.model];
-  const models = new Map<string, { id: string; name: string }>();
+  const models = new Map<string, { id: string; name: string; free_quota?:FreeQuota }>();
   for (const raw of requested) {
     if (typeof raw !== "string" || !raw.trim()) continue;
     const id = raw.trim();
     if (Object.hasOwn(shard.models, id)) {
-      models.set(id, { id, name: shard.models[id].name });
+      models.set(id, { id, name: shard.models[id].name, ...(offer.provider_id===shard.id && offer.model_ids?.includes(id) && shard.models[id].free_quota ? {free_quota:shard.models[id].free_quota} : {}) });
       continue;
     }
     const linked = Object.entries(shard.models).filter(([, model]) => model.canonical_model_id === id);
@@ -175,6 +181,9 @@ export function createSharedModelCatalog(fetcher: typeof fetch) {
       const value = parseJson(bytes);
       if (!isRecord(value) || value.id !== entry.id || value.name !== entry.name || !isRecord(value.models) ||
           Object.keys(value.models).length !== entry.model_count) throw invalid();
+      if (!validModelQuotas(value.models) || Object.hasOwn(value,"free") || value.free_until!==entry.free_until ||
+        value.free_model_count!==entry.free_model_count || value.has_free_models!==entry.has_free_models || value.all_models_free!==entry.all_models_free ||
+        Object.values(value.models).filter(m=>isRecord(m)&&m.free===true).length!==entry.free_model_count) throw invalid();
       for (const [id, model] of Object.entries(value.models)) {
         if (!id || !isRecord(model) || model.id !== id || typeof model.name !== "string" || !model.name.trim() ||
             (model.canonical_model_id !== undefined && !canonicalId(model.canonical_model_id))) throw invalid();

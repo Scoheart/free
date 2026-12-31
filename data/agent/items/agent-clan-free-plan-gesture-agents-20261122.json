@@ -51,5 +51,9 @@
     "status": "needs_user",
     "note": "需自行下载、注册并接入自己的 Claude Code 或 Codex 账号；本轮不代操作。",
     "at": "2026-11-22T15:57:54+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

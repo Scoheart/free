@@ -59,5 +59,9 @@
   ],
   "claim_steps": [
     "打开 https://specstream.ai/pricing 点 Start free 注册→ 工作区 Agents & API 创建 Key → 调 https://api.specstream.ai/v1/web-search 或接 MCP。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

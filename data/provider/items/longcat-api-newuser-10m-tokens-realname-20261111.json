@@ -73,5 +73,9 @@
     "status": "needs_user",
     "note": "需要手机号和大陆实名认证，需你本人在 LongCat 开放平台完成",
     "at": "2026-11-11T05:10:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

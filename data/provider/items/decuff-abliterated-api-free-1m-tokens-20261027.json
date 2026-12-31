@@ -76,5 +76,9 @@
     "打开 decuff.ai/account，用 Google 或手机号登录（可得每月 100 万免费 tokens，任意在线模型可用",
     "接口地址 https://api.decuff.ai/v1",
     "进 API keys 创建 dc_sk_ 开头的 Key，base URL 填，模型 decuffed-flash"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

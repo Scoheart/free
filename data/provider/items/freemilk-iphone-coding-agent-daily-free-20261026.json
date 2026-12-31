@@ -70,5 +70,9 @@
   ],
   "claim_steps": [
     "打开 App Store 搜 FreeMilk（或 apps.apple.com/.../id6767423666）下载（需 iPhone、iOS 26+），用 Apple ID 安装，打开 App 即可用免费档——每日额度覆盖 DeepSeek V4.1 Flash / GLM 5.3 Flash / GPT 6 Luna，广告赞助、每日回填/订阅。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

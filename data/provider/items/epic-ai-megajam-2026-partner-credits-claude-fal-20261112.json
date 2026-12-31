@@ -75,5 +75,9 @@
     "status": "needs_user",
     "note": "需你本人在 itch.io 报名参赛（报名即视为参赛，11/12–11/15 要提交游戏），是否参加由你决定；额度码发到报名邮箱",
     "at": "2026-11-12 04:35 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

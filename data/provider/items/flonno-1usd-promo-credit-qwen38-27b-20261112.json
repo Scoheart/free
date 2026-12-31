@@ -69,5 +69,9 @@
     "status": "needs_user",
     "note": "注册页支持 Google 或邮箱密码。本轮无法代填密码或完成需本人确认的 Google 授权，请你打开 https://www.flonno.com/sign-up 自行注册并验证常用邮箱（不要用临时邮箱），到控制台建 Key；能设过期就设约 7 天。",
     "at": "2026-11-12T20:17:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

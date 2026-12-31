@@ -54,5 +54,9 @@
   ],
   "claim_steps": [
     "打开 maas.xfyun.cn 用手机号/微信注册并做个人实名（通常秒过）→ 首页「Spark-X2.6 赋能开发者」卡片，或模型广场 Spark-X2.6 →「立即领取」→ 新建或选一个 API Key，务必取消底部「免费额度用尽自动转按量计费」再确认。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

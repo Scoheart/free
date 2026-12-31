@@ -60,5 +60,9 @@
   ],
   "barriers": [
     "cn_account"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

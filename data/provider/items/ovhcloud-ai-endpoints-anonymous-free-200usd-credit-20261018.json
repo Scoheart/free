@@ -61,5 +61,9 @@
   ],
   "claim_steps": [
     "接口地址 https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

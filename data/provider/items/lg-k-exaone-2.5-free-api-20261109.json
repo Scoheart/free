@@ -61,5 +61,9 @@
     "Key 30 天有效；可退出训练；按响应头读取实际限额。",
     "OpenAI 兼容 base_url 为 https://api.exaone.ai/v1，模型为 k-exaone_v2.5。"
   ],
-  "updated_at": "2026-11-12T09:00:00+08:00"
+  "updated_at": "2026-11-12T09:00:00+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

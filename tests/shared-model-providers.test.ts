@@ -9,10 +9,10 @@ const hash = (value: string | Buffer) => createHash("sha256").update(value).dige
 const root = sharedModelIndexUrl.slice(0, -"index.json".length);
 const encode = (value: unknown) => JSON.stringify(value) + "\n";
 const providers = {
-  openrouter: { id: "openrouter", name: "OpenRouter", aliases: ["Router"], models: {
+  openrouter: { id: "openrouter", name: "OpenRouter", has_free_models: false, all_models_free: false, free_model_count: 0, aliases: ["Router"], models: {
     "openrouter/free": { id: "openrouter/free", name: "Free Models Router", canonical_model_id: "lab/Model" },
   } },
-  teleai: { id: "teleai", name: "TeleAI", search_names: ["天翼AI开放平台"], models: {} },
+  teleai: { id: "teleai", name: "TeleAI", has_free_models: false, all_models_free: false, free_model_count: 0, search_names: ["天翼AI开放平台"], models: {} },
 };
 
 function fixture() {
@@ -25,7 +25,7 @@ function fixture() {
     entries[id] = { ...metadata, hash: hash(shard), bytes: Buffer.byteLength(shard),
       model_count: Object.keys(models).length, types: [], pack: hash(id)[0] };
   }
-  const index = { version: 2, providers: entries };
+  const index = { version: 4, providers: entries };
   function setIndex(text = encode(index)) {
     files.set(sharedModelIndexUrl, text);
     files.set(sharedModelIndexUrl + ".sha256", hash(text) + "\n");
@@ -92,7 +92,7 @@ test("rejects tampering and mixed snapshots without caching failures", async () 
 test("rejects old versions, duplicate keys, unsafe IDs and invalid metadata", async () => {
   for (const mutate of [
     (f: ReturnType<typeof fixture>) => f.setIndex(encode({ version: 1, providers: f.index.providers })),
-    (f: ReturnType<typeof fixture>) => f.setIndex(encode(f.index).replace('"version":2', '"version":2,"version":2')),
+    (f: ReturnType<typeof fixture>) => f.setIndex(encode(f.index).replace('"version":4', '"version":4,"version":4')),
     (f: ReturnType<typeof fixture>) => {
       const entries = f.index.providers as Record<string, Record<string, unknown>>;
       entries["../escape"] = { ...entries.openrouter, id: "../escape" }; f.setIndex();
@@ -162,10 +162,10 @@ test("does not guess between multiple deployments of the same canonical model", 
   assert.deepEqual((await createSharedModelCatalog(f.fetcher)({ provider_id: "openrouter", model: "lab/Model" }))?.models, []);
 });
 
-test("reads an actual local Registry v2 snapshot when supplied", { skip: !process.env.AI_REGISTRY_MODELS_DIR }, async () => {
+test("reads an actual local Registry v4 snapshot when supplied", { skip: !process.env.AI_REGISTRY_MODELS_DIR }, async () => {
   const dir = process.env.AI_REGISTRY_MODELS_DIR!;
   const index = JSON.parse(readFileSync(join(dir, "index.json"), "utf8"));
-  assert.equal(index.version, 2);
+  assert.equal(index.version, 4);
   const entries = Object.values(index.providers) as { id: string; model_count: number }[];
   assert(entries.some(entry => entry.model_count > 0));
   const fetcher: typeof fetch = async input => {

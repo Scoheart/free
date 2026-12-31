@@ -79,5 +79,9 @@
     "status": "needs_user",
     "note": "领取 50 元算力金必须完成 UCloud 国内实名认证，需要你本人操作；Gmail 里没有找到 UCloud 账号邮件",
     "at": "2026-11-11 18:40 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

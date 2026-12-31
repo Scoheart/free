@@ -50,5 +50,9 @@
     "status": "success",
     "note": "已用 Google 注册 Respan 并建好 key「Scoheart」（$1 终身额度上限、11/18 过期）；key 明文未取回，需在 Respan 控制台查看",
     "at": "2026-11-11T08:16:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

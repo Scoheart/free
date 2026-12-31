@@ -75,5 +75,9 @@
     "status": "needs_user",
     "note": "免费档只对邀请码开放，需要你决定是否用邮箱申请邀请码并等官方审核，本轮没有替你提交",
     "at": "2026-11-11 15:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -62,5 +62,9 @@
   },
   "claim_steps": [
     "在 AI Studio 创建 API Key"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

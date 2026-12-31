@@ -99,5 +99,9 @@
   "expired": false,
   "collected_at": "2026-12-04T15:30:18+08:00",
   "terms_url": "https://www.koahlabs.com/blog/free-inference",
-  "section": "provider"
+  "section": "provider",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

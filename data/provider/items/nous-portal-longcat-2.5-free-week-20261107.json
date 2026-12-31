@@ -80,5 +80,9 @@
     "1) 打开 https://portal.nousresearch.com 注册/登录免费账号（免费模型）",
     "2) 模型列表选 LongCat-2.5:Free",
     "3) 也可经 Hermes Agent 走 Nous provider"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

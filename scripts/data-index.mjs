@@ -102,6 +102,11 @@ function project(item, section, archived) {
   for (const key of LIST_FIELDS) {
     if (present(item[key])) row[key] = item[key];
   }
+  if (item.free_quota && item.free_quota.status !== "unknown") row.free_quota = item.free_quota;
+  if (['provider','agent'].includes(section) && typeof row.summary === 'string' && Array.from(row.summary).length > 140) {
+    row.summary = Array.from(row.summary).slice(0, 140).join('') + '…';
+    row.has_detail = true;
+  }
   const claim = claimSummary(item.auto_claim);
   if (claim) row.auto_claim = claim;
   if (hasGuide(item)) row.has_guide = true;
@@ -152,16 +157,16 @@ export function projectTopic(items, section, now = Date.now()) {
   return { list, expired };
 }
 
-function writeJson(file, value) {
-  writeFileSync(file, JSON.stringify(value, null, 2) + "\n");
+function writeJson(file, value, compact = false) {
+  writeFileSync(file, JSON.stringify(value, null, compact ? 0 : 2) + "\n");
 }
 
 export function writeTopic(root, topic, now = Date.now()) {
   const catalog = projectTopic(readTopicItems(root, topic), topic, now);
   const dir = join(root, "data", topic);
   mkdirSync(dir, { recursive: true });
-  writeJson(join(dir, "list.json"), catalog.list);
-  writeJson(join(dir, "expired.json"), catalog.expired);
+  writeJson(join(dir, "list.json"), catalog.list, topic !== "compute");
+  writeJson(join(dir, "expired.json"), catalog.expired, topic !== "compute");
   return catalog;
 }
 

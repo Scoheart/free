@@ -64,5 +64,9 @@
   "claim_steps": [
     "到 https://platform.ifm.ai 注册账号，进 API Keys 页（platform.ifm.ai/api-keys）创建 Key",
     "接口地址 https://api.ifm.ai/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

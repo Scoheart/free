@@ -75,5 +75,9 @@
     "status": "needs_user",
     "note": "官方入门文档要求先绑定支付卡才能核对和领取 $5 试用额度，按规则不代绑卡。如愿意绑卡，请你本人在 https://fumolab.ai/en/login/ （支持 Google 登录）注册后到 Account 页查看。",
     "at": "2026-11-13T00:40:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

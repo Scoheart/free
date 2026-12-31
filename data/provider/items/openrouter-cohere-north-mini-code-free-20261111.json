@@ -62,5 +62,9 @@
   ],
   "expired_reason": "2026-11-21 核对 OpenRouter GET /api/v1/models：cohere/north-mini-code:free 已不在列表；对该模型 ID 的查询返回 404。",
   "expired_at": "2026-11-21T00:20:29+08:00",
-  "updated_at": "2026-11-21T00:20:29+08:00"
+  "updated_at": "2026-11-21T00:20:29+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

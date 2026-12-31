@@ -44,5 +44,9 @@
   ],
   "official_url": "https://x.com/deepseek_ai/status/2111375650414309859",
   "updated_at": "2026-10-17T17:50:00+08:00",
-  "update_note": "DeepSeek 官方确认免费截止：2026-10-31 16:00 UTC（北京 11/1 00:00），并新增 DeepSeek Harness。"
+  "update_note": "DeepSeek 官方确认免费截止：2026-10-31 16:00 UTC（北京 11/1 00:00），并新增 DeepSeek Harness。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

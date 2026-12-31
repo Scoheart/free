@@ -81,5 +81,9 @@
     "status": "success",
     "note": "已用 Google 注册并创建 key（控制台无额度上限和过期设置）",
     "at": "2026-11-11T05:13:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

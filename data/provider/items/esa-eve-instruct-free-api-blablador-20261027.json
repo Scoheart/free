@@ -64,5 +64,9 @@
     "①网页：打开 eve.philab.esa.int 点注册建免费账号即可提问",
     "②Blablador：用大学 EduGAIN 账号登录 Helmholtz Codebase（GitLab）→ Preferences→Access Tokens 新建 read_user 权限的 token 当 API Key，base URL 填 api.blablador.fz-juelich.de/v1",
     "③自部署：HF 下载 eve-esa/EVE-Instruct，约需 55GB 显存"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -57,5 +57,9 @@
   ],
   "claim_steps": [
     "用小程序管理员账号登录微信公众平台→行业能力→小程序成长计划报名，无云开发环境会自动送 6 个月个人版"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

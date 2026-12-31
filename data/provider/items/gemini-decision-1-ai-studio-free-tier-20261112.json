@@ -77,5 +77,9 @@
     "status": "success",
     "note": "已有 AI Studio 账号和免费档 key，免费档直接可用，无需新领；Decisions API 调用格式未确认，未实测。",
     "at": "2026-11-12T04:25:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

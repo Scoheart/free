@@ -70,5 +70,9 @@
     "status": "needs_user",
     "note": "只限从没用过 Google Cloud 的账号，你的 Gmail 已开过 AI Studio 计费，大概率不符合；要领需你本人用新 Gmail 试",
     "at": "2026-11-11T04:14:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

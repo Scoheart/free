@@ -55,5 +55,9 @@
       "step": "注意事项",
       "detail": "未通过就不要反复改资料硬申。赠送期满后会恢复原套餐，注意是否自动付费"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

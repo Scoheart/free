@@ -62,5 +62,9 @@
       "step": "注意扣费",
       "detail": "额度按各模型单价扣（如 Claude Opus 5 每百万 Token $5/$25），一次性不续。用完只能用加密货币充值，没有订阅，也不会自动扣费"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

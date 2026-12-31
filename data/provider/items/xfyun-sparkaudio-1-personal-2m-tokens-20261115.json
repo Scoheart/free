@@ -70,5 +70,9 @@
     "status": "needs_user",
     "note": "需要你用国内手机号登录讯飞开放平台并完成个人实名认证后，再在购买页领取免费包；实名不代办。",
     "at": "2026-11-15T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -29,5 +29,9 @@
     "coding",
     "chat"
   ],
-  "barriers": []
+  "barriers": [],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

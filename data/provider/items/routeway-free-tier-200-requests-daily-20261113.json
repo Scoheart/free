@@ -81,5 +81,9 @@
     "status": "needs_user",
     "note": "Gmail 里没有 Routeway 账号；注册要用邮箱密码或 Google 授权，这一轮没法代填密码或代你确认 Google 授权，未建 key。",
     "at": "2026-11-13T08:20:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

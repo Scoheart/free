@@ -56,5 +56,9 @@
     "status": "needs_user",
     "note": "你已有 Exa 账号，但这项是审核制申请（初创最高 1.5 万美元，或学生 100 美元 / 教育研究者最高 1,000 美元），需本人在 https://exa.ai/startups 提交，本轮未代填申请表。",
     "at": "2026-11-21T00:20:29+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

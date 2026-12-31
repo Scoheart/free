@@ -79,5 +79,9 @@
     "status": "failed",
     "note": "freemodel.in 的 HTTPS 证书不受信任（ERR_CERT_AUTHORITY_INVALID），为安全未绕过，未注册未建 key",
     "at": "2026-11-12 08:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

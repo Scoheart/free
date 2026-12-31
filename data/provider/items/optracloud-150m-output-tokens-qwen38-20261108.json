@@ -77,5 +77,9 @@
     "打开 https://optracloud.com/portal/join 注册（也可先看活动页 https://optracloud.com/free.html）",
     "通过后到 https://optracloud.com/portal/apikeys 创建 API Key（sk-optra-…，只显示一次）",
     "OpenAI 兼容 base 填 https://api.optracloud.com/v1，Anthropic 兼容 base 填 https://api.optracloud.com，模型填 optra-coder（/v1/models 已核实）"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

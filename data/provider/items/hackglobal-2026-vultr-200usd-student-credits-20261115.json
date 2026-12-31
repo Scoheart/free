@@ -63,5 +63,9 @@
     "status": "needs_user",
     "note": "仅限在校学生且需本人报名参赛（你已有 Vultr 账号）；是否参加由你决定，剩余时间很短。",
     "at": "2026-11-15T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

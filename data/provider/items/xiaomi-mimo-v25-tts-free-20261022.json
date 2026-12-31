@@ -62,5 +62,9 @@
   ],
   "claim_steps": [
     "按量计费 API 下 TTS 系列限时免费，需注册小米 MiMo 开放平台并创建 API Key"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

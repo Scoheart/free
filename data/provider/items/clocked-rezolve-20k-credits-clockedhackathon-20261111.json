@@ -64,5 +64,9 @@
   ],
   "expired_reason": "活动兑换截止为 2026-11-20 07:59:59 北京时间，现已过点。",
   "expired_at": "2026-11-21T00:20:29+08:00",
-  "updated_at": "2026-11-21T00:20:29+08:00"
+  "updated_at": "2026-11-21T00:20:29+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

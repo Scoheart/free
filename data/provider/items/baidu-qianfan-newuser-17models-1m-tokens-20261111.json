@@ -58,5 +58,9 @@
   "barriers": [
     "need_key",
     "cn_account"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

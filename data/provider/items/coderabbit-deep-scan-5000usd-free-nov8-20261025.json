@@ -33,5 +33,9 @@
   ],
   "source_post_id": "2114071280970305818",
   "post_time_bj": "2026-10-25T03:07:25+08:00",
-  "product": "CodeRabbit Deep Scan"
+  "product": "CodeRabbit Deep Scan",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

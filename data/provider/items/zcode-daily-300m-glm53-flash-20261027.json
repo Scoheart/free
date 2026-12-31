@@ -53,5 +53,9 @@
   ],
   "claim_steps": [
     "去 zcode.z.ai 下载或更新到最新版 ZCode 客户端并登录 → 每天北京时间 19:00 后在应用内点领取 → 切到 Global Building，模型选 GLM-5.3-Flash → 北京时间 23:00–次日 09:00 内使用。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

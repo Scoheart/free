@@ -74,5 +74,9 @@
   "updated_at": "2026-12-03T21:19:49+08:00",
   "last_verified_at": "2026-12-03T21:19:49+08:00",
   "update_source": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
-  "update_note": "2026-12-03 21:00 档：官方 Changelog 仍写 Flint v1.1 在 AI Gateway 免费上线，取代 recursive/flint-v1；v1 / v1.0 模型页仍 404。更新本条模型名与入口，不另开新 id。"
+  "update_note": "2026-12-03 21:00 档：官方 Changelog 仍写 Flint v1.1 在 AI Gateway 免费上线，取代 recursive/flint-v1；v1 / v1.0 模型页仍 404。更新本条模型名与入口，不另开新 id。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "unresolved"
+  }
 }

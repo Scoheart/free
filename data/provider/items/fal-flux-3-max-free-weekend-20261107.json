@@ -35,5 +35,9 @@
   ],
   "claim_steps": [
     "打开 https://fal.ai/flux-3-max，在 Playground/Sandbox 直接生成（可不登录）。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -71,5 +71,9 @@
   "updated_at": "2026-12-05T21:10:27+08:00",
   "update_note": "官方 Free Models 现为 3 个 $0 模型，不再是标题原先写的 11 个；免费档未整体结束",
   "last_verified_at": "2026-12-05T21:10:27+08:00",
-  "category": "providers"
+  "category": "providers",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

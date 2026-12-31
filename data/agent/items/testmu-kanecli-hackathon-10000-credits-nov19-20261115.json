@@ -68,5 +68,9 @@
   },
   "expired_reason": "KaneCLI 黑客松提交截止为 2026-11-20 02:29 北京时间，现已过点。",
   "expired_at": "2026-11-21T00:20:29+08:00",
-  "updated_at": "2026-11-21T00:20:29+08:00"
+  "updated_at": "2026-11-21T00:20:29+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

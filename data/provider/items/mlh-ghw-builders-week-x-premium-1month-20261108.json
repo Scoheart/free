@@ -56,5 +56,9 @@
   ],
   "claim_steps": [
     "到 events.mlh.com 的 Global Hack Week: Builders Week 页面免费报名 → 查收 MLH 团队发来的邮件，里面有专属 X Premium 兑换链接 → 用 X 账号兑换 1 个月 Premium。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

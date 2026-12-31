@@ -62,5 +62,9 @@
       "step": "查看用量",
       "detail": "atomcode status（或 TUI 内 /status）可查看 CodingPlan 用量和到期时间。额度按 5 小时滚动窗口计"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

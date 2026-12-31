@@ -81,5 +81,9 @@
     "status": "success",
     "note": "Google 注册，点 Get started 后 $25 赠送额度到账，未绑卡；key 存入 .keys.json（key 无额度上限和过期设置）。",
     "at": "2026-11-11 22:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

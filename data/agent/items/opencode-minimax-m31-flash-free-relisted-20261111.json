@@ -71,5 +71,9 @@
     "status": "failed",
     "note": "上一轮 OpenCode Console 登录页空白，未能注册；在 OpenCode 客户端里直接选这个模型即可用",
     "at": "2026-11-11 15:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -58,5 +58,9 @@
     "status": "needs_user",
     "note": "未注册该平台；本轮自动化不能代填登录或保存新密码。需你在 app.smallest.ai 注册并创建 API Key。官方未写清是否必须绑卡。",
     "at": "2026-11-22T00:24:27+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -60,5 +60,9 @@
     "status": "needs_user",
     "note": "网页生图工具，没有 API key，要用就在 pickshot.ai 自行登录",
     "at": "2026-11-11 19:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

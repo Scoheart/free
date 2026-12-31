@@ -20,5 +20,9 @@
   "platform": "OpenRouter",
   "expired_at": "2026-11-20T00:21:30+08:00",
   "expired_reason": "2026-11-20 OpenRouter 官方 GET /api/v1/models 中 thinkingmachines/inkling-2-small:free 已不在免费列表，同名付费线路仍在且 prompt 单价非 0；endpoints 已空。",
-  "updated_at": "2026-11-20T00:21:30+08:00"
+  "updated_at": "2026-11-20T00:21:30+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

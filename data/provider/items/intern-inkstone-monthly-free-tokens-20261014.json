@@ -69,5 +69,9 @@
   ],
   "claim_steps": [
     "模型页 https://discovery-api.intern-ai.org.cn/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

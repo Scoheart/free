@@ -73,5 +73,9 @@
     "status": "needs_user",
     "note": "需要你本人用国内手机号注册并做实名认证才会发券，按规则不代办；Gmail 只见 Kimi 国际版通知邮件，未见开放平台注册邮件。",
     "at": "2026-11-13T08:20:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

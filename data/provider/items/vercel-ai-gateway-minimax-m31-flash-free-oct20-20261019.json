@@ -37,5 +37,9 @@
     "need_key"
   ],
   "updated_at": "2026-10-20T02:50:00+08:00",
-  "update_note": "Vercel changelog 与 @vercel_dev 官方帖现写 Free through Oct 22，截止时间由 10/20 更正为 10/22。"
+  "update_note": "Vercel changelog 与 @vercel_dev 官方帖现写 Free through Oct 22，截止时间由 10/20 更正为 10/22。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -65,5 +65,9 @@
     "status": "needs_user",
     "note": "只对已付费的 TRAE 会员生效，且需在本机 TRAE 桌面端 3.4.13+ 使用；未查到你的 TRAE 账号记录，是否开会员由你决定",
     "at": "2026-11-12 08:05 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

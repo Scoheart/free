@@ -76,5 +76,9 @@
     "status": "needs_user",
     "note": "需要中国大陆手机号短信验证码登录客户端，且只能在桌面客户端里用，无法自动领取",
     "at": "2026-11-11T10:20:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

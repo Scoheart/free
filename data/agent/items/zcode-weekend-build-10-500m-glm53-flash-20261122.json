@@ -63,5 +63,9 @@
     "status": "needs_user",
     "note": "只能在最新版 ZCode 客户端里领取，并把供应商标到 Start Plan；无法在网页代领。",
     "at": "2026-11-22T00:24:27+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

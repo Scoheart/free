@@ -53,5 +53,9 @@
       "step": "直接使用",
       "detail": "标记 Free 的模型免费、无账号。付费模型按请求用 USDC 结算"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

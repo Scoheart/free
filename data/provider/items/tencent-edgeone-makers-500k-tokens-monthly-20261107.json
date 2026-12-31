@@ -59,5 +59,9 @@
   ],
   "claim_steps": [
     "打开 Makers 控制台登录腾讯云账号并开通 Makers（免费版 $0，未见绑卡要求，以控制台为准）→ Makers / Models / API Key 创建密钥 → base URL 填 https://ai-gateway.edgeone.link/v1，model 填 @makers/deepseek-v4-flash 等。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

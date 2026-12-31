@@ -60,5 +60,9 @@
   ],
   "claim_steps": [
     "注册讯飞开放平台/星辰 MaaS 并创建 Key"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

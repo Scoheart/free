@@ -55,5 +55,9 @@
     "status": "needs_user",
     "note": "需在 AutoClaw 客户端登录国内站领取，每账号一次，11/22 23:59 失效；本轮无法代登客户端。",
     "at": "2026-11-17T00:14:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

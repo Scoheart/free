@@ -62,5 +62,9 @@
       "step": "避免意外扣费",
       "detail": "超过 50% 或活动结束后，Fable 用量会按 usage credits 计费（Fable 5.2 API 价 $8 / $40 每百万 token）。只想白嫖就在设置里关掉 usage credits"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

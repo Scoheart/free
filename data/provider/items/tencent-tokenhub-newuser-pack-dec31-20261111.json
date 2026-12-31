@@ -59,5 +59,9 @@
     "need_key",
     "cn_account"
   ],
-  "category": "providers"
+  "category": "providers",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

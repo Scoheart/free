@@ -68,5 +68,9 @@
     "status": "success",
     "note": "你已有 Vercel 账号和 AI Gateway key，不用新领，按 Changelog 的 Decisions 接口用现有 key 调用即可；本轮未实测调用。",
     "at": "2026-11-15T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -69,5 +69,9 @@
   ],
   "claim_steps": [
     "安装 OpenCode（npm i -g opencode-ai 或官网安装脚本）→ 终端运行 opencode → /models 选 Frantic Ferret Free（OpenCode Zen 免费模型，无需充值）。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

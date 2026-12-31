@@ -60,5 +60,9 @@
   ],
   "claim_steps": [
     "打开 vids.new，用个人 Google 账号或 Workspace 登录，在 Google Vids 里生成视频即可。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -35,5 +35,9 @@
   ],
   "barriers": [
     "zero_signup"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

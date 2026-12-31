@@ -66,5 +66,9 @@
     "status": "needs_user",
     "note": "这是网页创作平台的新用户赠币，没有 API key 可建。本轮无法代填注册或完成需本人确认的登录，请你打开官网在 11/30 前自行注册；不要开通付费订阅。",
     "at": "2026-11-12 16:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

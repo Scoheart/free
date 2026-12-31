@@ -51,5 +51,9 @@
   "update_note": "2026-12-03 15:00 档：官方账号 @kirodotdev 于 2026-12-03T01:31:10Z（北京 09:31）发帖确认 10k bonus credits 已向全体个人付费订阅到账，可用至 2027-01-31。21:00 档 kiro.dev 博客与 Changelog 仍无对应专文，以官方 X 帖为准。不是新优惠。",
   "updated_at": "2026-12-03T21:16:53+08:00",
   "update_source": "https://x.com/kirodotdev/status/2128300979342790720",
-  "section": "agent"
+  "section": "agent",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

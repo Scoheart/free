@@ -54,5 +54,9 @@
   ],
   "claim_steps": [
     "接口地址 https://free.empero.org/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

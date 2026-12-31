@@ -54,5 +54,9 @@
   ],
   "claim_steps": [
     "11/9 00:00（北京时间）后打开 https://autoclaw.zhipuai.cn 下载/打开 AutoClaw 客户端并登录（国内站）→ 活动期内登录后 50M Tokens 自动到账，不用兑换码、不用订阅，一般。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

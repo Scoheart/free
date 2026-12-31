@@ -61,5 +61,9 @@
       "step": "验证是否成功",
       "detail": "能在 WorkBuddy 里成功调用当时仍免费的模型，即表示通道可用"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

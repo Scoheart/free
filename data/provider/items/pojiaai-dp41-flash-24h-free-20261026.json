@@ -38,5 +38,9 @@
   ],
   "claim_steps": [
     "打开 https://pojia.ai/register 注册（或 https://pojia.ai/login 登录）→ 到 https://pojia.ai/keys 创建令牌，分组选「POJIAAI-DP4.1补偿活动」→ 客户端 Base URL 填 https://api.pojia.ai，模型名填 deepseek-v4.1-flash。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

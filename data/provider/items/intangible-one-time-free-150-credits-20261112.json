@@ -47,5 +47,9 @@
     }
   ],
   "collected_at": "2026-11-12T09:20:00+08:00",
-  "expired": false
+  "expired": false,
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

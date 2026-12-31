@@ -11,7 +11,7 @@ function feed(overrides = {}) {
     ...overrides,
   };
   return async path => {
-    const bytes = Buffer.from(JSON.stringify(topics[path.split("/")[0]]));
+    const bytes = Buffer.from(JSON.stringify(topics[path.split("/")[0]].map(item=>({free_quota:{status:"unknown",reason:"no_terms"},...item}))));
     return path.endsWith(".sha256") ? createHash("sha256").update(bytes).digest("hex") : bytes;
   };
 }
@@ -27,7 +27,7 @@ test("Free maps Registry snapshots to stable pages and keeps archived offers", a
 test("bad checksums, duplicate IDs and invalid records stop the build", async () => {
   const read = feed();
   await assert.rejects(readRegistryOffers(path => path === "models/offers.json" ? "[]" : read(path)), /checksum/);
-  for (const examples of [[], [{ id: "model" }], [{ id: "../escape" }], [{ id: "bad", section: "compute" }]]) {
+  for (const examples of [[{id:"missing",free_quota:null}],[], [{ id: "model" }], [{ id: "../escape" }], [{ id: "bad", section: "compute" }]]) {
     await assert.rejects(readRegistryOffers(feed({ agents: examples })));
   }
   await assert.rejects(readRegistryOffers(feed({ mcps: [{ id: "missing-section" }] })));

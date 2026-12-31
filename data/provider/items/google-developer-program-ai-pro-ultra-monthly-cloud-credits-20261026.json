@@ -65,5 +65,9 @@
   ],
   "claim_steps": [
     "用已订阅 Google AI Pro/Ultra 的 Google 账号打开 https://developers.google.com/program 加入 Google Developer Program（免费）→ 到权益页 https://me.developers.google.com/benefits 找到「GenAI and Cloud credit」点领取/激活 → 绑定一个 Google Cloud 结算账号（一般需要绑卡）→ 在 AI Studio 或 Vertex AI 里用该项目调用。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

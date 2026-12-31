@@ -69,5 +69,9 @@
   ],
   "claim_steps": [
     "接口地址 https://api.scnet.cn/api/llm/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

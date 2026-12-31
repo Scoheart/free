@@ -71,5 +71,9 @@
   },
   "expired_at": "2026-11-28T00:25:01+08:00",
   "expired_reason": "2026-11-28 00:08 北京核验：OpenRouter 主列表已无 inclusionai/ling-3.2-flash:free，且 /endpoints 为空，仅剩付费 inclusionai/ling-3.2-flash（约 $0.30/$0.90/$0.06 per 1M tokens）。残留 HTML 仍可能标 Price Free，以 API 为准。早于原估计的 2026-11-28T03:27+08。与蚂蚁官方平台免费期（至 11/28 10:00 北京）不是同一条。",
-  "last_verified_at": "2026-11-28T00:25:01+08:00"
+  "last_verified_at": "2026-11-28T00:25:01+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

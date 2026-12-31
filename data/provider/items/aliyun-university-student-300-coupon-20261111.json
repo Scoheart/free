@@ -70,5 +70,9 @@
     "status": "needs_user",
     "note": "需要国内高校学生身份认证和阿里云实名，必须本人在 university.aliyun.com 学生权益页申请；不是在校生则无法领取",
     "at": "2026-11-11 14:25 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

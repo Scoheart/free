@@ -72,5 +72,9 @@
     "note": "TokenPlus 公开页未写清是否免绑卡、配额和截止，零费用边界不能确认，本轮未代为注册或建 key。"
   },
   "expired": false,
-  "collected_at": "2026-11-28T00:25:01+08:00"
+  "collected_at": "2026-11-28T00:25:01+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

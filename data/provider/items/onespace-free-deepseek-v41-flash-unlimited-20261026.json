@@ -57,5 +57,9 @@
   ],
   "claim_steps": [
     "getonespace.com → 注册免费账号（Free 计划永久免费）→ 进入对话，在模型选择里选「OneSpace Free」即为 DeepSeek V4.1 Flash 1017，调用不扣积分、不限次数（有 fair-use 限制）。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

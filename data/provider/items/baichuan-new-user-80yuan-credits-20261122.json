@@ -54,5 +54,9 @@
     "status": "needs_user",
     "note": "注册页要求 +86 手机号短信验证并同意条款；未代填手机号，未注册。需你本人完成注册后在控制台查看 80 元赠金并创建 Key。",
     "at": "2026-11-22T00:24:27+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

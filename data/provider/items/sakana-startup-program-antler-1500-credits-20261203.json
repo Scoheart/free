@@ -68,5 +68,9 @@
     "need_eligibility",
     "application_required"
   ],
-  "section": "provider"
+  "section": "provider",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

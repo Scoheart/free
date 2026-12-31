@@ -64,5 +64,9 @@
   ],
   "claim_steps": [
     "接口地址 https://opencode.ai/zen/v1/chat/completions"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

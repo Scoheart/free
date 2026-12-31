@@ -66,5 +66,9 @@
   ],
   "claim_steps": [
     "如何领取：注册 openrouter.ai → 创建 API Key → 调用 model=liquid/lfm-3-1.7b:free（OpenAI 兼容）。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -65,7 +65,7 @@ VPS 用同一套 hash 选择厂商。slug 取页面上的厂商名：转成小�
 
 ## 数据源
 
-模型活动的「共享模型目录」按需读取 AI Registry 的 v2 索引，校验 SHA-256 后仅加载唯一匹配的供应商分片。分片通过索引中的 SHA-256、字节数和模型数校验。已确认的 ID 可以直接记录在活动的 `provider_id` 和 `model_ids` 字段。共享编辑入口下，每家供应商的 `provider.toml` 和 `models/` 维护标准资料，`gateway.toml` 和 `extensions/` 维护别名、免费资格等扩展。 [公开索引](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/index.json) · [SHA-256 校验值](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/index.json.sha256) · [共享编辑入口](https://github.com/Scoheart/ai-registry/tree/main/data/models/providers)
+模型活动的「共享模型目录」按需读取 与活动源同一提交的 AI Registry v4 索引，校验 SHA-256 后仅加载唯一匹配的供应商分片。分片通过索引中的 SHA-256、字节数和模型数校验。已确认的 ID 可以直接记录在活动的 `provider_id` 和 `model_ids` 字段。共享编辑入口下，每家供应商的 `provider.toml` 和 `models/` 维护标准资料，`gateway.toml` 和 `extensions/` 维护别名、免费资格等扩展。 [公开索引](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/index.json) · [SHA-256 校验值](https://raw.githubusercontent.com/Scoheart/ai-registry/main/dist/models/index.json.sha256) · [共享编辑入口](https://github.com/Scoheart/ai-registry/tree/main/data/models/providers)
 
 模型、MCP 和 Agent 活动由 [AI Registry](https://github.com/Scoheart/ai-registry) 统一维护。巡查只更新 Registry 下的 `data/models/offers/`、`data/mcps/offers/` 或 `data/agents/offers/`，每个活动一个文件。MCP 活动通过 `section` 选择现有的 `provider` 或 `agent` 页面。算力和 VPS 继续在本站维护。
 
@@ -167,3 +167,5 @@ npm run dev
 Netlify 的跳转规则写在 `web/public/_redirects`，构建时复制到发布目录。运行 `npm run preview` 可预览产物。
 
 Netlify 发布整个 `dist/`。四个栏目都从 `dist/data/<topic>/` 读取。构建在临时目录合并 Registry 活动与本站的算力和 VPS 数据，验证通过后才替换 `dist/`。
+
+共享目录按明确的 `provider_id` 和 `model_ids` 展示模型额度。名称匹配只供查找。活动赠金、账号余量和模型额度分开处理。长说明保留在完整详情里。

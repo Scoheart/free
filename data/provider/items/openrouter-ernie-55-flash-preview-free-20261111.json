@@ -74,5 +74,9 @@
   },
   "updated_at": "2026-12-07T15:12:00+08:00",
   "last_verified_at": "2026-12-07T15:12:00+08:00",
-  "update_note": "2026-12-07 15:00 档：OpenRouter 官方 /api/v1/models 零价目录由今早 16 个变为 15 个，baidu/ernie-5.5-flash-preview:free 已不在主目录，:free endpoints 为空；同模型付费 id baidu/ernie-5.5-flash-preview 仍在，约 $0.28/$1.13 per 1M tokens。:free 模型页提示可能已更名或移除。标为过期。"
+  "update_note": "2026-12-07 15:00 档：OpenRouter 官方 /api/v1/models 零价目录由今早 16 个变为 15 个，baidu/ernie-5.5-flash-preview:free 已不在主目录，:free endpoints 为空；同模型付费 id baidu/ernie-5.5-flash-preview 仍在，约 $0.28/$1.13 per 1M tokens。:free 模型页提示可能已更名或移除。标为过期。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

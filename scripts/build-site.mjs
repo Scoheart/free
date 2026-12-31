@@ -106,11 +106,11 @@ const previous = join(scratch, "previous-dist");
 let installed = false;
 
 try {
-  await prepareData(root, scratch);
+  const registryBase=await prepareData(root, scratch);
   const { version } = indexData(scratch, now);
   await build({
     configFile: join(root, "vite.config.ts"),
-    define: { "globalThis.__DATA_VERSION__": JSON.stringify(version) },
+    define: { "__MODEL_REGISTRY_BASE__":JSON.stringify(registryBase), "globalThis.__DATA_VERSION__": JSON.stringify(version) },
     build: { outDir: output },
   });
   await prerenderCatalog(scratch, output, now);

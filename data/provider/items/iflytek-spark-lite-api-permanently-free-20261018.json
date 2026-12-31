@@ -57,5 +57,9 @@
   "claim_steps": [
     "模型页 https://spark-api-open.xf-yun.com/v1/chat/completions",
     "接口地址 https://spark-api-open.xf-yun.com/v1/chat/completions（model"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

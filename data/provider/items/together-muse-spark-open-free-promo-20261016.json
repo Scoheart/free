@@ -36,5 +36,9 @@
   "barriers": [
     "need_key",
     "deposit_hold"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

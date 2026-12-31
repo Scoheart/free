@@ -67,5 +67,9 @@
   "claim_steps": [
     "打开 asicloud.cudos.org 登录/注册 ASI:Cloud，在模型目录选 Super Decider，进 Manage API keys 创建 Key",
     "接口地址 https://llm.a.singularitycompute.com"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

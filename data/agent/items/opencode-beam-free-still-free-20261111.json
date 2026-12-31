@@ -66,5 +66,9 @@
     "status": "needs_user",
     "note": "官方文档已不再列出 beam-free，不能再按该免费模型领取。",
     "at": "2026-12-02T09:10:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

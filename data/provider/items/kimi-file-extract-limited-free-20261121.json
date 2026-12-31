@@ -55,5 +55,9 @@
     "status": "needs_user",
     "note": "需登录或注册 Kimi 开放平台并创建 API Key；注册表里未见该平台账号，本轮自动化不能代填登录或保存新密码。",
     "at": "2026-11-21T00:20:29+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -72,5 +72,9 @@
   },
   "claim_steps": [
     "如何领取：登录 Vercel → AI Gateway 创建 API Key（模型页“Get API key”）→ 用 OpenAI 兼容接口或 AI SDK 调 humansand/ampersand-v0.1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

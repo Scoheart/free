@@ -85,5 +85,9 @@
   ],
   "claim_steps": [
     "相关链接 https://runanywhere.ai/SKILL.md"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

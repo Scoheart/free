@@ -68,5 +68,9 @@
     }
   ],
   "expired_reason": "xingchen-agi/xing4.0-29b-a4b:free 已从 OpenRouter 模型列表下架（2026-11-11 13:15 北京核对）",
-  "expired_at": "2026-11-11T13:10:00+08:00"
+  "expired_at": "2026-11-11T13:10:00+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

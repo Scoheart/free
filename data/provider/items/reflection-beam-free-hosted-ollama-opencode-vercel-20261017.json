@@ -60,5 +60,9 @@
   ],
   "related_post_urls": [
     "https://x.com/vastplan/status/2119224036760621455"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

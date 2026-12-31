@@ -65,5 +65,9 @@
     "status": "needs_user",
     "note": "需要以创业公司身份提交申请并经人工审核，不能自动领取",
     "at": "2026-11-11T06:05:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

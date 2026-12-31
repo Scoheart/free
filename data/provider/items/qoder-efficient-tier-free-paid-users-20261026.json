@@ -57,5 +57,9 @@
   ],
   "claim_steps": [
     "需 Qoder 付费订阅（Lite/Pro/Pro+/Ultra 或 Teams/Enterprise 席位"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

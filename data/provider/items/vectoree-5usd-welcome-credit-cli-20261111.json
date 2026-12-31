@@ -66,5 +66,9 @@
       "step": "注意扣费",
       "detail": "按模型目录价从组织钱包扣，$5 为一次性。钱包为 0 时网关调用会失败，充值走 Stripe"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

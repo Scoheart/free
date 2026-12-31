@@ -71,5 +71,9 @@
     "status": "success",
     "note": "已激活 Starter 免费档，该档没有 API key",
     "at": "2026-11-10"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

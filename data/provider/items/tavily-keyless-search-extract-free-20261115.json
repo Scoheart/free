@@ -63,5 +63,9 @@
     "status": "success",
     "note": "无需账号和 key；本轮用 keyless 请求头实测一次搜索返回正常。你另有 Tavily 账号，超限后可用自己的 key。",
     "at": "2026-11-15T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

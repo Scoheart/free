@@ -81,5 +81,9 @@
   },
   "claim_steps": [
     "打开 https://perchai.app 注册 Starter。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

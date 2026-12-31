@@ -63,5 +63,9 @@
     "note": "注册或 Google/Discord 登录需你本人操作；本轮未登录，也未核验 100 credits 是否到账或免费档能否商用。不要走 magi2app.com。"
   },
   "expired": false,
-  "collected_at": "2026-11-27T00:30:57+08:00"
+  "collected_at": "2026-11-27T00:30:57+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

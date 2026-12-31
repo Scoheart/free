@@ -62,5 +62,9 @@
   "claim_steps": [
     "打开 app.sailresearch.com/sign-up 注册，在控制台创建 API Key",
     "接口地址 https://api.sailresearch.com/v1"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

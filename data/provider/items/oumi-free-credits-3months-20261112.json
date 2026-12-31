@@ -55,5 +55,9 @@
     "status": "needs_user",
     "note": "需要在 platform.oumi.ai 注册或登录。本轮无法代填密码或完成需本人确认的登录授权，请你自行注册（个人邮箱按官方文案为 25 美元）；定价页未写是否要绑卡，若弹出绑卡或付款就停下。",
     "at": "2026-11-12T20:17:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

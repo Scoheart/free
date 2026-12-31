@@ -30,5 +30,9 @@
   ],
   "barriers": [
     "need_client"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

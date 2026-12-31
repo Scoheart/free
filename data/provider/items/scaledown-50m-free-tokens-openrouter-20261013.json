@@ -77,5 +77,9 @@
     "status": "needs_user",
     "note": "官方写自助注册、起步赠额免绑卡，但登录/注册需要本人在场，本轮不能代填凭据。文档虽写 free for December，定价页仍列出 $0.05/百万，不要为此去绑卡或打开自动充值。",
     "at": "2026-12-01T22:20:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

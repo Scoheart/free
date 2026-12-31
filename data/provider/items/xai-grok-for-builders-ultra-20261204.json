@@ -64,5 +64,9 @@
   "barriers": [
     "application_required",
     "need_eligibility"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

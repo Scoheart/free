@@ -59,5 +59,9 @@
   "claim_steps": [
     "在已有 Databricks 工作区里直接用 Genie One / Genie Agents，自动按免费计（账单 SKU 显示 GENIE_FREE_USAGE），无需领码",
     "MCP 接入 URL 为 https://<工作区域名>/ai-gateway/mcp-services/system.ai.genie_one_mcp，OAuth 需 ai-gateway scope"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

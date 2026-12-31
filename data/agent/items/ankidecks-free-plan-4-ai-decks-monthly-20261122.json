@@ -48,5 +48,9 @@
     "status": "needs_user",
     "note": "需自行注册免费档账号；官网写明免信用卡。本轮不代注册。",
     "at": "2026-11-22T02:18:25+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

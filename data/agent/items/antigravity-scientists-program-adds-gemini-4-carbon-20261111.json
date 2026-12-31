@@ -80,5 +80,9 @@
     "status": "needs_user",
     "note": "需要以科研机构人员身份填写申请并等待 Google 人工遴选，必须你本人判断资格并提交",
     "at": "2026-11-11 19:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

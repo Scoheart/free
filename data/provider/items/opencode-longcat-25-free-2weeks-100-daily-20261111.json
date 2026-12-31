@@ -60,5 +60,9 @@
       "step": "注意额度",
       "detail": "据模真真报道（截图自 OpenCode 官方 X），每人每天 100 次请求，输入、输出、缓存读取全免。两周从 11/9 晚官方公告起算，约到 11/23"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

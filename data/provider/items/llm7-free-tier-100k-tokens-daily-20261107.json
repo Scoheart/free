@@ -56,5 +56,9 @@
   ],
   "claim_steps": [
     "打开 https://dash.llm7.io 登录并创建 API Key（免费档不用充值，付费档才需充值）→ 代码里把 base_url 设为 https://api.llm7.io/v1，填 Key 即可调用。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

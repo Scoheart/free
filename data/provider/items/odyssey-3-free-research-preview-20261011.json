@@ -55,5 +55,9 @@
     "模型页 https://developer.odyssey.ml",
     "模型页 https://experience.odyssey.systems",
     "相关链接 https://odyssey.systems/meet-odyssey-3"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

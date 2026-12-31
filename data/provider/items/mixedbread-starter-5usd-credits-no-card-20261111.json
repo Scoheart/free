@@ -54,5 +54,9 @@
       "step": "创建 Key 使用",
       "detail": "创建 API Key 后可用托管检索（建索引、语义搜索、存储）、嵌入与 Toast 1 模型。Starter 限 3 个 store、每分钟 100 次查询"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

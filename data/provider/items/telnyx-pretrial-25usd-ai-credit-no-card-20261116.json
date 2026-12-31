@@ -64,5 +64,9 @@
     "status": "needs_user",
     "note": "待浏览器领取：需邮箱注册并点魔法链接登录 Telnyx；Gmail 未见 Telnyx 账号",
     "at": "2026-11-16T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

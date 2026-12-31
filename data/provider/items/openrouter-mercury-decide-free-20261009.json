@@ -62,5 +62,9 @@
     }
   ],
   "expired_reason": "inception/mercury-decide 已从 OpenRouter 模型列表下架（2026-11-11 13:15 北京核对 /api/v1/models）",
-  "expired_at": "2026-11-11T13:10:00+08:00"
+  "expired_at": "2026-11-11T13:10:00+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

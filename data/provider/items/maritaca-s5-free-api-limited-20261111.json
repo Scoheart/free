@@ -74,5 +74,9 @@
   "updated_at": "2026-12-03T21:16:53+08:00",
   "update_source": "https://docs.maritaca.ai/en/models",
   "section": "provider",
-  "category": "providers"
+  "category": "providers",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -18,5 +18,9 @@
     "note": "已用 Google 登录注册 Fortytwo 并建好 key（额度上限 $0.01，7 天过期），免费期内调用 Qwen3.8-27B",
     "at": "2026-11-11T00:16:00+08:00"
   },
-  "platform": "Fortytwo Engine"
+  "platform": "Fortytwo Engine",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -67,5 +67,9 @@
   ],
   "claim_steps": [
     "打开 openrouter.ai 注册账号 → Keys 页创建 API Key（需登录，一般）→ 请求 model=stealth/crouton-alpha，base https://openrouter.ai/api/v1。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -68,5 +68,9 @@
     "status": "needs_user",
     "note": "账户余额为 $0，无法创建 API key；免费模型只能在网页使用",
     "at": "2026-11-10"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

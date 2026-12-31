@@ -62,5 +62,9 @@
     "status": "needs_user",
     "note": "待浏览器领取：需用 GitHub 账号登录 Greptile 并授权仓库（涉及仓库权限，需你决定授权哪些）；Gmail 未见 Greptile 账号",
     "at": "2026-11-16T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

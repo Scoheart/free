@@ -54,5 +54,9 @@
     "打开 platform.agentscope.io 点「免费注册」（邮箱+验证码）",
     "在设置页绑定 GitHub",
     "进入 /deploy 点「一键部署 QwenPaw」"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

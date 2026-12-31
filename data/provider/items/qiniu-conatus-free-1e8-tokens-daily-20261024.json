@@ -67,5 +67,9 @@
     "模型页 https://api.qnaigc.com/v1"
   ],
   "last_verified_at": "2026-12-02T09:24:46+08:00",
-  "updated_at": "2026-12-02T09:24:46+08:00"
+  "updated_at": "2026-12-02T09:24:46+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

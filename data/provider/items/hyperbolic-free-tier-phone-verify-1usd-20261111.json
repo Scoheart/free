@@ -62,5 +62,9 @@
       "step": "注意限制",
       "detail": "用完后需一次性充值 $5 以上升级 Pro。没验证手机号会返回 403 inference_requires_verified_phone"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

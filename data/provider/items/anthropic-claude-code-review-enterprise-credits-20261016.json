@@ -71,5 +71,9 @@
       "detail": "每人/每组织仅一次 Owner 领取。逾期未领即失效"
     }
   ],
-  "last_verified_at": "2026-11-26T00:27:20+08:00"
+  "last_verified_at": "2026-11-26T00:27:20+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

@@ -67,5 +67,9 @@
       "step": "注意事项",
       "detail": "trusted-access 与席位数量以获批结果为准。不要把该计划理解成个人 API 赠金"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

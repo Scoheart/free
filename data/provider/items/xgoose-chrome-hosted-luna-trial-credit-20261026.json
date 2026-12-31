@@ -57,5 +57,9 @@
   ],
   "claim_steps": [
     "Chrome 138+ 打开 Chrome 应用商店安装 xGoose → 扩展详情页开启「Allow User Scripts」（自定义技能需要）→ 插件设置里填邮箱点 Send sign-in email，10 分钟内点邮件链接自动建号登录（无密码、不绑卡）→ 选 Hosted Luna 即可用试用额度。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

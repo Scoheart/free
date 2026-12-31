@@ -65,5 +65,9 @@
     "status": "needs_user",
     "note": "这是网页创作应用里的限免生图，没有 API key 可建。登录可能要 Google/GitHub/X 授权或邀请码，本轮无法完成需本人确认的授权，请你打开 https://miora.design/ 自行注册试用；不要绑卡付款。",
     "at": "2026-11-12 16:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

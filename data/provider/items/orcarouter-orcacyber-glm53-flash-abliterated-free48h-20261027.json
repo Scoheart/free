@@ -35,5 +35,9 @@
   "claim_steps": [
     "注册 OrcaRouter → 账号需开通 Security Research（Orca Cyber Tier）层级，官方称仅面向可信安全研究者/红队，开通审核方式未公开。",
     "开通后在控制台创建 API Key，base_url 填 https://api.orcarouter.ai/v1，model 填 orca/orcacyber-glm-5.3-flash。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

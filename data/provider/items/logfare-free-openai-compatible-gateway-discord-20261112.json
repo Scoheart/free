@@ -82,5 +82,9 @@
     "status": "needs_user",
     "note": "必须关联你本人的 Discord 账号并持续留在其服务器才能用，无法代办",
     "at": "2026-11-12 00:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

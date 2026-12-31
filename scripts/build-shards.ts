@@ -45,7 +45,7 @@ export function buildCatalogShards(root: string, now: number) {
         name: group.name,
         slug: group.slug,
         count: group.offers.length,
-        status: summaryStatus(group.offers),
+        status: topic === "compute" ? summaryStatus(group.offers) : summaryStatus(group.offers) || undefined,
       })),
     };
     const topicDir = join(root, "data", topic);

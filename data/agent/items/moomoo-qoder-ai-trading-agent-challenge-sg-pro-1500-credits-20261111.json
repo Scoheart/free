@@ -69,5 +69,9 @@
     "status": "needs_user",
     "note": "需要你本人报名并通过主办方审核，活动在新加坡且有线下开幕；是否参赛由你决定",
     "at": "2026-11-11 19:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

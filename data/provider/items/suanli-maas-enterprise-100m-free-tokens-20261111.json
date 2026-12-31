@@ -64,5 +64,9 @@
     "status": "needs_user",
     "note": "仅首批企业用户可申请、需人工审核入选；需你以企业身份联系共绩申请，个人账号没有免费额度",
     "at": "2026-11-11 14:25 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

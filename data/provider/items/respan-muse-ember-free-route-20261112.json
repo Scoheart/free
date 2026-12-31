@@ -70,5 +70,9 @@
     "status": "success",
     "note": "已有 Respan 账号（11/11 Google 注册），免费线路直接可用；之前 key 明文未取回，本轮未实测。",
     "at": "2026-11-12T04:25:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

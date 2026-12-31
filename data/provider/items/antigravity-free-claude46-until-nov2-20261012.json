@@ -44,5 +44,9 @@
   "barriers": [
     "need_client",
     "zero_signup"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

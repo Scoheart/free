@@ -51,5 +51,9 @@
     "status": "needs_user",
     "note": "本地使用免注册，无需领取；分享/发布才需账号。本轮未做任何注册。",
     "at": "2026-11-22T15:05:30+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

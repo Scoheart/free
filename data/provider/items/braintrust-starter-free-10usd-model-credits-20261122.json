@@ -51,5 +51,9 @@
     "status": "needs_user",
     "note": "需自行注册并选 Starter 计划；官方写明免信用卡。本轮不代注册。",
     "at": "2026-11-22T02:18:25+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

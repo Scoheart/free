@@ -60,5 +60,9 @@
       "step": "注意事项",
       "detail": "免费聊天有次数或速率限制，具体以 ChatGPT 用量显示为准。推送范围可能分批，不是所有地区、所有账号同时看到"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

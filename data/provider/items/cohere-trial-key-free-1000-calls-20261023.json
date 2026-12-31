@@ -72,5 +72,9 @@
     "status": "success",
     "note": "已创建 Trial key，无过期时间和额度上限",
     "at": "2026-11-10"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

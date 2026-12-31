@@ -73,5 +73,9 @@
     "status": "needs_user",
     "note": "只有网页/App 聊天，没有可建 API key 的免费控制台；想试用请本人登录 Qwen Studio 直接选 Qwen4-Max 预览版",
     "at": "2026-11-11T12:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

@@ -61,5 +61,9 @@
     "status": "needs_user",
     "note": "需要在你电脑上的 MiniMax Code 客户端里每天签到，无法远程代领",
     "at": "2026-11-11 21:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

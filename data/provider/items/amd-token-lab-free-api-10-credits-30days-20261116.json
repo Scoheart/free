@@ -74,5 +74,9 @@
     "status": "needs_user",
     "note": "待浏览器领取：需注册 AMD AI Developer Program（全球版）账号并在 Token Lab 点 Get my API key；Gmail 未见 AMD 开发者账号",
     "at": "2026-11-16T00:15:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

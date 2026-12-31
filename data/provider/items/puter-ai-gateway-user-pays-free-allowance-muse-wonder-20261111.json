@@ -67,5 +67,9 @@
     "status": "failed",
     "note": "浏览器打开 puter.com 和 developer.puter.com 都报证书错误，没有登录也没建 token，下一轮再试",
     "at": "2026-11-11 17:15 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

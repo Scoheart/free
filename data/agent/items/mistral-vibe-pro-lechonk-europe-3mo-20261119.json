@@ -71,5 +71,9 @@
     "at": "2026-11-19T00:16:12+08:00"
   },
   "updated_at": "2026-11-25T00:21:35+08:00",
-  "update_note": "2026-11-25 据 X 上的报道，官方 @MistralAI 另发放优惠码 MISTRALVIBE，面向欧洲用户免费一个月 Vibe Pro。详见新条目 mistral-vibe-pro-mistralvibe-europe-1mo-20261125。本条 LECHONK 三个月活动是否仍可兑换，公开页未再确认。"
+  "update_note": "2026-11-25 据 X 上的报道，官方 @MistralAI 另发放优惠码 MISTRALVIBE，面向欧洲用户免费一个月 Vibe Pro。详见新条目 mistral-vibe-pro-mistralvibe-europe-1mo-20261125。本条 LECHONK 三个月活动是否仍可兑换，公开页未再确认。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

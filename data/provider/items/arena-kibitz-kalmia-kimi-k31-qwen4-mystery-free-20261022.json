@@ -38,5 +38,9 @@
       "step": "直接使用",
       "detail": "Arena 对战模式免费使用，随机匹配到匿名模型。模型身份为推测"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

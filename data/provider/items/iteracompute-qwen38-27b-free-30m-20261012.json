@@ -69,5 +69,9 @@
     "at": "2026-11-12T20:17:00+08:00"
   },
   "updated_at": "2026-11-25T00:21:35+08:00",
-  "update_note": "2026-11-25 官网 https://iteracompute.com/free 已写 The Free promotion has ended。原截止 2026-11-24 16:00 北京。截止前净充值仍为正的用户可保留当时档位的每月 Auto 额度，之后再充值不能开通或提高该额度；Qwen3.8-27B 已下线。原免绑卡领取每月 30M 的通用促销已结束。"
+  "update_note": "2026-11-25 官网 https://iteracompute.com/free 已写 The Free promotion has ended。原截止 2026-11-24 16:00 北京。截止前净充值仍为正的用户可保留当时档位的每月 Auto 额度，之后再充值不能开通或提高该额度；Qwen3.8-27B 已下线。原免绑卡领取每月 30M 的通用促销已结束。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

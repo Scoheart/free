@@ -73,5 +73,9 @@
   "collected_at": "2026-12-01T09:19:43+08:00",
   "updated_at": "2026-12-07T09:14:00+08:00",
   "last_verified_at": "2026-12-07T09:14:00+08:00",
-  "update_note": "2026-12-07 09:00 档：官方 changelog 将 tokenwatt-qwen3.8-27b-opencode 与 tokenwatt-qwen3.8-27b-hermes 纳入同一免费促销；12/7 起每天 100 次已按期生效。"
+  "update_note": "2026-12-07 09:00 档：官方 changelog 将 tokenwatt-qwen3.8-27b-opencode 与 tokenwatt-qwen3.8-27b-hermes 纳入同一免费促销；12/7 起每天 100 次已按期生效。",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

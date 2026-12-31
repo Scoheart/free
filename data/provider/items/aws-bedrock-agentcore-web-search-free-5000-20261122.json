@@ -58,5 +58,9 @@
     "status": "success",
     "note": "官方写明对每个 AWS 账号自动生效，不必单独领取；你已有 AWS 账号。本轮未登录控制台核实用量。超额会按次计费，建议先设零支出预算。",
     "at": "2026-11-22T00:24:27+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

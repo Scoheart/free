@@ -75,5 +75,9 @@
     "status": "needs_user",
     "note": "已用 Google 登录新建 API 平台账号，但建项目这一步要求填写国家、邮编并同意 API 服务条款，需本人完成后才能看到是否有 $10 额度",
     "at": "2026-11-12 00:16 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

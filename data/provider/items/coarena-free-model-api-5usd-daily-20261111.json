@@ -75,5 +75,9 @@
     "status": "needs_user",
     "note": "已用 Google 登录，但建 key 前要同意 API 对话被永久保存并可能授权给他人做数据集，需你本人决定是否接受",
     "at": "2026-11-11T05:13:00+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

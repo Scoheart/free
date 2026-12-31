@@ -70,5 +70,9 @@
     "status": "needs_user",
     "note": "需要国内手机号 / 支付宝注册并开通新钱包（可能要实名），需你本人操作",
     "at": "2026-11-11 21:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

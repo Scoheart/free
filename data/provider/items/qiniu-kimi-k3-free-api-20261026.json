@@ -62,5 +62,9 @@
   "claim_steps": [
     "模型页 https://api.qnaigc.com/v1",
     "在 qiniu.com 注册并完成实名认证 → 控制台「API Key」页新建密钥 → Base URL 填 https://api.qnaigc.com/v1（OpenAI 兼容），模型 ID 填 moonshotai/kimi-k3-free 即可调用，不计费、不需绑卡。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

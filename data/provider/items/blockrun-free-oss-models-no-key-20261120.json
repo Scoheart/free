@@ -85,5 +85,9 @@
     "status": "success",
     "note": "无需注册和 API Key，直接调用公开接口即可；没有 key 可保存。本轮未做完整调用实测。",
     "at": "2026-11-20T00:21:30+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

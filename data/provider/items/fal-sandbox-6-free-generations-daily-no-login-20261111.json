@@ -62,5 +62,9 @@
     "status": "success",
     "note": "免登录网页直接用，无需申请，没有 API key",
     "at": "2026-11-11 19:20 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

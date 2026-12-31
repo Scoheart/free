@@ -49,5 +49,9 @@
     "status": "needs_user",
     "note": "需自行用 Discord 授权注册并创建实例，之后每 7 天续期一次；本轮不代注册。",
     "at": "2026-11-22T15:57:54+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

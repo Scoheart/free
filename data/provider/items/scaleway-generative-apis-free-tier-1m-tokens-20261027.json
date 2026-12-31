@@ -63,5 +63,9 @@
   ],
   "claim_steps": [
     "在 console.scaleway.com 注册 Scaleway 账号并完成账户验证（官方页未写明是否必须绑卡，欧洲云一般需填支付方式），进入 Generative APIs 页创建 API Key（IAM），用 OpenAI 兼容接口调用即可自动扣免费档：100 万 tokens + 60 分钟语音转写，超出按 €/百万 token 计费。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

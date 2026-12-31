@@ -81,5 +81,9 @@
     "status": "needs_user",
     "note": "升级 Kiro Pro 必须绑定信用卡并结账（金额 $0，下月 1 日起自动按 $20/月 扣费），需要你本人决定并操作；Gmail 里没有找到 Kiro 账号邮件",
     "at": "2026-11-11 18:40 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

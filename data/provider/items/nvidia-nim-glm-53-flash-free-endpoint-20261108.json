@@ -59,5 +59,9 @@
   ],
   "claim_steps": [
     "打开 build.nvidia.com 注册/登录 NVIDIA 账号（加入免费 Developer Program，需手机验证）→ 到 build.nvidia.com/settings/api-keys 生成 API Key → Base URL 填 https://integrate.api.nvidia.com/v1，模型填 z-ai/glm-5.3-flash。"
-  ]
+  ],
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

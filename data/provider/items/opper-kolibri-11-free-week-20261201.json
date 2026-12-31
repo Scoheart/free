@@ -61,6 +61,10 @@
     "note": "官方写调用该 premium 模型必须先加支付方式。本轮不代为加卡或注册，请你本人决定是否接受这一计费边界。",
     "at": "2026-12-01T15:17:38+08:00"
   },
-  "expired": false,
-  "collected_at": "2026-12-01T15:17:38+08:00"
+  "expired": true,
+  "collected_at": "2026-12-01T15:17:38+08:00",
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
+  }
 }

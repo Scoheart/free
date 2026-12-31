@@ -68,5 +68,9 @@
     "status": "needs_user",
     "note": "这是已有 TokenHub 账号的计费政策变更，不用另领券；开通腾讯云通常要实名，注册表里未见该平台账号，本轮未代办。",
     "at": "2026-11-21T00:20:29+08:00"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }

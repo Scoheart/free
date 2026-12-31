@@ -75,5 +75,9 @@
     "status": "success",
     "note": "已用 Google 账号注册并创建 API key，实测可调用（平台不支持设额度上限和过期时间）",
     "at": "2026-11-11 13:18 北京"
+  },
+  "free_quota": {
+    "status": "unknown",
+    "reason": "no_terms"
   }
 }
